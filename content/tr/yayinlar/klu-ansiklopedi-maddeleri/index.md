@@ -1,0 +1,15 @@
+---
+title: "KLÜ Felsefe Ansiklopedisi maddeleri: \"Aydınlanma\", \"Berlin, Isaiah\", \"Frankfurt Okulu\""
+authors:
+  - "me"
+date: "2026-01-01"
+publication_types: ["chapter"]
+publication:
+  name: "KLÜ Felsefe Ansiklopedisi (2. bs.) (G. Murteza & E. Yolsal Murteza, Ed.)"
+  pages: "ss. 58–60, 85–86, 238–239, Pinhan Yayıncılık"
+tags:
+  - "Kitap bölümü"
+featured: false
+---
+
+Atıf sayısı: 1

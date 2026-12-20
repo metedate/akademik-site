@@ -1,0 +1,103 @@
+schema: hugoblox/author/v1
+slug: me
+is_owner: true
+name:
+  display: Mete Han Arıtürk
+  given: Mete Han
+  family: Arıtürk
+postnominals: []
+role: Associate Professor of Philosophy
+bio: |
+  Mete Han Arıtürk is Associate Professor in the Department of Philosophy, Faculty of Science and Letters, Afyon Kocatepe University, Türkiye. He began his undergraduate studies at Middle East Technical University and completed his BA in philosophy at Ankara University. He received his MA (2015) and PhD (2022) in philosophy from Dokuz Eylül University, where he worked for twelve years (2012–2024) as a research assistant and assistant professor. His doctoral dissertation examined Axel Honneth's theory of recognition in the context of critical theory. In 2018 he was a visiting researcher at the Hegel-Archiv of Ruhr-Universität Bochum and at the University of Stuttgart. His research focuses on social and political philosophy, critical theory, philosophy of technology and philosophy of childhood.
+
+affiliations:
+  - name: Afyon Kocatepe University
+    url: https://www.aku.edu.tr/
+
+links:
+  - icon: at-symbol
+    url: mailto:mariturk@aku.edu.tr
+    label: E-mail
+  - icon: academicons/orcid
+    url: https://orcid.org/0000-0003-3773-9610
+  - icon: academicons/google-scholar
+    url: https://scholar.google.com/citations?user=y1ERKLUAAAAJ
+  - icon: academicons/philpapers
+    url: https://philpeople.org/profiles/mete-han-ariturk
+  - icon: academicons/academia
+    url: https://afyonkocatepe.academia.edu/metehanariturk
+  - icon: academicons/researcherid
+    url: https://www.webofscience.com/wos/author/record/R-9282-2018
+  - icon: academicons/scopus
+    url: https://www.scopus.com/authid/detail.uri?authorId=57194588795
+
+interests:
+  - Social and political philosophy
+  - Critical theory and recognition
+  - Philosophy of technology
+  - Philosophy of childhood
+
+education:
+  - degree: PhD in Philosophy
+    institution: Dokuz Eylül University
+    start: 2015-09-01
+    end: 2022-01-28
+    summary: |
+      Dissertation: *Normative and Methodological Quest in the Critical Theory: Axel Honneth and the Debates on Recognition*. Advisor: Prof. Dr. Kubilay Aysevener.
+  - degree: MA in Philosophy
+    institution: Dokuz Eylül University
+    start: 2012-09-01
+    end: 2015-07-10
+    summary: |
+      Thesis: *Niccolò Machiavelli in the Context of Politics, Virtue and Liberty*. Advisor: Assoc. Prof. Kurtul Gülenç.
+  - degree: BA in Philosophy
+    institution: Ankara University
+    start: 2008-09-01
+    end: 2012-06-10
+  - degree: Undergraduate studies
+    institution: Middle East Technical University
+    start: 2005-09-01
+    end: 2008-07-15
+
+experience:
+  - role: Associate Professor
+    org: Afyon Kocatepe University, Department of Philosophy
+    start: 2026-01-07
+  - role: Assistant Professor
+    org: Afyon Kocatepe University, Department of Philosophy
+    start: 2024-02-28
+    end: 2026-01-07
+  - role: Assistant Professor
+    org: Dokuz Eylül University, Department of Philosophy
+    start: 2022-08-03
+    end: 2024-02-27
+    summary: |
+      Vice Dean of the Faculty of Letters and member of the Faculty Executive Board (2022–2023).
+  - role: Research Assistant
+    org: Dokuz Eylül University, Department of Philosophy
+    start: 2012-09-14
+    end: 2022-08-03
+    summary: |
+      Bologna coordinator (2017–2022) and Erasmus coordinator (2012–2017) of the department. Editorial board member and later assistant editor of the *Journal of the Faculty of Letters* of Dokuz Eylül University.
+  - role: Visiting Researcher
+    org: Ruhr-Universität Bochum, Hegel-Archiv
+    start: 2018-06-11
+    end: 2018-09-07
+  - role: Visiting Researcher
+    org: University of Stuttgart, Institute of Philosophy
+    start: 2018-06-15
+    end: 2018-09-01
+
+languages:
+  - name: Turkish
+    level: 5
+    label: Native
+  - name: English
+    level: 5
+    label: Advanced
+
+awards:
+  - title: International Scientific Publications Incentive (UBYT)
+    awarder: TÜBİTAK
+    date: "2017-01-01"
+    icon: hero/trophy

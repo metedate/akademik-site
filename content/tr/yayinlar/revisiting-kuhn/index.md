@@ -1,0 +1,14 @@
+---
+title: "Revisiting Kuhn's Theory of Science: Perspectivism, Relativism and Multiculturalism"
+authors:
+  - "me"
+date: "2019-01-01"
+publication_types: ["chapter"]
+publication:
+  name: "Philosophical Problems in the Contemporary World (D. Arlı Çil & N. P. Boyacı, Ed.)"
+  pages: "ss. 11–23, Peter Lang"
+tags:
+  - "Kitap bölümü"
+featured: false
+---
+

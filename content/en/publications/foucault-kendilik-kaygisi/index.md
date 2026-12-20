@@ -1,0 +1,20 @@
+---
+title: "Öznenin Yorumbilgisi Işığında Foucault'da Özne, Hakikat ve Kendilik Kaygısı: \"Kendini Tanı\"dan \"Kendinle İlgilen\"e"
+authors:
+  - "me"
+date: "2025-01-03"
+publication_types: ["article-journal"]
+publication:
+  name: "Karadeniz Araştırmaları"
+  volume: "22"
+  issue: "87"
+  pages: "947–962"
+tags:
+  - "Article"
+featured: false
+links:
+  - type: doi
+    url: https://doi.org/10.56694/karadearas.1678947
+---
+
+Citations: 1

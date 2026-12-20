@@ -1,0 +1,14 @@
+---
+title: "Edebiyatın Felsefi Yüzleri"
+authors:
+  - "Emine Cengiz"
+  - "me"
+date: "2022-01-03"
+publication_types: ["book"]
+publication:
+  name: "Editor (with Emine Cengiz). Nobel Akademik Yayıncılık"
+tags:
+  - "Edited volume"
+featured: false
+---
+

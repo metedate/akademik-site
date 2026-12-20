@@ -1,0 +1,17 @@
+# İki dil: Türkçe kök adreste (/), İngilizce /en/ altında.
+tr:
+  locale: tr-TR
+  label: Türkçe
+  contentDir: content/tr
+  weight: 1
+  title: Mete Han Arıtürk
+  params:
+    description: "Doç. Dr. Mete Han Arıtürk, Afyon Kocatepe Üniversitesi Felsefe Bölümü. Yayınlar, atıflar, konuşmalar ve özgeçmiş."
+en:
+  locale: en-US
+  label: English
+  contentDir: content/en
+  weight: 2
+  title: Mete Han Arıtürk
+  params:
+    description: "Mete Han Arıtürk, Associate Professor of Philosophy at Afyon Kocatepe University. Publications, citations, talks and CV."

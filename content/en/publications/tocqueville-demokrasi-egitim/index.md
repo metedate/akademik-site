@@ -1,0 +1,16 @@
+---
+title: "Alexis de Tocqueville'in Demokrasi ve Eğitim Anlayışı: Eşitlik ve Özgürlük Arasında Bir Denge Arayışı"
+authors:
+  - "me"
+date: "2024-01-01"
+publication_types: ["article-journal"]
+publication:
+  name: "Felsefi Düşün: Akademik Felsefe Dergisi"
+  issue: "23"
+  pages: "328–345"
+tags:
+  - "Article"
+featured: false
+---
+
+Citations: 1
