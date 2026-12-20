@@ -36,7 +36,7 @@ sections:
     id: citations
     content:
       title: "Atıflar"
-      text: "Yayınlarıma gelen atıfları kendim izliyorum. Sayılar Aralık 2026 itibarıyladır."
+      text: "Sayılar Aralık 2026 itibarıyladır."
       items:
         - statistic: "142"
           description: "Toplam atıf"
