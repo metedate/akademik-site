@@ -1,6 +1,7 @@
 import os, sys, shutil, json
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from pubs import PUBS, ME
+from ozetler import OZ
 SITE = sys.argv[1]
 def w(path, text):
     p = os.path.join(SITE, path); os.makedirs(os.path.dirname(p), exist_ok=True)
@@ -51,7 +52,20 @@ def pub_page(p, lang):
     links = ""
     if p.get("doi"):
         links = f"links:\n  - type: doi\n    url: https://doi.org/{p['doi']}\n"
+    pdf = os.path.join(SITE, "static", "yayin", p["slug"] + ".pdf")
+    if os.path.exists(pdf):
+        links = (links or "links:\n") + f"  - type: pdf\n    url: /yayin/{p['slug']}.pdf\n"
     body = []
+    oz = OZ.get(p["slug"])
+    if oz:
+        parts = {"tr": ("Özet", oz.get("tr"), "Anahtar kelimeler", oz.get("kw_tr")),
+                 "en": ("Abstract", oz.get("en"), "Keywords", oz.get("kw_en"))}
+        for k in ([oz["sira"]] + [x for x in ("tr", "en") if x != oz["sira"]]):
+            h, txt, kh, kw = parts[k]
+            if txt:
+                body.append(f"## {h}\n\n{txt}" + (f"\n\n*{kh}:* {kw}" if kw else ""))
+    if os.path.exists(pdf):
+        body.append(f"[{'Tam metni PDF olarak indir' if lang == 'tr' else 'Download the full text (PDF)'}](/yayin/{p['slug']}.pdf)")
     if p.get("alt_en") and lang == "en":
         body.append(f"English title: *{p['alt_en']}*")
     if p.get("cites"):

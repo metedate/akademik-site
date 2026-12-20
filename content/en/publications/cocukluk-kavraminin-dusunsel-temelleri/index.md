@@ -11,6 +11,11 @@ publication:
 tags:
   - "Book chapter"
 featured: false
+links:
+  - type: pdf
+    url: /yayin/cocukluk-kavraminin-dusunsel-temelleri.pdf
 ---
+
+[Download the full text (PDF)](/yayin/cocukluk-kavraminin-dusunsel-temelleri.pdf)
 
 Citations: 2

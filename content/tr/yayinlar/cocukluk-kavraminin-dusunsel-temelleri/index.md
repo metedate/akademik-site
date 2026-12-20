@@ -11,6 +11,11 @@ publication:
 tags:
   - "Kitap bölümü"
 featured: false
+links:
+  - type: pdf
+    url: /yayin/cocukluk-kavraminin-dusunsel-temelleri.pdf
 ---
+
+[Tam metni PDF olarak indir](/yayin/cocukluk-kavraminin-dusunsel-temelleri.pdf)
 
 Atıf sayısı: 2
