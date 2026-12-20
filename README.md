@@ -17,3 +17,10 @@ Hugo modülleri `_vendor/` klasöründe hazır durur, derleme için Go gerekmez.
 - Atıflar sayfası: `python3 -I _uretici/atiflar.py .` (veri: `_uretici/atiflar_veri.py`, kaynak Atıf Takibi > 01 Tüm Atıflar). `gen.py` içeriği yeniden ürettiğinde bunu da çalıştır.
 - Dersler sayfası: `python3 -I _uretici/dersler.py .`
 - Atıf sayıları: `content/*/_index.md` içindeki stats bölümü
+
+## Ders notları (kodlu doğrulama)
+
+- `functions/api/kod.js` öğrencinin @usr.aku.edu.tr adresine 6 haneli kod gönderir (Resend, notlar@metehanariturk.com).
+- `functions/api/dogrula.js` kodu doğrular ve `NOTLAR` ortam değişkenindeki bağlantıları döndürür.
+- Cloudflare Pages ortam değişkenleri (Production ve Preview): `RESEND_API_KEY` (Secret), `NOTLAR` (Text, JSON: `[{"ders": "...", "url": "..."}]`).
+- Kod depolanmaz; HMAC ile 10 dakikalık dilimlere bağlıdır.
