@@ -27,6 +27,8 @@ Görüşme için bu saatlerde odama gelebilir ya da mariturk@aku.edu.tr adresine
 
 Notlar yalnız AKÜ öğrencilerine açık. Okul e-posta adresinizi (ad.soyad@usr.aku.edu.tr) yazın, adresinize gelen 6 haneli kodu girin.
 
+Okul e-posta adresiniz yoksa [usrpostakayit.aku.edu.tr](https://usrpostakayit.aku.edu.tr/) adresinden alabilirsiniz. e-Devlet ile giriş yapıp formu doldurduğunuzda sistem ad.soyad@usr.aku.edu.tr biçiminde bir hesap açar; aynı adı taşıyan başka biri varsa adresin sonuna 1, 2 gibi bir sayı eklenir. Bu hesabı yalnız öğrenciliği süren öğrenciler alabilir.
+
 <div id="notlar" class="not-kutu" style="max-width:32rem">
 <form id="f1" style="display:flex;gap:.5rem;flex-wrap:wrap">
 <input id="ep" type="email" required autocomplete="email" placeholder="ad.soyad@usr.aku.edu.tr" aria-label="Okul e-posta adresiniz" style="flex:1;min-width:14rem;padding:.5rem;border-radius:6px;border:1px solid #555;background:transparent;color:inherit">

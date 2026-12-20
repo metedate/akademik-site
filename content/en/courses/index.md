@@ -27,6 +27,8 @@ You can visit my office at these times or write to mariturk@aku.edu.tr.
 
 The notes are open to AKÜ students only. Enter your university e-mail address (name.surname@usr.aku.edu.tr) and then the 6-digit code sent to it.
 
+If you do not have a university e-mail address yet, you can get one at [usrpostakayit.aku.edu.tr](https://usrpostakayit.aku.edu.tr/). Sign in with e-Devlet and fill in the form, and the system creates an address in the form name.surname@usr.aku.edu.tr; if someone with the same name already has one, a number such as 1 or 2 is added. Only currently enrolled students can get this account.
+
 <div id="notlar" class="not-kutu" style="max-width:32rem">
 <form id="f1" style="display:flex;gap:.5rem;flex-wrap:wrap">
 <input id="ep" type="email" required autocomplete="email" placeholder="ad.soyad@usr.aku.edu.tr" aria-label="University e-mail address" style="flex:1;min-width:14rem;padding:.5rem;border-radius:6px;border:1px solid #555;background:transparent;color:inherit">

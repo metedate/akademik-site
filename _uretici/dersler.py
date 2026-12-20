@@ -25,19 +25,23 @@ NOTLAR = {
    gonderildi="Kod gönderildi. Birkaç dakika içinde gelmezse spam (gereksiz) klasörüne bakın.",
    alan="Yalnız @usr.aku.edu.tr uzantılı öğrenci adresleri kabul ediliyor.", yanlis="Kod yanlış ya da süresi dolmuş. Yeni kod isteyebilirsiniz.",
    kapali="Not bölümü şu an hazırlanıyor.", hata="Bir sorun çıktı, biraz sonra yeniden deneyin.", bos="Henüz not eklenmedi.",
-   yedek="Kod hiç gelmezse mariturk@aku.edu.tr adresine okul e-postanızdan yazabilirsiniz.", dil="tr"),
+   yedek="Kod hiç gelmezse mariturk@aku.edu.tr adresine okul e-postanızdan yazabilirsiniz.",
+   hesap="Okul e-posta adresiniz yoksa [usrpostakayit.aku.edu.tr](https://usrpostakayit.aku.edu.tr/) adresinden alabilirsiniz. e-Devlet ile giriş yapıp formu doldurduğunuzda sistem ad.soyad@usr.aku.edu.tr biçiminde bir hesap açar; aynı adı taşıyan başka biri varsa adresin sonuna 1, 2 gibi bir sayı eklenir. Bu hesabı yalnız öğrenciliği süren öğrenciler alabilir.", dil="tr"),
  "en": dict(baslik="Lecture notes", aciklama="The notes are open to AKÜ students only. Enter your university e-mail address (name.surname@usr.aku.edu.tr) and then the 6-digit code sent to it.",
    eposta="University e-mail address", kodgonder="Send code", kod="Verification code", dogrula="Open notes",
    gonderildi="The code has been sent. If it does not arrive within a few minutes, check your spam folder.",
    alan="Only student addresses ending in @usr.aku.edu.tr are accepted.", yanlis="The code is wrong or has expired. You can request a new one.",
    kapali="The notes section is being prepared.", hata="Something went wrong. Please try again shortly.", bos="No notes have been added yet.",
-   yedek="If the code never arrives, write to mariturk@aku.edu.tr from your university e-mail.", dil="en"),
+   yedek="If the code never arrives, write to mariturk@aku.edu.tr from your university e-mail.",
+   hesap="If you do not have a university e-mail address yet, you can get one at [usrpostakayit.aku.edu.tr](https://usrpostakayit.aku.edu.tr/). Sign in with e-Devlet and fill in the form, and the system creates an address in the form name.surname@usr.aku.edu.tr; if someone with the same name already has one, a number such as 1 or 2 is added. Only currently enrolled students can get this account.", dil="en"),
 }
 def notlar_html(n):
     return f"""
 ## {n['baslik']}
 
 {n['aciklama']}
+
+{n['hesap']}
 
 <div id="notlar" class="not-kutu" style="max-width:32rem">
 <form id="f1" style="display:flex;gap:.5rem;flex-wrap:wrap">
