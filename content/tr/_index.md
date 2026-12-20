@@ -53,23 +53,13 @@ sections:
     design:
       layout: compact
   - block: collection
-    id: featured
-    content:
-      title: "Öne çıkan yayınlar"
-      filters:
-        folders:
-          - yayinlar
-        featured_only: true
-    design:
-      view: citation
-  - block: collection
+    id: yayinlar
     content:
       title: "Son yayınlar"
-      count: 6
+      count: 8
       filters:
         folders:
           - yayinlar
-        tag: "Makale"
       archive:
         enable: true
         text: "Tüm yayınlar"
