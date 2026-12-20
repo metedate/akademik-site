@@ -3,5 +3,6 @@ main:
   - {name: Publications, url: publications/, weight: 20}
   - {name: Citations, url: citations/, weight: 25}
   - {name: Talks, url: talks/, weight: 30}
+  - {name: Courses, url: courses/, weight: 35}
   - {name: CV, url: cv/, weight: 40}
   - {name: Contact, url: /#contact, weight: 50}
