@@ -15,4 +15,5 @@ Hugo modülleri `_vendor/` klasöründe hazır durur, derleme için Go gerekmez.
 - Yayınlar: `content/tr/yayinlar/` ve `content/en/publications/` (üretici: `_uretici/pubs.py`, `_uretici/gen.py`)
 - Biyografi, deneyim, eğitim: `data/authors/me.yaml` (İngilizce), `data/tr/authors/me.yaml` (Türkçe)
 - Atıflar sayfası: `python3 -I _uretici/atiflar.py .` (veri: `_uretici/atiflar_veri.py`, kaynak Atıf Takibi > 01 Tüm Atıflar). `gen.py` içeriği yeniden ürettiğinde bunu da çalıştır.
+- Dersler sayfası: `python3 -I _uretici/dersler.py .`
 - Atıf sayıları: `content/*/_index.md` içindeki stats bölümü
