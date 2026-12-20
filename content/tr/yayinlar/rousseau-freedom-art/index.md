@@ -12,5 +12,6 @@ publication:
 tags:
   - "Makale"
 featured: false
+apa: "Arıtürk, M. H. (2025). Political Freedom vs. Art: The Core Conflict in Rousseau's Social Theory. <i>Kilikya Felsefe Dergisi</i>, (2), 358–373."
 ---
 

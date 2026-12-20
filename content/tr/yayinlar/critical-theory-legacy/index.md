@@ -13,6 +13,7 @@ publication:
 tags:
   - "Makale"
 featured: false
+apa: "Arıtürk, M. H. (2025). The Intellectual Legacy of Critical Theory: Origins, Transformations, and Intergenerational Dialogues. <i>Dokuz Eylül Üniversitesi Edebiyat Fakültesi Dergisi</i>, <i>12</i>(2), 724–746. https://doi.org/10.69878/deuefad.1687669"
 links:
   - type: doi
     url: https://doi.org/10.69878/deuefad.1687669

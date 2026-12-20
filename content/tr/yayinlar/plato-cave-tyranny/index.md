@@ -13,5 +13,6 @@ publication:
 tags:
   - "Makale"
 featured: false
+apa: "Arıtürk, M. H. (2025). From the Idea of the Good to the Darkness of Tyranny: A Reading of Politics through Plato's Allegory of the Cave and the Analogy of the Divided Line. <i>Synesis</i>, <i>17</i>(2), 72–95."
 ---
 

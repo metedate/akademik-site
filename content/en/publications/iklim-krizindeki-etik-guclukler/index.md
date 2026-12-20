@@ -10,5 +10,6 @@ publication:
 tags:
   - "Translation"
 featured: false
+apa: "Moraes, M. de V. (2023). İklim Krizindeki Etik Güçlükler: Thomas Pogge'nin Perspektifi ve Küresel İş Birliğinin Önündeki Güçlükler (M. H. Arıtürk, Trans.). In E. Cengiz & C. A. Cengiz (Eds.), <i>İklim Krizi Üzerine Felsefi Yaklaşımlar</i> (pp. 275–291). Nobel Bilimsel Eserler."
 ---
 

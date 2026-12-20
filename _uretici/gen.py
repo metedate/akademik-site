@@ -1,6 +1,7 @@
 import os, sys, shutil, json
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from pubs import PUBS, ME
+from apa import apa
 SITE = sys.argv[1]
 def w(path, text):
     p = os.path.join(SITE, path); os.makedirs(os.path.dirname(p), exist_ok=True)
@@ -67,6 +68,7 @@ publication:
 tags:
   - {q(CAT[lang][p['cat']])}
 featured: {str(bool(p.get('featured'))).lower()}
+apa: {q(apa(p, lang))}
 {links}---
 
 {chr(10).join(x + chr(10) for x in body)}"""
@@ -239,7 +241,6 @@ sections:
 """)
     for p in PUBS:
         w(f"content/{lang}/{t['pubs_slug']}/{p['slug']}/index.md", pub_page(p, lang))
-        w(f"content/{lang}/{t['pubs_slug']}/{p['slug']}/cite.bib", bib(p))
     # Özgeçmiş
     w(f"content/{lang}/{t['cv_slug']}.md", f"""---
 title: {q(t['cv_title'])}

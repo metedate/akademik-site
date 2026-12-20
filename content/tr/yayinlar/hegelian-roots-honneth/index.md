@@ -13,6 +13,7 @@ publication:
 tags:
   - "Makale"
 featured: true
+apa: "Arıtürk, M. H. (2021). Hegelian Roots of Axel Honneth's Theory of Recognition. <i>MSGSÜ Sosyal Bilimler Dergisi</i>, <i>1</i>(23), 15–27."
 ---
 
 Atıf sayısı: 4

@@ -12,5 +12,6 @@ publication:
 tags:
   - "Bildiri"
 featured: false
+apa: "Gülenç, K., & Arıtürk, M. H. (2014). Is Human Emancipation through Technology Possible? <i>23rd Days of Frane Petrić, The Man-Made World Symposium, Cres</i> içinde (ss. 78–79). Croatian Philosophical Society."
 ---
 
