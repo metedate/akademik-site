@@ -11,5 +11,6 @@ publication:
 tags:
   - "Book chapter"
 featured: false
+apa: "Arıtürk, M. H. (2020). Normatif Felsefeden Real-Politiğe: Machiavelli. In K. Gülenç & K. Mutluer (Eds.), <i>Patikalar ve Yollar: Felsefe Araştırmaları I</i> (pp. 31–57). Sentez Yayıncılık."
 ---
 

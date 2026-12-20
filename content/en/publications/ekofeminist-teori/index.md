@@ -11,6 +11,7 @@ publication:
 tags:
   - "Book chapter"
 featured: false
+apa: "Arıtürk, M. H. (2023). Ekofeminist Teori ve Ekolojik Dönüşüm: Kadın ve Doğa İlişkisi. In E. Cengiz & C. A. Cengiz (Eds.), <i>İklim Krizi Üzerine Felsefi Yaklaşımlar</i> (pp. 189–206). Nobel Bilimsel Eserler."
 ---
 
 Citations: 1

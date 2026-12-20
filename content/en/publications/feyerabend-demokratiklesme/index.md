@@ -13,5 +13,6 @@ publication:
 tags:
   - "Article"
 featured: false
+apa: "Büyüktuncay, M., & Arıtürk, M. H. (2024). Bilimsel Çoğulculuğun Politik Yansımaları: Feyerabend'in Bilim Anlayışında Araştırmanın Demokratikleşmesi. <i>Kilikya Felsefe Dergisi</i>, (2), 215–240."
 ---
 

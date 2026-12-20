@@ -11,5 +11,6 @@ publication:
 tags:
   - "Bildiri"
 featured: false
+apa: "Arıtürk, M. H. (2018). Axel Honneth'in Toplum ve Politika Felsefesinde Tanınma Kavramı. <i>2. Ulusal Çağdaş Siyaset Felsefesi Sempozyumu, MSGSÜ</i> içinde (ss. 17–18). Toplum ve Siyaset Felsefesi Derneği."
 ---
 

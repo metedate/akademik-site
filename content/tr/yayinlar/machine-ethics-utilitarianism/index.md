@@ -11,5 +11,6 @@ publication:
 tags:
   - "Bildiri"
 featured: false
+apa: "Arıtürk, M. H. (2023). Machine Ethics and Utilitarianism: Social and Philosophical Implications of Artificial Intelligence. <i>Latin American International Congress on Social Sciences and Humanities-V</i> içinde (s. 103). IKSAD."
 ---
 

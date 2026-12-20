@@ -11,6 +11,7 @@ publication:
 tags:
   - "Kitap bölümü"
 featured: false
+apa: "Arıtürk, M. H. (2022). Bulut Atlası'nda Bengi Dönüş ve Güç İstenci: Yinelenen Yaşamlar, Yinelenen Zamanlar. E. Cengiz & M. H. Arıtürk (Ed.), <i>Edebiyatın Felsefi Yüzleri</i> içinde (ss. 191–209). Nobel Akademik Yayıncılık."
 ---
 
 Atıf sayısı: 1

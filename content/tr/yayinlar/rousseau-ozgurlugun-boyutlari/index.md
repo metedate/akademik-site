@@ -11,5 +11,6 @@ publication:
 tags:
   - "Bildiri"
 featured: false
+apa: "Arıtürk, M. H. (2025). Jean-Jacques Rousseau'da Özgürlüğün Politik ve Estetik Boyutları. <i>11. Çağdaş Siyaset Felsefesi Sempozyumu</i> içinde (s. 23). Mantık Derneği Yayınları."
 ---
 

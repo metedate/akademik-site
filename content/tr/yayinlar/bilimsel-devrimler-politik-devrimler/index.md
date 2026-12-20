@@ -11,5 +11,6 @@ publication:
 tags:
   - "Bildiri"
 featured: false
+apa: "Arıtürk, M. H. (2025). Bilimsel Devrimleri Politik Devrimlerin Gölgesinde Yeniden Düşünmek. <i>Efes International Scientific Research and Innovation Congress-III</i> içinde (ss. 558–559). Liberty Publishing House."
 ---
 
