@@ -1,0 +1,7 @@
+/* Yazı sütunlarını genişlet ve sola yasla (Lize Alberts tarzı, daha geniş metin) */
+.prose { max-width: none; }
+.max-w-prose { max-width: 80rem; }
+section .flex.flex-col.items-center.max-w-prose { align-items: stretch; padding-left: 1.5rem; padding-right: 1.5rem; }
+section .max-w-prose h1, section .max-w-prose h2, section .max-w-prose p { text-align: left; }
+.max-w-screen-lg { max-width: 80rem; }
+h1, h2, h3, .font-heading { font-family: "Playfair Display", Georgia, serif; }

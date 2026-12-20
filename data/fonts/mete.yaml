@@ -1,0 +1,29 @@
+# Mete için yazı tipi paketi: tırnaklı başlık (Playfair Display), sade gövde (Source Sans 3)
+hugoblox:
+  meta:
+    format: "hugoblox-font@1"
+    name: "Mete"
+    vendor: "local"
+    version: "1.0.0"
+    license: "MIT"
+    style: "serif"
+    description: "Playfair Display başlıklar, Source Sans 3 gövde"
+  families:
+    heading: "Playfair Display"
+    body: "Source Sans 3"
+    code: "Source Code Pro"
+  weights:
+    heading: [600, 700]
+    body: [400, 600]
+    code: [400]
+  leading:
+    heading: 1.15
+    body: 1.7
+    code: 1.5
+  tracking:
+    heading: "-0.01em"
+    body: "0"
+  variable:
+    heading: true
+    body: true
+    code: false
