@@ -5,3 +5,6 @@ section .flex.flex-col.items-center.max-w-prose { align-items: stretch; padding-
 section .max-w-prose h1, section .max-w-prose h2, section .max-w-prose p { text-align: left; }
 .max-w-screen-lg { max-width: 80rem; }
 h1, h2, h3, .font-heading { font-family: "Playfair Display", Georgia, serif; }
+details.cv-detay { border-bottom: 1px solid rgba(255,255,255,.12); padding: .6rem 0; }
+details.cv-detay summary { cursor: pointer; font-weight: 600; font-size: 1.1rem; }
+details.cv-detay ul { margin-top: .6rem; }

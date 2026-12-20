@@ -1,0 +1,126 @@
+# Ayrıntılı özgeçmiş (Özgeçmiş/CV sayfasının altına açılır bölümler + PDF).
+# Kaynak: YÖKSİS özgeçmişi (Kasım 2026). Amartya Sen bildirisi ve lisans tezi bilerek yok.
+# Kullanım: python3 -I _uretici/cv_detay.py SITE_DIR  (gen.py'den sonra; ozgecmis.md / cv.md'ye ekler, PDF üretir)
+import os, sys, subprocess, tempfile, html
+SITE = sys.argv[1]
+S = {
+ "tr": dict(baslik="Ayrıntılı özgeçmiş", pdf="Özgeçmişi PDF olarak indir", dosya="Mete_Han_Ariturk_Ozgecmis.pdf", bolumler=[
+  ("Akademik görevler", [
+    "Doçent, Afyon Kocatepe Üniversitesi, Fen-Edebiyat Fakültesi, Felsefe Bölümü (2026–)",
+    "Doktor öğretim üyesi, Afyon Kocatepe Üniversitesi, Fen-Edebiyat Fakültesi, Felsefe Bölümü (2024–2026)",
+    "Doktor öğretim üyesi, Dokuz Eylül Üniversitesi, Edebiyat Fakültesi, Felsefe Bölümü (2022–2024)",
+    "Araştırma görevlisi, Dokuz Eylül Üniversitesi, Edebiyat Fakültesi, Felsefe Bölümü (2012–2022)"]),
+  ("Misafir araştırmacılık", [
+    "Ruhr-Universität Bochum, Forschungszentrum für Klassische Deutsche Philosophie / Hegel-Archiv (Haziran–Eylül 2018)",
+    "Universität Stuttgart, Institut für Philosophie (Haziran–Eylül 2018)"]),
+  ("İdari görevler ve editörlük", [
+    "Dekan yardımcısı ve fakülte yönetim kurulu üyesi, Dokuz Eylül Üniversitesi Edebiyat Fakültesi (2022–2023)",
+    "Bologna koordinatörü (2017–2022) ve Erasmus koordinatörü (2012–2017), Dokuz Eylül Üniversitesi Felsefe Bölümü",
+    "Dokuz Eylül Üniversitesi Edebiyat Fakültesi Dergisi, yayın kurulu üyesi ve yardımcı editör",
+    "I. Uluslararası Sosyal Bilimler Kongresi düzenleme kurulu üyesi, Dokuz Eylül Üniversitesi (2022)",
+    "Journal of Applied Philosophy of Education (JOAPOE), yayın kurulu üyesi"]),
+  ("Yönetilen tezler", [
+    "Ceren Boyacı, *Dijitalleşme ekseninde ebeveynlik stilleri ve çocuğun kimlik gelişimi üzerine bir inceleme*, yüksek lisans, Afyon Kocatepe Üniversitesi Sosyoloji (2026)",
+    "Betül Zehra Akkoç, *Çocukluk Felsefesi Çerçevesinde Bilişsel Gelişim ve Dil İlişkisi: Matthews ve Piaget'nin Perspektifleriyle Bir Analiz*, yüksek lisans, Afyon Kocatepe Üniversitesi Felsefe (sürüyor)",
+    "Yücel Emre Er, *Merleau-Ponty'nin Felsefesinde Diyalektik İnsan ve Diyalektik Doğa: İnsan-Doğa İlişkisi*, yüksek lisans, Afyon Kocatepe Üniversitesi Felsefe (sürüyor)"]),
+  ("Verilen dersler", [
+    "Lisans: Varlık Felsefesi; Felsefede Ütopyalar ve Distopyalar; Teknoloji ve Felsefe; Siyaset Felsefesi; İlkçağ Felsefe Tarihi I–II; Metin Okuma ve Anlama I–II; Felsefe Metinleri II; Felsefe Semineri I–II; Bitirme Projesi I–II",
+    "Öğretmenlik ve pedagojik formasyon: Eğitim Felsefesi; Eğitim Antropolojisi; Özel Öğretim Yöntemleri; Öğretmenlik Uygulaması",
+    "Lisansüstü: Bilimsel Araştırma Yöntemleri ve Yayın Etiği; Uzmanlık Alan Dersi; Seminer; Sosyal Bilimlerde Araştırma Yöntemleri ve Yayın Etiği (doktora)"]),
+  ("Bildiriler", [
+    "Bilimsel Devrimleri Politik Devrimlerin Gölgesinde Yeniden Düşünmek, Efes International Scientific Research and Innovation Congress-III (2025)",
+    "Axel Honneth, Eleştirel Teori ve Tanınma Uğruna Mücadele, VII. Bilsel Uluslararası Sümela Bilimsel Araştırmalar Kongresi (2025)",
+    "Eros, Thanatos, and the State: The Inevitable Tragedy of Political Life, 16th International \"Başkent\" Congress (2025)",
+    "Machiavelli'yi Yeniden Değerlendirmek: Prens ve Söylevler Ekseninde Siyaset, Ahlak ve Erdem, II. Uluslararası Rabat Bilimsel Araştırmalar ve İnovasyon Kongresi (2025)",
+    "Toplum Sözleşmesi Teorisinin Dünü ve Bugünü: Leviathan'dan Minimal Devlete Meşruiyet Arayışı, Cumhuriyet 15. Uluslararası Sosyal Bilimler Kongresi (2025)",
+    "Eleştirel Teori ve Sosyal Eşitsizlikler Bağlamında Zorunlu Göçün Kapitalizm Tarafından Derinleştirilmesi (Ceren Boyacı ile), USBK'25 (2025)",
+    "Jean-Jacques Rousseau'da Özgürlüğün Politik ve Estetik Boyutları, 11. Çağdaş Siyaset Felsefesi Sempozyumu (2025)",
+    "Machine Ethics and Utilitarianism: Social and Philosophical Implications of Artificial Intelligence, Latin American International Congress on Social Sciences and Humanities V (2023)",
+    "Axel Honneth'in Toplum ve Politika Felsefesinde Tanınma Kavramı, 2. Ulusal Çağdaş Siyaset Felsefesi Sempozyumu (2018)",
+    "Is Human Emancipation Through Technology Possible? (Kurtul Gülenç ile), 23rd Days of Frane Petrić, Cres (2014)"]),
+  ("Davetli konuşmalar", [
+    "Mutlak Ötekiden Trajik Öncüye: Honneth'in Hobbes Okumasında Conatus ve Tanınma Diyalektiği, Politik Felsefe Günleri 6: Çağımız ve Thomas Hobbes, MSGSÜ ve İstanbul Üniversitesi (2026)",
+    "The Normative Reconstruction of Freedom: Honneth's Dialogue with Hegel on the Ethical State, 35th International Hegel Congress, Tiflis (2024)",
+    "Yapay Zekâ, Etik ve Felsefeye Düşen Görev, 14. Tıp Bilişimi Kongresi paneli, İzmir Ekonomi Üniversitesi (2023)",
+    "Social Media in the Context of the Relationship between Democracy and Technology, Yale Global Justice Program Annual Conference \"Justice and Technology\" (2022)",
+    "Toplumsal Patolojiler ve Sayılmama Deneyimleri Işığında Tanınma, 10. İzmir Felsefe Günleri (2022)",
+    "Hegelian Roots of Axel Honneth's Theory of Recognition, Problems of Modern Philosophy, Batumi Shota Rustaveli State University (2021)",
+    "Öznelerarasılık Bağlamında Axel Honneth'in Tanınma Kuramı, 9. İzmir Felsefe Günleri (2021)",
+    "Machiavelli'nin Politika Felsefesinde Güvenlik ve Özgürlük Dikotomisi, 2. Aeneas Sanat ve Felsefe Günleri (2018)"]),
+  ("Ödüller", ["TÜBİTAK Uluslararası Bilimsel Yayınları Teşvik (UBYT) ödülü (2017)"]),
+ ]),
+ "en": dict(baslik="Detailed CV", pdf="Download the CV (PDF)", dosya="Mete_Han_Ariturk_CV.pdf", bolumler=[
+  ("Academic positions", [
+    "Associate Professor, Afyon Kocatepe University, Faculty of Science and Letters, Department of Philosophy (2026–)",
+    "Assistant Professor, Afyon Kocatepe University, Faculty of Science and Letters, Department of Philosophy (2024–2026)",
+    "Assistant Professor, Dokuz Eylül University, Faculty of Letters, Department of Philosophy (2022–2024)",
+    "Research Assistant, Dokuz Eylül University, Faculty of Letters, Department of Philosophy (2012–2022)"]),
+  ("Visiting research", [
+    "Ruhr-Universität Bochum, Forschungszentrum für Klassische Deutsche Philosophie / Hegel-Archiv (June–September 2018)",
+    "Universität Stuttgart, Institut für Philosophie (June–September 2018)"]),
+  ("Administrative and editorial roles", [
+    "Vice Dean and member of the Faculty Executive Board, Faculty of Letters, Dokuz Eylül University (2022–2023)",
+    "Bologna coordinator (2017–2022) and Erasmus coordinator (2012–2017), Department of Philosophy, Dokuz Eylül University",
+    "Editorial board member and assistant editor, *Journal of the Faculty of Letters*, Dokuz Eylül University",
+    "Organising committee member, 1st International Social Sciences Congress, Dokuz Eylül University (2022)",
+    "Editorial board member, *Journal of Applied Philosophy of Education* (JOAPOE)"]),
+  ("Supervised theses", [
+    "Ceren Boyacı, *An inquiry into parenting styles and children's identity development in the context of digitalisation*, MA, Afyon Kocatepe University, Sociology (2026)",
+    "Betül Zehra Akkoç, *Cognitive development and language in the philosophy of childhood: An analysis through Matthews and Piaget*, MA, Afyon Kocatepe University, Philosophy (in progress)",
+    "Yücel Emre Er, *Dialectical human and dialectical nature in Merleau-Ponty's philosophy: The human–nature relation*, MA, Afyon Kocatepe University, Philosophy (in progress)"]),
+  ("Teaching", [
+    "Undergraduate: Philosophy of Being; Utopias and Dystopias in Philosophy; Technology and Philosophy; Political Philosophy; History of Ancient Philosophy I–II; Text Reading and Comprehension I–II; Philosophical Texts II; Philosophy Seminar I–II; Graduation Project I–II",
+    "Teacher education: Philosophy of Education; Anthropology of Education; Special Teaching Methods; Teaching Practice",
+    "Graduate: Scientific Research Methods and Publication Ethics; Specialisation Course; Seminar; Research Methods and Publication Ethics in Social Sciences (PhD)"]),
+  ("Conference papers", [
+    "Rethinking Scientific Revolutions in the Shadow of Political Revolutions, Efes International Scientific Research and Innovation Congress-III (2025)",
+    "Axel Honneth, Critical Theory and the Struggle for Recognition, 7th Bilsel International Sümela Scientific Research Congress (2025)",
+    "Eros, Thanatos, and the State: The Inevitable Tragedy of Political Life, 16th International \"Başkent\" Congress (2025)",
+    "Reassessing Machiavelli: Politics, Morality and Virtue in The Prince and the Discourses, 2nd International Rabat Scientific Research and Innovation Congress (2025)",
+    "The Social Contract Theory Then and Now: The Search for Legitimacy from Leviathan to the Minimal State, Cumhuriyet 15th International Social Sciences Congress (2025)",
+    "Capitalism's Deepening of Forced Migration in the Context of Critical Theory and Social Inequalities (with Ceren Boyacı), USBK'25 (2025)",
+    "The Political and Aesthetic Dimensions of Freedom in Jean-Jacques Rousseau, 11th Contemporary Political Philosophy Symposium (2025)",
+    "Machine Ethics and Utilitarianism: Social and Philosophical Implications of Artificial Intelligence, Latin American International Congress on Social Sciences and Humanities V (2023)",
+    "The Concept of Recognition in Axel Honneth's Social and Political Philosophy, 2nd National Contemporary Political Philosophy Symposium (2018)",
+    "Is Human Emancipation Through Technology Possible? (with Kurtul Gülenç), 23rd Days of Frane Petrić, Cres (2014)"]),
+  ("Invited talks", [
+    "From the Absolute Other to the Tragic Forerunner: Conatus and the Dialectic of Recognition in Honneth's Reading of Hobbes, Political Philosophy Days 6: Our Age and Thomas Hobbes, MSGSÜ and Istanbul University (2026)",
+    "The Normative Reconstruction of Freedom: Honneth's Dialogue with Hegel on the Ethical State, 35th International Hegel Congress, Tbilisi (2024)",
+    "Artificial Intelligence, Ethics and the Task of Philosophy, panel at the 14th Medical Informatics Congress, Izmir University of Economics (2023)",
+    "Social Media in the Context of the Relationship between Democracy and Technology, Yale Global Justice Program Annual Conference \"Justice and Technology\" (2022)",
+    "Recognition in the Light of Social Pathologies and Experiences of Disrespect, 10th Izmir Philosophy Days (2022)",
+    "Hegelian Roots of Axel Honneth's Theory of Recognition, Problems of Modern Philosophy, Batumi Shota Rustaveli State University (2021)",
+    "Axel Honneth's Theory of Recognition in the Context of Intersubjectivity, 9th Izmir Philosophy Days (2021)",
+    "The Dichotomy of Security and Freedom in Machiavelli's Political Philosophy, 2nd Aeneas Art and Philosophy Days (2018)"]),
+  ("Awards", ["TÜBİTAK International Scientific Publications Incentive (UBYT) award (2017)"]),
+ ]),
+}
+TR_FILE = {"tr": "content/tr/ozgecmis.md", "en": "content/en/cv.md"}
+for lang, s in S.items():
+    # 1) Sayfaya açılır bölümler
+    parts = [f"\n## {s['baslik']}\n"]
+    for h, items in s["bolumler"]:
+        parts.append(f"<details class=\"cv-detay\"><summary>{html.escape(h)}</summary>\n\n" + "\n".join("- " + i for i in items) + "\n\n</details>\n")
+    parts.append(f"\n[{s['pdf']}](/cv/{s['dosya']})\n")
+    md = "".join(parts)
+    p = os.path.join(SITE, TR_FILE[lang]); t = open(p, encoding="utf-8").read()
+    # landing sayfası: blokların sonuna markdown bloğu ekle
+    block = "  - block: markdown\n    content:\n      title: ''\n      text: |-\n" + "".join("        " + l + "\n" if l else "\n" for l in md.splitlines()) + "    design:\n      columns: '1'\n"
+    head, sep, rest = t.partition("---\n")
+    fm, sep2, body = rest.partition("\n---\n")
+    fm = fm.rstrip("\n") + "\n" + block.rstrip("\n")
+    open(p, "w", encoding="utf-8").write(head + sep + fm + "\n---\n" + body)
+    # 2) PDF
+    name = "Mete Han Arıtürk"
+    doc = [f"# {name}", "Doç. Dr., Felsefe Bölümü, Afyon Kocatepe Üniversitesi" if lang == "tr" else "Associate Professor of Philosophy, Afyon Kocatepe University",
+           "", "mariturk@aku.edu.tr · metehanariturk.com · ORCID 0000-0003-3773-9610", ""]
+    for h, items in s["bolumler"]:
+        doc.append(f"## {h}"); doc += ["- " + i for i in items]; doc.append("")
+    out = os.path.join(SITE, "static", "cv"); os.makedirs(out, exist_ok=True)
+    with tempfile.TemporaryDirectory() as d:
+        mdf = os.path.join(d, "cv.md"); open(mdf, "w", encoding="utf-8").write("\n".join(doc))
+        docx = os.path.join(d, "cv.docx")
+        subprocess.run(["pandoc", mdf, "-o", docx], check=True)
+        subprocess.run(["soffice", "--headless", "--convert-to", "pdf", "--outdir", d, docx], check=True, capture_output=True)
+        os.replace(os.path.join(d, "cv.pdf"), os.path.join(out, s["dosya"]))
+print("ok")
