@@ -17,7 +17,6 @@ These are the courses I teach in the Department of Philosophy at Afyon Kocatepe 
 
 ## Office hours
 
-- Monday 09:30–10:30
 - Wednesday 12:00–13:00
 - Thursday 12:00–13:00
 

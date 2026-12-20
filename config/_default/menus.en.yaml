@@ -5,4 +5,4 @@ main:
   - {name: Talks, url: talks/, weight: 30}
   - {name: Courses, url: courses/, weight: 35}
   - {name: CV, url: cv/, weight: 40}
-  - {name: Contact, url: /#contact, weight: 50}
+  - {name: Contact, url: contact/, weight: 50}

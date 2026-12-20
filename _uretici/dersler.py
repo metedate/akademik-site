@@ -12,10 +12,10 @@ D = [  # kod, TR ad, EN ad, düzey, T+U, AKTS
 ]
 T = {
  "tr": ("dersler", "Dersler", "2026–2027 güz döneminde Afyon Kocatepe Üniversitesi Felsefe Bölümü'nde verdiğim dersler aşağıda. Ders notları yalnız öğrencilerin girebileceği bir bölümde olacak.",
-        ["Kod", "Ders", "Düzey", "T+U", "AKTS"], "Görüşme saatleri", ["Pazartesi 09.30–10.30", "Çarşamba 12.00–13.00", "Perşembe 12.00–13.00"],
+        ["Kod", "Ders", "Düzey", "T+U", "AKTS"], "Görüşme saatleri", ["Çarşamba 12.00–13.00", "Perşembe 12.00–13.00"],
         "Görüşme için bu saatlerde odama gelebilir ya da mariturk@aku.edu.tr adresine yazabilirsiniz."),
  "en": ("courses", "Courses", "These are the courses I teach in the Department of Philosophy at Afyon Kocatepe University in the 2026–2027 fall semester. Lecture notes will be available in a section open to students only.",
-        ["Code", "Course", "Level", "T+P", "ECTS"], "Office hours", ["Monday 09:30–10:30", "Wednesday 12:00–13:00", "Thursday 12:00–13:00"],
+        ["Code", "Course", "Level", "T+P", "ECTS"], "Office hours", ["Wednesday 12:00–13:00", "Thursday 12:00–13:00"],
         "You can visit my office at these times or write to mariturk@aku.edu.tr."),
 }
 for lang, (slug, title, lead, cols, oh, hours, ohtext) in T.items():

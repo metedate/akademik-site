@@ -17,7 +17,6 @@ date: 2026-12-20
 
 ## Görüşme saatleri
 
-- Pazartesi 09.30–10.30
 - Çarşamba 12.00–13.00
 - Perşembe 12.00–13.00
 
