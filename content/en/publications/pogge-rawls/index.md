@@ -1,4 +1,5 @@
 ---
+translationKey: yayin-pogge-rawls
 title: "Pogge'nin Rawls'u: Adaletin İzinde"
 authors:
   - "me"

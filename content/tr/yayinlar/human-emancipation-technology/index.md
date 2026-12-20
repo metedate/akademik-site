@@ -1,4 +1,5 @@
 ---
+translationKey: yayin-human-emancipation-technology
 title: "Is Human Emancipation through Technology Possible?"
 authors:
   - "Kurtul Gülenç"

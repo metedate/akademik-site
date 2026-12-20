@@ -1,4 +1,5 @@
 ---
+translationKey: yayin-honneth-taninma-ugruna-mucadele
 title: "Axel Honneth, Eleştirel Teori ve Tanınma Uğruna Mücadele"
 authors:
   - "me"

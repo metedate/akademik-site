@@ -1,4 +1,5 @@
 ---
+translationKey: yayin-revisiting-kuhn
 title: "Revisiting Kuhn's Theory of Science: Perspectivism, Relativism and Multiculturalism"
 authors:
   - "me"

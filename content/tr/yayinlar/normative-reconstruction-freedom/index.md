@@ -1,4 +1,5 @@
 ---
+translationKey: yayin-normative-reconstruction-freedom
 title: "The Normative Reconstruction of Freedom: Honneth's Dialogue with Hegel on the Ethical State"
 authors:
   - "me"

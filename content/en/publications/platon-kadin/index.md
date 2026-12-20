@@ -1,4 +1,5 @@
 ---
+translationKey: yayin-platon-kadin
 title: "Platon'un Toplum İdeali İçerisinde Kadının Yeri"
 authors:
   - "me"

@@ -1,4 +1,5 @@
 ---
+translationKey: yayin-bilimsel-devrimler-politik-devrimler
 title: "Bilimsel Devrimleri Politik Devrimlerin Gölgesinde Yeniden Düşünmek"
 authors:
   - "me"

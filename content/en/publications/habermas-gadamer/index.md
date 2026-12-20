@@ -1,4 +1,5 @@
 ---
+translationKey: yayin-habermas-gadamer
 title: "Eleştirel Bir Hermeneutik Teoriye Doğru: Habermas-Gadamer Tartışmasının Yeniden Değerlendirilmesi"
 authors:
   - "me"

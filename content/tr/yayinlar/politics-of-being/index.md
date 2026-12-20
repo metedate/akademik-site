@@ -1,4 +1,5 @@
 ---
+translationKey: yayin-politics-of-being
 title: "The Politics of Being, the Being of Politics: A Critical Analysis of Political Ontology and New Ontologies of Becoming"
 authors:
   - "me"

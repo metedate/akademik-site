@@ -1,4 +1,5 @@
 ---
+translationKey: yayin-rousseau-freedom-art
 title: "Political Freedom vs. Art: The Core Conflict in Rousseau's Social Theory"
 authors:
   - "me"

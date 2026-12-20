@@ -1,4 +1,5 @@
 ---
+translationKey: yayin-bauer-marx-emancipation
 title: "From Bauer's Critique to Marx's Vision: Redefining Emancipation in \"On the Jewish Question\""
 authors:
   - "me"

@@ -1,4 +1,5 @@
 ---
+translationKey: yayin-machiavelli-prens-soylevler
 title: "Machiavelli'yi Yeniden Değerlendirmek: Prens ve Söylevler Ekseninde Siyaset, Ahlak ve Erdem"
 authors:
   - "me"

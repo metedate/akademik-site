@@ -1,4 +1,5 @@
 ---
+translationKey: dersler
 title: "Dersler"
 date: 2026-12-20
 ---

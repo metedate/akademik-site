@@ -1,4 +1,5 @@
 ---
+translationKey: atiflar
 title: "Citations"
 date: 2026-12-20
 ---

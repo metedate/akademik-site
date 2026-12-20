@@ -1,4 +1,5 @@
 ---
+translationKey: yayin-ekofeminist-teori
 title: "Ekofeminist Teori ve Ekolojik Dönüşüm: Kadın ve Doğa İlişkisi"
 authors:
   - "me"

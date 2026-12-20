@@ -1,4 +1,5 @@
 ---
+translationKey: yayin-hegelian-roots-honneth
 title: "Hegelian Roots of Axel Honneth's Theory of Recognition"
 authors:
   - "me"

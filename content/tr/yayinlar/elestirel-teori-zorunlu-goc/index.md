@@ -1,4 +1,5 @@
 ---
+translationKey: yayin-elestirel-teori-zorunlu-goc
 title: "Eleştirel Teori ve Sosyal Eşitsizlikler: Zorunlu Göçün Kapitalizm Tarafından Derinleştirilmesi"
 authors:
   - "me"

@@ -1,4 +1,5 @@
 ---
+translationKey: dersler
 title: "Courses"
 date: 2026-12-20
 ---

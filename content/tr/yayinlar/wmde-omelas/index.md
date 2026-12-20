@@ -1,4 +1,5 @@
 ---
+translationKey: yayin-wmde-omelas
 title: "Human-Weighted Ethical Pluralism in AI Decision Support: Introducing the Weighted Meta-Decision Engine (WMDE) through the Omelas Dilemma"
 authors:
   - "Ahmet Göçen"

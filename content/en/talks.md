@@ -1,4 +1,5 @@
 ---
+translationKey: konusmalar
 title: Talks
 date: 2026-12-20
 ---

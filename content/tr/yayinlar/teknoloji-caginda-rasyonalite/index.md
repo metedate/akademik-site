@@ -1,4 +1,5 @@
 ---
+translationKey: yayin-teknoloji-caginda-rasyonalite
 title: "Teknoloji Çağında Rasyonalite, Deneyim ve Bilgi: Sorunlar & Eleştiriler"
 authors:
   - "Kurtul Gülenç"

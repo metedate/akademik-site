@@ -1,4 +1,5 @@
 ---
+translationKey: yayin-machine-ethics-utilitarianism
 title: "Machine Ethics and Utilitarianism: Social and Philosophical Implications of Artificial Intelligence"
 authors:
   - "me"

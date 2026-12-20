@@ -1,4 +1,5 @@
 ---
+translationKey: ozgecmis
 title: "Özgeçmiş"
 date: 2026-12-20
 type: landing
@@ -15,8 +16,9 @@ sections:
     content:
       title: "Ödüller"
       username: me
-  - block: resume-languages
+  - block: markdown
     content:
       title: "Diller"
-      username: me
+      text: |-
+        **Türkçe:** ana dil<br>**İngilizce:** ileri düzey
 ---
