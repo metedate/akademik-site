@@ -1,4 +1,5 @@
 ---
+translationKey: yayin-iklim-krizindeki-etik-guclukler
 title: "İklim Krizindeki Etik Güçlükler: Thomas Pogge'nin Perspektifi ve Küresel İş Birliğinin Önündeki Güçlükler"
 authors:
   - "Matheus de Vilhena Moraes"

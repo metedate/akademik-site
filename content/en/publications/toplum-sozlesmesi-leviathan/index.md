@@ -1,4 +1,5 @@
 ---
+translationKey: yayin-toplum-sozlesmesi-leviathan
 title: "Toplum Sözleşmesi Teorisinin Dünü ve Bugünü: Leviathan'dan Minimal Devlete Meşruiyet Arayışı"
 authors:
   - "me"

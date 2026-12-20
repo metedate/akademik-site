@@ -1,4 +1,5 @@
 ---
+translationKey: yayin-ibn-haldun-toplum-sozlesmesi
 title: "İbn Haldun'un Politik Vizyonunu Toplum Sözleşmesi Kuramıyla Düşünmek"
 authors:
   - "me"

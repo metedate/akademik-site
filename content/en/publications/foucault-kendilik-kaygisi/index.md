@@ -1,4 +1,5 @@
 ---
+translationKey: yayin-foucault-kendilik-kaygisi
 title: "Öznenin Yorumbilgisi Işığında Foucault'da Özne, Hakikat ve Kendilik Kaygısı: \"Kendini Tanı\"dan \"Kendinle İlgilen\"e"
 authors:
   - "me"

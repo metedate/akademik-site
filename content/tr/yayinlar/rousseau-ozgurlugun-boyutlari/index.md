@@ -1,4 +1,5 @@
 ---
+translationKey: yayin-rousseau-ozgurlugun-boyutlari
 title: "Jean-Jacques Rousseau'da Özgürlüğün Politik ve Estetik Boyutları"
 authors:
   - "me"

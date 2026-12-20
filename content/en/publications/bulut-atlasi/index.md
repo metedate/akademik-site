@@ -1,4 +1,5 @@
 ---
+translationKey: yayin-bulut-atlasi
 title: "Bulut Atlası'nda Bengi Dönüş ve Güç İstenci: Yinelenen Yaşamlar, Yinelenen Zamanlar"
 authors:
   - "me"

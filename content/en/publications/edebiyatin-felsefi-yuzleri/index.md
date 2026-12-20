@@ -1,4 +1,5 @@
 ---
+translationKey: yayin-edebiyatin-felsefi-yuzleri
 title: "Edebiyatın Felsefi Yüzleri"
 authors:
   - "Emine Cengiz"

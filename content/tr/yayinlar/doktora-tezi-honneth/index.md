@@ -1,4 +1,5 @@
 ---
+translationKey: yayin-doktora-tezi-honneth
 title: "Eleştirel Teori'de Normatif ve Metodolojik Arayışlar: Axel Honneth ve Tanınma Tartışmaları"
 authors:
   - "me"

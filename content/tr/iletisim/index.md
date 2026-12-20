@@ -1,4 +1,5 @@
 ---
+translationKey: iletisim
 title: "İletişim"
 date: 2026-12-20
 ---

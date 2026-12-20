@@ -1,4 +1,5 @@
 ---
+translationKey: ozgecmis
 title: "CV"
 date: 2026-12-20
 type: landing
@@ -15,8 +16,9 @@ sections:
     content:
       title: "Awards"
       username: me
-  - block: resume-languages
+  - block: markdown
     content:
       title: "Languages"
-      username: me
+      text: |-
+        **Turkish:** native<br>**English:** advanced
 ---

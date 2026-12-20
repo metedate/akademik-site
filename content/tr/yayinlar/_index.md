@@ -1,4 +1,5 @@
 ---
+translationKey: yayinlar
 title: "Yayınlar"
 type: landing
 sections:

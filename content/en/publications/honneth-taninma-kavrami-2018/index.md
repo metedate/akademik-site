@@ -1,4 +1,5 @@
 ---
+translationKey: yayin-honneth-taninma-kavrami-2018
 title: "Axel Honneth'in Toplum ve Politika Felsefesinde Tanınma Kavramı"
 authors:
   - "me"

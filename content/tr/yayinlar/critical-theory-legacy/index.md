@@ -1,4 +1,5 @@
 ---
+translationKey: yayin-critical-theory-legacy
 title: "The Intellectual Legacy of Critical Theory: Origins, Transformations, and Intergenerational Dialogues"
 authors:
   - "me"

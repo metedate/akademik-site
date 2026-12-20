@@ -1,4 +1,5 @@
 ---
+translationKey: yayin-normatif-felsefeden-real-politige
 title: "Normatif Felsefeden Real-Politiğe: Machiavelli"
 authors:
   - "me"

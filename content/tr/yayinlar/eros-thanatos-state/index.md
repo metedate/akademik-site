@@ -1,4 +1,5 @@
 ---
+translationKey: yayin-eros-thanatos-state
 title: "Eros, Thanatos, and the State: The Inevitable Tragedy of Political Life"
 authors:
   - "me"

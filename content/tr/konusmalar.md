@@ -1,4 +1,5 @@
 ---
+translationKey: konusmalar
 title: Konuşmalar
 date: 2026-12-20
 ---

@@ -1,4 +1,5 @@
 ---
+translationKey: yayinlar
 title: "Publications"
 type: landing
 sections:

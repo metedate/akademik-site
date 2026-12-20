@@ -1,4 +1,5 @@
 ---
+translationKey: yayin-cocukluk-felsefesi
 title: "Çocukluk Felsefesi"
 authors:
   - "me"

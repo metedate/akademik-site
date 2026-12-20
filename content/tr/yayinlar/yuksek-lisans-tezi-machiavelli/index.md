@@ -1,4 +1,5 @@
 ---
+translationKey: yayin-yuksek-lisans-tezi-machiavelli
 title: "Siyaset, Erdem ve Özgürlük İlişkisi Bağlamında Niccolò Machiavelli"
 authors:
   - "me"

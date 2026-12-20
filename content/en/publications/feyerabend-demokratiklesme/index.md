@@ -1,4 +1,5 @@
 ---
+translationKey: yayin-feyerabend-demokratiklesme
 title: "Bilimsel Çoğulculuğun Politik Yansımaları: Feyerabend'in Bilim Anlayışında Araştırmanın Demokratikleşmesi"
 authors:
   - "Mehmet Büyüktuncay"

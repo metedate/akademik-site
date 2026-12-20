@@ -1,4 +1,5 @@
 ---
+translationKey: yayin-cocukluk-kavraminin-dusunsel-temelleri
 title: "Çocukluk Kavramının Düşünsel Temelleri"
 authors:
   - "me"

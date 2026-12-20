@@ -1,4 +1,5 @@
 ---
+translationKey: yayin-player-piano
 title: "Technological a priori and Communicative Action in Kurt Vonnegut's Player Piano"
 authors:
   - "me"

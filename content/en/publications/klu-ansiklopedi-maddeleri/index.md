@@ -1,4 +1,5 @@
 ---
+translationKey: yayin-klu-ansiklopedi-maddeleri
 title: "Entries in KLÜ Felsefe Ansiklopedisi: \"Aydınlanma\", \"Berlin, Isaiah\", \"Frankfurt Okulu\""
 authors:
   - "me"

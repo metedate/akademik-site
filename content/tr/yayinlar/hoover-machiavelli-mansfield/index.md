@@ -1,4 +1,5 @@
 ---
+translationKey: yayin-hoover-machiavelli-mansfield
 title: "Hoover Enstitüsünü Niccolò Machiavelli ve Harvey Mansfield Üzerinden Okumak"
 authors:
   - "me"

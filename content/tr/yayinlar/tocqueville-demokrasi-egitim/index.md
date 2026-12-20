@@ -1,4 +1,5 @@
 ---
+translationKey: yayin-tocqueville-demokrasi-egitim
 title: "Alexis de Tocqueville'in Demokrasi ve Eğitim Anlayışı: Eşitlik ve Özgürlük Arasında Bir Denge Arayışı"
 authors:
   - "me"

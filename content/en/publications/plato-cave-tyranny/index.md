@@ -1,4 +1,5 @@
 ---
+translationKey: yayin-plato-cave-tyranny
 title: "From the Idea of the Good to the Darkness of Tyranny: A Reading of Politics through Plato's Allegory of the Cave and the Analogy of the Divided Line"
 authors:
   - "me"
