@@ -53,23 +53,13 @@ sections:
     design:
       layout: compact
   - block: collection
-    id: featured
-    content:
-      title: "Selected publications"
-      filters:
-        folders:
-          - publications
-        featured_only: true
-    design:
-      view: citation
-  - block: collection
+    id: publications
     content:
       title: "Recent publications"
-      count: 6
+      count: 8
       filters:
         folders:
           - publications
-        tag: "Article"
       archive:
         enable: true
         text: "All publications"

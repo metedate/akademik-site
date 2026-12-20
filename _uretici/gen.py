@@ -71,6 +71,35 @@ featured: {str(bool(p.get('featured'))).lower()}
 
 {chr(10).join(x + chr(10) for x in body)}"""
 
+AUTH_FULL = {ME: "Arıtürk, Mete Han", "Ahmet Göçen": "Göçen, Ahmet", "Mohammad Alhanahnah": "Alhanahnah, Mohammad",
+  "Mehmet Büyüktuncay": "Büyüktuncay, Mehmet", "Kurtul Gülenç": "Gülenç, Kurtul", "Emine Cengiz": "Cengiz, Emine",
+  "Sara Stanley": "Stanley, Sara", "Matheus de Vilhena Moraes": "Moraes, Matheus de Vilhena", "Ceren Boyacı": "Boyacı, Ceren"}
+def bib(p):
+    kind = {"makale":"article","bolum":"incollection","bildiri":"inproceedings","tez":"phdthesis" if "doktora" in p["slug"] else "mastersthesis","editorluk":"book","ceviri":"misc"}[p["cat"]]
+    f = {"title": p.get("title", p.get("title_tr")), "year": p["date"][:4]}
+    au = " and ".join(AUTH_FULL.get(a, a) for a in p["authors"])
+    if p["cat"] == "editorluk": f["editor"] = au
+    else: f["author"] = au
+    if p["cat"] == "makale":
+        f["journal"] = p["venue"]
+        if p.get("volume"): f["volume"] = p["volume"]
+        if p.get("issue") or p.get("issue_tr"): f["number"] = p.get("issue") or p.get("issue_tr")
+        if p.get("pages") or p.get("pages_en"): f["pages"] = (p.get("pages") or p.get("pages_en")).replace("–","--")
+    elif p["cat"] == "bolum":
+        f["booktitle"] = p["book"]; f["editor"] = p["eds"].replace(" & ", " and "); f["publisher"] = p["publisher"]
+        f["pages"] = (p.get("pp") or p.get("pages_tr","").replace("ss. ","")).replace("–","--")
+    elif p["cat"] == "bildiri":
+        f["booktitle"] = p["venue"]; f["pages"] = p["pp"].replace("–","--")
+        if p.get("publisher"): f["publisher"] = p["publisher"]
+    elif p["cat"] == "tez":
+        f["school"] = "Dokuz Eylül Üniversitesi"
+    else:
+        f["note"] = p["venue_tr"]
+    if p.get("doi"): f["doi"] = p["doi"]
+    key = "ariturk" + p["date"][:4] + p["slug"].replace("-","")[:12]
+    body = ",\n".join(f"  {k} = {{{v}}}" for k, v in f.items())
+    return f"@{kind}{{{key},\n{body}\n}}\n"
+
 T = {
  "tr": dict(
    home_research_title="Çalışmalarım",
@@ -172,23 +201,13 @@ sections:
     design:
       layout: compact
   - block: collection
-    id: featured
-    content:
-      title: {q(t['featured'])}
-      filters:
-        folders:
-          - {t['pubs_slug']}
-        featured_only: true
-    design:
-      view: citation
-  - block: collection
+    id: {t['pubs_slug']}
     content:
       title: {q(t['recent'])}
-      count: 6
+      count: 8
       filters:
         folders:
           - {t['pubs_slug']}
-        tag: {q(CAT[lang]['makale'])}
       archive:
         enable: true
         text: {q(t['all_pubs'])}
@@ -233,6 +252,7 @@ sections:
 """)
     for p in PUBS:
         w(f"content/{lang}/{t['pubs_slug']}/{p['slug']}/index.md", pub_page(p, lang))
+        w(f"content/{lang}/{t['pubs_slug']}/{p['slug']}/cite.bib", bib(p))
     # Özgeçmiş
     w(f"content/{lang}/{t['cv_slug']}.md", f"""---
 title: {q(t['cv_title'])}
