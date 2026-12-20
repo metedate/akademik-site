@@ -1,0 +1,64 @@
+# İletişim sayfası (TR/EN). Kullanım: python3 -I _uretici/iletisim.py SITE_DIR
+import os, sys
+SITE = sys.argv[1]
+LAT, LON = 38.8097352, 30.534445
+BB = f"{LON-0.006}%2C{LAT-0.004}%2C{LON+0.006}%2C{LAT+0.004}"
+EMBED = f"https://www.openstreetmap.org/export/embed.html?bbox={BB}&layer=mapnik&marker={LAT}%2C{LON}"
+OSM = f"https://www.openstreetmap.org/?mlat={LAT}&mlon={LON}#map=17/{LAT}/{LON}"
+PROFILES = [
+ ("ORCID", "https://orcid.org/0000-0003-3773-9610"),
+ ("Google Akademik", "Google Scholar", "https://scholar.google.com/citations?user=y1ERKLUAAAAJ"),
+ ("PhilPeople / PhilPapers", "https://philpeople.org/profiles/mete-han-ariturk"),
+ ("Academia.edu", "https://afyonkocatepe.academia.edu/metehanariturk"),
+ ("Web of Science (ResearcherID R-9282-2018)", "https://www.webofscience.com/wos/author/record/R-9282-2018"),
+ ("Scopus (57194588795)", "https://www.scopus.com/authid/detail.uri?authorId=57194588795"),
+ ("YÖK Akademik", "YÖK Academic", "https://akademik.yok.gov.tr/AkademikArama/AkademisyenGorevOgrenimBilgileri?islem=direct&authorId=290DCA069405659D"),
+]
+T = {
+ "tr": dict(slug="iletisim", title="İletişim", oh="Görüşme saatleri", hours=["Çarşamba 12.00–13.00", "Perşembe 12.00–13.00"],
+   ohtext="Bu saatlerde odama gelebilirsiniz. Başka bir saat için önceden e-posta ile yazmanız yeterli.",
+   addr_t="Adres", addr=["Afyon Kocatepe Üniversitesi", "Fen-Edebiyat Fakültesi, Felsefe Bölümü", "Ahmet Necdet Sezer Kampüsü, Eğitim Binası 2", "Gazlıgöl Yolu, 03200 Afyonkarahisar"],
+   mail_t="E-posta", map_t="Harita", map_link="Haritayı büyük aç", prof_t="Akademik profiller"),
+ "en": dict(slug="contact", title="Contact", oh="Office hours", hours=["Wednesday 12:00–13:00", "Thursday 12:00–13:00"],
+   ohtext="You are welcome to visit my office at these times. For another time, please write to me by e-mail first.",
+   addr_t="Address", addr=["Department of Philosophy", "Faculty of Science and Letters", "Afyon Kocatepe University", "Ahmet Necdet Sezer Campus, Gazlıgöl Yolu", "03200 Afyonkarahisar, Türkiye"],
+   mail_t="E-mail", map_t="Map", map_link="Open a larger map", prof_t="Academic profiles"),
+}
+for lang, t in T.items():
+    profs = []
+    for p in PROFILES:
+        name = (p[0] if lang == "tr" else p[1]) if len(p) == 3 else p[0]
+        profs.append(f"- [{name}]({p[-1]})")
+    md = f"""---
+title: "{t['title']}"
+date: 2026-12-20
+---
+
+## {t['addr_t']}
+
+{'  '+chr(10).join(t['addr'])}
+
+## {t['mail_t']}
+
+[mariturk@aku.edu.tr](mailto:mariturk@aku.edu.tr)
+
+## {t['oh']}
+
+{chr(10).join('- ' + h for h in t['hours'])}
+
+{t['ohtext']}
+
+## {t['map_t']}
+
+<iframe title="{t['map_t']}" src="{EMBED}" style="width:100%;height:360px;border:0;border-radius:8px" loading="lazy"></iframe>
+
+[{t['map_link']}]({OSM})
+
+## {t['prof_t']}
+
+{chr(10).join(profs)}
+"""
+    md = md.replace("  "+chr(10).join(t['addr']), "  \n".join(t['addr']))
+    p = os.path.join(SITE, f"content/{lang}/{t['slug']}/index.md"); os.makedirs(os.path.dirname(p), exist_ok=True)
+    open(p, "w").write(md)
+print("ok")

@@ -66,31 +66,4 @@ sections:
         link: yayinlar/
     design:
       view: citation
-  - block: contact-info
-    id: iletisim
-    content:
-      title: "İletişim"
-      visit_title: "Adres"
-      connect_title: "Bağlantılar"
-      address:
-        lines:
-          - "Afyon Kocatepe Üniversitesi"
-          - "Fen-Edebiyat Fakültesi, Felsefe Bölümü"
-          - "Ahmet Necdet Sezer Kampüsü, Eğitim Binası 2"
-          - "Gazlıgöl Yolu, 03200 Afyonkarahisar"
-      email: mariturk@aku.edu.tr
-      social:
-        - icon: academicons/orcid
-          url: https://orcid.org/0000-0003-3773-9610
-        - icon: academicons/google-scholar
-          url: https://scholar.google.com/citations?user=y1ERKLUAAAAJ
-        - icon: academicons/philpapers
-          url: https://philpeople.org/profiles/mete-han-ariturk
-        - icon: academicons/academia
-          url: https://afyonkocatepe.academia.edu/metehanariturk
-        - icon: academicons/researcherid
-          url: https://www.webofscience.com/wos/author/record/R-9282-2018
-        - icon: academicons/scopus
-          url: https://www.scopus.com/authid/detail.uri?authorId=57194588795
-      show_form: false
 ---

@@ -113,7 +113,7 @@ Dokuz Eylül Üniversitesi Felsefe Bölümü'nde on iki yıl (2012–2024) araş
    addr=["Afyon Kocatepe Üniversitesi", "Fen-Edebiyat Fakültesi, Felsefe Bölümü", "Ahmet Necdet Sezer Kampüsü, Eğitim Binası 2", "Gazlıgöl Yolu, 03200 Afyonkarahisar"],
    pubs_title="Yayınlar", sec=dict(makale="Makaleler", bolum="Kitap bölümleri ve ansiklopedi maddeleri", editorluk="Editörlük", ceviri="Çeviriler", bildiri="Bildiriler", tez="Tezler"),
    cv_title="Özgeçmiş", awards="Ödüller", langs="Diller", talks_title="Konuşmalar",
-   menu=[("Ana sayfa", "/", 10), ("Yayınlar", "yayinlar/", 20), ("Konuşmalar", "konusmalar/", 30), ("Özgeçmiş", "ozgecmis/", 40), ("İletişim", "/#iletisim", 50)],
+   menu=[("Ana sayfa", "/", 10), ("Yayınlar", "yayinlar/", 20), ("Konuşmalar", "konusmalar/", 30), ("Özgeçmiş", "ozgecmis/", 40), ("İletişim", "iletisim/", 50)],
    pubs_slug="yayinlar", cv_slug="ozgecmis", talks_slug="konusmalar",
  ),
  "en": dict(
@@ -128,7 +128,7 @@ I spent twelve years (2012–2024) at the Department of Philosophy of Dokuz Eyl�
    addr=["Department of Philosophy", "Faculty of Science and Letters", "Afyon Kocatepe University", "Ahmet Necdet Sezer Campus, Gazlıgöl Yolu", "03200 Afyonkarahisar, Türkiye"],
    pubs_title="Publications", sec=dict(makale="Journal articles", bolum="Book chapters and encyclopedia entries", editorluk="Edited volume", ceviri="Translations", bildiri="Conference papers", tez="Theses"),
    cv_title="CV", awards="Awards", langs="Languages", talks_title="Talks",
-   menu=[("Home", "/", 10), ("Publications", "publications/", 20), ("Talks", "talks/", 30), ("CV", "cv/", 40), ("Contact", "/#contact", 50)],
+   menu=[("Home", "/", 10), ("Publications", "publications/", 20), ("Talks", "talks/", 30), ("CV", "cv/", 40), ("Contact", "contact/", 50)],
    pubs_slug="publications", cv_slug="cv", talks_slug="talks",
  ),
 }
@@ -214,19 +214,6 @@ sections:
         link: {t['pubs_slug']}/
     design:
       view: citation
-  - block: contact-info
-    id: {contact_id}
-    content:
-      title: {q(t['contact'])}
-      visit_title: {q(t['visit'])}
-      connect_title: {q(t['connect'])}
-      address:
-        lines:
-{addr}
-      email: mariturk@aku.edu.tr
-      social:
-{social}
-      show_form: false
 ---
 """)
     # Yayınlar sayfası
