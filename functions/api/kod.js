@@ -1,4 +1,4 @@
-import { ALAN, anahtar, kodUret, json, temizle } from "../_lib/kod.js";
+import { izinli, anahtar, kodUret, json, temizle } from "../_lib/kod.js";
 
 const METIN = {
   tr: { konu: "Ders notları için doğrulama kodu",
@@ -12,7 +12,7 @@ export async function onRequestPost({ request, env }) {
   let veri; try { veri = await request.json(); } catch { return json({ hata: "istek" }, 400); }
   const eposta = temizle(veri.eposta);
   const dil = veri.dil === "en" ? "en" : "tr";
-  if (!ALAN.test(eposta)) return json({ hata: "alan" }, 400);
+  if (!izinli(env, eposta)) return json({ hata: "alan" }, 400);
   const kod = await kodUret(env, eposta);
   const m = METIN[dil];
   const r = await fetch("https://api.resend.com/emails", {
