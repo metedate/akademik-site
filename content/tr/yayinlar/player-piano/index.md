@@ -13,6 +13,7 @@ publication:
 tags:
   - "Makale"
 featured: false
+apa: "Arıtürk, M. H., & Büyüktuncay, M. (2024). Technological a priori and Communicative Action in Kurt Vonnegut's Player Piano. <i>Selçuk Üniversitesi Edebiyat Fakültesi Dergisi</i>, (51), 65–84. https://doi.org/10.21497/sefad.1343482"
 links:
   - type: doi
     url: https://doi.org/10.21497/sefad.1343482

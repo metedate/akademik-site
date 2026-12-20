@@ -11,6 +11,7 @@ publication:
 tags:
   - "Book chapter"
 featured: false
+apa: "Arıtürk, M. H. (2023). İbn Haldun'un Politik Vizyonunu Toplum Sözleşmesi Kuramıyla Düşünmek. In C. A. Cengiz & T. T. Gözütok (Eds.), <i>İbn Haldun'un Düşünce Dünyası Üzerine İncelemeler</i> (rev. 2nd ed., pp. 249–259). Nobel Akademik Yayıncılık."
 ---
 
 Citations: 1

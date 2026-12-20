@@ -11,5 +11,6 @@ publication:
 tags:
   - "Bildiri"
 featured: false
+apa: "Arıtürk, M. H. (2025). Axel Honneth, Eleştirel Teori ve Tanınma Uğruna Mücadele. <i>7. Bilsel Uluslararası Sümela Bilimsel Araştırmalar Kongresi</i> içinde (ss. 137–138). Bilsel Publishing."
 ---
 

@@ -13,6 +13,7 @@ publication:
 tags:
   - "Makale"
 featured: false
+apa: "Gülenç, K., & Arıtürk, M. H. (2014). Teknoloji Çağında Rasyonalite, Deneyim ve Bilgi: Sorunlar & Eleştiriler. <i>Kaygı. Uludağ Üniversitesi Fen-Edebiyat Fakültesi Felsefe Dergisi</i>, (22), 113–131. https://doi.org/10.20981/kuufefd.66507"
 links:
   - type: doi
     url: https://doi.org/10.20981/kuufefd.66507

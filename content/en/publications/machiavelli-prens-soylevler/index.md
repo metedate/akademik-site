@@ -11,5 +11,6 @@ publication:
 tags:
   - "Conference paper"
 featured: false
+apa: "Arıtürk, M. H. (2025). Machiavelli'yi Yeniden Değerlendirmek: Prens ve Söylevler Ekseninde Siyaset, Ahlak ve Erdem. In <i>2. Uluslararası Rabat Bilimsel Araştırmalar ve İnovasyon Kongresi</i> (pp. 109–110). Bilsel Publishing."
 ---
 

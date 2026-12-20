@@ -12,6 +12,7 @@ publication:
 tags:
   - "Makale"
 featured: false
+apa: "Arıtürk, M. H. (2025). The Politics of Being, the Being of Politics: A Critical Analysis of Political Ontology and New Ontologies of Becoming. <i>FLSF Felsefe ve Sosyal Bilimler Dergisi</i>, (41), 281–302. https://doi.org/10.53844/flsf.1730320"
 links:
   - type: doi
     url: https://doi.org/10.53844/flsf.1730320

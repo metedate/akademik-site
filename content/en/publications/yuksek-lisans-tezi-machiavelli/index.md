@@ -10,6 +10,7 @@ publication:
 tags:
   - "Thesis"
 featured: false
+apa: "Arıtürk, M. H. (2015). <i>Siyaset, Erdem ve Özgürlük İlişkisi Bağlamında Niccolò Machiavelli</i> [Master's thesis, Dokuz Eylül University]."
 ---
 
 English title: *Niccolò Machiavelli in the Context of Politics, Virtue and Liberty*

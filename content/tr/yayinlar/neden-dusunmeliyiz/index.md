@@ -10,5 +10,6 @@ publication:
 tags:
   - "Çeviri"
 featured: false
+apa: "Stanley, S. (2025). <i>Neden Düşünmeliyiz? 3 Yaştan 11 Yaşa Kadar Felsefi Oyunlar</i> (N. P. Boyacı, K. Gülenç & M. H. Arıtürk, Çev.). Dinozor Çocuk. (Özgün eser 2012)"
 ---
 

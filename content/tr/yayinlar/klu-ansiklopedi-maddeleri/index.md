@@ -11,6 +11,7 @@ publication:
 tags:
   - "Kitap bölümü"
 featured: false
+apa: "Arıtürk, M. H. (2026). KLÜ Felsefe Ansiklopedisi maddeleri: \"Aydınlanma\", \"Berlin, Isaiah\", \"Frankfurt Okulu\". G. Murteza & E. Yolsal Murteza (Ed.), <i>KLÜ Felsefe Ansiklopedisi</i> içinde (2. bs., ss. 58–60, 85–86, 238–239). Pinhan Yayıncılık."
 ---
 
 Atıf sayısı: 1

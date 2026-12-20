@@ -1,0 +1,43 @@
+{{- $tr := eq .Site.Language.Lang "tr" -}}
+<dialog id="atif-kutu" class="atif-kutu" aria-labelledby="atif-baslik">
+  <div class="atif-ust">
+    <h2 id="atif-baslik">{{ if $tr }}Atıf (APA 7){{ else }}Cite (APA 7){{ end }}</h2>
+    <button type="button" class="atif-kapat" aria-label="{{ if $tr }}Kapat{{ else }}Close{{ end }}">&times;</button>
+  </div>
+  <p class="atif-metin"></p>
+  <button type="button" class="atif-kopyala" data-ilk="{{ if $tr }}Kopyala{{ else }}Copy{{ end }}" data-son="{{ if $tr }}Kopyalandı{{ else }}Copied{{ end }}">{{ if $tr }}Kopyala{{ else }}Copy{{ end }}</button>
+</dialog>
+<script>
+(function () {
+  var kutu = document.getElementById("atif-kutu");
+  if (!kutu || !kutu.showModal) return;
+  var metin = kutu.querySelector(".atif-metin");
+  var kopya = kutu.querySelector(".atif-kopyala");
+  document.addEventListener("click", function (e) {
+    var b = e.target.closest(".js-atif");
+    if (!b) return;
+    e.preventDefault();
+    metin.innerHTML = b.getAttribute("data-apa");
+    kopya.textContent = kopya.dataset.ilk;
+    kutu.showModal();
+  });
+  kutu.querySelector(".atif-kapat").addEventListener("click", function () { kutu.close(); });
+  kutu.addEventListener("click", function (e) { if (e.target === kutu) kutu.close(); });
+  kopya.addEventListener("click", function () {
+    var html = metin.innerHTML, duz = metin.textContent;
+    var bitti = function () { kopya.textContent = kopya.dataset.son; };
+    if (window.ClipboardItem && navigator.clipboard && navigator.clipboard.write) {
+      navigator.clipboard.write([new ClipboardItem({
+        "text/html": new Blob([html], {type: "text/html"}),
+        "text/plain": new Blob([duz], {type: "text/plain"})
+      })]).then(bitti, function () { navigator.clipboard.writeText(duz).then(bitti); });
+    } else if (navigator.clipboard) {
+      navigator.clipboard.writeText(duz).then(bitti);
+    } else {
+      var r = document.createRange(); r.selectNodeContents(metin);
+      var s = getSelection(); s.removeAllRanges(); s.addRange(r);
+      document.execCommand("copy"); bitti();
+    }
+  });
+})();
+</script>
