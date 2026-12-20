@@ -36,7 +36,7 @@ sections:
     id: citations
     content:
       title: "Citations"
-      text: "I keep track of the citations to my work myself. Figures as of December 2026."
+      text: "Figures as of December 2026."
       items:
         - statistic: "142"
           description: "Total citations"

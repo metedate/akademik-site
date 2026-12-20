@@ -106,7 +106,7 @@ T = {
    research="""Toplum ve siyaset felsefesi üzerine çalışıyorum. Doktora tezimden bu yana en çok Axel Honneth'in tanınma kuramıyla ve eleştirel teorinin Hegel'e uzanan kökleriyle uğraşıyorum. Machiavelli, Hobbes ve Rousseau üzerine yazdıklarım modern siyaset düşüncesinin meşruiyet ve özgürlük sorunlarına bağlanır. Teknoloji felsefesi ve çocukluk felsefesi de 2014'ten beri yazdığım iki alan.
 
 Dokuz Eylül Üniversitesi Felsefe Bölümü'nde on iki yıl (2012–2024) araştırma görevlisi ve doktor öğretim üyesi olarak çalıştım. 2024'ten beri Afyon Kocatepe Üniversitesi Felsefe Bölümü'ndeyim.""",
-   stats_title="Atıflar", stats_text="Yayınlarıma gelen atıfları kendim izliyorum. Sayılar Aralık 2026 itibarıyladır.",
+   stats_title="Atıflar", stats_text="Sayılar Aralık 2026 itibarıyladır.",
    s1="Toplam atıf", s2="h-indeksi", s3="i10-indeksi", s4="Atıf alan yayın",
    featured="Öne çıkan yayınlar", recent="Son yayınlar", all_pubs="Tüm yayınlar",
    contact="İletişim", visit="Adres", connect="Bağlantılar",
@@ -121,7 +121,7 @@ Dokuz Eylül Üniversitesi Felsefe Bölümü'nde on iki yıl (2012–2024) araş
    research="""I work on social and political philosophy. Since my doctoral dissertation, most of my work has dealt with Axel Honneth's theory of recognition and with the Hegelian roots of critical theory. My writing on Machiavelli, Hobbes and Rousseau takes up the problems of legitimacy and freedom in modern political thought. Philosophy of technology and philosophy of childhood are two further fields I have been writing in since 2014.
 
 I spent twelve years (2012–2024) at the Department of Philosophy of Dokuz Eylül University, first as a research assistant and then as an assistant professor. I have been at Afyon Kocatepe University since 2024.""",
-   stats_title="Citations", stats_text="I keep track of the citations to my work myself. Figures as of December 2026.",
+   stats_title="Citations", stats_text="Figures as of December 2026.",
    s1="Total citations", s2="h-index", s3="i10-index", s4="Cited works",
    featured="Selected publications", recent="Recent publications", all_pubs="All publications",
    contact="Contact", visit="Address", connect="Profiles",
