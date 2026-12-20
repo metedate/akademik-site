@@ -18,7 +18,7 @@ export async function onRequestPost({ request, env }) {
   const r = await fetch("https://api.resend.com/emails", {
     method: "POST",
     headers: { "authorization": `Bearer ${env.RESEND_API_KEY}`, "content-type": "application/json" },
-    body: JSON.stringify({ from: env.GONDEREN || "Mete Han Arıtürk <kod@metehanariturk.com>", to: [eposta], subject: m.konu, text: m.govde(kod) }),
+    body: JSON.stringify({ from: env.GONDEREN || "Mete Han Arıtürk <notlar@metehanariturk.com>", to: [eposta], subject: m.konu, text: m.govde(kod) }),
   });
   if (!r.ok) return json({ hata: "gonderim" }, 502);
   return json({ tamam: true });
