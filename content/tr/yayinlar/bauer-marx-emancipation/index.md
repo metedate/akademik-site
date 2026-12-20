@@ -13,6 +13,7 @@ publication:
 tags:
   - "Makale"
 featured: true
+apa: "Arıtürk, M. H. (2025). From Bauer's Critique to Marx's Vision: Redefining Emancipation in \"On the Jewish Question\". <i>Beytulhikme An International Journal of Philosophy</i>, <i>15</i>(3), 1155–1174."
 links:
   - type: pdf
     url: /yayin/bauer-marx-emancipation.pdf

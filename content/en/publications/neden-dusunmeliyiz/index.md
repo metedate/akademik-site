@@ -10,5 +10,6 @@ publication:
 tags:
   - "Translation"
 featured: false
+apa: "Stanley, S. (2025). <i>Neden Düşünmeliyiz? 3 Yaştan 11 Yaşa Kadar Felsefi Oyunlar</i> (N. P. Boyacı, K. Gülenç, & M. H. Arıtürk, Trans.). Dinozor Çocuk. (Original work published 2012)"
 ---
 

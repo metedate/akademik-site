@@ -11,5 +11,6 @@ publication:
 tags:
   - "Book chapter"
 featured: false
+apa: "Arıtürk, M. H. (2019). Revisiting Kuhn's Theory of Science: Perspectivism, Relativism and Multiculturalism. In D. Arlı Çil & N. P. Boyacı (Eds.), <i>Philosophical Problems in the Contemporary World</i> (pp. 11–23). Peter Lang."
 ---
 

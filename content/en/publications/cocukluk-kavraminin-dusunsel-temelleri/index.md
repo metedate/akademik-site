@@ -11,6 +11,7 @@ publication:
 tags:
   - "Book chapter"
 featured: false
+apa: "Arıtürk, M. H. (2020). Çocukluk Kavramının Düşünsel Temelleri. In L. Eraslan (Ed.), <i>Çocukluk Sosyolojisi</i> (pp. 80–101). Anadolu Üniversitesi Yayınları."
 links:
   - type: pdf
     url: /yayin/cocukluk-kavraminin-dusunsel-temelleri.pdf

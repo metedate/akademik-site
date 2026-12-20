@@ -11,5 +11,6 @@ publication:
 tags:
   - "Edited volume"
 featured: false
+apa: "Cengiz, E., & Arıtürk, M. H. (Eds.). (2022). <i>Edebiyatın Felsefi Yüzleri</i>. Nobel Akademik Yayıncılık."
 ---
 
