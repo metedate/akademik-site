@@ -29,3 +29,6 @@ export const json = (veri, durum = 200) =>
   new Response(JSON.stringify(veri), { status: durum, headers: { "content-type": "application/json; charset=utf-8", "cache-control": "no-store" } });
 
 export function temizle(e) { return String(e || "").trim().toLowerCase(); }
+
+// TEST_EPOSTA ortam değişkenindeki tek adres deneme için kabul edilir.
+export function izinli(env, e) { return ALAN.test(e) || (!!env.TEST_EPOSTA && e === env.TEST_EPOSTA.trim().toLowerCase()); }
