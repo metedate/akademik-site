@@ -1,0 +1,262 @@
+import os, sys, shutil, json
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from pubs import PUBS, ME
+SITE = sys.argv[1]
+def w(path, text):
+    p = os.path.join(SITE, path); os.makedirs(os.path.dirname(p), exist_ok=True)
+    open(p, "w", encoding="utf-8").write(text.lstrip("\n"))
+def q(s): return json.dumps(s, ensure_ascii=False)
+
+# demo içeriği temizle
+for d in ["content", "static/uploads"]:
+    shutil.rmtree(os.path.join(SITE, d), ignore_errors=True)
+for f in ["assets/media/authors/me.png"]:
+    try: os.remove(os.path.join(SITE, f))
+    except FileNotFoundError: pass
+
+CAT = {
+ "tr": dict(makale="Makale", bolum="Kitap bölümü", editorluk="Editörlük", ceviri="Çeviri", bildiri="Bildiri", tez="Tez"),
+ "en": dict(makale="Article", bolum="Book chapter", editorluk="Edited volume", ceviri="Translation", bildiri="Conference paper", tez="Thesis"),
+}
+PTYPE = dict(makale="article-journal", bolum="chapter", editorluk="book", ceviri="chapter", bildiri="paper-conference", tez="thesis")
+
+def venue(p, lang):
+    pg = "ss." if lang == "tr" else "pp."
+    if p["cat"] == "makale":
+        issue = p.get("issue_"+lang, p.get("issue", ""))
+        pages = p.get("pages_"+lang, p.get("pages", ""))
+        d = {"name": p["venue"]}
+        if p.get("volume"): d["volume"] = p["volume"]
+        if issue: d["issue"] = issue
+        if pages: d["pages"] = pages
+        return d
+    if p["cat"] == "bolum":
+        book = p.get("book_"+lang, p["book"]) if lang == "en" else p["book"]
+        ed = ("Ed." if lang == "tr" else ("Ed." if p.get("single_ed") else "Eds."))
+        pages = p.get("pages_"+lang) or f"{pg} {p['pp']}"
+        return {"name": f"{book} ({p['eds']}, {ed})", "pages": f"{pages}, {p['publisher']}"}
+    if p["cat"] == "bildiri":
+        name = p.get("venue_en", p["venue"]) if lang == "en" else p["venue"]
+        pages = f"{'s.' if lang=='tr' and '–' not in p['pp'] else pg} {p['pp']}"
+        if lang == "en" and "–" not in p["pp"]: pages = f"p. {p['pp']}"
+        tail = pages + (f", {p['publisher']}" if p.get("publisher") else "")
+        return {"name": name, "pages": tail}
+    return {"name": p["venue_"+lang]}
+
+def pub_page(p, lang):
+    title = p.get("title_"+lang, p.get("title"))
+    authors = "\n".join(f"  - {q(a)}" for a in p["authors"])
+    v = venue(p, lang)
+    pubyaml = "\n".join(f"  {k}: {q(val)}" for k, val in v.items())
+    links = ""
+    if p.get("doi"):
+        links = f"links:\n  - type: doi\n    url: https://doi.org/{p['doi']}\n"
+    body = []
+    if p.get("alt_en") and lang == "en":
+        body.append(f"English title: *{p['alt_en']}*")
+    if p.get("cites"):
+        body.append(f"Atıf sayısı: {p['cites']}" if lang == "tr" else f"Citations: {p['cites']}")
+    return f"""---
+title: {q(title)}
+authors:
+{authors}
+date: "{p['date']}"
+publication_types: ["{p.get('pubtype', PTYPE[p['cat']])}"]
+publication:
+{pubyaml}
+tags:
+  - {q(CAT[lang][p['cat']])}
+featured: {str(bool(p.get('featured'))).lower()}
+{links}---
+
+{chr(10).join(x + chr(10) for x in body)}"""
+
+T = {
+ "tr": dict(
+   home_research_title="Çalışmalarım",
+   research="""Toplum ve siyaset felsefesi üzerine çalışıyorum. Doktora tezimden bu yana en çok Axel Honneth'in tanınma kuramıyla ve eleştirel teorinin Hegel'e uzanan kökleriyle uğraşıyorum. Machiavelli, Hobbes ve Rousseau üzerine yazdıklarım modern siyaset düşüncesinin meşruiyet ve özgürlük sorunlarına bağlanır. Teknoloji felsefesi ve çocukluk felsefesi de 2014'ten beri yazdığım iki alan.
+
+Dokuz Eylül Üniversitesi Felsefe Bölümü'nde on iki yıl (2012–2024) araştırma görevlisi ve doktor öğretim üyesi olarak çalıştım. 2024'ten beri Afyon Kocatepe Üniversitesi Felsefe Bölümü'ndeyim.""",
+   stats_title="Atıflar", stats_text="Yayınlarıma gelen atıfları kendim izliyorum. Sayılar Aralık 2026 itibarıyladır.",
+   s1="Toplam atıf", s2="h-indeksi", s3="i10-indeksi", s4="Atıf alan yayın",
+   featured="Öne çıkan yayınlar", recent="Son yayınlar", all_pubs="Tüm yayınlar",
+   contact="İletişim", visit="Adres", connect="Bağlantılar",
+   addr=["Afyon Kocatepe Üniversitesi", "Fen-Edebiyat Fakültesi, Felsefe Bölümü", "Ahmet Necdet Sezer Kampüsü, Eğitim Binası 2", "Gazlıgöl Yolu, 03200 Afyonkarahisar"],
+   pubs_title="Yayınlar", sec=dict(makale="Makaleler", bolum="Kitap bölümleri ve ansiklopedi maddeleri", editorluk="Editörlük", ceviri="Çeviriler", bildiri="Bildiriler", tez="Tezler"),
+   cv_title="Özgeçmiş", awards="Ödüller", langs="Diller", talks_title="Konuşmalar",
+   menu=[("Ana sayfa", "/", 10), ("Yayınlar", "yayinlar/", 20), ("Konuşmalar", "konusmalar/", 30), ("Özgeçmiş", "ozgecmis/", 40), ("İletişim", "/#iletisim", 50)],
+   pubs_slug="yayinlar", cv_slug="ozgecmis", talks_slug="konusmalar",
+ ),
+ "en": dict(
+   home_research_title="Research",
+   research="""I work on social and political philosophy. Since my doctoral dissertation, most of my work has dealt with Axel Honneth's theory of recognition and with the Hegelian roots of critical theory. My writing on Machiavelli, Hobbes and Rousseau takes up the problems of legitimacy and freedom in modern political thought. Philosophy of technology and philosophy of childhood are two further fields I have been writing in since 2014.
+
+I spent twelve years (2012–2024) at the Department of Philosophy of Dokuz Eylül University, first as a research assistant and then as an assistant professor. I have been at Afyon Kocatepe University since 2024.""",
+   stats_title="Citations", stats_text="I keep track of the citations to my work myself. Figures as of December 2026.",
+   s1="Total citations", s2="h-index", s3="i10-index", s4="Cited works",
+   featured="Selected publications", recent="Recent publications", all_pubs="All publications",
+   contact="Contact", visit="Address", connect="Profiles",
+   addr=["Department of Philosophy", "Faculty of Science and Letters", "Afyon Kocatepe University", "Ahmet Necdet Sezer Campus, Gazlıgöl Yolu", "03200 Afyonkarahisar, Türkiye"],
+   pubs_title="Publications", sec=dict(makale="Journal articles", bolum="Book chapters and encyclopedia entries", editorluk="Edited volume", ceviri="Translations", bildiri="Conference papers", tez="Theses"),
+   cv_title="CV", awards="Awards", langs="Languages", talks_title="Talks",
+   menu=[("Home", "/", 10), ("Publications", "publications/", 20), ("Talks", "talks/", 30), ("CV", "cv/", 40), ("Contact", "/#contact", 50)],
+   pubs_slug="publications", cv_slug="cv", talks_slug="talks",
+ ),
+}
+
+SOCIAL = [
+  ("at-symbol", "mailto:mariturk@aku.edu.tr"),
+  ("academicons/orcid", "https://orcid.org/0000-0003-3773-9610"),
+  ("academicons/google-scholar", "https://scholar.google.com/citations?user=y1ERKLUAAAAJ"),
+  ("academicons/philpapers", "https://philpeople.org/profiles/mete-han-ariturk"),
+  ("academicons/academia", "https://afyonkocatepe.academia.edu/metehanariturk"),
+  ("academicons/researcherid", "https://www.webofscience.com/wos/author/record/R-9282-2018"),
+  ("academicons/scopus", "https://www.scopus.com/authid/detail.uri?authorId=57194588795"),
+]
+
+for lang, t in T.items():
+    cats = ["makale", "bolum", "editorluk", "ceviri", "bildiri", "tez"]
+    contact_id = "iletisim" if lang == "tr" else "contact"
+    social = "\n".join(f"        - icon: {i}\n          url: {u}" for i, u in SOCIAL[1:])
+    addr = "\n".join(f"          - {q(a)}" for a in t["addr"])
+    w(f"content/{lang}/_index.md", f"""---
+title: ''
+summary: ''
+date: 2026-12-20
+type: landing
+
+sections:
+  - block: resume-biography-3
+    content:
+      username: me
+      text: ''
+      headings:
+        about: ''
+        education: ''
+        interests: ''
+    design:
+      background:
+        gradient_mesh:
+          enable: true
+      name:
+        size: md
+      avatar:
+        size: medium
+        shape: circle
+  - block: markdown
+    id: research
+    content:
+      title: {q(t['home_research_title'])}
+      text: |-
+{chr(10).join('        ' + l if l else '' for l in t['research'].splitlines())}
+    design:
+      columns: '1'
+  - block: stats
+    id: citations
+    content:
+      title: {q(t['stats_title'])}
+      text: {q(t['stats_text'])}
+      items:
+        - statistic: "142"
+          description: {q(t['s1'])}
+          icon: hero/chat-bubble-left-right
+        - statistic: "7"
+          description: {q(t['s2'])}
+          icon: hero/chart-bar
+        - statistic: "5"
+          description: {q(t['s3'])}
+          icon: hero/chart-bar-square
+        - statistic: "19"
+          description: {q(t['s4'])}
+          icon: hero/document-text
+    design:
+      layout: compact
+  - block: collection
+    id: featured
+    content:
+      title: {q(t['featured'])}
+      filters:
+        folders:
+          - {t['pubs_slug']}
+        featured_only: true
+    design:
+      view: citation
+  - block: collection
+    content:
+      title: {q(t['recent'])}
+      count: 6
+      filters:
+        folders:
+          - {t['pubs_slug']}
+        tag: {q(CAT[lang]['makale'])}
+      archive:
+        enable: true
+        text: {q(t['all_pubs'])}
+        link: {t['pubs_slug']}/
+    design:
+      view: citation
+  - block: contact-info
+    id: {contact_id}
+    content:
+      title: {q(t['contact'])}
+      visit_title: {q(t['visit'])}
+      connect_title: {q(t['connect'])}
+      address:
+        lines:
+{addr}
+      email: mariturk@aku.edu.tr
+      social:
+{social}
+      show_form: false
+---
+""")
+    # Yayınlar sayfası
+    blocks = ""
+    for c in cats:
+        blocks += f"""  - block: collection
+    id: {c}
+    content:
+      title: {q(t['sec'][c])}
+      count: 0
+      filters:
+        folders:
+          - {t['pubs_slug']}
+        tag: {q(CAT[lang][c])}
+    design:
+      view: citation
+"""
+    w(f"content/{lang}/{t['pubs_slug']}/_index.md", f"""---
+title: {q(t['pubs_title'])}
+type: landing
+sections:
+{blocks}---
+""")
+    for p in PUBS:
+        w(f"content/{lang}/{t['pubs_slug']}/{p['slug']}/index.md", pub_page(p, lang))
+    # Özgeçmiş
+    w(f"content/{lang}/{t['cv_slug']}.md", f"""---
+title: {q(t['cv_title'])}
+date: 2026-12-20
+type: landing
+design:
+  spacing: '5rem'
+sections:
+  - block: resume-experience
+    content:
+      username: me
+    design:
+      date_format: 'January 2006'
+      is_education_first: false
+  - block: resume-awards
+    content:
+      title: {q(t['awards'])}
+      username: me
+  - block: resume-languages
+    content:
+      title: {q(t['langs'])}
+      username: me
+---
+""")
+    w(f"content/{lang}/{t['talks_slug']}.md", open(os.path.join(os.path.dirname(__file__), f"talks_{lang}.md"), encoding="utf-8").read())
+    w(f"content/{lang}/authors/_index.md", "---\ntitle: ''\n---\n")
+print("ok")

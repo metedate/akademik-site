@@ -1,0 +1,96 @@
+role: Doçent, Felsefe Bölümü
+postnominals: []
+bio: |
+  Mete Han Arıtürk, Afyon Kocatepe Üniversitesi Fen-Edebiyat Fakültesi Felsefe Bölümü'nde doçent olarak çalışıyor. Orta Doğu Teknik Üniversitesi'nde başladığı lisans eğitimini Ankara Üniversitesi Dil ve Tarih-Coğrafya Fakültesi Felsefe Bölümü'nde tamamladı. Yüksek lisans (2015) ve doktora (2022) derecelerini Dokuz Eylül Üniversitesi Felsefe Bölümü'nden aldı ve aynı bölümde on iki yıl (2012–2024) araştırma görevlisi ve doktor öğretim üyesi olarak çalıştı. Doktora tezinde Axel Honneth'in tanınma kuramını eleştirel teori içinde inceledi. 2018'de Ruhr-Universität Bochum Hegel Arşivi'nde ve Stuttgart Üniversitesi'nde misafir araştırmacı olarak bulundu. Başlıca çalışma alanları toplum ve siyaset felsefesi, eleştirel teori, teknoloji felsefesi ve çocukluk felsefesidir.
+
+affiliations:
+  - name: Afyon Kocatepe Üniversitesi
+    url: https://www.aku.edu.tr/
+
+links:
+  - icon: at-symbol
+    url: mailto:mariturk@aku.edu.tr
+    label: E-posta
+  - icon: academicons/orcid
+    url: https://orcid.org/0000-0003-3773-9610
+  - icon: academicons/google-scholar
+    url: https://scholar.google.com/citations?user=y1ERKLUAAAAJ
+  - icon: academicons/philpapers
+    url: https://philpeople.org/profiles/mete-han-ariturk
+  - icon: academicons/academia
+    url: https://afyonkocatepe.academia.edu/metehanariturk
+  - icon: academicons/researcherid
+    url: https://www.webofscience.com/wos/author/record/R-9282-2018
+  - icon: academicons/scopus
+    url: https://www.scopus.com/authid/detail.uri?authorId=57194588795
+
+interests:
+  - Toplum ve siyaset felsefesi
+  - Eleştirel teori ve tanınma
+  - Teknoloji felsefesi
+  - Çocukluk felsefesi
+
+education:
+  - degree: Doktora, Felsefe
+    institution: Dokuz Eylül Üniversitesi
+    start: 2015-09-01
+    end: 2022-01-28
+    summary: |
+      Tez: *Eleştirel Teori'de Normatif ve Metodolojik Arayışlar: Axel Honneth ve Tanınma Tartışmaları*. Danışman: Prof. Dr. Kubilay Aysevener.
+  - degree: Yüksek lisans, Felsefe
+    institution: Dokuz Eylül Üniversitesi
+    start: 2012-09-01
+    end: 2015-07-10
+    summary: |
+      Tez: *Siyaset, Erdem ve Özgürlük İlişkisi Bağlamında Niccolò Machiavelli*. Danışman: Doç. Dr. Kurtul Gülenç.
+  - degree: Lisans, Felsefe
+    institution: Ankara Üniversitesi, Dil ve Tarih-Coğrafya Fakültesi
+    start: 2008-09-01
+    end: 2012-06-10
+  - degree: Lisans eğitimi (başlangıç)
+    institution: Orta Doğu Teknik Üniversitesi
+    start: 2005-09-01
+    end: 2008-07-15
+
+experience:
+  - role: Doçent
+    org: Afyon Kocatepe Üniversitesi, Felsefe Bölümü
+    start: 2026-01-07
+  - role: Doktor Öğretim Üyesi
+    org: Afyon Kocatepe Üniversitesi, Felsefe Bölümü
+    start: 2024-02-28
+    end: 2026-01-07
+  - role: Doktor Öğretim Üyesi
+    org: Dokuz Eylül Üniversitesi, Felsefe Bölümü
+    start: 2022-08-03
+    end: 2024-02-27
+    summary: |
+      Edebiyat Fakültesi Dekan Yardımcısı ve Fakülte Yönetim Kurulu üyesi (2022–2023).
+  - role: Araştırma Görevlisi
+    org: Dokuz Eylül Üniversitesi, Felsefe Bölümü
+    start: 2012-09-14
+    end: 2022-08-03
+    summary: |
+      Bölümün Bologna koordinatörü (2017–2022) ve Erasmus koordinatörü (2012–2017). Dokuz Eylül Üniversitesi Edebiyat Fakültesi Dergisi'nde yayın kurulu üyesi, ardından yardımcı editör.
+  - role: Misafir araştırmacı
+    org: Ruhr-Universität Bochum, Hegel Arşivi
+    start: 2018-06-11
+    end: 2018-09-07
+  - role: Misafir araştırmacı
+    org: Stuttgart Üniversitesi, Felsefe Enstitüsü
+    start: 2018-06-15
+    end: 2018-09-01
+
+languages:
+  - name: Türkçe
+    level: 5
+    label: Ana dil
+  - name: İngilizce
+    level: 5
+    label: İleri düzey
+
+awards:
+  - title: Uluslararası Bilimsel Yayınları Teşvik (UBYT) Ödülü
+    awarder: TÜBİTAK
+    date: "2017-01-01"
+    icon: hero/trophy

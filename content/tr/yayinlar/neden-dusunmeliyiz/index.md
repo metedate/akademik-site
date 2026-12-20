@@ -1,0 +1,13 @@
+---
+title: "Neden Düşünmeliyiz? 3 Yaştan 11 Yaşa Kadar Felsefi Oyunlar"
+authors:
+  - "Sara Stanley"
+date: "2025-01-08"
+publication_types: ["book"]
+publication:
+  name: "Çev. N. P. Boyacı, K. Gülenç, M. H. Arıtürk (giriş, 4. bölüm ve dizin). Dinozor Çocuk (Ayrıntı). Özgün eser: Why Think? Philosophical Play from 3–11 (2012)"
+tags:
+  - "Çeviri"
+featured: false
+---
+
