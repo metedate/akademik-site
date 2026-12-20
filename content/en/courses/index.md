@@ -3,7 +3,7 @@ title: "Courses"
 date: 2026-12-20
 ---
 
-These are the courses I teach in the Department of Philosophy at Afyon Kocatepe University in the 2026–2027 fall semester. Lecture notes will be available in a section open to students only.
+These are the courses I teach in the Department of Philosophy at Afyon Kocatepe University in the 2026–2027 fall semester. Students can get the lecture notes below with their university e-mail address.
 
 | Code | Course | Level | T+P | ECTS |
 |---|---|---|---|---|
@@ -21,3 +21,39 @@ These are the courses I teach in the Department of Philosophy at Afyon Kocatepe 
 - Thursday 12:00–13:00
 
 You can visit my office at these times or write to mariturk@aku.edu.tr.
+
+## Lecture notes
+
+The notes are open to AKÜ students only. Enter your university e-mail address (name.surname@usr.aku.edu.tr) and then the 6-digit code sent to it.
+
+<div id="notlar" class="not-kutu" style="max-width:32rem">
+<form id="f1" style="display:flex;gap:.5rem;flex-wrap:wrap">
+<input id="ep" type="email" required autocomplete="email" placeholder="ad.soyad@usr.aku.edu.tr" aria-label="University e-mail address" style="flex:1;min-width:14rem;padding:.5rem;border-radius:6px;border:1px solid #555;background:transparent;color:inherit">
+<button type="submit" style="padding:.5rem 1rem;border-radius:6px;background:#2563eb;color:#fff">Send code</button>
+</form>
+<form id="f2" style="display:none;gap:.5rem;flex-wrap:wrap;margin-top:.75rem">
+<input id="kd" inputmode="numeric" autocomplete="one-time-code" maxlength="6" placeholder="123456" aria-label="Verification code" style="width:9rem;padding:.5rem;border-radius:6px;border:1px solid #555;background:transparent;color:inherit;letter-spacing:.2em">
+<button type="submit" style="padding:.5rem 1rem;border-radius:6px;background:#2563eb;color:#fff">Open notes</button>
+</form>
+<p id="ms" role="status" style="margin-top:.75rem"></p>
+<ul id="ls"></ul>
+<p style="font-size:.9em;opacity:.8">If the code never arrives, write to mariturk@aku.edu.tr from your university e-mail.</p>
+</div>
+<script>
+(function(){
+var M={"gonderildi": "The code has been sent. If it does not arrive within a few minutes, check your spam folder.", "alan": "Only student addresses ending in @usr.aku.edu.tr are accepted.", "yanlis": "The code is wrong or has expired. You can request a new one.", "kapali": "The notes section is being prepared.", "hata": "Something went wrong. Please try again shortly.", "bos": "No notes have been added yet."};
+var f1=document.getElementById('f1'),f2=document.getElementById('f2'),ep=document.getElementById('ep'),kd=document.getElementById('kd'),ms=document.getElementById('ms'),ls=document.getElementById('ls');
+function hata(h){ms.textContent=M[h==='alan'?'alan':h==='kod'?'yanlis':h==='kapali'?'kapali':'hata'];}
+f1.addEventListener('submit',function(e){e.preventDefault();var v=ep.value.trim().toLowerCase();
+ if(!/@usr\.aku\.edu\.tr$/.test(v)){hata('alan');return;}
+ ms.textContent='…';
+ fetch('/api/kod',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({eposta:v,dil:'en'})})
+ .then(function(r){return r.json();}).then(function(d){if(d.tamam){ms.textContent=M.gonderildi;f2.style.display='flex';kd.focus();}else hata(d.hata);}).catch(function(){hata();});});
+f2.addEventListener('submit',function(e){e.preventDefault();
+ fetch('/api/dogrula',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({eposta:ep.value.trim().toLowerCase(),kod:kd.value.trim()})})
+ .then(function(r){return r.json();}).then(function(d){if(!d.tamam){hata(d.hata);return;}
+  ms.textContent='';ls.innerHTML='';if(!d.notlar.length){ms.textContent=M.bos;}
+  d.notlar.forEach(function(x){var li=document.createElement('li'),a=document.createElement('a');a.href=x.url;a.textContent=x.ders;a.target='_blank';a.rel='noopener';li.appendChild(a);ls.appendChild(li);});
+  f1.style.display='none';f2.style.display='none';}).catch(function(){hata();});});
+})();
+</script>
