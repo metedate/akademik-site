@@ -33,6 +33,8 @@ links:
     url: /yayin/hegelian-roots-honneth.pdf
 ---
 
+**Indexed in:** TR Dizin
+
 ## Abstract
 
 This study attempts to understand whether there were changes over time in Hegel’s opinions on the idea of recognition, which were the basis of Axel Honneth’s theory of recognition, and how later philosophers writing on recognition and intersubjectivity have comprehended Hegel’s intellectual heritage, together with their criticism of peculiar aspects of Hegel’s point of view. In this regard, in order to be able to understand Honneth’s theory of recognition, it is necessary to inquire into the relation between Honneth’s and Hegel’s theories in a philosophical context. The current inquiry is both related to the aspects of how Honneth was affected by Hegel, and is also particularly focused on Hegel’s Jena period. The point of emphasis in this study is whether or not Hegel abandoned the theories of intersubjectivity and recognition after his Jena period. Therefore, the discussion focuses on Hegel’s Jena period and the aspects which distinguished this period from others. This study also critically examines the views respecting the abandonment of the recognition on the Phenomenology of Spirit and intersubjectivity after the Jena period, and suggests that recognition and intersubjectivity still retain their dominance on this work known also as Jena Phenomenology, dated as the end of the Jena period.

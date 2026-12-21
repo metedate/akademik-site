@@ -67,6 +67,24 @@ JURL = {"habermas-gadamer": "https://dergipark.org.tr/tr/pub/deuefad/issue/84180
   "teknoloji-caginda-rasyonalite": "https://dergipark.org.tr/tr/pub/kaygi/issue/16207/169809",
   "human-emancipation-technology": "https://hrcak.srce.hr/179895"}
 
+# Derginin yayın yılındaki künyesinden ve Web of Science kayıtlarından (Drive: Editör Listesi, Endeks Çıktısı, Kapak)
+ENDEKS = {
+ "bauer-marx-emancipation": ["ESCI", "TR Dizin", "ERIH PLUS", "The Philosopher's Index"],
+ "plato-cave-tyranny": ["ESCI", "DOAJ"],
+ "foucault-kendilik-kaygisi": ["TR Dizin", "MLA International Bibliography", "CEEOL"],
+ "politics-of-being": ["TR Dizin", "The Philosopher's Index", "EBSCO Humanities Source"],
+ "rousseau-freedom-art": ["TR Dizin", "The Philosopher's Index", "SOBİAD"],
+ "feyerabend-demokratiklesme": ["TR Dizin", "The Philosopher's Index", "SOBİAD"],
+ "critical-theory-legacy": ["TR Dizin", "MLA International Bibliography", "SOBİAD"],
+ "habermas-gadamer": ["TR Dizin", "MLA International Bibliography", "SOBİAD"],
+ "marcuse-mefisto": ["TR Dizin", "ERIH PLUS", "The Philosopher's Index"],
+ "tocqueville-demokrasi-egitim": ["TR Dizin", "The Philosopher's Index", "EBSCO Humanities International Index"],
+ "player-piano": ["ESCI", "TR Dizin"],
+ "hegelian-roots-honneth": ["TR Dizin"],
+ "platon-kadin": ["The Philosopher's Index"],
+ "human-emancipation-technology": ["AHCI", "Scopus", "ERIH PLUS", "The Philosopher's Index"],
+ "teknoloji-caginda-rasyonalite": ["TR Dizin", "The Philosopher's Index", "MLA International Bibliography", "Index Copernicus"],
+}
 def pub_page(p, lang):
     title = p.get("title_"+lang, p.get("title"))
     authors = "\n".join(f"  - {q(a)}" for a in p["authors"])
@@ -99,6 +117,8 @@ def pub_page(p, lang):
             h, txt, kh, kw = parts[k]
             if txt:
                 body.append(f"## {h}\n\n{txt}" + (f"\n\n*{kh}:* {kw}" if kw else ""))
+    if p["slug"] in ENDEKS:
+        body.insert(0, f"**{'Endeksler' if lang == 'tr' else 'Indexed in'}:** " + ", ".join(ENDEKS[p["slug"]]))
     if os.path.exists(pdf):
         body.append(f"[{'PDF Olarak İndir' if lang == 'tr' else 'Download PDF'}](/yayin/{p['slug']}.pdf)")
     if p.get("en_title") and lang == "en":

@@ -23,6 +23,8 @@ links:
     url: /yayin/plato-cave-tyranny.pdf
 ---
 
+**Endeksler:** ESCI, DOAJ
+
 ## Abstract
 
 This article argues that Plato's political philosophy in the Republic is inseparable from his epistemology, using the Allegory of the Cave and the Divided Line as a framework to diagnose political decay. The ideal state, an aristocracy ruled by philosopher-kings, represents the pursuit of truth. However, this ideal is presented as contentious, with critics like Karl Popper identifying it as a "totalitarian" project designed to arrest all political change. The article examines the tension of the philosopher's compulsory return to the cave—a necessary but tragic duty to rule those in darkness. The decline through timocracy, oligarchy, and democracy is cast as a progressive retreat from reason, culminating in tyranny. This final stage is the ultimate enslavement to ignorance, which, as critics note, perversely mirrors the "closed society" of the ideal state in its most malignant form. Thus, Plato's work is analyzed not just as a utopia, but as a profound, and potentially dangerous, argument about the volatile relationship between knowledge and political power.

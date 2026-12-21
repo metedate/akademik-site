@@ -26,6 +26,8 @@ links:
 
 *English title:* Alexis de Tocqueville's Understanding of Democracy and Education: Seeking Balance between Equality and Liberty
 
+**Indexed in:** TR Dizin, The Philosopher's Index, EBSCO Humanities International Index
+
 ## Özet
 
 Bu çalışma, Alexis de Tocqueville'in Amerika'da Demokrasi eseri üzerinden demokrasi ve eğitim anlayışını analiz etmektedir. Tocqueville, demokrasinin sadece bir yönetim şekli olmadığını, aynı zamanda toplumsal değerleri ve kültürel normları şekillendiren bir yaşam biçimi olduğunu vurgular. Ona göre eğitim, demokratik bir toplumun sürdürülebilirliği ve gelişimi için hayati bir rol oynar, bireylere demokratik değerleri aşılar, yurttaşlık bilincini geliştirir ve toplumsal katılımı teşvik eder. Tocqueville'in gözlemlerine göre demokratik toplumlarda eğitim; pratik ve faydacı bilgiye odaklanırken soyut ve teorik bilgiye daha az önem verir. Bu durum, derin düşünme ve yaratıcılığı köreltebilir. Ayrıca demokrasinin ‘çoğunluğun tiranlığı’ ve bireycilik gibi potansiyel tehlikeleri, eğitimin bireyselliği ve eleştirel düşünceyi baskılamasına yol açabilir. Tocqueville'in bu ikili bakış açısı, demokratik eğitimin hem fırsatlar hem de zorluklar barındırdığını gösterir. Bu çalışmada, demokratik toplumlarda eğitimin nasıl daha etkili ve özgürleştirici bir güç haline getirilebileceği eğitim ve politika felsefesi bağlamında tartışılmaktadır. Özellikle yerel yönetimlere katılım, sivil toplum kuruluşları ve liberal sanatlar eğitimi gibi unsurların, bireyselliği ve eleştirel düşünceyi destekleyerek demokratik eğitimi güçlendirebileceği üzerinde durulmaktadır.

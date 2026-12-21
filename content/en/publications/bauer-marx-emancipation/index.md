@@ -37,6 +37,8 @@ links:
     url: /yayin/bauer-marx-emancipation.pdf
 ---
 
+**Indexed in:** ESCI, TR Dizin, ERIH PLUS, The Philosopher's Index
+
 ## Abstract
 
 This study explores Karl Marx’s “On the Jewish Question,” positioning his arguments against Bruno Bauer as a broader critique of political emancipation’s inherent limitations. Marx argues political emancipation is insufficient; the state relegates social distinctions to the private sphere without resolving deeper social alienation from egoism and property. He contrasts this with “human emancipation,” a profound societal transformation to overcome alienation, private property, and class divisions, allowing genuine social self-realization. Marx’s critique ultimately targets capitalism’s commodity-centric nature.
