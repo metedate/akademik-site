@@ -23,6 +23,23 @@ sections:
       avatar:
         size: medium
         shape: circle
+  - block: collection
+    id: publications
+    content:
+      title: "Recent Publications"
+      count: 8
+      filters:
+        folders:
+          - publications
+        tags:
+          - "Article"
+          - "Book Chapter"
+      archive:
+        enable: true
+        text: "All Publications"
+        link: publications/
+    design:
+      view: citation
   - block: stats
     id: citations
     content:
@@ -43,21 +60,4 @@ sections:
           icon: hero/document-text
     design:
       layout: compact
-  - block: collection
-    id: publications
-    content:
-      title: "Recent Publications"
-      count: 8
-      filters:
-        folders:
-          - publications
-        tags:
-          - "Article"
-          - "Book Chapter"
-      archive:
-        enable: true
-        text: "All Publications"
-        link: publications/
-    design:
-      view: citation
 ---

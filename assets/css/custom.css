@@ -51,3 +51,6 @@ footer .powered-by { display: none !important; }
 [id^=section-resume-biography] .flex.flex-wrap.justify-center.gap-4 { display: grid; grid-template-columns: repeat(5, 2.5rem); justify-content: center; gap: .9rem 1.25rem; }
 /* Ana sayfa metni masaüstünde iki yana yaslı (heceleme açık) */
 @media (min-width: 768px) { #research .prose, .bio-text { text-align: justify; hyphens: auto; -webkit-hyphens: auto; } }
+/* Ana sayfadaki atıf sayıları atıflar sayfasına götürür (altı çizgisiz) */
+#citations.atif-tik { cursor: pointer; }
+#citations.atif-tik:hover .rounded-xl, #citations.atif-tik:hover [class*="rounded-2xl"] { filter: brightness(1.12); }
