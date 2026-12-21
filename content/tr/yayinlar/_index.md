@@ -155,21 +155,12 @@ sections:
     content:
       title: "Yurtdışı Akademik Faaliyetler"
       text: |-
-        - KU Leuven, Belçika
-        - 35. Uluslararası Hegel Kongresi, International Hegel Society, Tiflis, Gürcistan (2024)
-        - Batum Şota Rustaveli Devlet Üniversitesi, Felsefe Bölümü ve Kütüphanesi, Batum, Gürcistan (2021)
-        - Ruhr-Universität Bochum, Forschungszentrum für Klassische Deutsche Philosophie / Hegel-Archiv, Bochum, Almanya (2018)
-        - Universität Stuttgart, Institut für Philosophie, Stuttgart, Almanya (2018)
-        - 23rd Days of Frane Petrić, The Man-Made World Symposium, Cres, Hırvatistan (2014)
-    design:
-      columns: '2'
-  - block: markdown
-    id: odul
-    content:
-      title: "Ödüller ve Teşvikler"
-      text: |-
-        - Akademik Teşvik Ödeneği, Dokuz Eylül Üniversitesi (2022 faaliyet yılı)
-        - TÜBİTAK ULAKBİM Uluslararası Bilimsel Yayınları Teşvik (UBYT) Programı: "Is Human Emancipation through Technology Possible?", *Synthesis Philosophica* (2017)
+        - Misafir Araştırmacı, KU Leuven, Belçika
+        - Davetli Konuşmacı, 35. Uluslararası Hegel Kongresi, International Hegel Society, Tiflis, Gürcistan (2024)
+        - Misafir Araştırmacı, Batum Şota Rustaveli Devlet Üniversitesi, Felsefe Bölümü ve Kütüphanesi, Batum, Gürcistan (2021)
+        - Misafir Araştırmacı, Ruhr-Universität Bochum, Forschungszentrum für Klassische Deutsche Philosophie / Hegel-Archiv, Bochum, Almanya (2018)
+        - Misafir Araştırmacı, Universität Stuttgart, Institut für Philosophie, Stuttgart, Almanya (2018)
+        - Bildiri Sunumu, 23rd Days of Frane Petrić, The Man-Made World Symposium, Cres, Hırvatistan (2014)
     design:
       columns: '2'
 ---

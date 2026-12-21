@@ -39,12 +39,12 @@ sections:
         </details>
         <details class="cv-detay"><summary>Yurtdışı Akademik Faaliyetler</summary>
 
-        - KU Leuven, Belçika
-        - 35. Uluslararası Hegel Kongresi, International Hegel Society, Tiflis, Gürcistan (2024)
-        - Batum Şota Rustaveli Devlet Üniversitesi, Felsefe Bölümü ve Kütüphanesi, Batum, Gürcistan (2021)
-        - Ruhr-Universität Bochum, Forschungszentrum für Klassische Deutsche Philosophie / Hegel-Archiv, Bochum, Almanya (2018)
-        - Universität Stuttgart, Institut für Philosophie, Stuttgart, Almanya (2018)
-        - 23rd Days of Frane Petrić, The Man-Made World Symposium, Cres, Hırvatistan (2014)
+        - Misafir Araştırmacı, KU Leuven, Belçika
+        - Davetli Konuşmacı, 35. Uluslararası Hegel Kongresi, International Hegel Society, Tiflis, Gürcistan (2024)
+        - Misafir Araştırmacı, Batum Şota Rustaveli Devlet Üniversitesi, Felsefe Bölümü ve Kütüphanesi, Batum, Gürcistan (2021)
+        - Misafir Araştırmacı, Ruhr-Universität Bochum, Forschungszentrum für Klassische Deutsche Philosophie / Hegel-Archiv, Bochum, Almanya (2018)
+        - Misafir Araştırmacı, Universität Stuttgart, Institut für Philosophie, Stuttgart, Almanya (2018)
+        - Bildiri Sunumu, 23rd Days of Frane Petrić, The Man-Made World Symposium, Cres, Hırvatistan (2014)
 
         </details>
         <details class="cv-detay"><summary>İdari Görevler ve Editörlük</summary>
@@ -58,9 +58,9 @@ sections:
         </details>
         <details class="cv-detay"><summary>Yönetilen Tezler</summary>
 
-        - Ceren Boyacı, *Dijitalleşme ekseninde ebeveynlik stilleri ve çocuğun kimlik gelişimi üzerine bir inceleme*, Yüksek Lisans, Afyon Kocatepe Üniversitesi Sosyoloji (2026)
+        - Ceren Boyacı, *Dijitalleşme Ekseninde Ebeveynlik Stilleri ve Çocuğun Kimlik Gelişimi Üzerine Bir İnceleme*, Yüksek Lisans, Afyon Kocatepe Üniversitesi Sosyoloji (2026)
         - Betül Zehra Akkoç, *Çocukluk Felsefesi Çerçevesinde Bilişsel Gelişim ve Dil İlişkisi: Matthews ve Piaget'nin Perspektifleriyle Bir Analiz*, Yüksek Lisans, Afyon Kocatepe Üniversitesi Felsefe (Sürüyor)
-        - Yücel Emre Er, *Merleau-Ponty'nin Felsefesinde Diyalektik İnsan ve Diyalektik Doğa: İnsan-Doğa İlişkisi*, Yüksek Lisans, Afyon Kocatepe Üniversitesi Felsefe (Sürüyor)
+        - Yücel Emre Er, *Merleau-Ponty'nin Felsefesinde Diyalektik İnsan ve Diyalektik Doğa: İnsan-Doğa İlişkisi*, Yüksek Lisans, Afyon Kocatepe Üniversitesi Felsefe (2026)
 
         </details>
         <details class="cv-detay"><summary>Verilen Dersler</summary>

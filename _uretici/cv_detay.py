@@ -11,12 +11,12 @@ S = {
     "Doktor Öğretim Üyesi, Dokuz Eylül Üniversitesi, Edebiyat Fakültesi, Felsefe Bölümü (2022–2024)",
     "Araştırma Görevlisi, Dokuz Eylül Üniversitesi, Edebiyat Fakültesi, Felsefe Bölümü (2012–2022)"]),
   ("Yurtdışı Akademik Faaliyetler", [
-    "KU Leuven, Belçika",
-    "35. Uluslararası Hegel Kongresi, International Hegel Society, Tiflis, Gürcistan (2024)",
-    "Batum Şota Rustaveli Devlet Üniversitesi, Felsefe Bölümü ve Kütüphanesi, Batum, Gürcistan (2021)",
-    "Ruhr-Universität Bochum, Forschungszentrum für Klassische Deutsche Philosophie / Hegel-Archiv, Bochum, Almanya (2018)",
-    "Universität Stuttgart, Institut für Philosophie, Stuttgart, Almanya (2018)",
-    "23rd Days of Frane Petrić, The Man-Made World Symposium, Cres, Hırvatistan (2014)"]),
+    "Misafir Araştırmacı, KU Leuven, Belçika",
+    "Davetli Konuşmacı, 35. Uluslararası Hegel Kongresi, International Hegel Society, Tiflis, Gürcistan (2024)",
+    "Misafir Araştırmacı, Batum Şota Rustaveli Devlet Üniversitesi, Felsefe Bölümü ve Kütüphanesi, Batum, Gürcistan (2021)",
+    "Misafir Araştırmacı, Ruhr-Universität Bochum, Forschungszentrum für Klassische Deutsche Philosophie / Hegel-Archiv, Bochum, Almanya (2018)",
+    "Misafir Araştırmacı, Universität Stuttgart, Institut für Philosophie, Stuttgart, Almanya (2018)",
+    "Bildiri Sunumu, 23rd Days of Frane Petrić, The Man-Made World Symposium, Cres, Hırvatistan (2014)"]),
   ("İdari Görevler ve Editörlük", [
     "Dekan Yardımcısı ve Fakülte Yönetim Kurulu Üyesi, Dokuz Eylül Üniversitesi Edebiyat Fakültesi (2022–2023)",
     "Bologna Koordinatörü (2017–2022) ve Erasmus Koordinatörü (2012–2017), Dokuz Eylül Üniversitesi Felsefe Bölümü",
@@ -24,9 +24,9 @@ S = {
     "I. Uluslararası Sosyal Bilimler Kongresi, Düzenleme Kurulu Üyesi, Dokuz Eylül Üniversitesi (2022)",
     "Journal of Applied Philosophy of Education (JOAPOE), Yayın Kurulu Üyesi"]),
   ("Yönetilen Tezler", [
-    "Ceren Boyacı, *Dijitalleşme ekseninde ebeveynlik stilleri ve çocuğun kimlik gelişimi üzerine bir inceleme*, Yüksek Lisans, Afyon Kocatepe Üniversitesi Sosyoloji (2026)",
+    "Ceren Boyacı, *Dijitalleşme Ekseninde Ebeveynlik Stilleri ve Çocuğun Kimlik Gelişimi Üzerine Bir İnceleme*, Yüksek Lisans, Afyon Kocatepe Üniversitesi Sosyoloji (2026)",
     "Betül Zehra Akkoç, *Çocukluk Felsefesi Çerçevesinde Bilişsel Gelişim ve Dil İlişkisi: Matthews ve Piaget'nin Perspektifleriyle Bir Analiz*, Yüksek Lisans, Afyon Kocatepe Üniversitesi Felsefe (Sürüyor)",
-    "Yücel Emre Er, *Merleau-Ponty'nin Felsefesinde Diyalektik İnsan ve Diyalektik Doğa: İnsan-Doğa İlişkisi*, Yüksek Lisans, Afyon Kocatepe Üniversitesi Felsefe (Sürüyor)"]),
+    "Yücel Emre Er, *Merleau-Ponty'nin Felsefesinde Diyalektik İnsan ve Diyalektik Doğa: İnsan-Doğa İlişkisi*, Yüksek Lisans, Afyon Kocatepe Üniversitesi Felsefe (2026)"]),
   ("Verilen Dersler", [
     "Lisans: Varlık Felsefesi; Felsefede Ütopyalar ve Distopyalar; Teknoloji ve Felsefe; Siyaset Felsefesi; İlkçağ Felsefe Tarihi I–II; Metin Okuma ve Anlama I–II; Felsefe Metinleri II; Felsefe Semineri I–II; Bitirme Projesi I–II",
     "Öğretmenlik ve Pedagojik Formasyon: Eğitim Felsefesi; Eğitim Antropolojisi; Özel Öğretim Yöntemleri; Öğretmenlik Uygulaması",
@@ -70,12 +70,12 @@ S = {
     "Assistant Professor, Dokuz Eylül University, Faculty of Letters, Department of Philosophy (2022–2024)",
     "Research Assistant, Dokuz Eylül University, Faculty of Letters, Department of Philosophy (2012–2022)"]),
   ("Academic Activities Abroad", [
-    "KU Leuven, Belgium",
-    "35th International Hegel Congress, International Hegel Society, Tbilisi, Georgia (2024)",
-    "Batumi Shota Rustaveli State University, Department of Philosophy and Library, Batumi, Georgia (2021)",
-    "Ruhr-Universität Bochum, Forschungszentrum für Klassische Deutsche Philosophie / Hegel-Archiv, Bochum, Germany (2018)",
-    "Universität Stuttgart, Institut für Philosophie, Stuttgart, Germany (2018)",
-    "23rd Days of Frane Petrić, The Man-Made World Symposium, Cres, Croatia (2014)"]),
+    "Visiting Scholar, KU Leuven, Belgium",
+    "Invited Speaker, 35th International Hegel Congress, International Hegel Society, Tbilisi, Georgia (2024)",
+    "Visiting Scholar, Batumi Shota Rustaveli State University, Department of Philosophy and Library, Batumi, Georgia (2021)",
+    "Visiting Scholar, Ruhr-Universität Bochum, Forschungszentrum für Klassische Deutsche Philosophie / Hegel-Archiv, Bochum, Germany (2018)",
+    "Visiting Scholar, Universität Stuttgart, Institut für Philosophie, Stuttgart, Germany (2018)",
+    "Paper Presentation, 23rd Days of Frane Petrić, The Man-Made World Symposium, Cres, Croatia (2014)"]),
   ("Administrative and Editorial Roles", [
     "Vice Dean and Member of the Faculty Executive Board, Faculty of Letters, Dokuz Eylül University (2022–2023)",
     "Bologna Coordinator (2017–2022) and Erasmus Coordinator (2012–2017), Department of Philosophy, Dokuz Eylül University",
@@ -83,9 +83,9 @@ S = {
     "Organising Committee Member, 1st International Social Sciences Congress, Dokuz Eylül University (2022)",
     "Editorial Board Member, *Journal of Applied Philosophy of Education* (JOAPOE)"]),
   ("Supervised Theses", [
-    "Ceren Boyacı, *An inquiry into parenting styles and children's identity development in the context of digitalisation*, MA, Afyon Kocatepe University, Sociology (2026)",
-    "Betül Zehra Akkoç, *Cognitive development and language in the philosophy of childhood: An analysis through Matthews and Piaget*, MA, Afyon Kocatepe University, Philosophy (In Progress)",
-    "Yücel Emre Er, *Dialectical human and dialectical nature in Merleau-Ponty's philosophy: The human–nature relation*, MA, Afyon Kocatepe University, Philosophy (In Progress)"]),
+    "Ceren Boyacı, *An Inquiry into Parenting Styles and Children's Identity Development in the Context of Digitalisation*, MA, Afyon Kocatepe University, Sociology (2026)",
+    "Betül Zehra Akkoç, *Cognitive Development and Language in the Philosophy of Childhood: An Analysis through Matthews and Piaget*, MA, Afyon Kocatepe University, Philosophy (In Progress)",
+    "Yücel Emre Er, *Dialectical Human and Dialectical Nature in Merleau-Ponty's Philosophy: The Human–Nature Relation*, MA, Afyon Kocatepe University, Philosophy (2026)"]),
   ("Teaching", [
     "Undergraduate: Philosophy of Being; Utopias and Dystopias in Philosophy; Technology and Philosophy; Political Philosophy; History of Ancient Philosophy I–II; Text Reading and Comprehension I–II; Philosophical Texts II; Philosophy Seminar I–II; Graduation Project I–II",
     "Teacher Education: Philosophy of Education; Anthropology of Education; Special Teaching Methods; Teaching Practice",

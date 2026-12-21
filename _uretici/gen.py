@@ -304,7 +304,8 @@ sections:
     blocks += md_block("yonetilen", E["yonetilen"], liste(YONETILEN[lang]))
     blocks += md_block("gorev", E["gorev"], liste(GOREV[lang]))
     blocks += md_block("yurtdisi", E["yurtdisi"], liste(YURTDISI[lang]))
-    blocks += md_block("odul", E["odul"], liste(ODUL[lang]))
+    # Ödüller bu sayfadan kaldırıldı
+    # blocks += md_block("odul", E["odul"], liste(ODUL[lang]))
     w(f"content/{lang}/{t['pubs_slug']}/_index.md", f"""---
 title: {q(t['pubs_title'])}
 type: landing
