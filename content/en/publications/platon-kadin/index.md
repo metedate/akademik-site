@@ -27,6 +27,8 @@ links:
 
 *English title:* The Place of the Woman in Plato's Ideal Society
 
+**Indexed in:** The Philosopher's Index
+
 ## Özet
 
 Antikçağ’dan modern dönemlere değin kadınların mevcut durumlarının iyileştirilmesine dair çalışmaların sayısının oldukça yetersiz kaldığını söylemek yanlış olmayacaktır. Bu bağlamda siyaset felsefesinin kurucu metinlerinden olan Devlet’in hem yazıldığı dönem hem de takip eden iki milenyuma yakın süre hesaba katıldığında kadınların toplumdaki rolü ve konumu üzerine oldukça radikal ve yenilikçi fikirleri barındırdığı açıktır. Bu çalışmada Platon’un diğer çalışmaları da hesaba katılmakla birlikte özellikle Devlet adlı eseri nezdinde nasıl olup da kimi düşünürlerce hem bir mizojinist hem de bir kadın hakları savunucusu sayıldığı; hem bir kadın düşmanı hem de proto-feminist olarak görülebildiği incelenecek ve Platon bu bağlamda yeniden ele alınacaktır.

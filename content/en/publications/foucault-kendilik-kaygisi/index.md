@@ -31,6 +31,8 @@ links:
 
 *English title:* In Light of the Hermeneutics of the Subject: Subject, Truth, and Care of the Self in Foucault – From 'Know Thyself' to 'Care for Thyself'
 
+**Indexed in:** TR Dizin, MLA International Bibliography, CEEOL
+
 ## Özet
 
 Bu çalışma, Michel Foucault'nun, temel olarak Öznenin Yorumbilgisi derslerinden hareketle, öznellik, hakikat ve 'kendilik kaygısı' (epimeleia heautou) pratiği arasındaki karmaşık ilişkiye dair soruşturmasını analiz etmeyi amaçlamaktadır. Çalışmanın kapsamı, Foucault'nun epimeleia heautou'nun geleneksel olarak vurgulanan 'kendini tanı' (gnôthi seauton) ilkesine karşı tarihsel ve felsefi önceliğine dair argümanını içermektedir. Foucault'nun Sokratik felsefeyi, özellikle Platon'un Alkibiades diyaloğunu bu pratiğin örneği olarak yorumlaması incelenmekte ve etik oluşum için kullanılan ilişkili 'kendilik teknolojileri' (askēsis) ele alınmaktadır. Analiz, kavramın Greko-Romen ve erken Hıristiyan düşüncesindeki evrimini takip etmekte ve bilişsel bilgi erişimini önceliklendirip kendilik kaygısının dönüştürücü yönünü marjinalleştiren 'Kartezyen an'ın neden olduğu önemli kopuşu vurgulamaktadır. Çalışma, Foucault'nun epimeleia heautou'yu hakikatle özsel olarak bağlantılı, tarihsel olarak göz ardı edilmiş kritik bir etik kendilikyaratımı biçimi olarak yeniden değerlendirdiği sonucuna varmaktadır. Ayrıca, bu antik tekniklerin, normalleştirici iktidara karşı çağdaş özgürlük ve direniş pratikleri için geçerli perspektifler sunduğu öne sürülmektedir.

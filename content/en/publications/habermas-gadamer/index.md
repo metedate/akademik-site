@@ -30,6 +30,8 @@ links:
 
 *English title:* Towards a Critical Hermeneutic Theory: Revisiting the Habermas-Gadamer Debate
 
+**Indexed in:** TR Dizin, MLA International Bibliography, SOBİAD
+
 ## Özet
 
 Bu çalışma Jürgen Habermas ve Hans-Georg Gadamer'in hermeneutik perspektiflerini sosyo-politik bir bağlamda karşılaştırmayı amaçlamaktadır. Eleştirel bir hermeneutik anlayışını benimsediğini iddia edebileceğimiz Habermas, metinlerin ve kültürel ifadelerin yorumlanmasını daha geniş bir sosyal ve siyasi bağlama yerleştirerek gizli ideolojik temelleri ortaya çıkarmayı amaçlamaktadır. Gadamer ise daha geleneksel bir hermeneutik duruşa bağlı kalarak anlamın tarihsel ve kültürel bağlamlara gömülü doğasını vurgulamaktadır. Bununla birlikte farklılıklarına rağmen her iki filozofun da pozitivizm ve modernizmin kısıtlayıcı yapılarına karşı bir tavır geliştirdiklerini söylemek mümkündür. Çalışma, Habermas'ın, Gadamer'in hermeneutiğine yönelttiği eleştirileri, özellikle de geleneğin ideolojik boyutuna ilişkin eleştirilerini incelemektedir. Çalışma, aralarındaki farklılıklara rağmen, özellikle hermeneutiğin eleştirel teoriyi zenginleştirmedeki önemine ilişkin yakınlaşma zemininin mümkün olduğuna vurgu yapmaktadır.
