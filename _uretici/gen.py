@@ -364,7 +364,8 @@ sections:
         if c == "bildiri":
             blocks += md_block("konusmalar", t["ek"]["konusma"], konusmalar(lang, t["ek"]["konusma_not"]))
     E = t["ek"]
-    hk = [f"*{tr if lang == 'tr' else en}*" + (f" ({yil}" + (f"; {E['hakem_n'].format(n)}" if n else "") + ")" if yil else (f" ({E['hakem_n'].format(n)})" if n else "")) for tr, en, yil, n in HAKEM]
+    hk = [f"*{tr if lang == 'tr' else en}*" + (f" ({ek})" if (ek := "; ".join(x for x in (yil, E["hakem_n"].format(n) if n else "", dz) if x)) else "")
+          for tr, en, yil, n, dz in HAKEM]
     top = sum(h[3] for h in HAKEM)
     ozet = (f"{len(HAKEM)} dergide toplam {top} değerlendirme." if lang == "tr" else f"{top} reviews in total for {len(HAKEM)} journals.")
     blocks += md_block("hakemlik", E["hakem"], ozet + "\n\n" + liste(hk))

@@ -1,7 +1,19 @@
 main:
   - {name: Home, url: /en/, weight: 10}
-  - {name: Academic Work, url: publications/, weight: 20}
+  - {name: Academic Work, identifier: akademik, url: publications/, weight: 20}
   - {name: Citations, url: citations/, weight: 25}
   - {name: Courses, url: courses/, weight: 35}
   - {name: CV, url: cv/, weight: 40}
   - {name: Contact, url: contact/, weight: 50}
+  # Açılır menü: sayfanın bölümleri
+  - {name: "Theses", parent: akademik, url: "publications/#tez", weight: 1}
+  - {name: "Journal Articles", parent: akademik, url: "publications/#makale", weight: 2}
+  - {name: "Book Chapters and Encyclopedia Entries", parent: akademik, url: "publications/#bolum", weight: 3}
+  - {name: "Conference Papers", parent: akademik, url: "publications/#bildiri", weight: 4}
+  - {name: "Invited Talks & Events", parent: akademik, url: "publications/#konusmalar", weight: 5}
+  - {name: "Editorial Work", parent: akademik, url: "publications/#editorluk", weight: 6}
+  - {name: "Translations", parent: akademik, url: "publications/#ceviri", weight: 7}
+  - {name: "Peer Review", parent: akademik, url: "publications/#hakemlik", weight: 8}
+  - {name: "Supervised Theses", parent: akademik, url: "publications/#yonetilen", weight: 9}
+  - {name: "Positions and Service", parent: akademik, url: "publications/#gorev", weight: 10}
+  - {name: "Academic Activities Abroad", parent: akademik, url: "publications/#yurtdisi", weight: 11}
