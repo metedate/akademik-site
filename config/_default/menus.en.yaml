@@ -1,4 +1,5 @@
 main:
+  - {name: Home, url: /en/, weight: 10}
   - {name: Academic Work, url: publications/, weight: 20}
   - {name: Citations, url: citations/, weight: 25}
   - {name: Courses, url: courses/, weight: 35}
