@@ -242,11 +242,11 @@
 {
 "k": "A018",
 "y": 2025,
-"apa": "Bardakçı, R. N. (2025). İzleyici emtiası teorisi bağlamında bir ampirik reklam araştırması [Tez, İnönü Üniversitesi]. SOBİAD.",
-"pg": "— / —",
-"note": "Kaynakçada 2022, tam tez başlığı, türü ve Dokuz Eylül Üniversitesi görülüyor.",
-"fid": "1aI_9d2gnjPEErP_RRIHwd5GExPOjvx1t",
-"src": "https://atif.sobiad.com/document/q2LHrZsBAtLz9tQ7x0br/izleyici-emtiasi-teorisi-baglaminda-bir-ampirik-reklam-arastirmasi",
+"apa": "Bardakçı, R. N. (2025). İzleyici emtiası teorisi bağlamında bir ampirik reklam araştırması (Tez No. 977675) [Yüksek lisans tezi, İnönü Üniversitesi]. YÖK Ulusal Tez Merkezi.",
+"pg": "20, 22 / 94",
+"note": "Metin s. 20 ve 22, kaynakça s. 94. YÖK Tez No. 977675.",
+"fid": "1euvJ2fpZD50ZVDrBOrSVBNqLeusKlZcA",
+"src": "https://tez.yok.gov.tr/UlusalTezMerkezi/",
 "nit": 7
 },
 {
@@ -352,21 +352,21 @@
 {
 "k": "A027",
 "y": 2025,
-"apa": "Subaşı, M. A. (2025). Nizamülmülk ve Machiavelli'ye göre devlet yönetimi [Tez, Bitlis Eren Üniversitesi]. SOBİAD.",
-"pg": "— / —",
-"note": "Yüksek lisans tezi başlığı, yıl, üniversite ve AVESİS bağlantısı birlikte görülüyor.",
-"fid": "1Wpsr-_XMijSLTTJ0880RO3jfFje0aZM8",
-"src": "https://atif.sobiad.com/document/TTzPx5wBAtLz9tQ7b6nr/nizamulmulk-ve-machiavelliye-gore-devlet-yonetimi",
+"apa": "Subaşı, M. A. (2025). Nizamülmülk ve Machiavelli'ye göre devlet yönetimi (Tez No. 934030) [Yüksek lisans tezi, Bitlis Eren Üniversitesi]. YÖK Ulusal Tez Merkezi.",
+"pg": "115 / 144",
+"note": "Metin s. 115, kaynaklar s. 144. YÖK Tez No. 934030.",
+"fid": "103fp5dfBBNZn-Jc2SBZ2Ai5mN1rkpMKN",
+"src": "https://tez.yok.gov.tr/UlusalTezMerkezi/",
 "nit": 7
 },
 {
 "k": "A028",
 "y": 2025,
-"apa": "Gargalık, E. (2025). Kullanıcıların kişiselleştirilmiş çevrimiçi haberlere bakışı: Algoritmik medya farkındalığı üzerine bir çalışma [Tez, Selçuk Üniversitesi]. SOBİAD.",
-"pg": "— / —",
-"note": "Künyede makalenin DOI’si 10.20981/kuufefd.66507, başlık ve s. 113–131 var.",
-"fid": "1dNmhU0TSw2gUhz9wcdE6QzfmXfbDvolQ",
-"src": "https://atif.sobiad.com/document/RHhttpsBAtLz9tQ7opXE/kullanicilarin-kisisellestirilmis-cevrimici-haberlere-bakisi-algoritmik-medya-fa",
+"apa": "Gargalık, E. (2025). Kullanıcıların kişiselleştirilmiş çevrimiçi haberlere bakışı: Algoritmik medya farkındalığı üzerine bir çalışma (Tez No. 959486) [Doktora tezi, Selçuk Üniversitesi]. YÖK Ulusal Tez Merkezi.",
+"pg": "29 / 230",
+"note": "Metin s. 29, kaynakça s. 230 (yıl 2003 diye yanlış basılmış). YÖK Tez No. 959486.",
+"fid": "1W3mrgURt-doo3EwPsFl7mZEWQRwjHmPV",
+"src": "https://tez.yok.gov.tr/UlusalTezMerkezi/",
 "nit": 7
 },
 {
@@ -1344,8 +1344,8 @@
 "y": 2018,
 "apa": "Sabahat, H. (2018). Sanat yapıtlarında eril gözden Kleopatra. R. A. Wolff, S. Yılmaz, Y. Mamur Işıkçı, H. Bülbül & E. Mamur Yılmaz (Ed.), Kadın çalışmalarında güncel konular içinde (2. baskı). Eğitim Yayınevi.",
 "pg": "93 / 102",
-"note": "Soyadı Aktürk biçiminde basılmış. Kaynak başlığı eşleşiyor.",
-"fid": "1HaVpYzUqXEO2pzbZvoUuh2bJCP62oaOX",
+"note": "Soyadı Aktürk biçiminde basılmış. Kaynak başlığı eşleşiyor. Kanıt PDF'i küçültüldü: kapak, künye, bölüm ilk sayfası, s. 93, s. 102–103.",
+"fid": "1Rh7W-1GqwYDQHB03CTuRO_O6SMm1N0kS",
 "src": "https://www.google.com/search?q=%22Sanat%20Yap%C4%B1tlar%C4%B1nda%20Eril%20G%C3%B6zden%20Kleopatra%22",
 "nit": 6
 },

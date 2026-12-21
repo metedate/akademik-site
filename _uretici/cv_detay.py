@@ -145,6 +145,8 @@ for lang, s in S.items():
     block = "  - block: markdown\n    id: ayrintili\n    content:\n      title: ''\n      text: |-\n" + "".join("        " + l + "\n" if l else "\n" for l in md.splitlines()) + "    design:\n      columns: '1'\n"
     head, sep, rest = t.partition("---\n")
     fm, sep2, body = rest.partition("\n---\n")
+    i = fm.find("  - block: markdown\n    id: ayrintili\n")  # eski bloğu (ve ardından gelen kopyaları) at
+    if i >= 0: fm = fm[:i]
     fm = fm.rstrip("\n") + "\n" + block.rstrip("\n")
     open(p, "w", encoding="utf-8").write(head + sep + fm + "\n---\n" + body)
     # 2) PDF
