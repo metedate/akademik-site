@@ -31,7 +31,7 @@
 }} 
 
 {{ range $built }}
-  {{ if and (in .contexts $ctx) (not (and $is_list (eq .icon "hero/shopping-cart"))) }}
+  {{ if in .contexts $ctx }}
     {{ $url := .url | default "" }}
     {{ $scheme := (urls.Parse $url).Scheme }}
     {{ $target := "" }}
