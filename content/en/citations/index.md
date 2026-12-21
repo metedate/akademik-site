@@ -1,14 +1,7 @@
 ---
-show_date: false
-reading_time: false
-share: false
-description: "Full list of works citing Mete Han Arıtürk's publications, arranged by year in APA 7 style."
-translationKey: atiflar
 title: "Citations"
 date: 2026-12-20
 ---
-
-This page lists the works that cite my publications, grouped by year. Under each reference you can see which of my works it cites. The list is current as of December 2026.
 
 <style>
 .cit-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(9rem,1fr));gap:1rem;margin:1.5rem 0 2rem}
