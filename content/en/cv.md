@@ -16,7 +16,7 @@ sections:
     content:
       title: "Languages"
       text: |-
-        **English:** YDS 96.25 (2022)<br>**German:** Academic Reading Proficiency (Six Semesters of Language Study)<br>**Latin:** Basic
+        **English:** YDS 96.25 (2022)<br>**German:** Academic Reading Proficiency (Six Semesters of Language Study)<br>**Latin:** Basic (Two Semesters of Language Study)
   - block: markdown
     content:
       title: ''

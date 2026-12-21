@@ -16,7 +16,7 @@ sections:
     content:
       title: "Diller"
       text: |-
-        **İngilizce:** YDS 96,25 (2022)<br>**Almanca:** Akademik Okuma Düzeyi (Altı Yarıyıl Dil Eğitimi)<br>**Latince:** Temel Düzey
+        **İngilizce:** YDS 96,25 (2022)<br>**Almanca:** Akademik Okuma Düzeyi (Altı Yarıyıl Dil Eğitimi)<br>**Latince:** Temel Düzey (İki Yarıyıl Dil Eğitimi)
   - block: markdown
     content:
       title: ''
