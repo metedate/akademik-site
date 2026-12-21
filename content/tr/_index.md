@@ -23,14 +23,6 @@ sections:
       avatar:
         size: medium
         shape: circle
-  - block: markdown
-    id: research
-    content:
-      title: "Çalışmalarım"
-      text: |-
-        Toplum ve siyaset felsefesi üzerine çalışıyorum. Doktora tezimden bu yana en çok Axel Honneth'in tanınma kuramıyla ve eleştirel teorinin Hegel'e uzanan kökleriyle uğraşıyorum. Machiavelli, Hobbes ve Rousseau üzerine yazdıklarım modern siyaset düşüncesinin meşruiyet ve özgürlük sorunlarına bağlanır. Teknoloji felsefesi ve çocukluk felsefesi de 2014'ten beri yazdığım iki alan.
-    design:
-      columns: '1'
   - block: stats
     id: citations
     content:

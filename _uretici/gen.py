@@ -215,14 +215,6 @@ sections:
       avatar:
         size: medium
         shape: circle
-  - block: markdown
-    id: research
-    content:
-      title: {q(t['home_research_title'])}
-      text: |-
-{chr(10).join('        ' + l if l else '' for l in t['research'].splitlines())}
-    design:
-      columns: '1'
   - block: stats
     id: citations
     content:

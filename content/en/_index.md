@@ -23,14 +23,6 @@ sections:
       avatar:
         size: medium
         shape: circle
-  - block: markdown
-    id: research
-    content:
-      title: "Research"
-      text: |-
-        I work on social and political philosophy. Since my doctoral dissertation, most of my work has dealt with Axel Honneth's theory of recognition and with the Hegelian roots of critical theory. My writing on Machiavelli, Hobbes and Rousseau takes up the problems of legitimacy and freedom in modern political thought. Philosophy of technology and philosophy of childhood are two further fields I have been writing in since 2014.
-    design:
-      columns: '1'
   - block: stats
     id: citations
     content:
