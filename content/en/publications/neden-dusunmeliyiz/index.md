@@ -22,6 +22,7 @@ links:
 
 *English title:* Why Think? Philosophical Play from 3 to 11
 
-**ISBN:** 978-625-7952-94-1
+**ISBN:** 978-625-7952-94-1  
+[National Library of Türkiye Catalogue Record](https://kasif.mkutup.gov.tr/SonucDetay.aspx?MakId=3159052&MatTip=1639)
 
 [Download PDF](/yayin/neden-dusunmeliyiz.pdf)

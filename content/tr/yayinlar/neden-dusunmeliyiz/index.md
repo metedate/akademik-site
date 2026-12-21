@@ -20,6 +20,7 @@ links:
     url: /yayin/neden-dusunmeliyiz.pdf
 ---
 
-**ISBN:** 978-625-7952-94-1
+**ISBN:** 978-625-7952-94-1  
+[Millî Kütüphane Kataloğundaki Kaydı](https://kasif.mkutup.gov.tr/SonucDetay.aspx?MakId=3159052&MatTip=1639)
 
 [PDF Olarak İndir](/yayin/neden-dusunmeliyiz.pdf)
