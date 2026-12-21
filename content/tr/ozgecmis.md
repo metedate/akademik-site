@@ -60,7 +60,7 @@ sections:
 
         - Ceren Boyacı, *Dijitalleşme Ekseninde Ebeveynlik Stilleri ve Çocuğun Kimlik Gelişimi Üzerine Bir İnceleme*, Yüksek Lisans, Afyon Kocatepe Üniversitesi Sosyoloji (2026)
         - Betül Zehra Akkoç, *Çocukluk Felsefesi Çerçevesinde Bilişsel Gelişim ve Dil İlişkisi: Matthews ve Piaget'nin Perspektifleriyle Bir Analiz*, Yüksek Lisans, Afyon Kocatepe Üniversitesi Felsefe (Sürüyor)
-        - Yücel Emre Er, *Merleau-Ponty'nin Felsefesinde Diyalektik İnsan ve Diyalektik Doğa: İnsan-Doğa İlişkisi*, Yüksek Lisans, Afyon Kocatepe Üniversitesi Felsefe (2026)
+        - Yücel Emre Er, *Merleau-Ponty'nin Felsefesinde Diyalektik İnsan ve Diyalektik Doğa: İnsan-Doğa İlişkisi*, Yüksek Lisans, Afyon Kocatepe Üniversitesi Felsefe (2027)
 
         </details>
         <details class="cv-detay"><summary>Verilen Dersler</summary>

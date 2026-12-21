@@ -26,7 +26,7 @@ S = {
   ("Yönetilen Tezler", [
     "Ceren Boyacı, *Dijitalleşme Ekseninde Ebeveynlik Stilleri ve Çocuğun Kimlik Gelişimi Üzerine Bir İnceleme*, Yüksek Lisans, Afyon Kocatepe Üniversitesi Sosyoloji (2026)",
     "Betül Zehra Akkoç, *Çocukluk Felsefesi Çerçevesinde Bilişsel Gelişim ve Dil İlişkisi: Matthews ve Piaget'nin Perspektifleriyle Bir Analiz*, Yüksek Lisans, Afyon Kocatepe Üniversitesi Felsefe (Sürüyor)",
-    "Yücel Emre Er, *Merleau-Ponty'nin Felsefesinde Diyalektik İnsan ve Diyalektik Doğa: İnsan-Doğa İlişkisi*, Yüksek Lisans, Afyon Kocatepe Üniversitesi Felsefe (2026)"]),
+    "Yücel Emre Er, *Merleau-Ponty'nin Felsefesinde Diyalektik İnsan ve Diyalektik Doğa: İnsan-Doğa İlişkisi*, Yüksek Lisans, Afyon Kocatepe Üniversitesi Felsefe (2027)"]),
   ("Verilen Dersler", [
     "Lisans: Varlık Felsefesi; Felsefede Ütopyalar ve Distopyalar; Teknoloji ve Felsefe; Siyaset Felsefesi; İlkçağ Felsefe Tarihi I–II; Metin Okuma ve Anlama I–II; Felsefe Metinleri II; Felsefe Semineri I–II; Bitirme Projesi I–II",
     "Öğretmenlik ve Pedagojik Formasyon: Eğitim Felsefesi; Eğitim Antropolojisi; Özel Öğretim Yöntemleri; Öğretmenlik Uygulaması",
@@ -85,7 +85,7 @@ S = {
   ("Supervised Theses", [
     "Ceren Boyacı, *An Inquiry into Parenting Styles and Children's Identity Development in the Context of Digitalisation*, MA, Afyon Kocatepe University, Sociology (2026)",
     "Betül Zehra Akkoç, *Cognitive Development and Language in the Philosophy of Childhood: An Analysis through Matthews and Piaget*, MA, Afyon Kocatepe University, Philosophy (In Progress)",
-    "Yücel Emre Er, *Dialectical Human and Dialectical Nature in Merleau-Ponty's Philosophy: The Human–Nature Relation*, MA, Afyon Kocatepe University, Philosophy (2026)"]),
+    "Yücel Emre Er, *Dialectical Human and Dialectical Nature in Merleau-Ponty's Philosophy: The Human–Nature Relation*, MA, Afyon Kocatepe University, Philosophy (2027)"]),
   ("Teaching", [
     "Undergraduate: Philosophy of Being; Utopias and Dystopias in Philosophy; Technology and Philosophy; Political Philosophy; History of Ancient Philosophy I–II; Text Reading and Comprehension I–II; Philosophical Texts II; Philosophy Seminar I–II; Graduation Project I–II",
     "Teacher Education: Philosophy of Education; Anthropology of Education; Special Teaching Methods; Teaching Practice",

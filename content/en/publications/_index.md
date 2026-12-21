@@ -135,7 +135,7 @@ sections:
       title: "Supervised Theses"
       text: |-
         - Ceren Boyacı, *Dijitalleşme Ekseninde Ebeveynlik Stilleri ve Çocuğun Kimlik Gelişimi Üzerine Bir İnceleme* [An Inquiry into Parenting Styles and Children's Identity Development in the Context of Digitalisation]. MA thesis, Afyon Kocatepe University, Institute of Social Sciences, Sociology (2026).
-        - Yücel Emre Er, *Merleau-Ponty'nin Felsefesinde Diyalektik İnsan ve Diyalektik Doğa: İnsan-Doğa İlişkisi* [Dialectical Human and Dialectical Nature in Merleau-Ponty's Philosophy: The Human–Nature Relation]. MA thesis, Afyon Kocatepe University, Institute of Social Sciences, Philosophy (2026).
+        - Yücel Emre Er, *Merleau-Ponty'nin Felsefesinde Diyalektik İnsan ve Diyalektik Doğa: İnsan-Doğa İlişkisi* [Dialectical Human and Dialectical Nature in Merleau-Ponty's Philosophy: The Human–Nature Relation]. MA thesis, Afyon Kocatepe University, Institute of Social Sciences, Philosophy (2027).
         - Betül Zehra Akkoç, *Çocukluk Felsefesi Çerçevesinde Bilişsel Gelişim ve Dil İlişkisi: Matthews ve Piaget'nin Perspektifleriyle Bir Analiz* [Cognitive Development and Language in the Philosophy of Childhood: An Analysis through Matthews and Piaget]. MA thesis, Afyon Kocatepe University, Institute of Social Sciences, Philosophy (in progress).
     design:
       columns: '2'
