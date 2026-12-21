@@ -150,7 +150,7 @@ for lang, s in S.items():
     # 2) PDF
     name = "Mete Han Arıtürk"
     doc = [f"# {name}", "Doç. Dr., Felsefe Bölümü, Afyon Kocatepe Üniversitesi" if lang == "tr" else "Associate Professor of Philosophy, Afyon Kocatepe University",
-           "", "mariturk@aku.edu.tr · metehanariturk.com · ORCID 0000-0003-3773-9610", ""]
+           "", f"![]({os.path.join(os.path.dirname(os.path.abspath(__file__)), 'eposta.png')}){{width=1.461in height=0.140in}} · metehanariturk.com · ORCID 0000-0003-3773-9610", ""]  # e-posta resim olarak (botlar okumasın)
     for h, items in s["bolumler"]:
         doc.append(f"## {h}"); doc += ["- " + i for i in items]; doc.append("")
     out = os.path.join(SITE, "static", "cv"); os.makedirs(out, exist_ok=True)
@@ -158,6 +158,16 @@ for lang, s in S.items():
         mdf = os.path.join(d, "cv.md"); open(mdf, "w", encoding="utf-8").write("\n".join(doc))
         docx = os.path.join(d, "cv.docx")
         subprocess.run(["pandoc", mdf, "-o", docx], check=True)
+        # satır içi resmin (e-posta) yan boşluklarını sıfırla; LibreOffice yoksa ~3 mm ekliyor
+        import zipfile, shutil
+        tmp = docx + ".tmp"
+        with zipfile.ZipFile(docx) as zi, zipfile.ZipFile(tmp, "w", zipfile.ZIP_DEFLATED) as zo:
+            for it in zi.infolist():
+                b = zi.read(it.filename)
+                if it.filename == "word/document.xml":
+                    b = b.replace(b"<wp:inline>", b'<wp:inline distT="0" distB="0" distL="0" distR="0">')
+                zo.writestr(it, b)
+        shutil.move(tmp, docx)
         subprocess.run(["soffice", "--headless", "--convert-to", "pdf", "--outdir", d, docx], check=True, capture_output=True)
         os.replace(os.path.join(d, "cv.pdf"), os.path.join(out, s["dosya"]))
 print("ok")

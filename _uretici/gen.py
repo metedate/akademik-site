@@ -242,7 +242,7 @@ def md_block(id_, title, text):
 """
 
 SOCIAL = [
-  ("at-symbol", "mailto:mariturk@aku.edu.tr"),
+  ("at-symbol", "/iletisim/"),
   ("academicons/orcid", "https://orcid.org/0000-0003-3773-9610"),
   ("academicons/google-scholar", "https://scholar.google.com/citations?user=y1ERKLUAAAAJ"),
   ("academicons/philpapers", "https://philpeople.org/profiles/mete-han-ariturk"),

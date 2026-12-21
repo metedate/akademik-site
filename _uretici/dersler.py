@@ -25,7 +25,7 @@ T = {
      gonderildi="Kod gönderildi. Birkaç dakika içinde gelmezse spam (gereksiz) klasörüne bakın.",
      alan="Yalnız @usr.aku.edu.tr uzantılı öğrenci adresleri kabul ediliyor.", yanlis="Kod yanlış ya da süresi dolmuş. Yeni kod isteyebilirsiniz.",
      kapali="Not bölümü şu an hazırlanıyor.", hata="Bir sorun çıktı, biraz sonra yeniden deneyin.", bos="Bu dersin notu henüz eklenmedi.",
-     yedek="Kod hiç gelmezse mariturk@aku.edu.tr adresine okul e-postanızdan yazabilirsiniz.", dil="tr")),
+     yedek="Kod hiç gelmezse {kutu} adresine okul e-postanızdan yazabilirsiniz.", dil="tr")),
  "en": dict(slug="courses", title="Courses", akts="ECTS",
    lead="These are the courses I teach in the Department of Philosophy at Afyon Kocatepe University in the 2026–2027 fall semester. Click a course title to see its syllabus, weekly topics and readings. Students can get the notes for each course from the button on its card, using their university e-mail address.",
    h_ders="Courses This Semester", h_not="How to Get the Lecture Notes", al="Get Notes", ayr="Course Details",
@@ -36,7 +36,7 @@ T = {
      gonderildi="The code has been sent. If it does not arrive within a few minutes, check your spam folder.",
      alan="Only student addresses ending in @usr.aku.edu.tr are accepted.", yanlis="The code is wrong or has expired. You can request a new one.",
      kapali="The notes section is being prepared.", hata="Something went wrong. Please try again shortly.", bos="No notes have been added for this course yet.",
-     yedek="If the code never arrives, write to mariturk@aku.edu.tr from your university e-mail.", dil="en")),
+     yedek="If the code never arrives, write to {kutu} from your university e-mail.", dil="en")),
 }
 KILIT = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>'
 
@@ -68,7 +68,7 @@ def pencere(m):
 </form>
 <p id="ms" role="status" class="np-mesaj"></p>
 <ul id="ls" class="np-liste"></ul>
-<p class="np-yedek">{m['yedek']}</p>
+<p class="np-yedek">{m['yedek'].format(kutu=eposta.kutu(m['dil']))}</p>
 </dialog>
 <script>
 (function(){{
@@ -98,7 +98,7 @@ f2.addEventListener('submit',function(e){{e.preventDefault();var b2=f2.querySele
 </script>
 """
 
-import ders_sayfa, gecmis_dersler
+import ders_sayfa, gecmis_dersler, eposta
 for lang, t in T.items():
     ders_sayfa.yaz(SITE, lang, t, D, kodyaz, KILIT, pencere)
     md = f"""---
