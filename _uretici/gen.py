@@ -104,7 +104,7 @@ def satis(slug):
             ("D&R", f"https://www.dr.com.tr/search?q={n}")]
 def pub_page(p, lang):
     title = p.get("title_"+lang, p.get("title"))
-    authors = "\n".join(f"  - {q(a)}" for a in p["authors"])
+    authors = "\n".join(f"  - {q(a)}" for a in p.get("goster", p["authors"]))
     v = venue(p, lang)
     pubyaml = "\n".join(f"  {k}: {q(val)}" for k, val in v.items())
     links = ""
