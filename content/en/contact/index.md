@@ -7,6 +7,10 @@ translationKey: iletisim
 title: "Contact"
 date: 2026-12-20
 profiller:
+  - ad: "Personal Website"
+    icon: custom/mha
+    alt: "metehanariturk.com"
+    url: /en/
   - ad: "ORCID"
     icon: academicons/orcid
     alt: "0000-0003-3773-9610"

@@ -7,6 +7,10 @@ translationKey: iletisim
 title: "İletişim"
 date: 2026-12-20
 profiller:
+  - ad: "Kişisel Web Sitesi"
+    icon: custom/mha
+    alt: "metehanariturk.com"
+    url: /
   - ad: "ORCID"
     icon: academicons/orcid
     alt: "0000-0003-3773-9610"
