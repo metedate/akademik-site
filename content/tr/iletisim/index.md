@@ -12,7 +12,7 @@ date: 2026-12-20
 
 Afyon Kocatepe Üniversitesi  
 Fen-Edebiyat Fakültesi, Felsefe Bölümü  
-Ahmet Necdet Sezer Kampüsü, Eğitim Binası 2  
+Ahmet Necdet Sezer Kampüsü, Eğitim Binası 2, Oda 209  
 Gazlıgöl Yolu, 03200 Afyonkarahisar
 
 ## E-posta
@@ -24,7 +24,7 @@ Gazlıgöl Yolu, 03200 Afyonkarahisar
 - Çarşamba 12.00–13.00
 - Perşembe 12.00–13.00
 
-Bu saatlerde odama gelebilirsiniz. Başka bir saat için önceden e-posta ile yazmanız yeterli.
+Bu saatlerde 209 numaralı odama gelebilirsiniz. Başka bir saat için önceden e-posta ile yazmanız yeterli.
 
 ## Harita
 
@@ -40,4 +40,4 @@ Bu saatlerde odama gelebilirsiniz. Başka bir saat için önceden e-posta ile ya
 - [Academia.edu](https://afyonkocatepe.academia.edu/metehanariturk)
 - [Web of Science (ResearcherID R-9282-2018)](https://www.webofscience.com/wos/author/record/R-9282-2018)
 - [Scopus (57194588795)](https://www.scopus.com/authid/detail.uri?authorId=57194588795)
-- [YÖK Akademik](https://akademik.yok.gov.tr/AkademikArama/AkademisyenGorevOgrenimBilgileri?islem=direct&authorId=290DCA069405659D)
+- [YÖK Akademik](https://akademik.yok.gov.tr/academician-details?authorGuidId=290DCA069405659D)

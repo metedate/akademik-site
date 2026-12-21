@@ -12,16 +12,16 @@ PROFILES = [
  ("Academia.edu", "https://afyonkocatepe.academia.edu/metehanariturk"),
  ("Web of Science (ResearcherID R-9282-2018)", "https://www.webofscience.com/wos/author/record/R-9282-2018"),
  ("Scopus (57194588795)", "https://www.scopus.com/authid/detail.uri?authorId=57194588795"),
- ("YÖK Akademik", "YÖK Academic", "https://akademik.yok.gov.tr/AkademikArama/AkademisyenGorevOgrenimBilgileri?islem=direct&authorId=290DCA069405659D"),
+ ("YÖK Akademik", "YÖK Academic", "https://akademik.yok.gov.tr/academician-details?authorGuidId=290DCA069405659D"),
 ]
 T = {
  "tr": dict(slug="iletisim", title="İletişim", oh="Görüşme Saatleri", hours=["Çarşamba 12.00–13.00", "Perşembe 12.00–13.00"],
-   ohtext="Bu saatlerde odama gelebilirsiniz. Başka bir saat için önceden e-posta ile yazmanız yeterli.",
-   addr_t="Adres", addr=["Afyon Kocatepe Üniversitesi", "Fen-Edebiyat Fakültesi, Felsefe Bölümü", "Ahmet Necdet Sezer Kampüsü, Eğitim Binası 2", "Gazlıgöl Yolu, 03200 Afyonkarahisar"],
+   ohtext="Bu saatlerde 209 numaralı odama gelebilirsiniz. Başka bir saat için önceden e-posta ile yazmanız yeterli.",
+   addr_t="Adres", addr=["Afyon Kocatepe Üniversitesi", "Fen-Edebiyat Fakültesi, Felsefe Bölümü", "Ahmet Necdet Sezer Kampüsü, Eğitim Binası 2, Oda 209", "Gazlıgöl Yolu, 03200 Afyonkarahisar"],
    mail_t="E-posta", map_t="Harita", map_link="Haritayı Büyük Aç", prof_t="Akademik Profiller"),
  "en": dict(slug="contact", title="Contact", oh="Office Hours", hours=["Wednesday 12:00–13:00", "Thursday 12:00–13:00"],
-   ohtext="You are welcome to visit my office at these times. For another time, please write to me by e-mail first.",
-   addr_t="Address", addr=["Department of Philosophy", "Faculty of Science and Letters", "Afyon Kocatepe University", "Ahmet Necdet Sezer Campus, Gazlıgöl Yolu", "03200 Afyonkarahisar, Türkiye"],
+   ohtext="You are welcome to visit my office (Room 209) at these times. For another time, please write to me by e-mail first.",
+   addr_t="Address", addr=["Department of Philosophy", "Faculty of Science and Letters", "Afyon Kocatepe University", "Education Building 2, Room 209", "Ahmet Necdet Sezer Campus, Gazlıgöl Yolu", "03200 Afyonkarahisar, Türkiye"],
    mail_t="E-mail", map_t="Map", map_link="Open a Larger Map", prof_t="Academic Profiles"),
 }
 for lang, t in T.items():

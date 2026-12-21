@@ -26,6 +26,9 @@ sections:
       text: |-
 
         ## Detailed CV
+
+        [Download the CV (PDF)](/cv/Mete_Han_Ariturk_CV.pdf)
+
         <details class="cv-detay"><summary>Academic Positions</summary>
 
         - Associate Professor, Afyon Kocatepe University, Faculty of Science and Letters, Department of Philosophy (2026–)
@@ -76,8 +79,10 @@ sections:
         - The Concept of Recognition in Axel Honneth's Social and Political Philosophy, 2nd National Contemporary Political Philosophy Symposium (2018)
         - Is Human Emancipation Through Technology Possible? (with Kurtul Gülenç), 23rd Days of Frane Petrić, Cres (2014)
 
+        The full list of papers, with their texts, is on the [Publications](/en/publications/#bildiri) page.
+
         </details>
-        <details class="cv-detay"><summary>Invited Talks</summary>
+        <details class="cv-detay"><summary>Selected Invited Talks</summary>
 
         - From the Absolute Other to the Tragic Forerunner: Conatus and the Dialectic of Recognition in Honneth's Reading of Hobbes, Political Philosophy Days 6: Our Age and Thomas Hobbes, MSGSÜ and Istanbul University (2026)
         - The Normative Reconstruction of Freedom: Honneth's Dialogue with Hegel on the Ethical State, 35th International Hegel Congress, Tbilisi (2024)
@@ -88,9 +93,9 @@ sections:
         - Axel Honneth's Theory of Recognition in the Context of Intersubjectivity, 9th Izmir Philosophy Days (2021)
         - The Dichotomy of Security and Freedom in Machiavelli's Political Philosophy, 2nd Aeneas Art and Philosophy Days (2018)
 
-        </details>
+        All talks are listed on the [Talks](/en/talks/) page.
 
-        [Download the CV (PDF)](/cv/Mete_Han_Ariturk_CV.pdf)
+        </details>
     design:
       columns: '1'
 ---

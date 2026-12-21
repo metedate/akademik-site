@@ -1,5 +1,5 @@
 ---
-description: "Arıtürk, M. H. (2022). Bulut Atlası'nda Bengi Dönüş ve Güç İstenci: Yinelenen Yaşamlar, Yinelenen Zamanlar. E. Cengiz & M. H. Arıtürk (Ed.), Edebiyatın Felsefi Yüzleri içinde (ss. 191–209). Nobel Akademik Yayıncılık."
+description: "Arıtürk, M. H. (2022). Bulut Atlası'nda Bengi Dönüş ve Güç İstenci: Yinelenen Yaşamlar, Yinelenen Zamanlar. E. Cengiz & M. H. Arıtürk (Ed.), Edebiyatın…"
 translationKey: yayin-bulut-atlasi
 title: "Bulut Atlası'nda Bengi Dönüş ve Güç İstenci: Yinelenen Yaşamlar, Yinelenen Zamanlar"
 authors:
@@ -21,6 +21,12 @@ scholar:
   - ["citation_publisher", "Nobel Akademik Yayıncılık"]
   - ["citation_firstpage", "191"]
   - ["citation_lastpage", "209"]
+  - ["citation_pdf_url", "https://metehanariturk.com/yayin/bulut-atlasi.pdf"]
+links:
+  - type: pdf
+    url: /yayin/bulut-atlasi.pdf
 ---
+
+[Tam Metni PDF Olarak İndir](/yayin/bulut-atlasi.pdf)
 
 Atıf Sayısı: 1

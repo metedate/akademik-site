@@ -21,6 +21,12 @@ scholar:
   - ["citation_publisher", "Vize Yayıncılık"]
   - ["citation_firstpage", "93"]
   - ["citation_lastpage", "109"]
+  - ["citation_pdf_url", "https://metehanariturk.com/yayin/cocukluk-felsefesi.pdf"]
+links:
+  - type: pdf
+    url: /yayin/cocukluk-felsefesi.pdf
 ---
+
+[Tam Metni PDF Olarak İndir](/yayin/cocukluk-felsefesi.pdf)
 
 Atıf Sayısı: 13

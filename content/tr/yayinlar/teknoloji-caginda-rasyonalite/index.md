@@ -1,5 +1,5 @@
 ---
-description: "Gülenç, K., & Arıtürk, M. H. (2014). Teknoloji Çağında Rasyonalite, Deneyim ve Bilgi: Sorunlar & Eleştiriler. Kaygı. Uludağ Üniversitesi Fen-Edebiyat Fakültesi Felsefe Dergisi, (22), 113–131. https://doi.org/10.20981/kuufefd.66507"
+description: "Bu çalışmada modern endüstri toplumlarında teknolojinin, bireylerin ve bir bütün olarak toplumun rasyonalitesini nasıl etkilediği ve bunun da ötesinde nasıl…"
 translationKey: yayin-teknoloji-caginda-rasyonalite
 title: "Teknoloji Çağında Rasyonalite, Deneyim ve Bilgi: Sorunlar & Eleştiriler"
 authors:
@@ -25,9 +25,20 @@ scholar:
   - ["citation_firstpage", "113"]
   - ["citation_lastpage", "131"]
   - ["citation_doi", "10.20981/kuufefd.66507"]
+  - ["citation_pdf_url", "https://metehanariturk.com/yayin/teknoloji-caginda-rasyonalite.pdf"]
 links:
   - type: doi
     url: https://doi.org/10.20981/kuufefd.66507
+  - type: pdf
+    url: /yayin/teknoloji-caginda-rasyonalite.pdf
 ---
+
+## Özet
+
+Bu çalışmada modern endüstri toplumlarında teknolojinin, bireylerin ve bir bütün olarak toplumun rasyonalitesini nasıl etkilediği ve bunun da ötesinde nasıl belirlediği incelenecektir. Bu inceleme Herbert Marcuse’nin Tek Boyutlu İnsan adlı eserinde ortaya koyduğu teknolojiye ilişkin görüşleri üzerinden yapılacaktır. Rasyonalite, bilgi ve deneyim arasındaki ilişki teknoloji üzerinden irdelenecek ve daha sonra Marcuse’nin ‘teknolojik rasyonalite’ kavramı Claus Offe’nin eleştirileri bağlamında çözümlenecektir. Son olarak Marcuse’nin teknoloji eleştirisi günümüzde ortaya çıkan toplumsal pratiklerle ele alınarak değerlendirilecektir.
+
+*Anahtar Kelimeler:* Teknoloji, Bilgi, Eleştiri, Pratik, Kapitalist Toplum, Politika, Rasyonalite
+
+[Tam Metni PDF Olarak İndir](/yayin/teknoloji-caginda-rasyonalite.pdf)
 
 Atıf Sayısı: 33

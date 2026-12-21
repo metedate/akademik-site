@@ -1,5 +1,5 @@
 ---
-description: "Arıtürk, M. H. (2019). Revisiting Kuhn's Theory of Science: Perspectivism, Relativism and Multiculturalism. In D. Arlı Çil & N. P. Boyacı (Eds.), Philosophical Problems in the Contemporary World (pp. 11–23). Peter Lang."
+description: "Arıtürk, M. H. (2019). Revisiting Kuhn's Theory of Science: Perspectivism, Relativism and Multiculturalism. In D. Arlı Çil & N. P. Boyacı (Eds.)…"
 translationKey: yayin-revisiting-kuhn
 title: "Revisiting Kuhn's Theory of Science: Perspectivism, Relativism and Multiculturalism"
 authors:
@@ -21,5 +21,10 @@ scholar:
   - ["citation_publisher", "Peter Lang"]
   - ["citation_firstpage", "11"]
   - ["citation_lastpage", "23"]
+  - ["citation_pdf_url", "https://metehanariturk.com/yayin/revisiting-kuhn.pdf"]
+links:
+  - type: pdf
+    url: /yayin/revisiting-kuhn.pdf
 ---
 
+[Download the Full Text (PDF)](/yayin/revisiting-kuhn.pdf)

@@ -1,5 +1,5 @@
 ---
-description: "Arıtürk, M. H. (2023). Ekofeminist Teori ve Ekolojik Dönüşüm: Kadın ve Doğa İlişkisi. E. Cengiz & C. A. Cengiz (Ed.), İklim Krizi Üzerine Felsefi Yaklaşımlar içinde (ss. 189–206). Nobel Bilimsel Eserler."
+description: "Arıtürk, M. H. (2023). Ekofeminist Teori ve Ekolojik Dönüşüm: Kadın ve Doğa İlişkisi. E. Cengiz & C. A. Cengiz (Ed.), İklim Krizi Üzerine Felsefi Yaklaşımlar…"
 translationKey: yayin-ekofeminist-teori
 title: "Ekofeminist Teori ve Ekolojik Dönüşüm: Kadın ve Doğa İlişkisi"
 authors:
@@ -21,6 +21,12 @@ scholar:
   - ["citation_publisher", "Nobel Bilimsel Eserler"]
   - ["citation_firstpage", "189"]
   - ["citation_lastpage", "206"]
+  - ["citation_pdf_url", "https://metehanariturk.com/yayin/ekofeminist-teori.pdf"]
+links:
+  - type: pdf
+    url: /yayin/ekofeminist-teori.pdf
 ---
+
+[Tam Metni PDF Olarak İndir](/yayin/ekofeminist-teori.pdf)
 
 Atıf Sayısı: 1

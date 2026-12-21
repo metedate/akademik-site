@@ -38,7 +38,7 @@ S = {
     "Machine Ethics and Utilitarianism: Social and Philosophical Implications of Artificial Intelligence, Latin American International Congress on Social Sciences and Humanities V (2023)",
     "Axel Honneth'in Toplum ve Politika Felsefesinde Tanınma Kavramı, 2. Ulusal Çağdaş Siyaset Felsefesi Sempozyumu (2018)",
     "Is Human Emancipation Through Technology Possible? (Kurtul Gülenç ile), 23rd Days of Frane Petrić, Cres (2014)"]),
-  ("Davetli Konuşmalar", [
+  ("Seçilmiş Davetli Konuşmalar", [
     "Mutlak Ötekiden Trajik Öncüye: Honneth'in Hobbes Okumasında Conatus ve Tanınma Diyalektiği, Politik Felsefe Günleri 6: Çağımız ve Thomas Hobbes, MSGSÜ ve İstanbul Üniversitesi (2026)",
     "The Normative Reconstruction of Freedom: Honneth's Dialogue with Hegel on the Ethical State, 35th International Hegel Congress, Tiflis (2024)",
     "Yapay Zekâ, Etik ve Felsefeye Düşen Görev, 14. Tıp Bilişimi Kongresi paneli, İzmir Ekonomi Üniversitesi (2023)",
@@ -82,7 +82,7 @@ S = {
     "Machine Ethics and Utilitarianism: Social and Philosophical Implications of Artificial Intelligence, Latin American International Congress on Social Sciences and Humanities V (2023)",
     "The Concept of Recognition in Axel Honneth's Social and Political Philosophy, 2nd National Contemporary Political Philosophy Symposium (2018)",
     "Is Human Emancipation Through Technology Possible? (with Kurtul Gülenç), 23rd Days of Frane Petrić, Cres (2014)"]),
-  ("Invited Talks", [
+  ("Selected Invited Talks", [
     "From the Absolute Other to the Tragic Forerunner: Conatus and the Dialectic of Recognition in Honneth's Reading of Hobbes, Political Philosophy Days 6: Our Age and Thomas Hobbes, MSGSÜ and Istanbul University (2026)",
     "The Normative Reconstruction of Freedom: Honneth's Dialogue with Hegel on the Ethical State, 35th International Hegel Congress, Tbilisi (2024)",
     "Artificial Intelligence, Ethics and the Task of Philosophy, panel at the 14th Medical Informatics Congress, Izmir University of Economics (2023)",
@@ -96,10 +96,15 @@ S = {
 TR_FILE = {"tr": "content/tr/ozgecmis.md", "en": "content/en/cv.md"}
 for lang, s in S.items():
     # 1) Sayfaya açılır bölümler
-    parts = [f"\n## {s['baslik']}\n"]
+    tr = lang == "tr"
+    parts = [f"\n## {s['baslik']}\n", f"\n[{s['pdf']}](/cv/{s['dosya']})\n\n"]
+    EK = {"Bildiriler": "Bildirilerin tam listesi ve metinleri [Yayınlar](/yayinlar/#bildiri) sayfasındadır.",
+          "Conference Papers": "The full list of papers, with their texts, is on the [Publications](/en/publications/#bildiri) page.",
+          "Seçilmiş Davetli Konuşmalar": "Bütün konuşmalar [Konuşmalar](/konusmalar/) sayfasındadır.",
+          "Selected Invited Talks": "All talks are listed on the [Talks](/en/talks/) page."}
     for h, items in s["bolumler"]:
-        parts.append(f"<details class=\"cv-detay\"><summary>{html.escape(h)}</summary>\n\n" + "\n".join("- " + i for i in items) + "\n\n</details>\n")
-    parts.append(f"\n[{s['pdf']}](/cv/{s['dosya']})\n")
+        ek = f"\n\n{EK[h]}" if h in EK else ""
+        parts.append(f"<details class=\"cv-detay\"><summary>{html.escape(h)}</summary>\n\n" + "\n".join("- " + i for i in items) + ek + "\n\n</details>\n")
     md = "".join(parts)
     p = os.path.join(SITE, TR_FILE[lang]); t = open(p, encoding="utf-8").read()
     # landing sayfası: blokların sonuna markdown bloğu ekle

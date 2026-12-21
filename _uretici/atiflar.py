@@ -2,6 +2,8 @@
 import os, sys, re, html
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from atiflar_veri import W, R
+from atif_en import en as apa_en
+from pubs import PUBS
 SITE = sys.argv[1]
 ORDER = "aâbcçdefgğhıiîjklmnoöprsştuüûvwxyzабвгдежзийклмнопрстуфхцчшщъыьэюя"
 def key(s):
@@ -13,10 +15,18 @@ def linkify(t):
 # yıl -> {apa: [eser]}
 years = {}
 for y, w, apa in R:
-    years.setdefault(y, {}).setdefault(apa, []).append(W[w])
+    years.setdefault(y, {}).setdefault(apa, []).append(w)
 total = len(R); pubs = sum(len(v) for v in years.values()); works = len({w for _, w, _ in R})
 counts = {y: sum(len(v) for v in d.values()) for y, d in years.items()}
 STATS = dict(h=7, i10=5)
+# atıf alan eser -> yayın sayfası
+SLUG = dict(ayd="klu-ansiklopedi-maddeleri", mef="marcuse-mefisto", cf="cocukluk-felsefesi", hab="habermas-gadamer",
+  dr="doktora-tezi-honneth", ihe="human-emancipation-technology", fou="foucault-kendilik-kaygisi", pla="platon-kadin",
+  pog="pogge-rawls", yl="yuksek-lisans-tezi-machiavelli", pp="player-piano", tek="teknoloji-caginda-rasyonalite",
+  toc="tocqueville-demokrasi-egitim", bul="bulut-atlasi", eko="ekofeminist-teori", heg="hegelian-roots-honneth",
+  ibn="ibn-haldun-toplum-sozlesmesi", ckd="cocukluk-kavraminin-dusunsel-temelleri", hoo="hoover-machiavelli-mansfield")
+SLUGS = {p["slug"] for p in PUBS}
+assert set(SLUG) == set(W) and set(SLUG.values()) <= SLUGS
 T = {
  "tr": dict(slug="atiflar", title="Atıflar", lead="Yayınlarıma yapılan atıfları yıllara göre burada topluyorum. Her künyenin altında hangi çalışmama atıf yapıldığı yazıyor. Liste Aralık 2026 itibarıyladır.",
             s=["Toplam Atıf", "h-indeksi", "i10-indeksi", "Atıf Alan Çalışma", "Atıf Yapan Yayın"], peryear="Yıllara Göre Atıflar",
@@ -31,7 +41,7 @@ CSS = """<style>
 .cit-stats b{display:block;font-size:2rem;line-height:1.1}
 .cit-bars{margin:0 0 2.5rem}
 .cit-bars .row{display:grid;grid-template-columns:3.5rem minmax(0,1fr) 2.5rem;gap:.75rem;align-items:center;margin:.3rem 0}
-.cit-bars .bar{height:.8rem;border-radius:.4rem;background:rgb(var(--color-primary-500,59 130 246))}
+.cit-bars .bar{height:.8rem;border-radius:.4rem;background:var(--color-primary-500,#3b82f6)}
 .cit-list{list-style:none;padding-left:0}
 .cit-list li{margin:0 0 1.1rem;padding-left:1.5rem;text-indent:-1.5rem;overflow-wrap:anywhere}
 .cit-list .w{display:block;text-indent:0;font-size:.9em;opacity:.75;margin-top:.2rem}
@@ -51,8 +61,10 @@ for lang, t in T.items():
         out.append(f'\n## {y} ({t["n"](counts[y])}) {{#y{y}}}\n')
         out.append('<ul class="cit-list">')
         for apa in sorted(years[y], key=key):
-            ws = "; ".join(html.escape(x, quote=False) for x in years[y][apa])
-            out.append(f'<li>{linkify(apa)}<span class="w">{t["cited"]}: <em>{ws}</em></span></li>')
+            base = "/yayinlar/" if lang == "tr" else "/en/publications/"
+            ws = "; ".join(f'<a href="{base}{SLUG[x]}/">{html.escape(W[x], quote=False)}</a>' for x in years[y][apa])
+            ref = apa if lang == "tr" else apa_en(apa)
+            out.append(f'<li>{linkify(ref)}<span class="w">{t["cited"]}: <em>{ws}</em></span></li>')
         out.append('</ul>')
     p = os.path.join(SITE, f"content/{lang}/{t['slug']}/index.md")
     os.makedirs(os.path.dirname(p), exist_ok=True)

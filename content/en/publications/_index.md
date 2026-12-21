@@ -51,7 +51,7 @@ sections:
   - block: collection
     id: bildiri
     content:
-      title: "Conference papers"
+      title: "Conference Papers"
       count: 0
       filters:
         folders:

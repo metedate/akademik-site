@@ -29,8 +29,6 @@ sections:
       title: "Çalışmalarım"
       text: |-
         Toplum ve siyaset felsefesi üzerine çalışıyorum. Doktora tezimden bu yana en çok Axel Honneth'in tanınma kuramıyla ve eleştirel teorinin Hegel'e uzanan kökleriyle uğraşıyorum. Machiavelli, Hobbes ve Rousseau üzerine yazdıklarım modern siyaset düşüncesinin meşruiyet ve özgürlük sorunlarına bağlanır. Teknoloji felsefesi ve çocukluk felsefesi de 2014'ten beri yazdığım iki alan.
-
-        Dokuz Eylül Üniversitesi Felsefe Bölümü'nde on iki yıl (2012–2024) araştırma görevlisi ve doktor öğretim üyesi olarak çalıştım. 2024'ten beri Afyon Kocatepe Üniversitesi Felsefe Bölümü'ndeyim.
     design:
       columns: '1'
   - block: stats
@@ -61,6 +59,9 @@ sections:
       filters:
         folders:
           - yayinlar
+        tags:
+          - "Makale"
+          - "Kitap Bölümü"
       archive:
         enable: true
         text: "Tüm Yayınlar"

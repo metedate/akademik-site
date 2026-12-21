@@ -1,5 +1,5 @@
 ---
-description: "Arıtürk, M. H. (2025). From the Idea of the Good to the Darkness of Tyranny: A Reading of Politics through Plato's Allegory of the Cave and the Analogy of the Divided Line. Synesis, 17(2), 72–95."
+description: "Arıtürk, M. H. (2025). From the Idea of the Good to the Darkness of Tyranny: A Reading of Politics through Plato's Allegory of the Cave and the Analogy of…"
 translationKey: yayin-plato-cave-tyranny
 title: "From the Idea of the Good to the Darkness of Tyranny: A Reading of Politics through Plato's Allegory of the Cave and the Analogy of the Divided Line"
 authors:
@@ -24,5 +24,16 @@ scholar:
   - ["citation_issue", "2"]
   - ["citation_firstpage", "72"]
   - ["citation_lastpage", "95"]
+  - ["citation_pdf_url", "https://metehanariturk.com/yayin/plato-cave-tyranny.pdf"]
+links:
+  - type: pdf
+    url: /yayin/plato-cave-tyranny.pdf
 ---
 
+## Abstract
+
+This article argues that Plato's political philosophy in the Republic is inseparable from his epistemology, using the Allegory of the Cave and the Divided Line as a framework to diagnose political decay. The ideal state, an aristocracy ruled by philosopher-kings, represents the pursuit of truth. However, this ideal is presented as contentious, with critics like Karl Popper identifying it as a "totalitarian" project designed to arrest all political change. The article examines the tension of the philosopher's compulsory return to the cave—a necessary but tragic duty to rule those in darkness. The decline through timocracy, oligarchy, and democracy is cast as a progressive retreat from reason, culminating in tyranny. This final stage is the ultimate enslavement to ignorance, which, as critics note, perversely mirrors the "closed society" of the ideal state in its most malignant form. Thus, Plato's work is analyzed not just as a utopia, but as a profound, and potentially dangerous, argument about the volatile relationship between knowledge and political power.
+
+*Keywords:* Allegory of the Cave, Analogy of the Divided Line, Republic, Political Decay
+
+[Tam Metni PDF Olarak İndir](/yayin/plato-cave-tyranny.pdf)
