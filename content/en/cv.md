@@ -88,6 +88,8 @@ sections:
         </details>
         <details class="cv-detay"><summary>Talks, Seminars and Workshops</summary>
 
+        - Çocuk ve Toplum: Çocuk, Politika ve Hukuk, Workshop on 100 Years of Childhood, Sakarya University (2026) — Workshop
+        - P4C ile Düşünen Sınıflar, In-Service Training Seminar for Preschool Teachers, Afyonkarahisar Provincial Directorate of National Education (2026) — Seminar
         - Mutlak Ötekiden Trajik Öncüye: Honneth'in Hobbes Okumasında Conatus ve Tanınma Diyalektiği, Political Philosophy Days 6: Our Age and Thomas Hobbes, MSGSÜ and Istanbul University (2026) — Talk
         - The Normative Reconstruction of Freedom: Honneth's Dialogue with Hegel on the Ethical State, 35th International Hegel Congress, Tbilisi (2024) — Talk
         - Yapay Zekâ, Etik ve Felsefeye Düşen Görev, 14th Medical Informatics Congress, Izmir University of Economics (2023) — Panel

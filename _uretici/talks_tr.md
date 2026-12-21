@@ -5,6 +5,8 @@ date: 2026-12-20
 
 ## Davetli Konuşmalar
 
+- **2026** Çocuk ve Toplum: Çocuk, Politika ve Hukuk (tema oturumu). Çocukluğun 100 Yılı Çalıştayı, TÜBİTAK 1001 projesi, Sakarya Üniversitesi (çevrimiçi), 3–4 Aralık 2026.
+- **2026** P4C ile Düşünen Sınıflar. Okul öncesi öğretmenlerine hizmet içi eğitim semineri, Afyonkarahisar İl Millî Eğitim Müdürlüğü, 23–27 Kasım 2026.
 - **2026** Mutlak Ötekiden Trajik Öncüye: Honneth'in Hobbes Okumasında Conatus ve Tanınma Diyalektiği. Politik Felsefe Günleri 6: Çağımız ve Thomas Hobbes, MSGSÜ ve İstanbul Üniversitesi Felsefe Bölümleri, İstanbul, 20 Nisan 2026.
 - **2024** The Normative Reconstruction of Freedom: Honneth's Dialogue with Hegel on the Ethical State. 35th International Hegel Congress, International Hegel Society, Tiflis, 2 Ekim 2024.
 - **2023** Toplum Sözleşmesi Kuramının Dünü Bugünü. Afyon Kocatepe Üniversitesi Fen-Edebiyat Fakültesi konferansı, 16 Kasım 2023.

@@ -43,6 +43,8 @@ S = {
     "Axel Honneth'in Toplum ve Politika Felsefesinde Tanınma Kavramı, 2. Ulusal Çağdaş Siyaset Felsefesi Sempozyumu (2018)",
     "Is Human Emancipation Through Technology Possible? (Kurtul Gülenç ile), 23rd Days of Frane Petrić, Cres (2014)"]),
   ("Konuşmalar, Seminerler ve Atölyeler", [
+    "Çocuk ve Toplum: Çocuk, Politika ve Hukuk, Çocukluğun 100 Yılı Çalıştayı, Sakarya Üniversitesi (2026) — Çalıştay",
+    "P4C ile Düşünen Sınıflar, Okul Öncesi Öğretmenlerine Hizmet İçi Eğitim Semineri, Afyonkarahisar İl Millî Eğitim Müdürlüğü (2026) — Seminer",
     "Mutlak Ötekiden Trajik Öncüye: Honneth'in Hobbes Okumasında Conatus ve Tanınma Diyalektiği, Politik Felsefe Günleri 6: Çağımız ve Thomas Hobbes, MSGSÜ ve İstanbul Üniversitesi (2026) — Konuşma",
     "The Normative Reconstruction of Freedom: Honneth's Dialogue with Hegel on the Ethical State, 35th International Hegel Congress, Tiflis (2024) — Konuşma",
     "Yapay Zekâ, Etik ve Felsefeye Düşen Görev, 14. Tıp Bilişimi Kongresi, İzmir Ekonomi Üniversitesi (2023) — Panel",
@@ -102,6 +104,8 @@ S = {
     "The Concept of Recognition in Axel Honneth's Social and Political Philosophy, 2nd National Contemporary Political Philosophy Symposium (2018)",
     "Is Human Emancipation Through Technology Possible? (with Kurtul Gülenç), 23rd Days of Frane Petrić, Cres (2014)"]),
   ("Talks, Seminars and Workshops", [
+    "Çocuk ve Toplum: Çocuk, Politika ve Hukuk, Workshop on 100 Years of Childhood, Sakarya University (2026) — Workshop",
+    "P4C ile Düşünen Sınıflar, In-Service Training Seminar for Preschool Teachers, Afyonkarahisar Provincial Directorate of National Education (2026) — Seminar",
     "Mutlak Ötekiden Trajik Öncüye: Honneth'in Hobbes Okumasında Conatus ve Tanınma Diyalektiği, Political Philosophy Days 6: Our Age and Thomas Hobbes, MSGSÜ and Istanbul University (2026) — Talk",
     "The Normative Reconstruction of Freedom: Honneth's Dialogue with Hegel on the Ethical State, 35th International Hegel Congress, Tbilisi (2024) — Talk",
     "Yapay Zekâ, Etik ve Felsefeye Düşen Görev, 14th Medical Informatics Congress, Izmir University of Economics (2023) — Panel",
