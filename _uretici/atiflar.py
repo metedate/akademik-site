@@ -25,8 +25,10 @@ def linkify(t):
     return re.sub(r'(https?://[^\s<]+?)(?=[.,]?(?:\s|$))', lambda m: f'<a href="{m.group(1)}" target="_blank" rel="noopener">{m.group(1)}</a>', t)
 LANGS = {"tr": ["Türkçe", "İngilizce", "Portekizce", "Endonezce", "Rusça"],
          "en": ["Turkish", "English", "Portuguese", "Indonesian", "Russian"]}
-TYPES = {"tr": ["Makale", "Tez", "Kitap ve Kitap Bölümü", "Bildiri ve Diğer", "Web Sitesi"],
-         "en": ["Articles", "Theses", "Books and Chapters", "Papers and Other", "Websites"]}
+TYPES = {"tr": ["Makale", "Yüksek Lisans Tezi", "Doktora Tezi", "Kitap ve Kitap Bölümü", "Bildiri ve Diğer", "Web Sitesi"],
+         "en": ["Articles", "Master's Theses", "PhD Theses", "Books and Chapters", "Papers and Other", "Websites"]}
+# Türü kaynakta yazmayan SOBİAD tez kayıtları: şimdilik yüksek lisans sayılır
+TEZ_BELIRSIZ = ("Bardakçı, R. N. (2025)", "Gargalık, E. (2025)")
 NITS = {"tr": ["SSCI / AHCI", "ESCI", "Scopus", "TR Dizin", "Doktora Tezi", "Yüksek Lisans Tezi", "Kitap ve Kitap Bölümü", "Diğer"],
         "en": ["SSCI / AHCI", "ESCI", "Scopus", "TR Dizin", "PhD Theses", "Master's Theses", "Books and Chapters", "Other"]}
 def kisa(t):
@@ -42,13 +44,14 @@ def dil(a):
     if re.search(r"\b(the|of|and|in|on|for|a)\b", ti, re.I): return 1
     return 0
 def tur(a):
-    if re.search(r"Vikipedi|filmhafizasi|tesadernegi", a, re.I): return 4
+    if re.search(r"Vikipedi|filmhafizasi|tesadernegi", a, re.I): return 5
+    if re.search(r"Doktora tezi|doctoral|Doctoral dissertation|doutorado", a, re.I): return 2
     if re.search(r"tezi,|thesis|\[Tez,|mestrado|dissertation", a, re.I): return 1
-    if re.search(r"Kongre|Congress|Sempozyum|bildiri|Vikipedi|Conference", a, re.I): return 3
-    if re.search(r" içinde|\(Eds?\.\)|\(Ed\.\)", a): return 2
+    if re.search(r"Kongre|Congress|Sempozyum|bildiri|Vikipedi|Conference", a, re.I): return 4
+    if re.search(r" içinde|\(Eds?\.\)|\(Ed\.\)", a): return 3
     if re.search(r", \(?\d+\)?(\(\d+\))?, (e?\d|\d+–)", a) or re.search(r", \(\d+\), ", a): return 0
     if re.search(r"Dergisi|Journal|Review", a): return 0
-    return 2
+    return 3
 # yıl -> {apa: [eser]}
 years = {}
 for y, w, apa in R:
@@ -57,7 +60,7 @@ total = len(R); pubs = sum(len(v) for v in years.values()); works = len({w for _
 WC = sorted(((x, sum(1 for _, w, _ in R if w == x)) for x in W), key=lambda z: -z[1])
 counts = {y: sum(len(v) for v in d.values()) for y, d in years.items()}
 APAS = [a for d in years.values() for a in d]
-DIL = [0] * 5; TUR = [0] * 5
+DIL = [0] * 5; TUR = [0] * 6
 for a in APAS:
     DIL[dil(a)] += 1; TUR[tur(a)] += 1
 PAL = ["#60a5fa", "#f59e0b", "#34d399", "#f472b6", "#a78bfa", "#ef4444", "#eab308", "#22d3ee", "#94a3b8"]

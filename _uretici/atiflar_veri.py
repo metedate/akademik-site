@@ -56,7 +56,7 @@ R = [
 ("2025","pla","Ağar, Ş. (2025). Başar Başarır’ın öykülerinde ferdî ve toplumsal temalar. Türk Dili ve Edebiyatı İncelemeleri Dergisi, 3(2), 114–127. https://doi.org/10.5281/zenodo.18198247"),
 ("2025","pla","Sürmeli, T. (2025). Entelektüel düşüncede “toplumun ortak malı” olarak kadın imgesi. 4. Uluslararası Korkut Ata Bilimsel Araştırmalar Kongresi içinde. Liberty Publications."),
 ("2025","pla","Yavuzer, İ. (2025). Eril olanın av ve şiddet döngüsü: Öldürdüğün Şeyler (2025). Fil’m Hafızası. https://filmhafizasi.com/eril-olanin-av-ve-siddet-dongusu-oldurdugun-seyler-2025/"),
-("2025","yl","Subaşı, M. A. (2025). Nizamülmülk ve Machiavelli'ye göre devlet yönetimi [Tez, Bitlis Eren Üniversitesi]. SOBİAD."),
+("2025","yl","Subaşı, M. A. (2025). Nizamülmülk ve Machiavelli'ye göre devlet yönetimi [Yüksek lisans tezi, Bitlis Eren Üniversitesi]. SOBİAD."),
 ("2025","tek","Gargalık, E. (2025). Kullanıcıların kişiselleştirilmiş çevrimiçi haberlere bakışı: Algoritmik medya farkındalığı üzerine bir çalışma [Tez, Selçuk Üniversitesi]. SOBİAD."),
 ("2025","tek","Kılıç, C. (2025). İşletme disiplininde Endüstri 4.0: Türkiye’de hazırlanmış lisansüstü tez çalışmaları üzerine bir derleme. Bulletin of Economic Theory and Analysis, 10(1), 395–433. https://doi.org/10.25229/beta.1455518"),
 ("2025","tek","Saylak, M. (2025). Samuel Beckett’in ilk dönem oyunlarında yabancılaşma, iletişimsizlik ve kimlik temsilinin incelenmesi [Yüksek lisans tezi, Bursa Uludağ Üniversitesi]."),
