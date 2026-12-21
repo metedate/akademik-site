@@ -1,5 +1,5 @@
 ---
-description: "Dokuz Eylül Üniversitesi Edebiyat Fakültesi Dergisi (Cilt 4–6, 2017–2019). Yayın kurulu üyesi (web editörü). Dokuz Eylül Üniversitesi Yayınları"
+description: "Dokuz Eylül Üniversitesi Edebiyat Fakültesi Dergisi (Cilt 4–6, 2017–2019). Yayın kurulu üyesi. Dokuz Eylül Üniversitesi Yayınları"
 translationKey: yayin-deu-edebiyat-dergisi-2017-2019
 title: "Dokuz Eylül Üniversitesi Edebiyat Fakültesi Dergisi (Cilt 4–6, 2017–2019)"
 authors:
@@ -7,7 +7,7 @@ authors:
 date: "2019-12-31"
 publication_types: ["periodical"]
 publication:
-  name: "Yayın kurulu üyesi (web editörü). Dokuz Eylül Üniversitesi Yayınları"
+  name: "Yayın kurulu üyesi. Dokuz Eylül Üniversitesi Yayınları"
 tags:
   - "Editörlük"
 featured: false

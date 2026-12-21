@@ -1,6 +1,7 @@
 import os, sys, shutil, json
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from pubs import PUBS, ME
+import etkinlik
 from ozetler import OZ
 from apa import apa, scholar
 SITE = sys.argv[1]
@@ -254,11 +255,8 @@ from faaliyet_veri import HAKEM, YONETILEN, GOREV, YURTDISI, ODUL
 def liste(items):
     return "\n".join("- " + i for i in items)
 def konusmalar(lang, not_):
-    t = open(os.path.join(os.path.dirname(__file__), f"talks_{lang}.md"), encoding="utf-8").read()
-    body = t.split("\n---\n", 1)[1]
-    lines = [l for l in body.splitlines() if l.startswith("- ")]
     css = "<style>#konusmalar ul{list-style:none!important;padding-left:0!important}#konusmalar li{padding-left:0!important}#konusmalar li::marker{content:none}</style>"
-    return css + "\n\n" + ((not_ + "\n\n") if not_ else "") + "\n".join(lines)
+    return css + "\n\n" + ((not_ + "\n\n") if not_ else "") + "\n".join(etkinlik.liste(lang))
 def md_block(id_, title, text):
     ind = "".join("        " + l + "\n" if l else "\n" for l in text.splitlines())
     return f"""  - block: markdown
@@ -383,6 +381,7 @@ sections:
 """)
     for p in PUBS:
         w(f"content/{lang}/{t['pubs_slug']}/{p['slug']}/index.md", pub_page(p, lang))
+    etkinlik.sayfalar(SITE, lang)
     # Özgeçmiş
     w(f"content/{lang}/{t['cv_slug']}.md", f"""---
 title: {q(t['cv_title'])}
