@@ -61,7 +61,7 @@ sections:
         - **2026** P4C ile Düşünen Sınıflar. In-service training seminar for preschool teachers, Afyonkarahisar Provincial Directorate of National Education, 23–27 November 2026.
         - **2026** Mutlak Ötekiden Trajik Öncüye: Honneth'in Hobbes Okumasında Conatus ve Tanınma Diyalektiği. Political Philosophy Days 6: Our Age and Thomas Hobbes, Departments of Philosophy of MSGSÜ and Istanbul University, Istanbul, 20 April 2026.
         - **2024** The Normative Reconstruction of Freedom: Honneth's Dialogue with Hegel on the Ethical State. 35th International Hegel Congress, International Hegel Society, Tbilisi, 2 October 2024.
-        - **2023** Toplum Sözleşmesi Kuramının Dünü Bugünü. Lecture at the Faculty of Science and Letters, Afyon Kocatepe University, 16 November 2023.
+        - **2023** Toplum Sözleşmesi Kuramının Dünü ve Bugünü. Lecture at the Faculty of Science and Letters, Afyon Kocatepe University, 16 November 2023.
         - **2023** Yapay Zekâ, Etik ve Felsefeye Düşen Görev. Panel at the 14th Medical Informatics Congress, Izmir University of Economics, 17 March 2023.
         - **2023** Felsefede Yeni Yaklaşımlar. Career Office, Dokuz Eylül University, 25 January 2023.
         - **2022** Teknoloji Felsefesi: Temel Problemler ve Tartışmalar. Conatus Academy seminar, 13–14 November 2022.

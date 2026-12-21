@@ -28,6 +28,87 @@ Notlar yalnız AKÜ öğrencilerine açık. Dersin kartındaki **Notları Al** d
 
 Okul e-posta adresiniz yoksa [usrpostakayit.aku.edu.tr](https://usrpostakayit.aku.edu.tr/) adresinden alabilirsiniz. e-Devlet ile giriş yapıp formu doldurduğunuzda sistem ad.soyad@usr.aku.edu.tr biçiminde bir hesap açar; aynı adı taşıyan başka biri varsa adresin sonuna 1, 2 gibi bir sayı eklenir. Bu hesabı yalnız öğrenciliği süren öğrenciler alabilir.
 
+## Önceki Dönemlerde Verilen Dersler
+
+2022'den bu yana Dokuz Eylül Üniversitesi'nde ve Afyon Kocatepe Üniversitesi'nde verdiğim dersler, yıllara göre. Parantez içinde felsefe dışındaki programlar belirtilmiştir.
+
+<div class="gecmis-ders">
+<section class="gd-yil"><h3>2025–2026 <span class="gd-kurum">· Afyon Kocatepe Üniversitesi</span></h3>
+<p class="gd-duzey">Lisans</p><ul class="gd-liste">
+<li><span class="ders-kod">FEL207</span> Varlık Felsefesi</li>
+<li><span class="ders-kod">SD207</span> Metin Okuma ve Anlama I</li>
+<li><span class="ders-kod">SD208</span> Metin Okuma ve Anlama II</li>
+<li><span class="ders-kod">SD104</span> Felsefe Metinleri II</li>
+<li><span class="ders-kod">FEL307</span> Felsefe Semineri I</li>
+<li><span class="ders-kod">FEL306</span> Felsefe Semineri II</li>
+<li><span class="ders-kod">FEL314</span> Siyaset Felsefesi</li>
+<li><span class="ders-kod">FEL423 (SD417)</span> Teknoloji ve Felsefe</li>
+<li><span class="ders-kod">FEL403</span> Bitirme Projesi I</li>
+<li><span class="ders-kod">FEL404</span> Bitirme Projesi II</li>
+<li><span class="ders-kod">PF302</span> Özel Öğretim Yöntemleri</li>
+<li><span class="ders-kod">PF401</span> Öğretmenlik Uygulaması</li>
+</ul>
+<p class="gd-duzey">Yüksek Lisans</p><ul class="gd-liste">
+<li><span class="ders-kod">FEL709</span> Bilimsel Araştırma Yöntemleri ve Yayın Etiği</li>
+<li><span class="ders-kod">SOS709</span> Bilimsel Araştırma ve Yöntemleri ve Yayın Etiği <span class="gd-prg">(Sosyoloji)</span></li>
+</ul>
+</section>
+<section class="gd-yil"><h3>2024–2025 <span class="gd-kurum">· Afyon Kocatepe Üniversitesi</span></h3>
+<p class="gd-duzey">Lisans</p><ul class="gd-liste">
+<li><span class="ders-kod">FEL103</span> İlkçağ Felsefe Tarihi I</li>
+<li><span class="ders-kod">FEL102</span> İlkçağ Felsefe Tarihi II</li>
+<li><span class="ders-kod">FMB103 · OMB103 · TSMB103</span> Eğitim Felsefesi <span class="gd-prg">(Eğitim Fakültesi)</span></li>
+<li><span class="ders-kod">MBG209</span> Eğitim Antropolojisi <span class="gd-prg">(Eğitim Fakültesi)</span></li>
+</ul>
+<p class="gd-duzey">Yüksek Lisans</p><ul class="gd-liste">
+<li><span class="ders-kod">SOS709</span> Bilimsel Araştırma ve Yöntemleri ve Yayın Etiği <span class="gd-prg">(Sosyoloji)</span></li>
+</ul>
+<p class="gd-duzey">Doktora</p><ul class="gd-liste">
+<li><span class="ders-kod">SOS817</span> Sosyal Bilimlerde Araştırma Yöntemleri ve Yayın Etiği <span class="gd-prg">(Sosyoloji)</span></li>
+</ul>
+</section>
+<section class="gd-yil"><h3>2023–2024 Bahar <span class="gd-kurum">· Afyon Kocatepe Üniversitesi</span></h3>
+<p class="gd-duzey">Lisans</p><ul class="gd-liste">
+<li><span class="ders-kod">FEL102</span> İlkçağ Felsefe Tarihi II</li>
+</ul>
+<p class="gd-duzey">Yüksek Lisans</p><ul class="gd-liste">
+<li><span class="ders-kod">SOS709</span> Bilimsel Araştırma ve Yöntemleri ve Yayın Etiği <span class="gd-prg">(Sosyoloji)</span></li>
+</ul>
+</section>
+<section class="gd-yil"><h3>2023–2024 Güz <span class="gd-kurum">· Dokuz Eylül Üniversitesi</span></h3>
+<p class="gd-duzey">Lisans</p><ul class="gd-liste">
+<li><span class="ders-kod">FEL1001</span> Felsefeye Giriş</li>
+<li><span class="ders-kod">FEL1011</span> Klasik Mantık</li>
+<li><span class="ders-kod">FEL4001</span> Bilim Felsefesi</li>
+<li><span class="ders-kod">FEL1009</span> Felsefeye Giriş <span class="gd-prg">(Sosyoloji)</span></li>
+<li><span class="ders-kod">FEL2007</span> Klasik Mantık <span class="gd-prg">(Sosyoloji)</span></li>
+<li><span class="ders-kod">FEL3005</span> Çağdaş Felsefe Teorileri <span class="gd-prg">(Sosyoloji)</span></li>
+</ul>
+<p class="gd-duzey">Doktora</p><ul class="gd-liste">
+<li><span class="ders-kod">FEL6093</span> Doğa, İnsan ve Teknoloji</li>
+<li><span class="ders-kod">SBE6027</span> Bilim Tarihi ve Felsefe <span class="gd-prg">(Tıp Eğitimi)</span></li>
+</ul>
+</section>
+<section class="gd-yil"><h3>2022–2023 <span class="gd-kurum">· Dokuz Eylül Üniversitesi</span></h3>
+<p class="gd-duzey">Lisans</p><ul class="gd-liste">
+<li><span class="ders-kod">FEL1006</span> Modern Mantık</li>
+<li><span class="ders-kod">FEL1009</span> Felsefeye Giriş <span class="gd-prg">(Sosyoloji)</span></li>
+<li><span class="ders-kod">FEL1010</span> Felsefe Tarihi <span class="gd-prg">(Sosyoloji)</span></li>
+<li><span class="ders-kod">FEL2008</span> Sembolik Mantık <span class="gd-prg">(Sosyoloji)</span></li>
+<li><span class="ders-kod">FEL3005</span> Çağdaş Felsefe Teorileri <span class="gd-prg">(Sosyoloji)</span></li>
+</ul>
+<p class="gd-duzey">Yüksek Lisans</p><ul class="gd-liste">
+<li><span class="ders-kod">SBE5000</span> Bilimsel Araştırma Teknikleri ve Yayın Etiği</li>
+<li><span class="ders-kod">STR5013</span> Felsefede Yöntem Sorunu <span class="gd-prg">(Stratejik Araştırmalar)</span></li>
+</ul>
+<p class="gd-duzey">Doktora</p><ul class="gd-liste">
+<li><span class="ders-kod">SBE6000</span> Bilim Felsefesi ve Etiği</li>
+</ul>
+</section>
+</div>
+
+Bunlara ek olarak her yıl yüksek lisans ve doktora programlarında Uzmanlık Alan Dersi, Seminer ve Tez Çalışması derslerini yürüttüm.
+
 <dialog id="not-pencere" class="not-pencere">
 <div class="np-ust"><p class="np-baslik" id="np-ad"></p><button type="button" class="np-kapat" aria-label="Kapat">&times;</button></div>
 <p class="np-bilgi"><strong>Notlar yalnız AKÜ öğrencilerine açık</strong><br>Okul e-posta adresinizi yazın, gelen 6 haneli kodla bu dersin notlarını açın.</p>

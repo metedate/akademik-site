@@ -93,7 +93,7 @@ sections:
         - Mutlak Ötekiden Trajik Öncüye: Honneth'in Hobbes Okumasında Conatus ve Tanınma Diyalektiği, Political Philosophy Days 6: Our Age and Thomas Hobbes, MSGSÜ and Istanbul University (2026) — Talk
         - The Normative Reconstruction of Freedom: Honneth's Dialogue with Hegel on the Ethical State, 35th International Hegel Congress, Tbilisi (2024) — Talk
         - Yapay Zekâ, Etik ve Felsefeye Düşen Görev, 14th Medical Informatics Congress, Izmir University of Economics (2023) — Panel
-        - Toplum Sözleşmesi Kuramının Dünü Bugünü, Faculty of Science and Letters, Afyon Kocatepe University (2023) — Lecture
+        - Toplum Sözleşmesi Kuramının Dünü ve Bugünü, Faculty of Science and Letters, Afyon Kocatepe University (2023) — Lecture
         - Felsefede Yeni Yaklaşımlar, Career Office, Dokuz Eylül University (2023) — Talk
         - Social Media in the Context of the Relationship between Democracy and Technology, Yale Global Justice Program Annual Conference "Justice and Technology" (online) (2022) — Talk
         - Toplumsal Patolojiler ve Sayılmama Deneyimleri Işığında Tanınma, 10th Izmir Philosophy Days (2022) — Talk

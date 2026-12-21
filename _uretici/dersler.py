@@ -98,7 +98,7 @@ f2.addEventListener('submit',function(e){{e.preventDefault();var b2=f2.querySele
 </script>
 """
 
-import ders_sayfa
+import ders_sayfa, gecmis_dersler
 for lang, t in T.items():
     ders_sayfa.yaz(SITE, lang, t, D, kodyaz, KILIT, pencere)
     md = f"""---
@@ -117,7 +117,8 @@ date: 2026-12-20
 {t['nasil']}
 
 {t['hesap']}
-""" + pencere(t["m"])
+
+""" + gecmis_dersler.bolum(lang) + pencere(t["m"])
     p = os.path.join(SITE, f"content/{lang}/{t['slug']}/index.md"); os.makedirs(os.path.dirname(p), exist_ok=True)
     open(p, "w", encoding="utf-8").write(md)
 print("ok")
