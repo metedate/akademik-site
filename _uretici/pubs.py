@@ -88,8 +88,8 @@ PUBS = [
       book="Farklı Perspektiflerden Çocukluk ve Sosyolojisi", eds="L. Eraslan", single_ed=True, pp="93–109", publisher="Vize Yayıncılık", cites=13),
  # --- Editörlük
  dict(slug="edebiyatin-felsefi-yuzleri", en_title='The Philosophical Faces of Literature', cat="editorluk", date="2022-01-03", authors=["Emine Cengiz", ME], goster=[ME],
-      title="Edebiyatın Felsefi Yüzleri", venue_tr="Editör (Emine Cengiz ile birlikte). Nobel Akademik Yayıncılık",
-      venue_en="Editor (with Emine Cengiz). Nobel Akademik Yayıncılık", pubtype="book"),
+      title="Edebiyatın Felsefi Yüzleri", venue_tr="Editör (E. Cengiz ile birlikte). Nobel Akademik Yayıncılık",
+      venue_en="Editor (with E. Cengiz). Nobel Akademik Yayıncılık", pubtype="book"),
  dict(slug="deu-edebiyat-dergisi-2020-2022", cat="editorluk", dergi=True, date="2022-01-01", authors=[ME],
       title_tr="Dokuz Eylül Üniversitesi Edebiyat Fakültesi Dergisi (Cilt 7–9, 2020–2022)",
       title_en="Dokuz Eylül University Journal of Humanities (Vols. 7–9, 2020–2022)",
@@ -98,8 +98,8 @@ PUBS = [
  dict(slug="deu-edebiyat-dergisi-2017-2019", cat="editorluk", dergi=True, date="2019-12-31", authors=[ME],
       title_tr="Dokuz Eylül Üniversitesi Edebiyat Fakültesi Dergisi (Cilt 4–6, 2017–2019)",
       title_en="Dokuz Eylül University Journal of Humanities (Vols. 4–6, 2017–2019)",
-      venue_tr="Yayın kurulu üyesi (web editörü). Dokuz Eylül Üniversitesi Yayınları",
-      venue_en="Editorial board member (web editor). Dokuz Eylül University Publications", pubtype="periodical"),
+      venue_tr="Yayın kurulu üyesi. Dokuz Eylül Üniversitesi Yayınları",
+      venue_en="Editorial board member. Dokuz Eylül University Publications", pubtype="periodical"),
  # --- Çeviriler
  dict(slug="neden-dusunmeliyiz", en_title='Why Think? Philosophical Play from 3 to 11', cat="ceviri", date="2025-01-08", authors=["Sara Stanley"],
       title="Neden Düşünmeliyiz? 3 Yaştan 11 Yaşa Kadar Felsefi Oyunlar",

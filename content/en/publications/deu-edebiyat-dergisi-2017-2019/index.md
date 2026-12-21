@@ -1,5 +1,5 @@
 ---
-description: "Dokuz Eylül University Journal of Humanities (Vols. 4–6, 2017–2019). Editorial board member (web editor). Dokuz Eylül University Publications"
+description: "Dokuz Eylül University Journal of Humanities (Vols. 4–6, 2017–2019). Editorial board member. Dokuz Eylül University Publications"
 translationKey: yayin-deu-edebiyat-dergisi-2017-2019
 title: "Dokuz Eylül University Journal of Humanities (Vols. 4–6, 2017–2019)"
 authors:
@@ -7,7 +7,7 @@ authors:
 date: "2019-12-31"
 publication_types: ["periodical"]
 publication:
-  name: "Editorial board member (web editor). Dokuz Eylül University Publications"
+  name: "Editorial board member. Dokuz Eylül University Publications"
 tags:
   - "Edited Volume"
 featured: false
