@@ -46,7 +46,7 @@ def venue(p, lang):
     return {"name": p["venue_"+lang]}
 
 # DOI'si olmayan yayınların Zenodo DOI'leri (OpenAlex/ORCID kaydından, Aralık 2026) ve dergi sayfaları
-ZDOI = {"platon-kadin": "7419891", "habermas-gadamer": "25460869", "feyerabend-demokratiklesme": "25460865",
+ZDOI = {"hegelian-roots-honneth": "25460872", "platon-kadin": "7419891", "habermas-gadamer": "25460869", "feyerabend-demokratiklesme": "25460865",
   "rousseau-freedom-art": "25460855", "tocqueville-demokrasi-egitim": "25460863", "doktora-tezi-honneth": "25460899",
   "yuksek-lisans-tezi-machiavelli": "25460897", "human-emancipation-technology-abstract": "25460915",
   "honneth-taninma-kavrami-2018": "25460913", "revisiting-kuhn": "25460891", "cocukluk-felsefesi": "25460879",
