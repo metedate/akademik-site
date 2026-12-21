@@ -19,4 +19,4 @@ links:
     url: https://doi.org/10.56694/karadearas.1678947
 ---
 
-Atıf sayısı: 1
+Atıf Sayısı: 1

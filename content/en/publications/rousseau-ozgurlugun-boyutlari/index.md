@@ -9,7 +9,7 @@ publication:
   name: "11. Çağdaş Siyaset Felsefesi Sempozyumu"
   pages: "p. 23, Mantık Derneği Yayınları"
 tags:
-  - "Conference paper"
+  - "Conference Paper"
 featured: false
 apa: "Arıtürk, M. H. (2025). Jean-Jacques Rousseau'da Özgürlüğün Politik ve Estetik Boyutları. In <i>11. Çağdaş Siyaset Felsefesi Sempozyumu</i> (p. 23). Mantık Derneği Yayınları."
 ---

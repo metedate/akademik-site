@@ -9,7 +9,7 @@ publication:
   name: "Latin American International Congress on Social Sciences and Humanities-V"
   pages: "p. 103, IKSAD"
 tags:
-  - "Conference paper"
+  - "Conference Paper"
 featured: false
 apa: "Arıtürk, M. H. (2023). Machine Ethics and Utilitarianism: Social and Philosophical Implications of Artificial Intelligence. In <i>Latin American International Congress on Social Sciences and Humanities-V</i> (p. 103). IKSAD."
 ---

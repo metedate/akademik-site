@@ -9,7 +9,7 @@ publication:
   name: "Farklı Perspektiflerden Çocukluk ve Sosyolojisi (L. Eraslan, Ed.)"
   pages: "pp. 93–109, Vize Yayıncılık"
 tags:
-  - "Book chapter"
+  - "Book Chapter"
 featured: false
 apa: "Arıtürk, M. H. (2015). Çocukluk Felsefesi. In L. Eraslan (Ed.), <i>Farklı Perspektiflerden Çocukluk ve Sosyolojisi</i> (pp. 93–109). Vize Yayıncılık."
 ---

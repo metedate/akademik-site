@@ -19,4 +19,4 @@ links:
     url: https://doi.org/10.21497/sefad.1343482
 ---
 
-Atıf sayısı: 1
+Atıf Sayısı: 1

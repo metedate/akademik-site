@@ -9,21 +9,21 @@ date: 2026-12-20
 | Kod | Ders | Düzey | T+U | AKTS |
 |---|---|---|---|---|
 | FEL207 | Varlık Felsefesi | Lisans, 2. sınıf, zorunlu | 3+0 | 5 |
-| SD207 | Metin Okuma ve Anlama I | Lisans, seçmeli | 3+0 | 4 |
-| FEL307 | Felsefe Semineri I | Lisans, zorunlu | 3+0 | 5 |
-| FEL321 | Felsefede Ütopyalar ve Distopyalar | Lisans, seçmeli | 3+0 | 5 |
+| SD207 | Metin Okuma ve Anlama I | Lisans, Seçmeli | 3+0 | 4 |
+| FEL307 | Felsefe Semineri I | Lisans, Zorunlu | 3+0 | 5 |
+| FEL321 | Felsefede Ütopyalar ve Distopyalar | Lisans, Seçmeli | 3+0 | 5 |
 | FEL403 | Bitirme Projesi I | Lisans, 4. sınıf, zorunlu | 0+2 | 6 |
-| FEL423 | Teknoloji ve Felsefe | Lisans, seçmeli | 3+0 | 6 |
-| FEL-709 | Bilimsel Araştırma Yöntemleri ve Yayın Etiği | Yüksek lisans, zorunlu | 3+0 | 5 |
+| FEL423 | Teknoloji ve Felsefe | Lisans, Seçmeli | 3+0 | 6 |
+| FEL-709 | Bilimsel Araştırma Yöntemleri ve Yayın Etiği | Yüksek Lisans, Zorunlu | 3+0 | 5 |
 
-## Görüşme saatleri
+## Görüşme Saatleri
 
 - Çarşamba 12.00–13.00
 - Perşembe 12.00–13.00
 
 Görüşme için bu saatlerde odama gelebilir ya da mariturk@aku.edu.tr adresine yazabilirsiniz.
 
-## Ders notları
+## Ders Notları
 
 Notlar yalnız AKÜ öğrencilerine açık. Okul e-posta adresinizi (ad.soyad@usr.aku.edu.tr) yazın, adresinize gelen 6 haneli kodu girin.
 
@@ -31,12 +31,12 @@ Okul e-posta adresiniz yoksa [usrpostakayit.aku.edu.tr](https://usrpostakayit.ak
 
 <div id="notlar" class="not-kutu" style="max-width:32rem">
 <form id="f1" style="display:flex;gap:.5rem;flex-wrap:wrap">
-<input id="ep" type="email" required autocomplete="email" placeholder="ad.soyad@usr.aku.edu.tr" aria-label="Okul e-posta adresiniz" style="flex:1;min-width:14rem;padding:.5rem;border-radius:6px;border:1px solid #555;background:transparent;color:inherit">
-<button type="submit" style="padding:.5rem 1rem;border-radius:6px;background:#2563eb;color:#fff">Kod gönder</button>
+<input id="ep" type="email" required autocomplete="email" placeholder="ad.soyad@usr.aku.edu.tr" aria-label="Okul E-posta Adresiniz" style="flex:1;min-width:14rem;padding:.5rem;border-radius:6px;border:1px solid #555;background:transparent;color:inherit">
+<button type="submit" style="padding:.5rem 1rem;border-radius:6px;background:#2563eb;color:#fff">Kod Gönder</button>
 </form>
 <form id="f2" style="display:none;gap:.5rem;flex-wrap:wrap;margin-top:.75rem">
-<input id="kd" inputmode="numeric" autocomplete="one-time-code" maxlength="6" placeholder="123456" aria-label="Doğrulama kodu" style="width:9rem;padding:.5rem;border-radius:6px;border:1px solid #555;background:transparent;color:inherit;letter-spacing:.2em">
-<button type="submit" style="padding:.5rem 1rem;border-radius:6px;background:#2563eb;color:#fff">Notları aç</button>
+<input id="kd" inputmode="numeric" autocomplete="one-time-code" maxlength="6" placeholder="123456" aria-label="Doğrulama Kodu" style="width:9rem;padding:.5rem;border-radius:6px;border:1px solid #555;background:transparent;color:inherit;letter-spacing:.2em">
+<button type="submit" style="padding:.5rem 1rem;border-radius:6px;background:#2563eb;color:#fff">Notları Aç</button>
 </form>
 <p id="ms" role="status" style="margin-top:.75rem"></p>
 <ul id="ls"></ul>

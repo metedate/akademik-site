@@ -17,8 +17,8 @@ for f in ["assets/media/authors/me.png"]:
     except FileNotFoundError: pass
 
 CAT = {
- "tr": dict(makale="Makale", bolum="Kitap bölümü", editorluk="Editörlük", ceviri="Çeviri", bildiri="Bildiri", tez="Tez"),
- "en": dict(makale="Article", bolum="Book chapter", editorluk="Edited volume", ceviri="Translation", bildiri="Conference paper", tez="Thesis"),
+ "tr": dict(makale="Makale", bolum="Kitap Bölümü", editorluk="Editörlük", ceviri="Çeviri", bildiri="Bildiri", tez="Tez"),
+ "en": dict(makale="Article", bolum="Book Chapter", editorluk="Edited Volume", ceviri="Translation", bildiri="Conference Paper", tez="Thesis"),
 }
 PTYPE = dict(makale="article-journal", bolum="chapter", editorluk="book", ceviri="chapter", bildiri="paper-conference", tez="thesis")
 
@@ -59,18 +59,18 @@ def pub_page(p, lang):
     body = []
     oz = OZ.get(p["slug"])
     if oz:
-        parts = {"tr": ("Özet", oz.get("tr"), "Anahtar kelimeler", oz.get("kw_tr")),
+        parts = {"tr": ("Özet", oz.get("tr"), "Anahtar Kelimeler", oz.get("kw_tr")),
                  "en": ("Abstract", oz.get("en"), "Keywords", oz.get("kw_en"))}
         for k in ([oz["sira"]] + [x for x in ("tr", "en") if x != oz["sira"]]):
             h, txt, kh, kw = parts[k]
             if txt:
                 body.append(f"## {h}\n\n{txt}" + (f"\n\n*{kh}:* {kw}" if kw else ""))
     if os.path.exists(pdf):
-        body.append(f"[{'Tam metni PDF olarak indir' if lang == 'tr' else 'Download the full text (PDF)'}](/yayin/{p['slug']}.pdf)")
+        body.append(f"[{'Tam Metni PDF Olarak İndir' if lang == 'tr' else 'Download the Full Text (PDF)'}](/yayin/{p['slug']}.pdf)")
     if p.get("alt_en") and lang == "en":
         body.append(f"English title: *{p['alt_en']}*")
     if p.get("cites"):
-        body.append(f"Atıf sayısı: {p['cites']}" if lang == "tr" else f"Citations: {p['cites']}")
+        body.append(f"Atıf Sayısı: {p['cites']}" if lang == "tr" else f"Citations: {p['cites']}")
     return f"""---
 title: {q(title)}
 authors:
@@ -123,13 +123,13 @@ T = {
 
 Dokuz Eylül Üniversitesi Felsefe Bölümü'nde on iki yıl (2012–2024) araştırma görevlisi ve doktor öğretim üyesi olarak çalıştım. 2024'ten beri Afyon Kocatepe Üniversitesi Felsefe Bölümü'ndeyim.""",
    stats_title="Atıflar", stats_text="Sayılar Aralık 2026 itibarıyladır.",
-   s1="Toplam atıf", s2="h-indeksi", s3="i10-indeksi", s4="Atıf alan yayın",
-   featured="Öne çıkan yayınlar", recent="Son yayınlar", all_pubs="Tüm yayınlar",
+   s1="Toplam Atıf", s2="h-indeksi", s3="i10-indeksi", s4="Atıf Alan Yayın",
+   featured="Öne Çıkan Yayınlar", recent="Son Yayınlar", all_pubs="Tüm Yayınlar",
    contact="İletişim", visit="Adres", connect="Bağlantılar",
    addr=["Afyon Kocatepe Üniversitesi", "Fen-Edebiyat Fakültesi, Felsefe Bölümü", "Ahmet Necdet Sezer Kampüsü, Eğitim Binası 2", "Gazlıgöl Yolu, 03200 Afyonkarahisar"],
-   pubs_title="Yayınlar", sec=dict(makale="Makaleler", bolum="Kitap bölümleri ve ansiklopedi maddeleri", editorluk="Editörlük", ceviri="Çeviriler", bildiri="Bildiriler", tez="Tezler"),
+   pubs_title="Yayınlar", sec=dict(makale="Makaleler", bolum="Kitap Bölümleri ve Ansiklopedi Maddeleri", editorluk="Editörlük", ceviri="Çeviriler", bildiri="Bildiriler", tez="Tezler"),
    cv_title="Özgeçmiş", awards="Ödüller", langs="Diller", lang_lines="**İngilizce:** YDS 96,25 (2022)<br>**Almanca:** Akademik Okuma Düzeyi (Altı Yarıyıl Dil Eğitimi)<br>**Latince:** Temel Düzey (İki Yarıyıl Dil Eğitimi)", talks_title="Konuşmalar",
-   menu=[("Ana sayfa", "/", 10), ("Yayınlar", "yayinlar/", 20), ("Konuşmalar", "konusmalar/", 30), ("Özgeçmiş", "ozgecmis/", 40), ("İletişim", "iletisim/", 50)],
+   menu=[("Ana Sayfa", "/", 10), ("Yayınlar", "yayinlar/", 20), ("Konuşmalar", "konusmalar/", 30), ("Özgeçmiş", "ozgecmis/", 40), ("İletişim", "iletisim/", 50)],
    pubs_slug="yayinlar", cv_slug="ozgecmis", talks_slug="konusmalar",
  ),
  "en": dict(
@@ -138,11 +138,11 @@ Dokuz Eylül Üniversitesi Felsefe Bölümü'nde on iki yıl (2012–2024) araş
 
 I spent twelve years (2012–2024) at the Department of Philosophy of Dokuz Eylül University, first as a research assistant and then as an assistant professor. I have been at Afyon Kocatepe University since 2024.""",
    stats_title="Citations", stats_text="Figures as of December 2026.",
-   s1="Total citations", s2="h-index", s3="i10-index", s4="Cited works",
-   featured="Selected publications", recent="Recent publications", all_pubs="All publications",
+   s1="Total Citations", s2="h-index", s3="i10-index", s4="Cited Works",
+   featured="Selected Publications", recent="Recent Publications", all_pubs="All Publications",
    contact="Contact", visit="Address", connect="Profiles",
    addr=["Department of Philosophy", "Faculty of Science and Letters", "Afyon Kocatepe University", "Ahmet Necdet Sezer Campus, Gazlıgöl Yolu", "03200 Afyonkarahisar, Türkiye"],
-   pubs_title="Publications", sec=dict(makale="Journal articles", bolum="Book chapters and encyclopedia entries", editorluk="Edited volume", ceviri="Translations", bildiri="Conference papers", tez="Theses"),
+   pubs_title="Publications", sec=dict(makale="Journal Articles", bolum="Book Chapters and Encyclopedia Entries", editorluk="Edited Volume", ceviri="Translations", bildiri="Conference papers", tez="Theses"),
    cv_title="CV", awards="Awards", langs="Languages", lang_lines="**English:** YDS 96.25 (2022)<br>**German:** Academic Reading Proficiency (Six Semesters of Language Study)<br>**Latin:** Basic (Two Semesters of Language Study)", talks_title="Talks",
    menu=[("Home", "/", 10), ("Publications", "publications/", 20), ("Talks", "talks/", 30), ("CV", "cv/", 40), ("Contact", "contact/", 50)],
    pubs_slug="publications", cv_slug="cv", talks_slug="talks",

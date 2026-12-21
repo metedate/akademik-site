@@ -10,9 +10,9 @@ publication:
   name: "Filozofların Filozofları (E. Yolsal Murteza, Ed.)"
   pages: "ss. 295–313, Pinhan Yayıncılık"
 tags:
-  - "Kitap bölümü"
+  - "Kitap Bölümü"
 featured: false
 apa: "Arıtürk, M. H., & Gülenç, K. (2023). Pogge'nin Rawls'u: Adaletin İzinde. E. Yolsal Murteza (Ed.), <i>Filozofların Filozofları</i> içinde (ss. 295–313). Pinhan Yayıncılık."
 ---
 
-Atıf sayısı: 1
+Atıf Sayısı: 1

@@ -17,12 +17,12 @@ sections:
   - block: collection
     id: bolum
     content:
-      title: "Kitap bölümleri ve ansiklopedi maddeleri"
+      title: "Kitap Bölümleri ve Ansiklopedi Maddeleri"
       count: 0
       filters:
         folders:
           - yayinlar
-        tag: "Kitap bölümü"
+        tag: "Kitap Bölümü"
     design:
       view: citation
   - block: collection

@@ -39,7 +39,7 @@ sections:
       text: "Figures as of December 2026."
       items:
         - statistic: "142"
-          description: "Total citations"
+          description: "Total Citations"
           icon: hero/chat-bubble-left-right
         - statistic: "7"
           description: "h-index"
@@ -48,21 +48,21 @@ sections:
           description: "i10-index"
           icon: hero/chart-bar-square
         - statistic: "19"
-          description: "Cited works"
+          description: "Cited Works"
           icon: hero/document-text
     design:
       layout: compact
   - block: collection
     id: publications
     content:
-      title: "Recent publications"
+      title: "Recent Publications"
       count: 8
       filters:
         folders:
           - publications
       archive:
         enable: true
-        text: "All publications"
+        text: "All Publications"
         link: publications/
     design:
       view: citation

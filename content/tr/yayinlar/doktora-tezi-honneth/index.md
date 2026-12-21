@@ -13,4 +13,4 @@ featured: false
 apa: "Arıtürk, M. H. (2022). <i>Eleştirel Teori'de Normatif ve Metodolojik Arayışlar: Axel Honneth ve Tanınma Tartışmaları</i> [Doktora tezi, Dokuz Eylül Üniversitesi]."
 ---
 
-Atıf sayısı: 10
+Atıf Sayısı: 10

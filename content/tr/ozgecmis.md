@@ -87,7 +87,7 @@ sections:
 
         </details>
 
-        [Özgeçmişi PDF olarak indir](/cv/Mete_Han_Ariturk_Ozgecmis.pdf)
+        [Özgeçmişi PDF Olarak İndir](/cv/Mete_Han_Ariturk_Ozgecmis.pdf)
     design:
       columns: '1'
 ---

@@ -4,7 +4,7 @@
 import os, sys, subprocess, tempfile, html
 SITE = sys.argv[1]
 S = {
- "tr": dict(baslik="Ayrıntılı Özgeçmiş", pdf="Özgeçmişi PDF olarak indir", dosya="Mete_Han_Ariturk_Ozgecmis.pdf", bolumler=[
+ "tr": dict(baslik="Ayrıntılı Özgeçmiş", pdf="Özgeçmişi PDF Olarak İndir", dosya="Mete_Han_Ariturk_Ozgecmis.pdf", bolumler=[
   ("Akademik Görevler", [
     "Doçent, Afyon Kocatepe Üniversitesi, Fen-Edebiyat Fakültesi, Felsefe Bölümü (2026–)",
     "Doktor Öğretim Üyesi, Afyon Kocatepe Üniversitesi, Fen-Edebiyat Fakültesi, Felsefe Bölümü (2024–2026)",
