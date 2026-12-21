@@ -90,6 +90,16 @@ PUBS = [
  dict(slug="edebiyatin-felsefi-yuzleri", en_title='The Philosophical Faces of Literature', cat="editorluk", date="2022-01-03", authors=["Emine Cengiz", ME],
       title="Edebiyatın Felsefi Yüzleri", venue_tr="Editör (Emine Cengiz ile). Nobel Akademik Yayıncılık",
       venue_en="Editor (with Emine Cengiz). Nobel Akademik Yayıncılık", pubtype="book"),
+ dict(slug="deu-edebiyat-dergisi-2020-2022", cat="editorluk", dergi=True, date="2022-12-31", authors=[ME],
+      title_tr="Dokuz Eylül Üniversitesi Edebiyat Fakültesi Dergisi (Cilt 7–9, 2020–2022)",
+      title_en="Dokuz Eylül University Journal of Humanities (Vols. 7–9, 2020–2022)",
+      venue_tr="Yardımcı editör. Dokuz Eylül Üniversitesi Yayınları",
+      venue_en="Assistant editor. Dokuz Eylül University Publications", pubtype="periodical"),
+ dict(slug="deu-edebiyat-dergisi-2017-2019", cat="editorluk", dergi=True, date="2019-12-31", authors=[ME],
+      title_tr="Dokuz Eylül Üniversitesi Edebiyat Fakültesi Dergisi (Cilt 4–6, 2017–2019)",
+      title_en="Dokuz Eylül University Journal of Humanities (Vols. 4–6, 2017–2019)",
+      venue_tr="Yayın kurulu üyesi (web editörü). Dokuz Eylül Üniversitesi Yayınları",
+      venue_en="Editorial board member (web editor). Dokuz Eylül University Publications", pubtype="periodical"),
  # --- Çeviriler
  dict(slug="neden-dusunmeliyiz", en_title='Why Think? Philosophical Play from 3 to 11', cat="ceviri", date="2025-01-08", authors=["Sara Stanley"],
       title="Neden Düşünmeliyiz? 3 Yaştan 11 Yaşa Kadar Felsefi Oyunlar",
@@ -145,4 +155,10 @@ PUBS = [
       venue_tr="Yüksek lisans tezi, Dokuz Eylül Üniversitesi Sosyal Bilimler Enstitüsü (danışman: Doç. Dr. Kurtul Gülenç)",
       venue_en="MA thesis, Dokuz Eylül University, Graduate School of Social Sciences (advisor: Assoc. Prof. Kurtul Gülenç)",
       en_title="Niccolò Machiavelli in the Context of Politics, Virtue and Liberty", cites=8),
+ # Lisans bitirme tezi: yalnız künye, metin sitede yok
+ dict(slug="lisans-tezi-devlet-toplum", cat="tez", lisans=True, date="2012-06-10", authors=[ME],
+      title="Machiavelli, Locke, Hobbes ve Rousseau'nun Devlet ve Toplum Anlayışları Üzerine Karşılaştırmalı Bir İnceleme",
+      venue_tr="Lisans bitirme tezi, Ankara Üniversitesi Dil ve Tarih-Coğrafya Fakültesi Felsefe Bölümü (danışman: Doç. Dr. Eyüp Ali Kılıçaslan)",
+      venue_en="BA thesis, Ankara University, Faculty of Languages and History-Geography, Department of Philosophy (advisor: Assoc. Prof. Eyüp Ali Kılıçaslan)",
+      en_title="A Comparative Study of the Conceptions of State and Society in Machiavelli, Locke, Hobbes and Rousseau"),
 ]

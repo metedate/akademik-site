@@ -1,5 +1,5 @@
 # Ayrıntılı özgeçmiş (Özgeçmiş/CV sayfasının altına açılır bölümler + PDF).
-# Kaynak: YÖKSİS özgeçmişi (Kasım 2026). Amartya Sen bildirisi ve lisans tezi bilerek yok.
+# Kaynak: YÖKSİS özgeçmişi (Kasım 2026). Amartya Sen bildirisi bilerek yok.
 # Kullanım: python3 -I _uretici/cv_detay.py SITE_DIR  (gen.py'den sonra; ozgecmis.md / cv.md'ye ekler, PDF üretir)
 import os, sys, subprocess, tempfile, html
 SITE = sys.argv[1]

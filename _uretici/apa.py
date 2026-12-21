@@ -63,11 +63,17 @@ def apa(p, lang):
         if tr:
             return f"{au} ({yil}). {t_} <i>{venue}</i> içinde ({pg}{p['pp']}).{pub}" + doi(p)
         return f"{au} ({yil}). {t_} In <i>{venue}</i> ({pg}{p['pp']}).{pub}" + doi(p)
+    if c == "tez" and p.get("lisans"):
+        tur = "Lisans bitirme tezi" if tr else "Bachelor's thesis"
+        uni = "Ankara Üniversitesi" if tr else "Ankara University"
+        return f"{au} ({yil}). <i>{title}</i>{ek} [{tur}, {uni}]."
     if c == "tez":
         doktora = "doktora" in p["slug"]
         tur = ("Doktora tezi" if doktora else "Yüksek lisans tezi") if tr else ("Doctoral dissertation" if doktora else "Master's thesis")
         uni = "Dokuz Eylül Üniversitesi" if tr else "Dokuz Eylül University"
         return f"{au} ({yil}). <i>{title}</i>{ek} [{tur}, {uni}]."
+    if p.get("dergi"):  # dergi görevi: künye düğmesi yok
+        return ""
     if c == "editorluk":
         ed = "Ed." if tr else "Eds."
         return f"{au} ({ed}). ({yil}). <i>{title}</i>{ek}. Nobel Akademik Yayıncılık."
