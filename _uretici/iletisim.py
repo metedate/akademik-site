@@ -10,6 +10,7 @@ GMAP = ("https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3108.991879897550
         "!2sAfyon%20Kocatepe%20%C3%9Cniversitesi%20Fen%20Edebiyat%20Fak%C3%BCltesi!5e0!3m2!1s{dil}!2str!4v1797876344690!5m2!1s{dil}!2str")
 GLINK = "https://maps.google.com/?cid=10325543545415407110"
 PROFILES = [  # (ad TR, ad EN, simge, alt yazı, adres)
+ ("Kişisel Web Sitesi", "Personal Website", "custom/mha", "metehanariturk.com", "/"),
  ("ORCID", "ORCID", "academicons/orcid", "0000-0003-3773-9610", "https://orcid.org/0000-0003-3773-9610"),
  ("Google Akademik", "Google Scholar", "academicons/google-scholar", "", "https://scholar.google.com/citations?user=y1ERKLUAAAAJ"),
  ("ResearchGate", "ResearchGate", "academicons/researchgate", "", "https://www.researchgate.net/profile/Mete-Han-Ariturk"),
@@ -37,7 +38,7 @@ T = {
 }
 for lang, t in T.items():
     q = lambda x: '"' + x.replace('"', '\\"') + '"'
-    profs = "profiller:\n" + "".join(f"  - ad: {q(p[0] if lang == 'tr' else p[1])}\n    icon: {p[2]}\n    alt: {q(p[3])}\n    url: {p[4]}\n" for p in PROFILES)
+    profs = "profiller:\n" + "".join(f"  - ad: {q(p[0] if lang == 'tr' else p[1])}\n    icon: {p[2]}\n    alt: {q(p[3])}\n    url: {'/en/' if lang == 'en' and p[4] == '/' else p[4]}\n" for p in PROFILES)
     KUTU = eposta.kutu(lang)
     md = f"""---
 title: "{t['title']}"

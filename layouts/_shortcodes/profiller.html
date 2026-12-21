@@ -1,8 +1,8 @@
 {{- /* İletişim sayfası: simgeli akademik profil kartları. Veri sayfanın front matter'ındaki profiller listesinden gelir. */ -}}
 <div class="prof-grid">
 {{- range .Page.Params.profiller }}
-  <a class="prof-kart" href="{{ .url }}" target="_blank" rel="noopener">
-    <span class="prof-ikon">{{ partial "functions/get_icon" (dict "name" .icon "attributes" "style=\"height:1.6rem;width:1.6rem\"") }}</span>
+  <a class="prof-kart" href="{{ .url }}"{{ if not (hasPrefix .url "/") }} target="_blank" rel="noopener"{{ end }}>
+    <span class="prof-ikon">{{ partial "functions/get_icon" (dict "name" .icon "attributes" (cond (eq .icon "custom/mha") "style=\"height:2.6rem;width:2.6rem;margin:-.5rem 0\"" "style=\"height:1.6rem;width:1.6rem\"")) }}</span>
     <span class="prof-ad">{{ .ad }}</span>
     {{- with .alt }}<span class="prof-alt">{{ . }}</span>{{ end }}
   </a>
