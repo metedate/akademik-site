@@ -48,7 +48,7 @@
       {{ $rel = $rel | append "noopener" }}
     {{ end }}
 
-    {{ $classes := printf "hb-attachment-link %s" (cond $is_list "hb-attachment-link-small" "hb-attachment-link-large") }}
+    {{ $classes := printf "hb-attachment-link %s%s" (cond $is_list "hb-attachment-link-small" "hb-attachment-link-large") (cond (eq .type "pdf") " hb-pdf" "") }}
     {{ $label := .label }}
     {{ with .labelKey }}
       {{ if not $label }}

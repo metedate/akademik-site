@@ -39,6 +39,7 @@
         {{ end }}
       {{ end }}
 
+      {{ if $is_pub }}<div class="pub-hero"><div class="pub-hero-txt">{{ end }}
       <h1 class="{{ if $has_overlap_icon }}mt-12{{ else }}mt-2{{ end }} text-4xl font-bold tracking-tight text-slate-900 dark:text-slate-100" data-pagefind-meta="title" data-pagefind-body>
         {{/* Inline icon before title if specified */}}
         {{ if $cover }}
@@ -148,6 +149,16 @@
         </div>
         {{ end }}
       </div>
+      {{ if $is_pub }}</div>
+        {{ $slug := path.Base .File.Dir }}
+        {{ with resources.Get (printf "kapak/%s.jpg" $slug) }}
+        {{ $k := .Resize "360x webp q82" }}
+        <figure class="pub-hero-kapak">
+          <img src="{{ $k.RelPermalink }}" width="{{ $k.Width }}" height="{{ $k.Height }}" alt="{{ with $.Params.publication.name }}{{ . }}{{ end }}" loading="eager">
+          {{ with $.Params.publication.name }}<figcaption>{{ . }}</figcaption>{{ end }}
+        </figure>
+        {{ end }}
+      </div>{{ end }}
 
 
 
