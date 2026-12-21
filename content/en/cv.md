@@ -60,7 +60,7 @@ sections:
 
         - Ceren Boyacı, *An Inquiry into Parenting Styles and Children's Identity Development in the Context of Digitalisation*, MA, Afyon Kocatepe University, Sociology (2026)
         - Betül Zehra Akkoç, *Cognitive Development and Language in the Philosophy of Childhood: An Analysis through Matthews and Piaget*, MA, Afyon Kocatepe University, Philosophy (In Progress)
-        - Yücel Emre Er, *Dialectical Human and Dialectical Nature in Merleau-Ponty's Philosophy: The Human–Nature Relation*, MA, Afyon Kocatepe University, Philosophy (2026)
+        - Yücel Emre Er, *Dialectical Human and Dialectical Nature in Merleau-Ponty's Philosophy: The Human–Nature Relation*, MA, Afyon Kocatepe University, Philosophy (2027)
 
         </details>
         <details class="cv-detay"><summary>Teaching</summary>
