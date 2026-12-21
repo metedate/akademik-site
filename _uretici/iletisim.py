@@ -1,5 +1,7 @@
 # İletişim sayfası (TR/EN). Kullanım: python3 -I _uretici/iletisim.py SITE_DIR
 import os, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import eposta
 SITE = sys.argv[1]
 LAT, LON = 38.8097352, 30.534445
 # Google Haritalar: Mete'nin verdiği resmî gömme kodu (Afyon Kocatepe Üniversitesi Fen Edebiyat Fakültesi kaydı)
@@ -34,7 +36,7 @@ T = {
 for lang, t in T.items():
     q = lambda x: '"' + x.replace('"', '\\"') + '"'
     profs = "profiller:\n" + "".join(f"  - ad: {q(p[0] if lang == 'tr' else p[1])}\n    icon: {p[2]}\n    alt: {q(p[3])}\n    url: {p[4]}\n" for p in PROFILES)
-    KUTU = '<span class="eposta-kutu" role="img" aria-label="' + ('AKÜ e-posta adresi' if lang == 'tr' else 'University e-mail address') + '">' + open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'eposta.svg'), encoding='utf-8').read().strip() + '</span>'
+    KUTU = eposta.kutu(lang)
     md = f"""---
 title: "{t['title']}"
 date: 2026-12-20
