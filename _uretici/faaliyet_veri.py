@@ -60,19 +60,19 @@ GOREV = {
 
 YURTDISI = {
  "tr": [
-  "Misafir Araştırmacı, KU Leuven, Belçika",
   "Davetli Konuşmacı, 35. Uluslararası Hegel Kongresi, International Hegel Society, Tiflis, Gürcistan (2024)",
   "Misafir Araştırmacı, Batum Şota Rustaveli Devlet Üniversitesi, Felsefe Bölümü ve Kütüphanesi, Batum, Gürcistan (2021)",
   "Misafir Araştırmacı, Ruhr-Universität Bochum, Forschungszentrum für Klassische Deutsche Philosophie / Hegel-Archiv, Bochum, Almanya (2018)",
   "Misafir Araştırmacı, Universität Stuttgart, Institut für Philosophie, Stuttgart, Almanya (2018)",
+  "Misafir Araştırmacı, KU Leuven, Belçika (2015)",
   "Bildiri Sunumu, 23rd Days of Frane Petrić, The Man-Made World Symposium, Cres, Hırvatistan (2014)",
  ],
  "en": [
-  "Visiting Scholar, KU Leuven, Belgium",
   "Invited Speaker, 35th International Hegel Congress, International Hegel Society, Tbilisi, Georgia (2024)",
   "Visiting Scholar, Batumi Shota Rustaveli State University, Department of Philosophy and Library, Batumi, Georgia (2021)",
   "Visiting Scholar, Ruhr-Universität Bochum, Forschungszentrum für Klassische Deutsche Philosophie / Hegel-Archiv, Bochum, Germany (2018)",
   "Visiting Scholar, Universität Stuttgart, Institut für Philosophie, Stuttgart, Germany (2018)",
+  "Visiting Scholar, KU Leuven, Belgium (2015)",
   "Paper Presentation, 23rd Days of Frane Petrić, The Man-Made World Symposium, Cres, Croatia (2014)",
  ],
 }
