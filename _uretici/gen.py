@@ -106,6 +106,8 @@ KATALOG = {"revisiting-kuhn": ("https://search.worldcat.org/title/1105199867", "
            "neden-dusunmeliyiz": MK(3159052),
            "normatif-felsefeden-real-politige": MK(2700727), "pogge-rawls": MK(2850476),
            "ekofeminist-teori": MK(3108752), "iklim-krizindeki-etik-guclukler": MK(3108752)}
+# Kütüphane kataloğu yerine başka bir dizindeki kayıt: (adres, TR etiket, EN etiket)
+DIZIN = {"cocukluk-kavraminin-dusunsel-temelleri": ("https://bookcites.com/books/wlihGKABAtLz9tQ7nWBu/%C3%A7ocukluk-sosyolojisi", "BookCites Dizinindeki Kaydı", "BookCites Index Record")}
 KATALOG_BASKI = {"ibn-haldun-toplum-sozlesmesi": (" (1. Baskı)", " (1st Edition)")}
 # Yalnız yayının kendi sayfasında görünen ek bağlantılar: (TR etiket, EN etiket, adres, simge)
 EK = {"klu-ansiklopedi-maddeleri": [
@@ -155,6 +157,9 @@ def pub_page(p, lang):
             u, ad_tr, ad_en = KATALOG[p["slug"]]
             b_tr, b_en = KATALOG_BASKI.get(p["slug"], ("", ""))
             isbn += "  \n" + (f"[{ad_tr} Kataloğundaki Kaydı{b_tr}]({u})" if lang == "tr" else f"[{ad_en} Catalogue Record{b_en}]({u})")
+        if p["slug"] in DIZIN:
+            u, d_tr, d_en = DIZIN[p["slug"]]
+            isbn += f"  \n[{d_tr if lang == 'tr' else d_en}]({u})"
         body.insert(0, isbn)
     if os.path.exists(pdf):
         body.append(f"[{'PDF Olarak İndir' if lang == 'tr' else 'Download PDF'}](/yayin/{p['slug']}.pdf)")
