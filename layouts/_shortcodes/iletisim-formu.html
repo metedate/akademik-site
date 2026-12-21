@@ -1,0 +1,39 @@
+{{- $en := eq .Page.Language.Lang "en" -}}
+<form id="mesaj-form" class="mesaj-form" novalidate>
+  <label>{{ if $en }}Name{{ else }}Ad Soyad{{ end }}<input name="ad" required maxlength="100" autocomplete="name"></label>
+  <label>{{ if $en }}Email{{ else }}E-posta{{ end }}<input name="eposta" type="email" required maxlength="200" autocomplete="email"></label>
+  <label>{{ if $en }}Subject{{ else }}Konu{{ end }}<input name="konu" required maxlength="150"></label>
+  <label>{{ if $en }}Message{{ else }}Mesaj{{ end }}<textarea name="mesaj" rows="6" required maxlength="5000"></textarea></label>
+  <label class="mf-gizli" aria-hidden="true">Web<input name="web" tabindex="-1" autocomplete="off"></label>
+  <button type="submit">{{ if $en }}Send{{ else }}Gönder{{ end }}</button>
+  <p class="mf-durum" role="status"></p>
+</form>
+<style>
+.mesaj-form{display:grid;gap:.8rem;max-width:36rem;margin:1rem 0 1.5rem}
+.mesaj-form label{display:grid;gap:.3rem;font-weight:600;font-size:.9rem}
+.mesaj-form input,.mesaj-form textarea{font:inherit;font-weight:400;padding:.55rem .7rem;border:1px solid rgba(100,116,139,.45);border-radius:.45rem;background:transparent;color:inherit}
+.mesaj-form input:focus,.mesaj-form textarea:focus{outline:2px solid rgba(59,130,246,.5);outline-offset:1px}
+.mesaj-form button{justify-self:start;padding:.55rem 1.4rem;border-radius:.45rem;background:#1e3a5f;color:#fff;font-weight:600;cursor:pointer}
+.mesaj-form button:disabled{opacity:.6;cursor:wait}
+.mf-gizli{position:absolute!important;left:-9999px;width:1px;height:1px;overflow:hidden}
+.mf-durum{margin:0;font-size:.9rem}
+</style>
+<script>
+(function(){
+  var f=document.getElementById("mesaj-form"); if(!f) return;
+  var t0=Date.now(), en={{ $en }}, d=f.querySelector(".mf-durum"), b=f.querySelector("button");
+  var M=en?{eksik:"Please fill in all fields with a valid email address.",gidiyor:"Sending…",tamam:"Thank you, your message has been sent.",hata:"The message could not be sent. Please write to mariturk@aku.edu.tr directly."}
+          :{eksik:"Lütfen bütün alanları doldurun ve geçerli bir e-posta adresi yazın.",gidiyor:"Gönderiliyor…",tamam:"Teşekkürler, mesajınız gönderildi.",hata:"Mesaj gönderilemedi. Lütfen doğrudan mariturk@aku.edu.tr adresine yazın."};
+  f.addEventListener("submit",function(e){
+    e.preventDefault();
+    if(!f.checkValidity()){d.textContent=M.eksik;return;}
+    var v={dil:en?"en":"tr",sure:Date.now()-t0};
+    ["ad","eposta","konu","mesaj","web"].forEach(function(k){v[k]=f.elements[k].value;});
+    b.disabled=true; d.textContent=M.gidiyor;
+    fetch("/api/mesaj",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify(v)})
+      .then(function(r){return r.json().then(function(j){return r.ok&&j.tamam;});})
+      .then(function(ok){d.textContent=ok?M.tamam:M.hata; if(ok) f.reset(); else b.disabled=false;})
+      .catch(function(){d.textContent=M.hata;b.disabled=false;});
+  });
+})();
+</script>

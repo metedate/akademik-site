@@ -1,0 +1,18 @@
+{{- /* İletişim sayfası: simgeli akademik profil kartları. Veri sayfanın front matter'ındaki profiller listesinden gelir. */ -}}
+<div class="prof-grid">
+{{- range .Page.Params.profiller }}
+  <a class="prof-kart" href="{{ .url }}" target="_blank" rel="noopener">
+    <span class="prof-ikon">{{ partial "functions/get_icon" (dict "name" .icon "attributes" "style=\"height:1.6rem;width:1.6rem\"") }}</span>
+    <span class="prof-ad">{{ .ad }}</span>
+    {{- with .alt }}<span class="prof-alt">{{ . }}</span>{{ end }}
+  </a>
+{{- end }}
+</div>
+<style>
+.prof-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(10.5rem,1fr));gap:.75rem;margin:1rem 0 1.5rem}
+.prof-kart{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.35rem;padding:1rem .75rem;border:1px solid rgba(100,116,139,.3);border-radius:.6rem;text-decoration:none!important;text-align:center;transition:border-color .15s,transform .15s,box-shadow .15s}
+.prof-kart:hover{border-color:currentColor;transform:translateY(-2px);box-shadow:0 4px 14px rgba(15,23,42,.12)}
+.prof-ikon{display:flex;color:inherit}
+.prof-ad{font-weight:600;font-size:.95rem;line-height:1.2}
+.prof-alt{font-size:.75rem;opacity:.7;line-height:1.2}
+</style>
