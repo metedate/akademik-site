@@ -16,48 +16,48 @@ sections:
     content:
       title: "Diller"
       text: |-
-        **Türkçe:** ana dil<br>**İngilizce:** ileri düzey
+        **İngilizce:** YDS 96,25 (2022)<br>**Almanca:** Akademik Okuma Düzeyi (Altı Yarıyıl Dil Eğitimi)<br>**Latince:** Temel Düzey
   - block: markdown
     content:
       title: ''
       text: |-
 
-        ## Ayrıntılı özgeçmiş
-        <details class="cv-detay"><summary>Akademik görevler</summary>
+        ## Ayrıntılı Özgeçmiş
+        <details class="cv-detay"><summary>Akademik Görevler</summary>
 
         - Doçent, Afyon Kocatepe Üniversitesi, Fen-Edebiyat Fakültesi, Felsefe Bölümü (2026–)
-        - Doktor öğretim üyesi, Afyon Kocatepe Üniversitesi, Fen-Edebiyat Fakültesi, Felsefe Bölümü (2024–2026)
-        - Doktor öğretim üyesi, Dokuz Eylül Üniversitesi, Edebiyat Fakültesi, Felsefe Bölümü (2022–2024)
-        - Araştırma görevlisi, Dokuz Eylül Üniversitesi, Edebiyat Fakültesi, Felsefe Bölümü (2012–2022)
+        - Doktor Öğretim Üyesi, Afyon Kocatepe Üniversitesi, Fen-Edebiyat Fakültesi, Felsefe Bölümü (2024–2026)
+        - Doktor Öğretim Üyesi, Dokuz Eylül Üniversitesi, Edebiyat Fakültesi, Felsefe Bölümü (2022–2024)
+        - Araştırma Görevlisi, Dokuz Eylül Üniversitesi, Edebiyat Fakültesi, Felsefe Bölümü (2012–2022)
 
         </details>
-        <details class="cv-detay"><summary>Misafir araştırmacılık</summary>
+        <details class="cv-detay"><summary>Misafir Araştırmacılık</summary>
 
         - Ruhr-Universität Bochum, Forschungszentrum für Klassische Deutsche Philosophie / Hegel-Archiv (Haziran–Eylül 2018)
         - Universität Stuttgart, Institut für Philosophie (Haziran–Eylül 2018)
 
         </details>
-        <details class="cv-detay"><summary>İdari görevler ve editörlük</summary>
+        <details class="cv-detay"><summary>İdari Görevler ve Editörlük</summary>
 
-        - Dekan yardımcısı ve fakülte yönetim kurulu üyesi, Dokuz Eylül Üniversitesi Edebiyat Fakültesi (2022–2023)
-        - Bologna koordinatörü (2017–2022) ve Erasmus koordinatörü (2012–2017), Dokuz Eylül Üniversitesi Felsefe Bölümü
-        - Dokuz Eylül Üniversitesi Edebiyat Fakültesi Dergisi, yayın kurulu üyesi ve yardımcı editör
-        - I. Uluslararası Sosyal Bilimler Kongresi düzenleme kurulu üyesi, Dokuz Eylül Üniversitesi (2022)
-        - Journal of Applied Philosophy of Education (JOAPOE), yayın kurulu üyesi
-
-        </details>
-        <details class="cv-detay"><summary>Yönetilen tezler</summary>
-
-        - Ceren Boyacı, *Dijitalleşme ekseninde ebeveynlik stilleri ve çocuğun kimlik gelişimi üzerine bir inceleme*, yüksek lisans, Afyon Kocatepe Üniversitesi Sosyoloji (2026)
-        - Betül Zehra Akkoç, *Çocukluk Felsefesi Çerçevesinde Bilişsel Gelişim ve Dil İlişkisi: Matthews ve Piaget'nin Perspektifleriyle Bir Analiz*, yüksek lisans, Afyon Kocatepe Üniversitesi Felsefe (sürüyor)
-        - Yücel Emre Er, *Merleau-Ponty'nin Felsefesinde Diyalektik İnsan ve Diyalektik Doğa: İnsan-Doğa İlişkisi*, yüksek lisans, Afyon Kocatepe Üniversitesi Felsefe (sürüyor)
+        - Dekan Yardımcısı ve Fakülte Yönetim Kurulu Üyesi, Dokuz Eylül Üniversitesi Edebiyat Fakültesi (2022–2023)
+        - Bologna Koordinatörü (2017–2022) ve Erasmus Koordinatörü (2012–2017), Dokuz Eylül Üniversitesi Felsefe Bölümü
+        - Dokuz Eylül Üniversitesi Edebiyat Fakültesi Dergisi, Yayın Kurulu Üyesi ve Yardımcı Editör
+        - I. Uluslararası Sosyal Bilimler Kongresi, Düzenleme Kurulu Üyesi, Dokuz Eylül Üniversitesi (2022)
+        - Journal of Applied Philosophy of Education (JOAPOE), Yayın Kurulu Üyesi
 
         </details>
-        <details class="cv-detay"><summary>Verilen dersler</summary>
+        <details class="cv-detay"><summary>Yönetilen Tezler</summary>
+
+        - Ceren Boyacı, *Dijitalleşme ekseninde ebeveynlik stilleri ve çocuğun kimlik gelişimi üzerine bir inceleme*, Yüksek Lisans, Afyon Kocatepe Üniversitesi Sosyoloji (2026)
+        - Betül Zehra Akkoç, *Çocukluk Felsefesi Çerçevesinde Bilişsel Gelişim ve Dil İlişkisi: Matthews ve Piaget'nin Perspektifleriyle Bir Analiz*, Yüksek Lisans, Afyon Kocatepe Üniversitesi Felsefe (Sürüyor)
+        - Yücel Emre Er, *Merleau-Ponty'nin Felsefesinde Diyalektik İnsan ve Diyalektik Doğa: İnsan-Doğa İlişkisi*, Yüksek Lisans, Afyon Kocatepe Üniversitesi Felsefe (Sürüyor)
+
+        </details>
+        <details class="cv-detay"><summary>Verilen Dersler</summary>
 
         - Lisans: Varlık Felsefesi; Felsefede Ütopyalar ve Distopyalar; Teknoloji ve Felsefe; Siyaset Felsefesi; İlkçağ Felsefe Tarihi I–II; Metin Okuma ve Anlama I–II; Felsefe Metinleri II; Felsefe Semineri I–II; Bitirme Projesi I–II
-        - Öğretmenlik ve pedagojik formasyon: Eğitim Felsefesi; Eğitim Antropolojisi; Özel Öğretim Yöntemleri; Öğretmenlik Uygulaması
-        - Lisansüstü: Bilimsel Araştırma Yöntemleri ve Yayın Etiği; Uzmanlık Alan Dersi; Seminer; Sosyal Bilimlerde Araştırma Yöntemleri ve Yayın Etiği (doktora)
+        - Öğretmenlik ve Pedagojik Formasyon: Eğitim Felsefesi; Eğitim Antropolojisi; Özel Öğretim Yöntemleri; Öğretmenlik Uygulaması
+        - Lisansüstü: Bilimsel Araştırma Yöntemleri ve Yayın Etiği; Uzmanlık Alan Dersi; Seminer; Sosyal Bilimlerde Araştırma Yöntemleri ve Yayın Etiği (Doktora)
 
         </details>
         <details class="cv-detay"><summary>Bildiriler</summary>
@@ -74,7 +74,7 @@ sections:
         - Is Human Emancipation Through Technology Possible? (Kurtul Gülenç ile), 23rd Days of Frane Petrić, Cres (2014)
 
         </details>
-        <details class="cv-detay"><summary>Davetli konuşmalar</summary>
+        <details class="cv-detay"><summary>Davetli Konuşmalar</summary>
 
         - Mutlak Ötekiden Trajik Öncüye: Honneth'in Hobbes Okumasında Conatus ve Tanınma Diyalektiği, Politik Felsefe Günleri 6: Çağımız ve Thomas Hobbes, MSGSÜ ve İstanbul Üniversitesi (2026)
         - The Normative Reconstruction of Freedom: Honneth's Dialogue with Hegel on the Ethical State, 35th International Hegel Congress, Tiflis (2024)
@@ -84,11 +84,6 @@ sections:
         - Hegelian Roots of Axel Honneth's Theory of Recognition, Problems of Modern Philosophy, Batumi Shota Rustaveli State University (2021)
         - Öznelerarasılık Bağlamında Axel Honneth'in Tanınma Kuramı, 9. İzmir Felsefe Günleri (2021)
         - Machiavelli'nin Politika Felsefesinde Güvenlik ve Özgürlük Dikotomisi, 2. Aeneas Sanat ve Felsefe Günleri (2018)
-
-        </details>
-        <details class="cv-detay"><summary>Ödüller</summary>
-
-        - TÜBİTAK Uluslararası Bilimsel Yayınları Teşvik (UBYT) ödülü (2017)
 
         </details>
 
