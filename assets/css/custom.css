@@ -133,3 +133,6 @@ dialog.not-pencere::backdrop { background: rgba(2,8,23,.65); }
 .kilavuz-ornek li { text-align: left !important; }
 /* Ana sayfa ilk alan: alttaki boşluk üsttekine eşit */
 .resume-biography .md\:col-span-8 > :last-child { margin-bottom: 0 !important; }
+/* Ana sayfa: Son Yayınlar başlığı ortada */
+#yayinlar > .max-w-prose { max-width: none !important; width: 100%; align-items: center !important; }
+#yayinlar > .max-w-prose > .text-3xl { text-align: center; width: 100%; }
