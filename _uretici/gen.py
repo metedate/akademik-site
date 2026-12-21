@@ -95,7 +95,9 @@ ISBN = {"bulut-atlasi": "978-625-427-728-3", "edebiyatin-felsefi-yuzleri": "978-
         "klu-ansiklopedi-maddeleri": "978-625-8393-52-1", "neden-dusunmeliyiz": "978-625-7952-94-1",
         "normatif-felsefeden-real-politige": "978-625-7906-09-8", "pogge-rawls": "978-625-8393-54-5",
         "revisiting-kuhn": "978-3-631-78129-6"}
+SATILMAZ = {"klu-ansiklopedi-maddeleri"}  # ISBN var ama satışta değil
 def satis(slug):
+    if slug in SATILMAZ: return []
     n = ISBN[slug].replace("-", "")
     if n.startswith("9783"):  # yabancı yayınevi
         return [("Amazon", f"https://www.amazon.com/s?k={n}")]
