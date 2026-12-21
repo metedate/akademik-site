@@ -4,10 +4,10 @@
 import os, sys, glob
 import fitz
 SITE = sys.argv[1]
-ILK = {"deu-edebiyat-dergisi-2017-2019", "deu-edebiyat-dergisi-2020-2022", "edebiyatin-felsefi-yuzleri",
-       "doktora-tezi-honneth", "yuksek-lisans-tezi-machiavelli"}  # kapak ilk sayfada
+ILK = {"deu-edebiyat-dergisi-2017-2019", "deu-edebiyat-dergisi-2020-2022", "edebiyatin-felsefi-yuzleri"}  # kapak ilk sayfada
 SAYFA = {"normative-reconstruction-freedom": 3}  # kongre kitapçığının kapağı
-YOK = {"platon-kadin", "pogge-rawls"}  # kapak Drive ana klasördeki ayrı dosyadan elle eklendi
+YOK = {"platon-kadin", "pogge-rawls",  # kapak Drive ana klasördeki ayrı dosyadan elle eklendi
+       "doktora-tezi-honneth", "yuksek-lisans-tezi-machiavelli"}  # ciltli tez kapağının fotoğrafı (Mete'den)
 os.makedirs(os.path.join(SITE, "assets/kapak"), exist_ok=True)
 for f in sorted(glob.glob(os.path.join(SITE, "static/yayin/*.pdf"))):
     s = os.path.basename(f)[:-4]
