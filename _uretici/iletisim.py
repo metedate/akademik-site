@@ -2,9 +2,11 @@
 import os, sys
 SITE = sys.argv[1]
 LAT, LON = 38.8097352, 30.534445
-BB = f"{LON-0.006}%2C{LAT-0.004}%2C{LON+0.006}%2C{LAT+0.004}"
-EMBED = f"https://www.openstreetmap.org/export/embed.html?bbox={BB}&layer=mapnik&marker={LAT}%2C{LON}"
-OSM = f"https://www.openstreetmap.org/?mlat={LAT}&mlon={LON}#map=17/{LAT}/{LON}"
+# Google Haritalar: Mete'nin verdiği resmî gömme kodu (Afyon Kocatepe Üniversitesi Fen Edebiyat Fakültesi kaydı)
+GMAP = ("https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3108.9918798975505!2d30.531870075929312!3d38.80973935187044"
+        "!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14cf17c539a6fd37%3A0x8f4bb325c1501606"
+        "!2sAfyon%20Kocatepe%20%C3%9Cniversitesi%20Fen%20Edebiyat%20Fak%C3%BCltesi!5e0!3m2!1s{dil}!2str!4v1797876344690!5m2!1s{dil}!2str")
+GLINK = "https://maps.google.com/?cid=10325543545415407110"
 PROFILES = [  # (ad TR, ad EN, simge, alt yazı, adres)
  ("ORCID", "ORCID", "academicons/orcid", "0000-0003-3773-9610", "https://orcid.org/0000-0003-3773-9610"),
  ("Google Akademik", "Google Scholar", "academicons/google-scholar", "", "https://scholar.google.com/citations?user=y1ERKLUAAAAJ"),
@@ -23,11 +25,11 @@ T = {
  "tr": dict(slug="iletisim", title="İletişim", oh="Görüşme Saatleri", hours=["Çarşamba 12.00–13.00", "Perşembe 12.00–13.00"],
    ohtext="Bu saatlerde 209 numaralı odama gelebilirsiniz. Başka bir saat için önceden e-posta ile yazmanız yeterli.",
    addr_t="Adres", addr=["Afyon Kocatepe Üniversitesi", "Fen-Edebiyat Fakültesi, Felsefe Bölümü", "Ahmet Necdet Sezer Kampüsü, Eğitim Binası 2, Oda 209", "Gazlıgöl Yolu, 03200 Afyonkarahisar"],
-   mail_t="E-posta", map_t="Harita", map_link="Haritayı Büyük Aç", prof_t="Akademik Profiller", form_t="Mesaj Gönderin", form_not="Bu formla gönderdiğiniz mesaj doğrudan AKÜ e-posta adresime ulaşır; yanıtım yazdığınız adrese gelir."),
+   mail_t="E-posta", map_t="Harita", map_link="Google Haritalar'da Aç", prof_t="Akademik Profiller", form_t="Mesaj Gönderin", form_not="Bu formla gönderdiğiniz mesaj doğrudan AKÜ e-posta adresime ulaşır; yanıtım yazdığınız adrese gelir."),
  "en": dict(slug="contact", title="Contact", oh="Office Hours", hours=["Wednesday 12:00–13:00", "Thursday 12:00–13:00"],
    ohtext="You are welcome to visit my office (Room 209) at these times. For another time, please write to me by e-mail first.",
    addr_t="Address", addr=["Department of Philosophy", "Faculty of Science and Letters", "Afyon Kocatepe University", "Education Building 2, Room 209", "Ahmet Necdet Sezer Campus, Gazlıgöl Yolu", "03200 Afyonkarahisar, Türkiye"],
-   mail_t="E-mail", map_t="Map", map_link="Open a Larger Map", prof_t="Academic Profiles", form_t="Send a Message", form_not="Messages sent with this form go directly to my university email address, and I will reply to the address you enter."),
+   mail_t="E-mail", map_t="Map", map_link="Open in Google Maps", prof_t="Academic Profiles", form_t="Send a Message", form_not="Messages sent with this form go directly to my university email address, and I will reply to the address you enter."),
 }
 for lang, t in T.items():
     q = lambda x: '"' + x.replace('"', '\\"') + '"'
@@ -59,9 +61,9 @@ date: 2026-12-20
 
 ## {t['map_t']}
 
-<iframe title="{t['map_t']}" src="{EMBED}" style="width:100%;height:360px;border:0;border-radius:8px" loading="lazy"></iframe>
+<iframe title="{t['map_t']}" src="{GMAP.format(dil=lang)}" style="width:100%;height:380px;border:0;border-radius:8px" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
 
-[{t['map_link']}]({OSM})
+[{t['map_link']}]({GLINK})
 
 ## {t['prof_t']}
 
