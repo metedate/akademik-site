@@ -98,10 +98,10 @@ for lang, s in S.items():
     # 1) Sayfaya açılır bölümler
     tr = lang == "tr"
     parts = [f"\n## {s['baslik']}\n", f"\n[{s['pdf']}](/cv/{s['dosya']})\n\n"]
-    EK = {"Bildiriler": "Bildirilerin tam listesi ve PDF'leri [Yayınlar](/yayinlar/#bildiri) sayfasındadır.",
-          "Conference Papers": "The full list of papers, with PDFs, is on the [Publications](/en/publications/#bildiri) page.",
-          "Seçilmiş Davetli Konuşmalar": "Bütün konuşmalar [Konuşmalar](/konusmalar/) sayfasındadır.",
-          "Selected Invited Talks": "All talks are listed on the [Talks](/en/talks/) page."}
+    EK = {"Bildiriler": "Bildirilerin tam listesi ve PDF'leri [Akademik Faaliyetler](/yayinlar/#bildiri) sayfasındadır.",
+          "Conference Papers": "The full list of papers, with PDFs, is on the [Academic Work](/en/publications/#bildiri) page.",
+          "Seçilmiş Davetli Konuşmalar": "Bütün konuşmalar [Akademik Faaliyetler](/yayinlar/#konusmalar) sayfasındadır.",
+          "Selected Invited Talks": "All talks are listed on the [Academic Work](/en/publications/#konusmalar) page."}
     for h, items in s["bolumler"]:
         ek = f"\n\n{EK[h]}" if h in EK else ""
         parts.append(f"<details class=\"cv-detay\"><summary>{html.escape(h)}</summary>\n\n" + "\n".join("- " + i for i in items) + ek + "\n\n</details>\n")

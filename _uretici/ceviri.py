@@ -5,7 +5,7 @@ SITE = sys.argv[1]
 C = os.path.join(SITE, "content")
 PAIRS = [("atiflar/index.md", "citations/index.md", "atiflar"), ("dersler/index.md", "courses/index.md", "dersler"),
          ("iletisim/index.md", "contact/index.md", "iletisim"), ("ozgecmis.md", "cv.md", "ozgecmis"),
-         ("konusmalar.md", "talks.md", "konusmalar"), ("yayinlar/_index.md", "publications/_index.md", "yayinlar")]
+         ("yayinlar/_index.md", "publications/_index.md", "yayinlar")]
 for d in sorted(os.listdir(os.path.join(C, "tr/yayinlar"))):
     if os.path.isdir(os.path.join(C, "tr/yayinlar", d)) and os.path.isdir(os.path.join(C, "en/publications", d)):
         PAIRS.append((f"yayinlar/{d}/index.md", f"publications/{d}/index.md", f"yayin-{d}"))

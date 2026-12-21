@@ -43,3 +43,7 @@ section.hbb-section { padding-top: .75rem !important; padding-bottom: .75rem !im
 .hbb-section .mt-16.sm\:mt-20 { margin-top: .5rem !important; }
 /* Alt bilgideki "Hugo Blox ile yapıldı" satırı gizli */
 footer .powered-by { display: none !important; }
+/* Akademik Faaliyetler: liste bölümleri yayın sütunuyla aynı hizada */
+:is(#konusmalar,#hakemlik,#yonetilen,#gorev,#yurtdisi,#odul) > div { max-width: none !important; }
+:is(#konusmalar,#hakemlik,#yonetilen,#gorev,#yurtdisi,#odul) .prose { width: 100%; max-width: 48rem !important; margin: .5rem auto 0; font-size: 1rem; line-height: 1.75; }
+:is(#konusmalar,#hakemlik,#yonetilen,#gorev,#yurtdisi,#odul) .prose li { margin: 0 0 .6rem; }

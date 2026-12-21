@@ -8,3 +8,7 @@
 /en/publication_types/* /en/publications/ 301
 /authors/* / 301
 /en/authors/* /en/ 301
+/konusmalar /yayinlar/#konusmalar 301
+/konusmalar/ /yayinlar/#konusmalar 301
+/en/talks /en/publications/#konusmalar 301
+/en/talks/ /en/publications/#konusmalar 301

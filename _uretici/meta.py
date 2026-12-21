@@ -6,12 +6,10 @@ C = os.path.join(SITE, "content")
 D = {
  "tr/_index.md": "Doç. Dr. Mete Han Arıtürk, Afyon Kocatepe Üniversitesi Felsefe Bölümü. Toplum ve siyaset felsefesi, eleştirel teori, teknoloji ve çocukluk felsefesi.",
  "en/_index.md": "Assoc. Prof. Mete Han Arıtürk, Department of Philosophy, Afyon Kocatepe University. Social and political philosophy, critical theory, technology, childhood.",
- "tr/yayinlar/_index.md": "Mete Han Arıtürk'ün makaleleri, kitap bölümleri, çevirileri, bildirileri ve tezleri; özet, APA 7 künye ve PDF bağlantılarıyla.",
- "en/publications/_index.md": "Journal articles, book chapters, translations, conference papers and theses by Mete Han Arıtürk, with abstracts, APA 7 citations and PDFs.",
+ "tr/yayinlar/_index.md": "Mete Han Arıtürk'ün akademik faaliyetleri: tezler, makaleler, kitap çalışmaları, bildiriler, konuşmalar, editörlük, çeviriler, hakemlikler, yönetilen tezler ve görevler.",
+ "en/publications/_index.md": "Academic work of Mete Han Arıtürk: theses, articles, book chapters, conference papers, talks, editorial work, translations, peer review, supervised theses and service.",
  "tr/atiflar/index.md": "Mete Han Arıtürk'ün yayınlarına gelen atıflar, yıllara göre APA 7 biçiminde listelenmiş tam liste.",
  "en/citations/index.md": "Full list of works citing Mete Han Arıtürk's publications, arranged by year in APA 7 style.",
- "tr/konusmalar.md": "Mete Han Arıtürk'ün davetli konuşmaları, panelleri ve seminerleri.",
- "en/talks.md": "Invited talks, panels and seminars by Mete Han Arıtürk.",
  "tr/ozgecmis.md": "Mete Han Arıtürk'ün özgeçmişi: eğitim, akademik görevler, yönetilen tezler, verilen dersler, bildiriler ve konuşmalar. PDF olarak indirilebilir.",
  "en/cv.md": "CV of Mete Han Arıtürk: education, academic positions, supervised theses, teaching, conference papers and talks. Available as a PDF.",
  "tr/dersler/index.md": "Mete Han Arıtürk'ün Afyon Kocatepe Üniversitesi'nde verdiği dersler, görüşme saatleri ve öğrencilere açık ders notları.",
@@ -54,7 +52,7 @@ for lang, sec in (("tr", "yayinlar"), ("en", "publications")):
 print("ok")
 # Bilgi sayfalarında tarih, okuma süresi ve paylaş düğmeleri olmasın
 for rel in ("tr/iletisim/index.md", "en/contact/index.md", "tr/dersler/index.md", "en/courses/index.md",
-            "tr/atiflar/index.md", "en/citations/index.md", "tr/konusmalar.md", "en/talks.md"):
+            "tr/atiflar/index.md", "en/citations/index.md"):
     p = os.path.join(C, rel)
     s = open(p, encoding="utf-8").read()
     s = re.sub(r"^(show_date|reading_time|share):.*\n", "", s, flags=re.M)
