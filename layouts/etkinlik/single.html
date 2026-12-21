@@ -26,6 +26,19 @@
           {{ with .Params.yer }}<div><dt>{{ if $tr }}Yer{{ else }}Venue{{ end }}</dt><dd>{{ . }}</dd></div>{{ end }}
         </dl>
       </div>
+      {{/* Ek afiş ve program: assets/etkinlik/gorsel/<sayfa adı>/<sıra>.jpg */}}
+      {{ with resources.Match (printf "etkinlik/gorsel/%s/*.jpg" (path.Base .File.Dir)) }}
+      <section class="kareler etkinlik-gorsel" aria-labelledby="gorsel-baslik" data-pagefind-ignore>
+        <h2 id="gorsel-baslik">{{ if $tr }}Konferans Afişi ve Programı{{ else }}Conference Poster and Programme{{ end }}</h2>
+        <div class="kareler-satir">
+          {{ range $i, $g := . }}
+          {{ $w := .Resize (printf "%dx webp q88" .Width) }}
+          {{ $ad := cond (eq $i 0) (cond $tr "Panel afişi" "Panel poster") (cond $tr "Konferans programı" "Conference programme") }}
+          <a href="{{ $w.RelPermalink }}" target="_blank" rel="noopener" style="--o:{{ printf "%.4f" (div (float .Width) .Height) }};--g:{{ .Width }}px"><img src="{{ $w.RelPermalink }}" width="{{ $w.Width }}" height="{{ $w.Height }}" loading="lazy" decoding="async" alt="{{ $ad }}: {{ $.Params.etkinlik }}"></a>
+          {{ end }}
+        </div>
+      </section>
+      {{ end }}
       {{ partial "kareler.html" . }}
     </main>
   </article>

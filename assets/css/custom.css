@@ -186,3 +186,6 @@ dialog.not-pencere::backdrop { background: rgba(2,8,23,.65); }
 .kb-say { position: absolute; bottom: 1rem; left: 0; right: 0; text-align: center; color: #cbd5e1; font-size: .9rem; pointer-events: none; }
 @media (max-width: 640px) { .kareler-satir, .kareler-satir a { gap: .5rem; } .kareler-satir { flex-wrap: wrap; margin-bottom: .5rem; } .kareler-satir a { flex-basis: calc(var(--o) * 8rem); } }
 @media (prefers-reduced-motion: reduce) { .kareler-satir img { transition: none; } }
+.etkinlik-gorsel .kareler-satir { max-width: 60rem; gap: 1.25rem; }
+.etkinlik-gorsel .kareler-satir a { box-shadow: 0 12px 30px -10px rgba(2,6,23,.45); }
+@media (max-width: 640px) { .etkinlik-gorsel .kareler-satir a { flex: none; width: 100%; } }
