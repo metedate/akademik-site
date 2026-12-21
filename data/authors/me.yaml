@@ -15,15 +15,15 @@ affiliations:
     url: https://www.aku.edu.tr/
 
 links:
+  - icon: custom/mha
+    url: /en/
+    label: metehanariturk.com
   - icon: brands/instagram
     url: https://www.instagram.com/metehanariturk/
     label: Instagram
   - icon: brands/linkedin
     url: https://www.linkedin.com/in/metehanariturk/
     label: LinkedIn
-  - icon: at-symbol
-    url: /en/contact/
-    label: E-mail
   - icon: academicons/orcid
     url: https://orcid.org/0000-0003-3773-9610
     label: ORCID
