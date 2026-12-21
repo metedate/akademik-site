@@ -19,6 +19,8 @@ ld_lang: en
 ld_authors:
   - "Mete Han Arıtürk"
 links:
+  - type: doi
+    url: https://doi.org/10.5281/zenodo.25460850
   - type: site
     url: https://seer.ucp.br/seer/index.php/synesis/article/view/3359
     label: "Dergi Sayfası"
