@@ -32,6 +32,7 @@ links:
     url: /yayin/revisiting-kuhn.pdf
 ---
 
-**ISBN:** 978-3-631-78129-6
+**ISBN:** 978-3-631-78129-6  
+[WorldCat Catalogue Record](https://search.worldcat.org/title/1105199867)
 
 [Download PDF](/yayin/revisiting-kuhn.pdf)
