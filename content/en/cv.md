@@ -37,10 +37,14 @@ sections:
         - Research Assistant, Dokuz Eylül University, Faculty of Letters, Department of Philosophy (2012–2022)
 
         </details>
-        <details class="cv-detay"><summary>Visiting Research</summary>
+        <details class="cv-detay"><summary>Academic Activities Abroad</summary>
 
-        - Ruhr-Universität Bochum, Forschungszentrum für Klassische Deutsche Philosophie / Hegel-Archiv (June–September 2018)
-        - Universität Stuttgart, Institut für Philosophie (June–September 2018)
+        - KU Leuven, Belgium
+        - 35th International Hegel Congress, International Hegel Society, Tbilisi, Georgia (2024)
+        - Batumi Shota Rustaveli State University, Department of Philosophy and Library, Batumi, Georgia (2021)
+        - Ruhr-Universität Bochum, Forschungszentrum für Klassische Deutsche Philosophie / Hegel-Archiv, Bochum, Germany (2018)
+        - Universität Stuttgart, Institut für Philosophie, Stuttgart, Germany (2018)
+        - 23rd Days of Frane Petrić, The Man-Made World Symposium, Cres, Croatia (2014)
 
         </details>
         <details class="cv-detay"><summary>Administrative and Editorial Roles</summary>
@@ -82,18 +86,29 @@ sections:
         The full list of papers, with PDFs, is on the [Academic Work](/en/publications/#bildiri) page.
 
         </details>
-        <details class="cv-detay"><summary>Selected Invited Talks</summary>
+        <details class="cv-detay"><summary>Talks, Seminars and Workshops</summary>
 
-        - From the Absolute Other to the Tragic Forerunner: Conatus and the Dialectic of Recognition in Honneth's Reading of Hobbes, Political Philosophy Days 6: Our Age and Thomas Hobbes, MSGSÜ and Istanbul University (2026)
-        - The Normative Reconstruction of Freedom: Honneth's Dialogue with Hegel on the Ethical State, 35th International Hegel Congress, Tbilisi (2024)
-        - Artificial Intelligence, Ethics and the Task of Philosophy, panel at the 14th Medical Informatics Congress, Izmir University of Economics (2023)
-        - Social Media in the Context of the Relationship between Democracy and Technology, Yale Global Justice Program Annual Conference "Justice and Technology" (2022)
-        - Recognition in the Light of Social Pathologies and Experiences of Disrespect, 10th Izmir Philosophy Days (2022)
-        - Hegelian Roots of Axel Honneth's Theory of Recognition, Problems of Modern Philosophy, Batumi Shota Rustaveli State University (2021)
-        - Axel Honneth's Theory of Recognition in the Context of Intersubjectivity, 9th Izmir Philosophy Days (2021)
-        - The Dichotomy of Security and Freedom in Machiavelli's Political Philosophy, 2nd Aeneas Art and Philosophy Days (2018)
+        - Mutlak Ötekiden Trajik Öncüye: Honneth'in Hobbes Okumasında Conatus ve Tanınma Diyalektiği, Political Philosophy Days 6: Our Age and Thomas Hobbes, MSGSÜ and Istanbul University (2026) — Talk
+        - The Normative Reconstruction of Freedom: Honneth's Dialogue with Hegel on the Ethical State, 35th International Hegel Congress, Tbilisi (2024) — Talk
+        - Yapay Zekâ, Etik ve Felsefeye Düşen Görev, 14th Medical Informatics Congress, Izmir University of Economics (2023) — Panel
+        - Toplum Sözleşmesi Kuramının Dünü Bugünü, Faculty of Science and Letters, Afyon Kocatepe University (2023) — Lecture
+        - Felsefede Yeni Yaklaşımlar, Career Office, Dokuz Eylül University (2023) — Talk
+        - Social Media in the Context of the Relationship between Democracy and Technology, Yale Global Justice Program Annual Conference "Justice and Technology" (online) (2022) — Talk
+        - Toplumsal Patolojiler ve Sayılmama Deneyimleri Işığında Tanınma, 10th Izmir Philosophy Days (2022) — Talk
+        - Teknoloji Felsefesi: Temel Problemler ve Tartışmalar, Conatus Academy (2022) — Seminar
+        - Antikçağdan Günümüze Politika Felsefesi, Aegean University of the Third Age (2022) — Talk
+        - Joel Feinberg'in Nowheresville'i Üzerinden Bir Adalet Tartışması, Karşıyaka University of the Third Age (2022) — Talk
+        - Hegelian Roots of Axel Honneth's Theory of Recognition, Problems of Modern Philosophy, Batumi Shota Rustaveli State University (online) (2021) — Talk
+        - Öznelerarasılık Bağlamında Axel Honneth'in Tanınma Kuramı, 9th Izmir Philosophy Days (2021) — Talk
+        - Axel Honneth'in Tanınma Teorisi ve Hegelci Kökenleri, Department of Philosophy, Dokuz Eylül University (online) (2021) — Seminar
+        - Hayata Felsefeyle Bakmak, TED Izmir College (2019) — Talk
+        - Machiavelli'nin Politika Felsefesinde Güvenlik ve Özgürlük Dikotomisi, 2nd Aeneas Art and Philosophy Days (2018) — Talk
+        - İnsan Hakları Bildirgesi'nin Felsefi Temelleri, Tevfik Fikret Schools (2018) — Workshop
+        - Meslek Etiği, State Hydraulic Works, 2nd Regional Directorate (2016) — Talk
+        - Bir Masalla Düşünmek: Omelas'ı Bırakıp Gidenler, 82nd Language Festival (2014) — Talk
+        - Machiavelli'de Virtù Kavramı, MA Seminars, Dokuz Eylül University (2014) — Seminar
 
-        All talks are listed on the [Academic Work](/en/publications/#konusmalar) page.
+        Talk titles are given in the language in which they were delivered. Details are on the [Academic Work](/en/publications/#konusmalar) page.
 
         </details>
     design:

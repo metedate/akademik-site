@@ -10,9 +10,13 @@ S = {
     "Doktor Öğretim Üyesi, Afyon Kocatepe Üniversitesi, Fen-Edebiyat Fakültesi, Felsefe Bölümü (2024–2026)",
     "Doktor Öğretim Üyesi, Dokuz Eylül Üniversitesi, Edebiyat Fakültesi, Felsefe Bölümü (2022–2024)",
     "Araştırma Görevlisi, Dokuz Eylül Üniversitesi, Edebiyat Fakültesi, Felsefe Bölümü (2012–2022)"]),
-  ("Misafir Araştırmacılık", [
-    "Ruhr-Universität Bochum, Forschungszentrum für Klassische Deutsche Philosophie / Hegel-Archiv (Haziran–Eylül 2018)",
-    "Universität Stuttgart, Institut für Philosophie (Haziran–Eylül 2018)"]),
+  ("Yurtdışı Akademik Faaliyetler", [
+    "KU Leuven, Belçika",
+    "35. Uluslararası Hegel Kongresi, International Hegel Society, Tiflis, Gürcistan (2024)",
+    "Batum Şota Rustaveli Devlet Üniversitesi, Felsefe Bölümü ve Kütüphanesi, Batum, Gürcistan (2021)",
+    "Ruhr-Universität Bochum, Forschungszentrum für Klassische Deutsche Philosophie / Hegel-Archiv, Bochum, Almanya (2018)",
+    "Universität Stuttgart, Institut für Philosophie, Stuttgart, Almanya (2018)",
+    "23rd Days of Frane Petrić, The Man-Made World Symposium, Cres, Hırvatistan (2014)"]),
   ("İdari Görevler ve Editörlük", [
     "Dekan Yardımcısı ve Fakülte Yönetim Kurulu Üyesi, Dokuz Eylül Üniversitesi Edebiyat Fakültesi (2022–2023)",
     "Bologna Koordinatörü (2017–2022) ve Erasmus Koordinatörü (2012–2017), Dokuz Eylül Üniversitesi Felsefe Bölümü",
@@ -38,15 +42,26 @@ S = {
     "Machine Ethics and Utilitarianism: Social and Philosophical Implications of Artificial Intelligence, Latin American International Congress on Social Sciences and Humanities V (2023)",
     "Axel Honneth'in Toplum ve Politika Felsefesinde Tanınma Kavramı, 2. Ulusal Çağdaş Siyaset Felsefesi Sempozyumu (2018)",
     "Is Human Emancipation Through Technology Possible? (Kurtul Gülenç ile), 23rd Days of Frane Petrić, Cres (2014)"]),
-  ("Seçilmiş Davetli Konuşmalar", [
-    "Mutlak Ötekiden Trajik Öncüye: Honneth'in Hobbes Okumasında Conatus ve Tanınma Diyalektiği, Politik Felsefe Günleri 6: Çağımız ve Thomas Hobbes, MSGSÜ ve İstanbul Üniversitesi (2026)",
-    "The Normative Reconstruction of Freedom: Honneth's Dialogue with Hegel on the Ethical State, 35th International Hegel Congress, Tiflis (2024)",
-    "Yapay Zekâ, Etik ve Felsefeye Düşen Görev, 14. Tıp Bilişimi Kongresi paneli, İzmir Ekonomi Üniversitesi (2023)",
-    "Social Media in the Context of the Relationship between Democracy and Technology, Yale Global Justice Program Annual Conference \"Justice and Technology\" (2022)",
-    "Toplumsal Patolojiler ve Sayılmama Deneyimleri Işığında Tanınma, 10. İzmir Felsefe Günleri (2022)",
-    "Hegelian Roots of Axel Honneth's Theory of Recognition, Problems of Modern Philosophy, Batumi Shota Rustaveli State University (2021)",
-    "Öznelerarasılık Bağlamında Axel Honneth'in Tanınma Kuramı, 9. İzmir Felsefe Günleri (2021)",
-    "Machiavelli'nin Politika Felsefesinde Güvenlik ve Özgürlük Dikotomisi, 2. Aeneas Sanat ve Felsefe Günleri (2018)"]),
+  ("Konuşmalar, Seminerler ve Atölyeler", [
+    "Mutlak Ötekiden Trajik Öncüye: Honneth'in Hobbes Okumasında Conatus ve Tanınma Diyalektiği, Politik Felsefe Günleri 6: Çağımız ve Thomas Hobbes, MSGSÜ ve İstanbul Üniversitesi (2026) — Konuşma",
+    "The Normative Reconstruction of Freedom: Honneth's Dialogue with Hegel on the Ethical State, 35th International Hegel Congress, Tiflis (2024) — Konuşma",
+    "Yapay Zekâ, Etik ve Felsefeye Düşen Görev, 14. Tıp Bilişimi Kongresi, İzmir Ekonomi Üniversitesi (2023) — Panel",
+    "Toplum Sözleşmesi Kuramının Dünü Bugünü, Afyon Kocatepe Üniversitesi Fen-Edebiyat Fakültesi (2023) — Konferans",
+    "Felsefede Yeni Yaklaşımlar, Dokuz Eylül Üniversitesi Kariyer Koordinatörlüğü (2023) — Konuşma",
+    "Social Media in the Context of the Relationship between Democracy and Technology, Yale Global Justice Program Annual Conference \"Justice and Technology\" (çevrimiçi) (2022) — Konuşma",
+    "Toplumsal Patolojiler ve Sayılmama Deneyimleri Işığında Tanınma, 10. İzmir Felsefe Günleri (2022) — Konuşma",
+    "Teknoloji Felsefesi: Temel Problemler ve Tartışmalar, Conatus Academy (2022) — Seminer",
+    "Antikçağdan Günümüze Politika Felsefesi, Ege 3. Yaş Üniversitesi (2022) — Konuşma",
+    "Joel Feinberg'in Nowheresville'i Üzerinden Bir Adalet Tartışması, Karşıyaka 3. Yaş Üniversitesi (2022) — Konuşma",
+    "Hegelian Roots of Axel Honneth's Theory of Recognition, Problems of Modern Philosophy, Batumi Shota Rustaveli State University (çevrimiçi) (2021) — Konuşma",
+    "Öznelerarasılık Bağlamında Axel Honneth'in Tanınma Kuramı, 9. İzmir Felsefe Günleri (2021) — Konuşma",
+    "Axel Honneth'in Tanınma Teorisi ve Hegelci Kökenleri, Dokuz Eylül Üniversitesi Felsefe Bölümü (çevrimiçi) (2021) — Seminer",
+    "Hayata Felsefeyle Bakmak, TED İzmir Koleji (2019) — Konuşma",
+    "Machiavelli'nin Politika Felsefesinde Güvenlik ve Özgürlük Dikotomisi, 2. Aeneas Sanat ve Felsefe Günleri (2018) — Konuşma",
+    "İnsan Hakları Bildirgesi'nin Felsefi Temelleri, Tevfik Fikret Okulları (2018) — Atölye",
+    "Meslek Etiği, DSİ 2. Bölge Müdürlüğü (2016) — Konuşma",
+    "Bir Masalla Düşünmek: Omelas'ı Bırakıp Gidenler, 82. Dil Bayramı (2014) — Konuşma",
+    "Machiavelli'de Virtù Kavramı, Dokuz Eylül Üniversitesi Yüksek Lisans Seminerleri (2014) — Seminer"]),
  ]),
  "en": dict(baslik="Detailed CV", pdf="Download the CV (PDF)", dosya="Mete_Han_Ariturk_CV.pdf", bolumler=[
   ("Academic Positions", [
@@ -54,9 +69,13 @@ S = {
     "Assistant Professor, Afyon Kocatepe University, Faculty of Science and Letters, Department of Philosophy (2024–2026)",
     "Assistant Professor, Dokuz Eylül University, Faculty of Letters, Department of Philosophy (2022–2024)",
     "Research Assistant, Dokuz Eylül University, Faculty of Letters, Department of Philosophy (2012–2022)"]),
-  ("Visiting Research", [
-    "Ruhr-Universität Bochum, Forschungszentrum für Klassische Deutsche Philosophie / Hegel-Archiv (June–September 2018)",
-    "Universität Stuttgart, Institut für Philosophie (June–September 2018)"]),
+  ("Academic Activities Abroad", [
+    "KU Leuven, Belgium",
+    "35th International Hegel Congress, International Hegel Society, Tbilisi, Georgia (2024)",
+    "Batumi Shota Rustaveli State University, Department of Philosophy and Library, Batumi, Georgia (2021)",
+    "Ruhr-Universität Bochum, Forschungszentrum für Klassische Deutsche Philosophie / Hegel-Archiv, Bochum, Germany (2018)",
+    "Universität Stuttgart, Institut für Philosophie, Stuttgart, Germany (2018)",
+    "23rd Days of Frane Petrić, The Man-Made World Symposium, Cres, Croatia (2014)"]),
   ("Administrative and Editorial Roles", [
     "Vice Dean and Member of the Faculty Executive Board, Faculty of Letters, Dokuz Eylül University (2022–2023)",
     "Bologna Coordinator (2017–2022) and Erasmus Coordinator (2012–2017), Department of Philosophy, Dokuz Eylül University",
@@ -82,15 +101,26 @@ S = {
     "Machine Ethics and Utilitarianism: Social and Philosophical Implications of Artificial Intelligence, Latin American International Congress on Social Sciences and Humanities V (2023)",
     "The Concept of Recognition in Axel Honneth's Social and Political Philosophy, 2nd National Contemporary Political Philosophy Symposium (2018)",
     "Is Human Emancipation Through Technology Possible? (with Kurtul Gülenç), 23rd Days of Frane Petrić, Cres (2014)"]),
-  ("Selected Invited Talks", [
-    "From the Absolute Other to the Tragic Forerunner: Conatus and the Dialectic of Recognition in Honneth's Reading of Hobbes, Political Philosophy Days 6: Our Age and Thomas Hobbes, MSGSÜ and Istanbul University (2026)",
-    "The Normative Reconstruction of Freedom: Honneth's Dialogue with Hegel on the Ethical State, 35th International Hegel Congress, Tbilisi (2024)",
-    "Artificial Intelligence, Ethics and the Task of Philosophy, panel at the 14th Medical Informatics Congress, Izmir University of Economics (2023)",
-    "Social Media in the Context of the Relationship between Democracy and Technology, Yale Global Justice Program Annual Conference \"Justice and Technology\" (2022)",
-    "Recognition in the Light of Social Pathologies and Experiences of Disrespect, 10th Izmir Philosophy Days (2022)",
-    "Hegelian Roots of Axel Honneth's Theory of Recognition, Problems of Modern Philosophy, Batumi Shota Rustaveli State University (2021)",
-    "Axel Honneth's Theory of Recognition in the Context of Intersubjectivity, 9th Izmir Philosophy Days (2021)",
-    "The Dichotomy of Security and Freedom in Machiavelli's Political Philosophy, 2nd Aeneas Art and Philosophy Days (2018)"]),
+  ("Talks, Seminars and Workshops", [
+    "Mutlak Ötekiden Trajik Öncüye: Honneth'in Hobbes Okumasında Conatus ve Tanınma Diyalektiği, Political Philosophy Days 6: Our Age and Thomas Hobbes, MSGSÜ and Istanbul University (2026) — Talk",
+    "The Normative Reconstruction of Freedom: Honneth's Dialogue with Hegel on the Ethical State, 35th International Hegel Congress, Tbilisi (2024) — Talk",
+    "Yapay Zekâ, Etik ve Felsefeye Düşen Görev, 14th Medical Informatics Congress, Izmir University of Economics (2023) — Panel",
+    "Toplum Sözleşmesi Kuramının Dünü Bugünü, Faculty of Science and Letters, Afyon Kocatepe University (2023) — Lecture",
+    "Felsefede Yeni Yaklaşımlar, Career Office, Dokuz Eylül University (2023) — Talk",
+    "Social Media in the Context of the Relationship between Democracy and Technology, Yale Global Justice Program Annual Conference \"Justice and Technology\" (online) (2022) — Talk",
+    "Toplumsal Patolojiler ve Sayılmama Deneyimleri Işığında Tanınma, 10th Izmir Philosophy Days (2022) — Talk",
+    "Teknoloji Felsefesi: Temel Problemler ve Tartışmalar, Conatus Academy (2022) — Seminar",
+    "Antikçağdan Günümüze Politika Felsefesi, Aegean University of the Third Age (2022) — Talk",
+    "Joel Feinberg'in Nowheresville'i Üzerinden Bir Adalet Tartışması, Karşıyaka University of the Third Age (2022) — Talk",
+    "Hegelian Roots of Axel Honneth's Theory of Recognition, Problems of Modern Philosophy, Batumi Shota Rustaveli State University (online) (2021) — Talk",
+    "Öznelerarasılık Bağlamında Axel Honneth'in Tanınma Kuramı, 9th Izmir Philosophy Days (2021) — Talk",
+    "Axel Honneth'in Tanınma Teorisi ve Hegelci Kökenleri, Department of Philosophy, Dokuz Eylül University (online) (2021) — Seminar",
+    "Hayata Felsefeyle Bakmak, TED Izmir College (2019) — Talk",
+    "Machiavelli'nin Politika Felsefesinde Güvenlik ve Özgürlük Dikotomisi, 2nd Aeneas Art and Philosophy Days (2018) — Talk",
+    "İnsan Hakları Bildirgesi'nin Felsefi Temelleri, Tevfik Fikret Schools (2018) — Workshop",
+    "Meslek Etiği, State Hydraulic Works, 2nd Regional Directorate (2016) — Talk",
+    "Bir Masalla Düşünmek: Omelas'ı Bırakıp Gidenler, 82nd Language Festival (2014) — Talk",
+    "Machiavelli'de Virtù Kavramı, MA Seminars, Dokuz Eylül University (2014) — Seminar"]),
  ]),
 }
 TR_FILE = {"tr": "content/tr/ozgecmis.md", "en": "content/en/cv.md"}
@@ -100,8 +130,8 @@ for lang, s in S.items():
     parts = [f"\n## {s['baslik']}\n", f"\n[{s['pdf']}](/cv/{s['dosya']})\n\n"]
     EK = {"Bildiriler": "Bildirilerin tam listesi ve PDF'leri [Akademik Faaliyetler](/yayinlar/#bildiri) sayfasındadır.",
           "Conference Papers": "The full list of papers, with PDFs, is on the [Academic Work](/en/publications/#bildiri) page.",
-          "Seçilmiş Davetli Konuşmalar": "Bütün konuşmalar [Akademik Faaliyetler](/yayinlar/#konusmalar) sayfasındadır.",
-          "Selected Invited Talks": "All talks are listed on the [Academic Work](/en/publications/#konusmalar) page."}
+          "Konuşmalar, Seminerler ve Atölyeler": "Ayrıntılar [Akademik Faaliyetler](/yayinlar/#konusmalar) sayfasındadır.",
+          "Talks, Seminars and Workshops": "Talk titles are given in the language in which they were delivered. Details are on the [Academic Work](/en/publications/#konusmalar) page."}
     for h, items in s["bolumler"]:
         ek = f"\n\n{EK[h]}" if h in EK else ""
         parts.append(f"<details class=\"cv-detay\"><summary>{html.escape(h)}</summary>\n\n" + "\n".join("- " + i for i in items) + ek + "\n\n</details>\n")

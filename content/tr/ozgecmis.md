@@ -37,10 +37,14 @@ sections:
         - Araştırma Görevlisi, Dokuz Eylül Üniversitesi, Edebiyat Fakültesi, Felsefe Bölümü (2012–2022)
 
         </details>
-        <details class="cv-detay"><summary>Misafir Araştırmacılık</summary>
+        <details class="cv-detay"><summary>Yurtdışı Akademik Faaliyetler</summary>
 
-        - Ruhr-Universität Bochum, Forschungszentrum für Klassische Deutsche Philosophie / Hegel-Archiv (Haziran–Eylül 2018)
-        - Universität Stuttgart, Institut für Philosophie (Haziran–Eylül 2018)
+        - KU Leuven, Belçika
+        - 35. Uluslararası Hegel Kongresi, International Hegel Society, Tiflis, Gürcistan (2024)
+        - Batum Şota Rustaveli Devlet Üniversitesi, Felsefe Bölümü ve Kütüphanesi, Batum, Gürcistan (2021)
+        - Ruhr-Universität Bochum, Forschungszentrum für Klassische Deutsche Philosophie / Hegel-Archiv, Bochum, Almanya (2018)
+        - Universität Stuttgart, Institut für Philosophie, Stuttgart, Almanya (2018)
+        - 23rd Days of Frane Petrić, The Man-Made World Symposium, Cres, Hırvatistan (2014)
 
         </details>
         <details class="cv-detay"><summary>İdari Görevler ve Editörlük</summary>
@@ -82,18 +86,29 @@ sections:
         Bildirilerin tam listesi ve PDF'leri [Akademik Faaliyetler](/yayinlar/#bildiri) sayfasındadır.
 
         </details>
-        <details class="cv-detay"><summary>Seçilmiş Davetli Konuşmalar</summary>
+        <details class="cv-detay"><summary>Konuşmalar, Seminerler ve Atölyeler</summary>
 
-        - Mutlak Ötekiden Trajik Öncüye: Honneth'in Hobbes Okumasında Conatus ve Tanınma Diyalektiği, Politik Felsefe Günleri 6: Çağımız ve Thomas Hobbes, MSGSÜ ve İstanbul Üniversitesi (2026)
-        - The Normative Reconstruction of Freedom: Honneth's Dialogue with Hegel on the Ethical State, 35th International Hegel Congress, Tiflis (2024)
-        - Yapay Zekâ, Etik ve Felsefeye Düşen Görev, 14. Tıp Bilişimi Kongresi paneli, İzmir Ekonomi Üniversitesi (2023)
-        - Social Media in the Context of the Relationship between Democracy and Technology, Yale Global Justice Program Annual Conference "Justice and Technology" (2022)
-        - Toplumsal Patolojiler ve Sayılmama Deneyimleri Işığında Tanınma, 10. İzmir Felsefe Günleri (2022)
-        - Hegelian Roots of Axel Honneth's Theory of Recognition, Problems of Modern Philosophy, Batumi Shota Rustaveli State University (2021)
-        - Öznelerarasılık Bağlamında Axel Honneth'in Tanınma Kuramı, 9. İzmir Felsefe Günleri (2021)
-        - Machiavelli'nin Politika Felsefesinde Güvenlik ve Özgürlük Dikotomisi, 2. Aeneas Sanat ve Felsefe Günleri (2018)
+        - Mutlak Ötekiden Trajik Öncüye: Honneth'in Hobbes Okumasında Conatus ve Tanınma Diyalektiği, Politik Felsefe Günleri 6: Çağımız ve Thomas Hobbes, MSGSÜ ve İstanbul Üniversitesi (2026) — Konuşma
+        - The Normative Reconstruction of Freedom: Honneth's Dialogue with Hegel on the Ethical State, 35th International Hegel Congress, Tiflis (2024) — Konuşma
+        - Yapay Zekâ, Etik ve Felsefeye Düşen Görev, 14. Tıp Bilişimi Kongresi, İzmir Ekonomi Üniversitesi (2023) — Panel
+        - Toplum Sözleşmesi Kuramının Dünü Bugünü, Afyon Kocatepe Üniversitesi Fen-Edebiyat Fakültesi (2023) — Konferans
+        - Felsefede Yeni Yaklaşımlar, Dokuz Eylül Üniversitesi Kariyer Koordinatörlüğü (2023) — Konuşma
+        - Social Media in the Context of the Relationship between Democracy and Technology, Yale Global Justice Program Annual Conference "Justice and Technology" (çevrimiçi) (2022) — Konuşma
+        - Toplumsal Patolojiler ve Sayılmama Deneyimleri Işığında Tanınma, 10. İzmir Felsefe Günleri (2022) — Konuşma
+        - Teknoloji Felsefesi: Temel Problemler ve Tartışmalar, Conatus Academy (2022) — Seminer
+        - Antikçağdan Günümüze Politika Felsefesi, Ege 3. Yaş Üniversitesi (2022) — Konuşma
+        - Joel Feinberg'in Nowheresville'i Üzerinden Bir Adalet Tartışması, Karşıyaka 3. Yaş Üniversitesi (2022) — Konuşma
+        - Hegelian Roots of Axel Honneth's Theory of Recognition, Problems of Modern Philosophy, Batumi Shota Rustaveli State University (çevrimiçi) (2021) — Konuşma
+        - Öznelerarasılık Bağlamında Axel Honneth'in Tanınma Kuramı, 9. İzmir Felsefe Günleri (2021) — Konuşma
+        - Axel Honneth'in Tanınma Teorisi ve Hegelci Kökenleri, Dokuz Eylül Üniversitesi Felsefe Bölümü (çevrimiçi) (2021) — Seminer
+        - Hayata Felsefeyle Bakmak, TED İzmir Koleji (2019) — Konuşma
+        - Machiavelli'nin Politika Felsefesinde Güvenlik ve Özgürlük Dikotomisi, 2. Aeneas Sanat ve Felsefe Günleri (2018) — Konuşma
+        - İnsan Hakları Bildirgesi'nin Felsefi Temelleri, Tevfik Fikret Okulları (2018) — Atölye
+        - Meslek Etiği, DSİ 2. Bölge Müdürlüğü (2016) — Konuşma
+        - Bir Masalla Düşünmek: Omelas'ı Bırakıp Gidenler, 82. Dil Bayramı (2014) — Konuşma
+        - Machiavelli'de Virtù Kavramı, Dokuz Eylül Üniversitesi Yüksek Lisans Seminerleri (2014) — Seminer
 
-        Bütün konuşmalar [Akademik Faaliyetler](/yayinlar/#konusmalar) sayfasındadır.
+        Ayrıntılar [Akademik Faaliyetler](/yayinlar/#konusmalar) sayfasındadır.
 
         </details>
     design:

@@ -154,11 +154,14 @@ sections:
   - block: markdown
     id: yurtdisi
     content:
-      title: "Research Abroad"
+      title: "Academic Activities Abroad"
       text: |-
-        - Visiting researcher, Ruhr-Universität Bochum, Forschungszentrum für Klassische Deutsche Philosophie / Hegel-Archiv (June–September 2018)
-        - Visiting researcher, Universität Stuttgart, Institut für Philosophie (June–September 2018)
-        - Visiting researcher, Batumi Shota Rustaveli State University, Faculty of Humanities, Department of Philosophy and Library (August 2021)
+        - KU Leuven, Belgium
+        - 35th International Hegel Congress, International Hegel Society, Tbilisi, Georgia (2024)
+        - Batumi Shota Rustaveli State University, Department of Philosophy and Library, Batumi, Georgia (2021)
+        - Ruhr-Universität Bochum, Forschungszentrum für Klassische Deutsche Philosophie / Hegel-Archiv, Bochum, Germany (2018)
+        - Universität Stuttgart, Institut für Philosophie, Stuttgart, Germany (2018)
+        - 23rd Days of Frane Petrić, The Man-Made World Symposium, Cres, Croatia (2014)
     design:
       columns: '2'
   - block: markdown

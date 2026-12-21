@@ -6,6 +6,39 @@ description: "Mete Han Arıtürk ile iletişim: kurum adresi, e-posta, görüşm
 translationKey: iletisim
 title: "İletişim"
 date: 2026-12-20
+profiller:
+  - ad: "ORCID"
+    icon: academicons/orcid
+    alt: "0000-0003-3773-9610"
+    url: https://orcid.org/0000-0003-3773-9610
+  - ad: "Google Akademik"
+    icon: academicons/google-scholar
+    alt: ""
+    url: https://scholar.google.com/citations?user=y1ERKLUAAAAJ
+  - ad: "ResearchGate"
+    icon: academicons/researchgate
+    alt: ""
+    url: https://www.researchgate.net/profile/Mete-Han-Ariturk
+  - ad: "Academia.edu"
+    icon: academicons/academia
+    alt: ""
+    url: https://afyonkocatepe.academia.edu/metehanariturk
+  - ad: "PhilPeople"
+    icon: academicons/philpapers
+    alt: "PhilPapers"
+    url: https://philpeople.org/profiles/mete-han-ariturk
+  - ad: "Web of Science"
+    icon: academicons/researcherid
+    alt: "R-9282-2018"
+    url: https://www.webofscience.com/wos/author/record/R-9282-2018
+  - ad: "Scopus"
+    icon: academicons/scopus
+    alt: "57194588795"
+    url: https://www.scopus.com/authid/detail.uri?authorId=57194588795
+  - ad: "YÖK Akademik"
+    icon: hero/building-library
+    alt: ""
+    url: https://akademik.yok.gov.tr/academician-details?authorGuidId=290DCA069405659D
 ---
 
 ## Adres
@@ -18,6 +51,12 @@ Gazlıgöl Yolu, 03200 Afyonkarahisar
 ## E-posta
 
 [mariturk@aku.edu.tr](mailto:mariturk@aku.edu.tr)
+
+## Mesaj Gönderin
+
+Bu formla gönderdiğiniz mesaj doğrudan AKÜ e-posta adresime ulaşır; yanıtım yazdığınız adrese gelir.
+
+{{< iletisim-formu >}}
 
 ## Görüşme Saatleri
 
@@ -34,10 +73,4 @@ Bu saatlerde 209 numaralı odama gelebilirsiniz. Başka bir saat için önceden 
 
 ## Akademik Profiller
 
-- [ORCID](https://orcid.org/0000-0003-3773-9610)
-- [Google Akademik](https://scholar.google.com/citations?user=y1ERKLUAAAAJ)
-- [PhilPeople / PhilPapers](https://philpeople.org/profiles/mete-han-ariturk)
-- [Academia.edu](https://afyonkocatepe.academia.edu/metehanariturk)
-- [Web of Science (ResearcherID R-9282-2018)](https://www.webofscience.com/wos/author/record/R-9282-2018)
-- [Scopus (57194588795)](https://www.scopus.com/authid/detail.uri?authorId=57194588795)
-- [YÖK Akademik](https://akademik.yok.gov.tr/academician-details?authorGuidId=290DCA069405659D)
+{{< profiller >}}
