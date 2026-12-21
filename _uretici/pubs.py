@@ -87,9 +87,9 @@ PUBS = [
       title="Çocukluk Felsefesi",
       book="Farklı Perspektiflerden Çocukluk ve Sosyolojisi", eds="L. Eraslan", single_ed=True, pp="93–109", publisher="Vize Yayıncılık", cites=13),
  # --- Editörlük
- dict(slug="edebiyatin-felsefi-yuzleri", en_title='The Philosophical Faces of Literature', cat="editorluk", date="2022-01-03", authors=["Emine Cengiz", ME],
-      title="Edebiyatın Felsefi Yüzleri", venue_tr="Editör. Nobel Akademik Yayıncılık",
-      venue_en="Editor. Nobel Akademik Yayıncılık", pubtype="book"),
+ dict(slug="edebiyatin-felsefi-yuzleri", en_title='The Philosophical Faces of Literature', cat="editorluk", date="2022-01-03", authors=["Emine Cengiz", ME], goster=[ME],
+      title="Edebiyatın Felsefi Yüzleri", venue_tr="Editör (Emine Cengiz ile birlikte). Nobel Akademik Yayıncılık",
+      venue_en="Editor (with Emine Cengiz). Nobel Akademik Yayıncılık", pubtype="book"),
  dict(slug="deu-edebiyat-dergisi-2020-2022", cat="editorluk", dergi=True, date="2022-01-01", authors=[ME],
       title_tr="Dokuz Eylül Üniversitesi Edebiyat Fakültesi Dergisi (Cilt 7–9, 2020–2022)",
       title_en="Dokuz Eylül University Journal of Humanities (Vols. 7–9, 2020–2022)",
