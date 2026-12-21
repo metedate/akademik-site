@@ -86,6 +86,21 @@ ENDEKS = {
  "human-emancipation-technology": ["AHCI", "Scopus", "ERIH PLUS", "The Philosopher's Index"],
  "teknoloji-caginda-rasyonalite": ["TR Dizin", "The Philosopher's Index", "MLA International Bibliography", "Index Copernicus"],
 }
+# Kitap ve bölümler: basılı ISBN (yayın PDF'lerinin künye sayfalarından; Pogge: Drive ana klasördeki tam dosya)
+ISBN = {"bulut-atlasi": "978-625-427-728-3", "edebiyatin-felsefi-yuzleri": "978-625-427-728-3",
+        "cocukluk-felsefesi": "978-605-9278-01-0", "cocukluk-kavraminin-dusunsel-temelleri": "978-975-06-4124-4",
+        "ekofeminist-teori": "978-625-393-389-0", "iklim-krizindeki-etik-guclukler": "978-625-393-389-0",
+        "hoover-machiavelli-mansfield": "978-625-8365-78-8", "ibn-haldun-toplum-sozlesmesi": "978-625-439-429-4",
+        "klu-ansiklopedi-maddeleri": "978-625-8393-52-1", "neden-dusunmeliyiz": "978-625-7952-94-1",
+        "normatif-felsefeden-real-politige": "978-625-7906-09-8", "pogge-rawls": "978-625-8393-54-5",
+        "revisiting-kuhn": "978-3-631-78129-6"}
+def satis(slug):
+    n = ISBN[slug].replace("-", "")
+    if n.startswith("9783"):  # yabancı yayınevi
+        return [("Amazon", f"https://www.amazon.com/s?k={n}")]
+    return [("Amazon", f"https://www.amazon.com.tr/s?k={n}"),
+            ("Kitapyurdu", f"https://www.kitapyurdu.com/index.php?route=product/search&filter_name={n}"),
+            ("D&R", f"https://www.dr.com.tr/search?q={n}")]
 def pub_page(p, lang):
     title = p.get("title_"+lang, p.get("title"))
     authors = "\n".join(f"  - {q(a)}" for a in p["authors"])
@@ -101,6 +116,8 @@ def pub_page(p, lang):
     pdf = os.path.join(SITE, "static", "yayin", p["slug"] + ".pdf")
     if os.path.exists(pdf):
         links = (links or "links:\n") + f"  - type: pdf\n    url: /yayin/{p['slug']}.pdf\n"
+    if p["slug"] in ISBN:
+        links = (links or "links:\n") + "".join(f"  - type: site\n    url: {q(u)}\n    label: {q(l)}\n    icon: hero/shopping-cart\n" for l, u in satis(p["slug"]))
     # Google Akademik etiketleri yalnız eserin kendi dilindeki sayfada (aynı eser iki kez dizinlenmesin);
     # çeviri, editörlük ve yalnız özeti basılmış bildiri için hiç verilmez.
     own = "tr" if (p.get("en_title") or p.get("title_tr")) else "en"
@@ -120,6 +137,8 @@ def pub_page(p, lang):
                 body.append(f"## {h}\n\n{txt}" + (f"\n\n*{kh}:* {kw}" if kw else ""))
     if p["slug"] in ENDEKS:
         body.insert(0, f"**{'Endeksler' if lang == 'tr' else 'Indexed in'}:** " + ", ".join(ENDEKS[p["slug"]]))
+    if p["slug"] in ISBN:
+        body.insert(0, f"**ISBN:** {ISBN[p['slug']]}")
     if os.path.exists(pdf):
         body.append(f"[{'PDF Olarak İndir' if lang == 'tr' else 'Download PDF'}](/yayin/{p['slug']}.pdf)")
     if p.get("en_title") and lang == "en":
