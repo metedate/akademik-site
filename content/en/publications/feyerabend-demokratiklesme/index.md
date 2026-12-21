@@ -20,6 +20,11 @@ ld_authors:
   - "Mehmet Büyüktuncay"
   - "Mete Han Arıtürk"
 links:
+  - type: doi
+    url: https://doi.org/10.5281/zenodo.25460865
+  - type: site
+    url: https://dergipark.org.tr/tr/pub/kilikya/issue/87815/1493961
+    label: "Journal Page"
   - type: pdf
     url: /yayin/feyerabend-demokratiklesme.pdf
 ---

@@ -18,6 +18,8 @@ ld_authors:
   - "Emine Cengiz"
   - "Mete Han Arıtürk"
 links:
+  - type: doi
+    url: https://doi.org/10.5281/zenodo.25460935
   - type: pdf
     url: /yayin/edebiyatin-felsefi-yuzleri.pdf
 ---

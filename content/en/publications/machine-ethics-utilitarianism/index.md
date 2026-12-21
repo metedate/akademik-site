@@ -25,6 +25,8 @@ ld_lang: en
 ld_authors:
   - "Mete Han Arıtürk"
 links:
+  - type: doi
+    url: https://doi.org/10.5281/zenodo.25460911
   - type: pdf
     url: /yayin/machine-ethics-utilitarianism.pdf
 ---

@@ -17,6 +17,8 @@ ld_lang: tr
 ld_authors:
   - "Mete Han Arıtürk"
 links:
+  - type: doi
+    url: https://doi.org/10.5281/zenodo.25460887
   - type: pdf
     url: /yayin/hoover-machiavelli-mansfield.pdf
 ---

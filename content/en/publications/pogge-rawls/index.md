@@ -19,6 +19,8 @@ ld_authors:
   - "Mete Han Arıtürk"
   - "Kurtul Gülenç"
 links:
+  - type: doi
+    url: https://doi.org/10.5281/zenodo.25460877
   - type: pdf
     url: /yayin/pogge-rawls.pdf
 ---

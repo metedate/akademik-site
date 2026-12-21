@@ -27,6 +27,11 @@ ld_lang: en
 ld_authors:
   - "Mete Han Arıtürk"
 links:
+  - type: doi
+    url: https://doi.org/10.5281/zenodo.25460855
+  - type: site
+    url: https://dergipark.org.tr/en/pub/kilikya/article/1772285
+    label: "Journal Page"
   - type: pdf
     url: /yayin/rousseau-freedom-art.pdf
 ---
