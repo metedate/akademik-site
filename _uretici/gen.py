@@ -103,6 +103,7 @@ KATALOG = {"revisiting-kuhn": ("https://search.worldcat.org/title/1105199867", "
            "cocukluk-felsefesi": MK(2150793),
            "hoover-machiavelli-mansfield": MK(2865687),
            "ibn-haldun-toplum-sozlesmesi": MK(2687188), "klu-ansiklopedi-maddeleri": MK(3496230),
+           "neden-dusunmeliyiz": MK(3159052),
            "ekofeminist-teori": MK(3108752), "iklim-krizindeki-etik-guclukler": MK(3108752)}
 KATALOG_BASKI = {"ibn-haldun-toplum-sozlesmesi": (" (1. Baskı)", " (1st Edition)")}
 # Yalnız yayının kendi sayfasında görünen ek bağlantılar: (TR etiket, EN etiket, adres, simge)
