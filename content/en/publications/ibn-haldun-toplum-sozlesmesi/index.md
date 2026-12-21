@@ -24,5 +24,3 @@ links:
 *English title:* Thinking Ibn Khaldun's Political Vision through Social Contract Theory
 
 [Download PDF](/yayin/ibn-haldun-toplum-sozlesmesi.pdf)
-
-Citations: 1

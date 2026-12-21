@@ -31,5 +31,3 @@ links:
 ---
 
 [PDF Olarak İndir](/yayin/bulut-atlasi.pdf)
-
-Atıf Sayısı: 1

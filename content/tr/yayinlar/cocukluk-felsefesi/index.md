@@ -31,5 +31,3 @@ links:
 ---
 
 [PDF Olarak İndir](/yayin/cocukluk-felsefesi.pdf)
-
-Atıf Sayısı: 13

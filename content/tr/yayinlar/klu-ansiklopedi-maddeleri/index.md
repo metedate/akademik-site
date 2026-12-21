@@ -29,5 +29,3 @@ links:
 ---
 
 [PDF Olarak İndir](/yayin/klu-ansiklopedi-maddeleri.pdf)
-
-Atıf Sayısı: 1

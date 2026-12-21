@@ -34,5 +34,3 @@ links:
 ---
 
 [PDF Olarak İndir](/yayin/pogge-rawls.pdf)
-
-Atıf Sayısı: 1

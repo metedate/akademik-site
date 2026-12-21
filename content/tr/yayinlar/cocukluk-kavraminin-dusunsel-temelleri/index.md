@@ -31,5 +31,3 @@ links:
 ---
 
 [PDF Olarak İndir](/yayin/cocukluk-kavraminin-dusunsel-temelleri.pdf)
-
-Atıf Sayısı: 2

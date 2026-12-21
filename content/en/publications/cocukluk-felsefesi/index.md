@@ -24,5 +24,3 @@ links:
 *English title:* Philosophy of Childhood
 
 [Download PDF](/yayin/cocukluk-felsefesi.pdf)
-
-Citations: 13

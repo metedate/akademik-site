@@ -35,5 +35,3 @@ This study investigates the extent of Axel Honneth's philosophy shaped by the th
 *Keywords:* Axel Honneth, Critical Theory, Normative Reconstruction, Theory of Recognition, Redistribution, Social Pathologies
 
 [Download PDF](/yayin/doktora-tezi-honneth.pdf)
-
-Citations: 10

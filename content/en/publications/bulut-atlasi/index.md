@@ -24,5 +24,3 @@ links:
 *English title:* Eternal Recurrence and Will to Power in Cloud Atlas: Recurring Lives, Recurring Times
 
 [Download PDF](/yayin/bulut-atlasi.pdf)
-
-Citations: 1

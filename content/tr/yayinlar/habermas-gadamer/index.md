@@ -46,5 +46,3 @@ This study aims to compare the hermeneutical perspectives of Jürgen Habermas an
 *Keywords:* Habermas, Gadamer, critical theory, hermeneutics, tradition
 
 [PDF Olarak İndir](/yayin/habermas-gadamer.pdf)
-
-Atıf Sayısı: 7

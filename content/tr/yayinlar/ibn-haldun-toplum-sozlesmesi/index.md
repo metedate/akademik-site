@@ -31,5 +31,3 @@ links:
 ---
 
 [PDF Olarak İndir](/yayin/ibn-haldun-toplum-sozlesmesi.pdf)
-
-Atıf Sayısı: 1

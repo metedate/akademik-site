@@ -79,8 +79,6 @@ def pub_page(p, lang):
         body.insert(0, f"*English title:* {p['en_title']}")
     if p.get("ozet"):
         body.insert(0, "Bu çalışmanın yalnız özeti yayımlanmıştır (kongre özet kitabı)." if lang == "tr" else "Only the abstract of this paper was published (conference book of abstracts).")
-    if p.get("cites"):
-        body.append(f"Atıf Sayısı: {p['cites']}" if lang == "tr" else f"Citations: {p['cites']}")
     return f"""---
 title: {q(title)}
 authors:

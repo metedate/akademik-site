@@ -24,5 +24,3 @@ links:
 *English title:* Ecofeminist Theory and Ecological Transformation: The Relationship between Women and Nature
 
 [Download PDF](/yayin/ekofeminist-teori.pdf)
-
-Citations: 1

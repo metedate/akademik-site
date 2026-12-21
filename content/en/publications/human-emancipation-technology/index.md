@@ -47,5 +47,3 @@ In the paper “The ‘Bubbling Up’ of Subterranean Politics in Europe”, whi
 *Keywords:* technology, rationality, freedom, enframing, criticism, revolt movements, Internet, politics
 
 [Download PDF](/yayin/human-emancipation-technology.pdf)
-
-Citations: 10

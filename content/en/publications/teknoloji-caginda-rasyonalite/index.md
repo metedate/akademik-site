@@ -52,5 +52,3 @@ There is a fundamental problem that has to be solved: if we declare only the val
 *Keywords:* Technology, Knowledge, Criticism, Practice, Capitalist Society, Politics, Rationality
 
 [Download PDF](/yayin/teknoloji-caginda-rasyonalite.pdf)
-
-Citations: 33

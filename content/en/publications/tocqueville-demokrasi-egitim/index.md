@@ -37,5 +37,3 @@ This study analyzes Alexis de Tocqueville's understanding of democracy and educa
 *Keywords:* Tocqueville, democracy, education, equality, liberty, individuality
 
 [Download PDF](/yayin/tocqueville-demokrasi-egitim.pdf)
-
-Citations: 1

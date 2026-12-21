@@ -31,5 +31,3 @@ links:
 ---
 
 [PDF Olarak İndir](/yayin/ekofeminist-teori.pdf)
-
-Atıf Sayısı: 1

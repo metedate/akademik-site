@@ -42,5 +42,3 @@ This study analyzes the evolution of bourgeois culture into a fascist conception
 *Keywords:* Affirmative Culture, Fascist Art, Herbert Marcuse, Mephisto, Ideology
 
 [Download PDF](/yayin/marcuse-mefisto.pdf)
-
-Citations: 2
