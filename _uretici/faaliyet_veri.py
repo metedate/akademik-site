@@ -60,30 +60,30 @@ GOREV = {
 
 YURTDISI = {
  "tr": [
-  "KU Leuven, Belçika",
-  "35. Uluslararası Hegel Kongresi, International Hegel Society, Tiflis, Gürcistan (2024)",
-  "Batum Şota Rustaveli Devlet Üniversitesi, Felsefe Bölümü ve Kütüphanesi, Batum, Gürcistan (2021)",
-  "Ruhr-Universität Bochum, Forschungszentrum für Klassische Deutsche Philosophie / Hegel-Archiv, Bochum, Almanya (2018)",
-  "Universität Stuttgart, Institut für Philosophie, Stuttgart, Almanya (2018)",
-  "23rd Days of Frane Petrić, The Man-Made World Symposium, Cres, Hırvatistan (2014)",
+  "Misafir Araştırmacı, KU Leuven, Belçika",
+  "Davetli Konuşmacı, 35. Uluslararası Hegel Kongresi, International Hegel Society, Tiflis, Gürcistan (2024)",
+  "Misafir Araştırmacı, Batum Şota Rustaveli Devlet Üniversitesi, Felsefe Bölümü ve Kütüphanesi, Batum, Gürcistan (2021)",
+  "Misafir Araştırmacı, Ruhr-Universität Bochum, Forschungszentrum für Klassische Deutsche Philosophie / Hegel-Archiv, Bochum, Almanya (2018)",
+  "Misafir Araştırmacı, Universität Stuttgart, Institut für Philosophie, Stuttgart, Almanya (2018)",
+  "Bildiri Sunumu, 23rd Days of Frane Petrić, The Man-Made World Symposium, Cres, Hırvatistan (2014)",
  ],
  "en": [
-  "KU Leuven, Belgium",
-  "35th International Hegel Congress, International Hegel Society, Tbilisi, Georgia (2024)",
-  "Batumi Shota Rustaveli State University, Department of Philosophy and Library, Batumi, Georgia (2021)",
-  "Ruhr-Universität Bochum, Forschungszentrum für Klassische Deutsche Philosophie / Hegel-Archiv, Bochum, Germany (2018)",
-  "Universität Stuttgart, Institut für Philosophie, Stuttgart, Germany (2018)",
-  "23rd Days of Frane Petrić, The Man-Made World Symposium, Cres, Croatia (2014)",
+  "Visiting Scholar, KU Leuven, Belgium",
+  "Invited Speaker, 35th International Hegel Congress, International Hegel Society, Tbilisi, Georgia (2024)",
+  "Visiting Scholar, Batumi Shota Rustaveli State University, Department of Philosophy and Library, Batumi, Georgia (2021)",
+  "Visiting Scholar, Ruhr-Universität Bochum, Forschungszentrum für Klassische Deutsche Philosophie / Hegel-Archiv, Bochum, Germany (2018)",
+  "Visiting Scholar, Universität Stuttgart, Institut für Philosophie, Stuttgart, Germany (2018)",
+  "Paper Presentation, 23rd Days of Frane Petrić, The Man-Made World Symposium, Cres, Croatia (2014)",
  ],
 }
 
 ODUL = {
  "tr": [
-  "Akademik Teşvik Ödeneği, Dokuz Eylül Üniversitesi (2022 faaliyet yılı)",
+  "Akademik Teşvik Ödeneği, Dokuz Eylül Üniversitesi (2022 Faaliyet Yılı)",
   "TÜBİTAK ULAKBİM Uluslararası Bilimsel Yayınları Teşvik (UBYT) Programı: \"Is Human Emancipation through Technology Possible?\", *Synthesis Philosophica* (2017)",
  ],
  "en": [
-  "Academic Incentive Award, Dokuz Eylül University (2022 activity year)",
+  "Academic Incentive Award, Dokuz Eylül University (2022 Activity Year)",
   "TÜBİTAK ULAKBİM Incentive Programme for International Scientific Publications (UBYT): \"Is Human Emancipation through Technology Possible?\", *Synthesis Philosophica* (2017)",
  ],
 }

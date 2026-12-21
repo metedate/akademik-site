@@ -39,12 +39,12 @@ sections:
         </details>
         <details class="cv-detay"><summary>Academic Activities Abroad</summary>
 
-        - KU Leuven, Belgium
-        - 35th International Hegel Congress, International Hegel Society, Tbilisi, Georgia (2024)
-        - Batumi Shota Rustaveli State University, Department of Philosophy and Library, Batumi, Georgia (2021)
-        - Ruhr-Universität Bochum, Forschungszentrum für Klassische Deutsche Philosophie / Hegel-Archiv, Bochum, Germany (2018)
-        - Universität Stuttgart, Institut für Philosophie, Stuttgart, Germany (2018)
-        - 23rd Days of Frane Petrić, The Man-Made World Symposium, Cres, Croatia (2014)
+        - Visiting Scholar, KU Leuven, Belgium
+        - Invited Speaker, 35th International Hegel Congress, International Hegel Society, Tbilisi, Georgia (2024)
+        - Visiting Scholar, Batumi Shota Rustaveli State University, Department of Philosophy and Library, Batumi, Georgia (2021)
+        - Visiting Scholar, Ruhr-Universität Bochum, Forschungszentrum für Klassische Deutsche Philosophie / Hegel-Archiv, Bochum, Germany (2018)
+        - Visiting Scholar, Universität Stuttgart, Institut für Philosophie, Stuttgart, Germany (2018)
+        - Paper Presentation, 23rd Days of Frane Petrić, The Man-Made World Symposium, Cres, Croatia (2014)
 
         </details>
         <details class="cv-detay"><summary>Administrative and Editorial Roles</summary>
@@ -58,9 +58,9 @@ sections:
         </details>
         <details class="cv-detay"><summary>Supervised Theses</summary>
 
-        - Ceren Boyacı, *An inquiry into parenting styles and children's identity development in the context of digitalisation*, MA, Afyon Kocatepe University, Sociology (2026)
-        - Betül Zehra Akkoç, *Cognitive development and language in the philosophy of childhood: An analysis through Matthews and Piaget*, MA, Afyon Kocatepe University, Philosophy (In Progress)
-        - Yücel Emre Er, *Dialectical human and dialectical nature in Merleau-Ponty's philosophy: The human–nature relation*, MA, Afyon Kocatepe University, Philosophy (In Progress)
+        - Ceren Boyacı, *An Inquiry into Parenting Styles and Children's Identity Development in the Context of Digitalisation*, MA, Afyon Kocatepe University, Sociology (2026)
+        - Betül Zehra Akkoç, *Cognitive Development and Language in the Philosophy of Childhood: An Analysis through Matthews and Piaget*, MA, Afyon Kocatepe University, Philosophy (In Progress)
+        - Yücel Emre Er, *Dialectical Human and Dialectical Nature in Merleau-Ponty's Philosophy: The Human–Nature Relation*, MA, Afyon Kocatepe University, Philosophy (2026)
 
         </details>
         <details class="cv-detay"><summary>Teaching</summary>

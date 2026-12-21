@@ -157,21 +157,12 @@ sections:
     content:
       title: "Academic Activities Abroad"
       text: |-
-        - KU Leuven, Belgium
-        - 35th International Hegel Congress, International Hegel Society, Tbilisi, Georgia (2024)
-        - Batumi Shota Rustaveli State University, Department of Philosophy and Library, Batumi, Georgia (2021)
-        - Ruhr-Universität Bochum, Forschungszentrum für Klassische Deutsche Philosophie / Hegel-Archiv, Bochum, Germany (2018)
-        - Universität Stuttgart, Institut für Philosophie, Stuttgart, Germany (2018)
-        - 23rd Days of Frane Petrić, The Man-Made World Symposium, Cres, Croatia (2014)
-    design:
-      columns: '2'
-  - block: markdown
-    id: odul
-    content:
-      title: "Awards and Incentives"
-      text: |-
-        - Academic Incentive Award, Dokuz Eylül University (2022 activity year)
-        - TÜBİTAK ULAKBİM Incentive Programme for International Scientific Publications (UBYT): "Is Human Emancipation through Technology Possible?", *Synthesis Philosophica* (2017)
+        - Visiting Scholar, KU Leuven, Belgium
+        - Invited Speaker, 35th International Hegel Congress, International Hegel Society, Tbilisi, Georgia (2024)
+        - Visiting Scholar, Batumi Shota Rustaveli State University, Department of Philosophy and Library, Batumi, Georgia (2021)
+        - Visiting Scholar, Ruhr-Universität Bochum, Forschungszentrum für Klassische Deutsche Philosophie / Hegel-Archiv, Bochum, Germany (2018)
+        - Visiting Scholar, Universität Stuttgart, Institut für Philosophie, Stuttgart, Germany (2018)
+        - Paper Presentation, 23rd Days of Frane Petrić, The Man-Made World Symposium, Cres, Croatia (2014)
     design:
       columns: '2'
 ---
