@@ -41,6 +41,9 @@ links:
   - icon: hero/building-library
     url: https://akademik.yok.gov.tr/academician-details?authorGuidId=290DCA069405659D
     label: YÖK Akademik
+  - icon: hero/academic-cap
+    url: https://bys.aku.edu.tr/cv.php?cvGonder=90d3688f3fd76f8ce3abce6dc54666f22939d8de
+    label: AKÜ Akademik Sayfa
   - icon: hero/book-open
     url: https://dergipark.org.tr/tr/pub/@metehanariturk
     label: DergiPark

@@ -23,6 +23,7 @@ PROFILES = [  # (ad TR, ad EN, simge, alt yazı, adres)
  ("TR Dizin", "TR Dizin", "hero/document-magnifying-glass", "", "https://search.trdizin.gov.tr/tr/yazar/detay/858741"),
  ("OpenAlex", "OpenAlex", "academicons/open-data", "", "https://openalex.org/authors/A5077084680"),
  ("LinkedIn", "LinkedIn", "brands/linkedin", "", "https://www.linkedin.com/in/metehanariturk/"),
+ ("Instagram", "Instagram", "brands/instagram", "@metehanariturk", "https://www.instagram.com/metehanariturk/"),
 ]
 T = {
  "tr": dict(slug="iletisim", title="İletişim", oh="Görüşme Saatleri", hours=["Çarşamba 12.00–13.00", "Perşembe 12.00–13.00"],
