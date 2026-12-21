@@ -34,22 +34,26 @@ interests:
 education:
   - degree: PhD in Philosophy
     institution: Dokuz Eylül University
+    year: "2015–2022"
     start: 2015-09-01
     end: 2022-01-28
     summary: |
       Dissertation: *Normative and Methodological Quest in the Critical Theory: Axel Honneth and the Debates on Recognition*. Advisor: Prof. Dr. Kubilay Aysevener.
   - degree: MA in Philosophy
     institution: Dokuz Eylül University
+    year: "2012–2015"
     start: 2012-09-01
     end: 2015-07-10
     summary: |
       Thesis: *Niccolò Machiavelli in the Context of Politics, Virtue and Liberty*. Advisor: Assoc. Prof. Kurtul Gülenç.
   - degree: BA in Philosophy
     institution: Ankara University
+    year: "2008–2012"
     start: 2008-09-01
     end: 2012-06-10
   - degree: Undergraduate Studies (Left)
     institution: Middle East Technical University
+    year: "2005–2008"
     start: 2005-09-01
     end: 2008-07-15
 

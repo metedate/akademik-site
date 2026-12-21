@@ -1,7 +1,6 @@
 - {id: toggle_navigation, translation: Toggle Navigation}
 - {id: on_this_page, translation: On This Page}
 - {id: back_to_top, translation: Back to Top}
-- {id: minute_read, translation: Min Read}
 - {id: edit_page, translation: Edit This Page}
 - {id: theme_selector, translation: Display Preferences}
 - {id: see_certificate, translation: See Certificate}
@@ -16,7 +15,6 @@
 - {id: block_contact_form_title, translation: Send Us a Message}
 - {id: open_access, translation: Open Access}
 - {id: award_level_honorable_mention, translation: Honorable Mention}
-- {id: last_updated, translation: Last Updated on}
 - {id: pub_paper_conference, translation: Conference Paper}
 - {id: pub_article_journal, translation: Journal Article}
 - {id: pub_chapter, translation: Book Section}

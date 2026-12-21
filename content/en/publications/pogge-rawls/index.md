@@ -1,4 +1,5 @@
 ---
+description: "Arıtürk, M. H., & Gülenç, K. (2023). Pogge'nin Rawls'u: Adaletin İzinde. In E. Yolsal Murteza (Ed.), Filozofların Filozofları (pp. 295–313). Pinhan Yayıncılık."
 translationKey: yayin-pogge-rawls
 title: "Pogge'nin Rawls'u: Adaletin İzinde"
 authors:
@@ -13,6 +14,15 @@ tags:
   - "Book Chapter"
 featured: false
 apa: "Arıtürk, M. H., & Gülenç, K. (2023). Pogge'nin Rawls'u: Adaletin İzinde. In E. Yolsal Murteza (Ed.), <i>Filozofların Filozofları</i> (pp. 295–313). Pinhan Yayıncılık."
+scholar:
+  - ["citation_title", "Pogge'nin Rawls'u: Adaletin İzinde"]
+  - ["citation_author", "Arıtürk, Mete Han"]
+  - ["citation_author", "Gülenç, Kurtul"]
+  - ["citation_publication_date", "2023"]
+  - ["citation_inbook_title", "Filozofların Filozofları"]
+  - ["citation_publisher", "Pinhan Yayıncılık"]
+  - ["citation_firstpage", "295"]
+  - ["citation_lastpage", "313"]
 ---
 
 Citations: 1

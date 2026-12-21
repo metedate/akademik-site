@@ -1,4 +1,5 @@
 ---
+description: "CV of Mete Han Arıtürk: education, academic positions, supervised theses, teaching, conference papers and talks. Available as a PDF."
 translationKey: ozgecmis
 title: "CV"
 date: 2026-12-20
@@ -13,11 +14,13 @@ sections:
       date_format: 'January 2006'
       is_education_first: false
   - block: markdown
+    id: diller
     content:
       title: "Languages"
       text: |-
         **English:** YDS 96.25 (2022)<br>**German:** Academic Reading Proficiency (Six Semesters of Language Study)<br>**Latin:** Basic (Two Semesters of Language Study)
   - block: markdown
+    id: ayrintili
     content:
       title: ''
       text: |-

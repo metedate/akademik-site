@@ -1,4 +1,5 @@
 ---
+description: "Journal articles, book chapters, translations, conference papers and theses by Mete Han Arıtürk, with abstracts, APA 7 citations and full texts."
 translationKey: yayinlar
 title: "Publications"
 type: landing

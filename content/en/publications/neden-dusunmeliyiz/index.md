@@ -1,4 +1,5 @@
 ---
+description: "Stanley, S. (2025). Neden Düşünmeliyiz? 3 Yaştan 11 Yaşa Kadar Felsefi Oyunlar (N. P. Boyacı, K. Gülenç, & M. H. Arıtürk, Trans.). Dinozor Çocuk. (Original work published 2012)"
 translationKey: yayin-neden-dusunmeliyiz
 title: "Neden Düşünmeliyiz? 3 Yaştan 11 Yaşa Kadar Felsefi Oyunlar"
 authors:
@@ -11,5 +12,9 @@ tags:
   - "Translation"
 featured: false
 apa: "Stanley, S. (2025). <i>Neden Düşünmeliyiz? 3 Yaştan 11 Yaşa Kadar Felsefi Oyunlar</i> (N. P. Boyacı, K. Gülenç, & M. H. Arıtürk, Trans.). Dinozor Çocuk. (Original work published 2012)"
+scholar:
+  - ["citation_title", "Neden Düşünmeliyiz? 3 Yaştan 11 Yaşa Kadar Felsefi Oyunlar"]
+  - ["citation_author", "Stanley, Sara"]
+  - ["citation_publication_date", "2025"]
 ---
 

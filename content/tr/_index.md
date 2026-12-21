@@ -1,4 +1,5 @@
 ---
+description: "Doç. Dr. Mete Han Arıtürk, Afyon Kocatepe Üniversitesi Felsefe Bölümü. Toplum ve siyaset felsefesi, eleştirel teori, teknoloji ve çocukluk felsefesi."
 title: ''
 summary: ''
 date: 2026-12-20

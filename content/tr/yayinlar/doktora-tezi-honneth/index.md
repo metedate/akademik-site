@@ -1,4 +1,5 @@
 ---
+description: "Arıtürk, M. H. (2022). Eleştirel Teori'de Normatif ve Metodolojik Arayışlar: Axel Honneth ve Tanınma Tartışmaları [Doktora tezi, Dokuz Eylül Üniversitesi]."
 translationKey: yayin-doktora-tezi-honneth
 title: "Eleştirel Teori'de Normatif ve Metodolojik Arayışlar: Axel Honneth ve Tanınma Tartışmaları"
 authors:
@@ -11,6 +12,11 @@ tags:
   - "Tez"
 featured: false
 apa: "Arıtürk, M. H. (2022). <i>Eleştirel Teori'de Normatif ve Metodolojik Arayışlar: Axel Honneth ve Tanınma Tartışmaları</i> [Doktora tezi, Dokuz Eylül Üniversitesi]."
+scholar:
+  - ["citation_title", "Eleştirel Teori'de Normatif ve Metodolojik Arayışlar: Axel Honneth ve Tanınma Tartışmaları"]
+  - ["citation_author", "Arıtürk, Mete Han"]
+  - ["citation_publication_date", "2022"]
+  - ["citation_dissertation_institution", "Dokuz Eylül Üniversitesi"]
 ---
 
 Atıf Sayısı: 10

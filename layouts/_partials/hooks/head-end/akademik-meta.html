@@ -1,0 +1,35 @@
+{{- /* Google Akademik künye etiketleri ve yapılandırılmış veri */ -}}
+{{- with .Params.scholar }}
+  {{- range . }}
+<meta name="{{ index . 0 }}" content="{{ index . 1 }}">
+  {{- end }}
+<meta name="citation_language" content="{{ $.Site.Language.Lang }}">
+<meta name="citation_abstract_html_url" content="{{ $.Permalink }}">
+{{- $authors := slice }}
+{{- range . }}{{ if eq (index . 0) "citation_author" }}{{ $authors = $authors | append (dict "@type" "Person" "name" (index . 1)) }}{{ end }}{{ end }}
+{{- $ld := dict "@context" "https://schema.org" "@type" "ScholarlyArticle" "headline" $.Title "name" $.Title "author" $authors "datePublished" ($.Date.Format "2006") "url" $.Permalink "inLanguage" $.Site.Language.Lang }}
+{{- range . }}{{ if eq (index . 0) "citation_doi" }}{{ $ld = merge $ld (dict "sameAs" (printf "https://doi.org/%s" (index . 1))) }}{{ end }}{{ end }}
+<script type="application/ld+json">{{ $ld | jsonify | safeJS }}</script>
+{{- end }}
+{{- if .IsHome }}
+{{- $tr := eq .Site.Language.Lang "tr" }}
+{{- $person := dict
+  "@context" "https://schema.org"
+  "@type" "Person"
+  "name" "Mete Han Arıtürk"
+  "honorificPrefix" (cond $tr "Doç. Dr." "Assoc. Prof.")
+  "jobTitle" (cond $tr "Doçent" "Associate Professor")
+  "affiliation" (dict "@type" "CollegeOrUniversity" "name" (cond $tr "Afyon Kocatepe Üniversitesi" "Afyon Kocatepe University"))
+  "email" "mailto:mariturk@aku.edu.tr"
+  "url" .Permalink
+  "sameAs" (slice
+    "https://orcid.org/0000-0003-3773-9610"
+    "https://scholar.google.com/citations?user=y1ERKLUAAAAJ"
+    "https://philpeople.org/profiles/mete-han-ariturk"
+    "https://afyonkocatepe.academia.edu/metehanariturk"
+    "https://www.webofscience.com/wos/author/record/R-9282-2018"
+    "https://www.scopus.com/authid/detail.uri?authorId=57194588795"
+    "https://akademik.yok.gov.tr/AkademikArama/AkademisyenGorevOgrenimBilgileri?islem=direct&authorId=290DCA069405659D")
+}}
+<script type="application/ld+json">{{ $person | jsonify | safeJS }}</script>
+{{- end }}

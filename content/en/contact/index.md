@@ -1,4 +1,8 @@
 ---
+show_date: false
+reading_time: false
+share: false
+description: "Contact Mete Han Arıtürk: institutional address, e-mail, office hours and academic profiles."
 translationKey: iletisim
 title: "Contact"
 date: 2026-12-20

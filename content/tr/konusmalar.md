@@ -1,10 +1,14 @@
 ---
+show_date: false
+reading_time: false
+share: false
+description: "Mete Han Arıtürk'ün davetli konuşmaları, panelleri ve seminerleri."
 translationKey: konusmalar
 title: Konuşmalar
 date: 2026-12-20
 ---
 
-## Davetli konuşmalar
+## Davetli Konuşmalar
 
 - **2026.** Mutlak Ötekiden Trajik Öncüye: Honneth'in Hobbes Okumasında Conatus ve Tanınma Diyalektiği. Politik Felsefe Günleri 6: Çağımız ve Thomas Hobbes, MSGSÜ ve İstanbul Üniversitesi Felsefe Bölümleri, İstanbul, 20 Nisan 2026.
 - **2024.** The Normative Reconstruction of Freedom: Honneth's Dialogue with Hegel on the Ethical State. 35th International Hegel Congress, International Hegel Society, Tiflis, 30 Eylül – 4 Ekim 2024.

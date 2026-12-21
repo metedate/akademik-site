@@ -1,4 +1,5 @@
 ---
+description: "Arıtürk, M. H. (2023). Machine Ethics and Utilitarianism: Social and Philosophical Implications of Artificial Intelligence. Latin American International Congress on Social Sciences and Humanities-V içinde (s. 103). IKSAD."
 translationKey: yayin-machine-ethics-utilitarianism
 title: "Machine Ethics and Utilitarianism: Social and Philosophical Implications of Artificial Intelligence"
 authors:
@@ -12,5 +13,12 @@ tags:
   - "Bildiri"
 featured: false
 apa: "Arıtürk, M. H. (2023). Machine Ethics and Utilitarianism: Social and Philosophical Implications of Artificial Intelligence. <i>Latin American International Congress on Social Sciences and Humanities-V</i> içinde (s. 103). IKSAD."
+scholar:
+  - ["citation_title", "Machine Ethics and Utilitarianism: Social and Philosophical Implications of Artificial Intelligence"]
+  - ["citation_author", "Arıtürk, Mete Han"]
+  - ["citation_publication_date", "2023"]
+  - ["citation_conference_title", "Latin American International Congress on Social Sciences and Humanities-V"]
+  - ["citation_publisher", "IKSAD"]
+  - ["citation_firstpage", "103"]
 ---
 

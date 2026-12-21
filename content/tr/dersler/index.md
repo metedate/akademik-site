@@ -1,4 +1,8 @@
 ---
+show_date: false
+reading_time: false
+share: false
+description: "Mete Han Arıtürk'ün Afyon Kocatepe Üniversitesi'nde verdiği dersler, görüşme saatleri ve öğrencilere açık ders notları."
 translationKey: dersler
 title: "Dersler"
 date: 2026-12-20
@@ -25,9 +29,9 @@ Görüşme için bu saatlerde odama gelebilir ya da mariturk@aku.edu.tr adresine
 
 ## Ders Notları
 
-Notlar yalnız AKÜ öğrencilerine açık. Okul e-posta adresinizi (ad.soyad@usr.aku.edu.tr) yazın, adresinize gelen 6 haneli kodu girin.
+Notlar yalnız AKÜ öğrencilerine açık. Okul e-posta adresinizi (`ad.soyad@usr.aku.edu.tr`) yazın, adresinize gelen 6 haneli kodu girin.
 
-Okul e-posta adresiniz yoksa [usrpostakayit.aku.edu.tr](https://usrpostakayit.aku.edu.tr/) adresinden alabilirsiniz. e-Devlet ile giriş yapıp formu doldurduğunuzda sistem ad.soyad@usr.aku.edu.tr biçiminde bir hesap açar; aynı adı taşıyan başka biri varsa adresin sonuna 1, 2 gibi bir sayı eklenir. Bu hesabı yalnız öğrenciliği süren öğrenciler alabilir.
+Okul e-posta adresiniz yoksa [usrpostakayit.aku.edu.tr](https://usrpostakayit.aku.edu.tr/) adresinden alabilirsiniz. e-Devlet ile giriş yapıp formu doldurduğunuzda sistem `ad.soyad@usr.aku.edu.tr` biçiminde bir hesap açar; aynı adı taşıyan başka biri varsa adresin sonuna 1, 2 gibi bir sayı eklenir. Bu hesabı yalnız öğrenciliği süren öğrenciler alabilir.
 
 <div id="notlar" class="not-kutu" style="max-width:32rem">
 <form id="f1" style="display:flex;gap:.5rem;flex-wrap:wrap">
@@ -49,14 +53,16 @@ var f1=document.getElementById('f1'),f2=document.getElementById('f2'),ep=documen
 function hata(h){ms.textContent=M[h==='alan'?'alan':h==='kod'?'yanlis':h==='kapali'?'kapali':'hata'];}
 f1.addEventListener('submit',function(e){e.preventDefault();var v=ep.value.trim().toLowerCase();
  if(!/@usr\.aku\.edu\.tr$/.test(v)){hata('alan');return;}
+ var b1=f1.querySelector('button');if(b1.disabled)return;b1.disabled=true;
  ms.textContent='…';
  fetch('/api/kod',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({eposta:v,dil:'tr'})})
- .then(function(r){return r.json();}).then(function(d){if(d.tamam){ms.textContent=M.gonderildi;f2.style.display='flex';kd.focus();}else hata(d.hata);}).catch(function(){hata();});});
+ .then(function(r){return r.json();}).then(function(d){if(d.tamam){ms.textContent=M.gonderildi;f2.style.display='flex';kd.focus();}else hata(d.hata);}).catch(function(){hata();}).then(function(){b1.disabled=false;});});
 f2.addEventListener('submit',function(e){e.preventDefault();
+ var b2=f2.querySelector('button');if(b2.disabled)return;b2.disabled=true;
  fetch('/api/dogrula',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({eposta:ep.value.trim().toLowerCase(),kod:kd.value.trim()})})
  .then(function(r){return r.json();}).then(function(d){if(!d.tamam){hata(d.hata);return;}
   ms.textContent='';ls.innerHTML='';if(!d.notlar.length){ms.textContent=M.bos;}
   d.notlar.forEach(function(x){var li=document.createElement('li'),a=document.createElement('a');a.href=x.url;a.textContent=x.ders;a.target='_blank';a.rel='noopener';li.appendChild(a);ls.appendChild(li);});
-  f1.style.display='none';f2.style.display='none';}).catch(function(){hata();});});
+  f1.style.display='none';f2.style.display='none';}).catch(function(){hata();}).then(function(){b2.disabled=false;});});
 })();
 </script>

@@ -7,6 +7,9 @@ tr:
   title: Mete Han Arıtürk
   params:
     description: "Doç. Dr. Mete Han Arıtürk, Afyon Kocatepe Üniversitesi Felsefe Bölümü. Yayınlar, atıflar, konuşmalar ve özgeçmiş."
+    hugoblox:
+      identity:
+        description: "Doç. Dr. Mete Han Arıtürk, Afyon Kocatepe Üniversitesi Felsefe Bölümü. Yayınlar, atıflar, konuşmalar ve özgeçmiş."
 en:
   locale: en-US
   label: English
@@ -14,4 +17,7 @@ en:
   weight: 2
   title: Mete Han Arıtürk
   params:
-    description: "Mete Han Arıtürk, Associate Professor of Philosophy at Afyon Kocatepe University. Publications, citations, talks and CV."
+    description: "Assoc. Prof. Mete Han Arıtürk, Department of Philosophy, Afyon Kocatepe University. Publications, citations, talks and CV."
+    hugoblox:
+      identity:
+        description: "Assoc. Prof. Mete Han Arıtürk, Department of Philosophy, Afyon Kocatepe University. Publications, citations, talks and CV."

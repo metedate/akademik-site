@@ -1,4 +1,5 @@
 ---
+description: "Mete Han Arıtürk'ün özgeçmişi: eğitim, akademik görevler, yönetilen tezler, verilen dersler, bildiriler ve konuşmalar. PDF olarak indirilebilir."
 translationKey: ozgecmis
 title: "Özgeçmiş"
 date: 2026-12-20
@@ -13,11 +14,13 @@ sections:
       date_format: 'January 2006'
       is_education_first: false
   - block: markdown
+    id: diller
     content:
       title: "Diller"
       text: |-
         **İngilizce:** YDS 96,25 (2022)<br>**Almanca:** Akademik Okuma Düzeyi (Altı Yarıyıl Dil Eğitimi)<br>**Latince:** Temel Düzey (İki Yarıyıl Dil Eğitimi)
   - block: markdown
+    id: ayrintili
     content:
       title: ''
       text: |-

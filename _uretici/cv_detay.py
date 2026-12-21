@@ -103,7 +103,7 @@ for lang, s in S.items():
     md = "".join(parts)
     p = os.path.join(SITE, TR_FILE[lang]); t = open(p, encoding="utf-8").read()
     # landing sayfası: blokların sonuna markdown bloğu ekle
-    block = "  - block: markdown\n    content:\n      title: ''\n      text: |-\n" + "".join("        " + l + "\n" if l else "\n" for l in md.splitlines()) + "    design:\n      columns: '1'\n"
+    block = "  - block: markdown\n    id: ayrintili\n    content:\n      title: ''\n      text: |-\n" + "".join("        " + l + "\n" if l else "\n" for l in md.splitlines()) + "    design:\n      columns: '1'\n"
     head, sep, rest = t.partition("---\n")
     fm, sep2, body = rest.partition("\n---\n")
     fm = fm.rstrip("\n") + "\n" + block.rstrip("\n")

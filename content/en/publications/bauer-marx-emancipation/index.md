@@ -1,4 +1,5 @@
 ---
+description: "Arıtürk, M. H. (2025). From Bauer's Critique to Marx's Vision: Redefining Emancipation in \"On the Jewish Question\". Beytulhikme An International Journal of Philosophy, 15(3), 1155–1174."
 translationKey: yayin-bauer-marx-emancipation
 title: "From Bauer's Critique to Marx's Vision: Redefining Emancipation in \"On the Jewish Question\""
 authors:
@@ -14,6 +15,16 @@ tags:
   - "Article"
 featured: true
 apa: "Arıtürk, M. H. (2025). From Bauer's Critique to Marx's Vision: Redefining Emancipation in \"On the Jewish Question\". <i>Beytulhikme An International Journal of Philosophy</i>, <i>15</i>(3), 1155–1174."
+scholar:
+  - ["citation_title", "From Bauer's Critique to Marx's Vision: Redefining Emancipation in \"On the Jewish Question\""]
+  - ["citation_author", "Arıtürk, Mete Han"]
+  - ["citation_publication_date", "2025"]
+  - ["citation_journal_title", "Beytulhikme An International Journal of Philosophy"]
+  - ["citation_volume", "15"]
+  - ["citation_issue", "3"]
+  - ["citation_firstpage", "1155"]
+  - ["citation_lastpage", "1174"]
+  - ["citation_pdf_url", "https://metehanariturk.com/yayin/bauer-marx-emancipation.pdf"]
 links:
   - type: pdf
     url: /yayin/bauer-marx-emancipation.pdf

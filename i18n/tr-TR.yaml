@@ -79,3 +79,5 @@
 - {id: all, translation: Tümü}
 - {id: browse, translation: Göz At}
 - {id: clear_filters, translation: Filtreleri Temizle}
+- {id: published_with, translation: '{hugoblox} ile yapıldı.'}
+- {id: poweredby_button, translation: 'Kendi Sitenizi Kurun →'}

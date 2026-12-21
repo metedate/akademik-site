@@ -20,14 +20,14 @@ T = {
 }
 
 NOTLAR = {
- "tr": dict(baslik="Ders Notları", aciklama="Notlar yalnız AKÜ öğrencilerine açık. Okul e-posta adresinizi (ad.soyad@usr.aku.edu.tr) yazın, adresinize gelen 6 haneli kodu girin.",
+ "tr": dict(baslik="Ders Notları", aciklama="Notlar yalnız AKÜ öğrencilerine açık. Okul e-posta adresinizi (`ad.soyad@usr.aku.edu.tr`) yazın, adresinize gelen 6 haneli kodu girin.",
    eposta="Okul E-posta Adresiniz", kodgonder="Kod Gönder", kod="Doğrulama Kodu", dogrula="Notları Aç",
    gonderildi="Kod gönderildi. Birkaç dakika içinde gelmezse spam (gereksiz) klasörüne bakın.",
    alan="Yalnız @usr.aku.edu.tr uzantılı öğrenci adresleri kabul ediliyor.", yanlis="Kod yanlış ya da süresi dolmuş. Yeni kod isteyebilirsiniz.",
    kapali="Not bölümü şu an hazırlanıyor.", hata="Bir sorun çıktı, biraz sonra yeniden deneyin.", bos="Henüz not eklenmedi.",
    yedek="Kod hiç gelmezse mariturk@aku.edu.tr adresine okul e-postanızdan yazabilirsiniz.",
-   hesap="Okul e-posta adresiniz yoksa [usrpostakayit.aku.edu.tr](https://usrpostakayit.aku.edu.tr/) adresinden alabilirsiniz. e-Devlet ile giriş yapıp formu doldurduğunuzda sistem ad.soyad@usr.aku.edu.tr biçiminde bir hesap açar; aynı adı taşıyan başka biri varsa adresin sonuna 1, 2 gibi bir sayı eklenir. Bu hesabı yalnız öğrenciliği süren öğrenciler alabilir.", dil="tr"),
- "en": dict(baslik="Lecture Notes", aciklama="The notes are open to AKÜ students only. Enter your university e-mail address (name.surname@usr.aku.edu.tr) and then the 6-digit code sent to it.",
+   hesap="Okul e-posta adresiniz yoksa [usrpostakayit.aku.edu.tr](https://usrpostakayit.aku.edu.tr/) adresinden alabilirsiniz. e-Devlet ile giriş yapıp formu doldurduğunuzda sistem `ad.soyad@usr.aku.edu.tr` biçiminde bir hesap açar; aynı adı taşıyan başka biri varsa adresin sonuna 1, 2 gibi bir sayı eklenir. Bu hesabı yalnız öğrenciliği süren öğrenciler alabilir.", dil="tr"),
+ "en": dict(baslik="Lecture Notes", aciklama="The notes are open to AKÜ students only. Enter your university e-mail address (`name.surname@usr.aku.edu.tr`) and then the 6-digit code sent to it.",
    eposta="University E-mail Address", kodgonder="Send Code", kod="Verification Code", dogrula="Open Notes",
    gonderildi="The code has been sent. If it does not arrive within a few minutes, check your spam folder.",
    alan="Only student addresses ending in @usr.aku.edu.tr are accepted.", yanlis="The code is wrong or has expired. You can request a new one.",
@@ -63,15 +63,17 @@ var f1=document.getElementById('f1'),f2=document.getElementById('f2'),ep=documen
 function hata(h){{ms.textContent=M[h==='alan'?'alan':h==='kod'?'yanlis':h==='kapali'?'kapali':'hata'];}}
 f1.addEventListener('submit',function(e){{e.preventDefault();var v=ep.value.trim().toLowerCase();
  if(!/@usr\\.aku\\.edu\\.tr$/.test(v)){{hata('alan');return;}}
+ var b1=f1.querySelector('button');if(b1.disabled)return;b1.disabled=true;
  ms.textContent='…';
  fetch('/api/kod',{{method:'POST',headers:{{'content-type':'application/json'}},body:JSON.stringify({{eposta:v,dil:'{n['dil']}'}})}})
- .then(function(r){{return r.json();}}).then(function(d){{if(d.tamam){{ms.textContent=M.gonderildi;f2.style.display='flex';kd.focus();}}else hata(d.hata);}}).catch(function(){{hata();}});}});
+ .then(function(r){{return r.json();}}).then(function(d){{if(d.tamam){{ms.textContent=M.gonderildi;f2.style.display='flex';kd.focus();}}else hata(d.hata);}}).catch(function(){{hata();}}).then(function(){{b1.disabled=false;}});}});
 f2.addEventListener('submit',function(e){{e.preventDefault();
+ var b2=f2.querySelector('button');if(b2.disabled)return;b2.disabled=true;
  fetch('/api/dogrula',{{method:'POST',headers:{{'content-type':'application/json'}},body:JSON.stringify({{eposta:ep.value.trim().toLowerCase(),kod:kd.value.trim()}})}})
  .then(function(r){{return r.json();}}).then(function(d){{if(!d.tamam){{hata(d.hata);return;}}
   ms.textContent='';ls.innerHTML='';if(!d.notlar.length){{ms.textContent=M.bos;}}
   d.notlar.forEach(function(x){{var li=document.createElement('li'),a=document.createElement('a');a.href=x.url;a.textContent=x.ders;a.target='_blank';a.rel='noopener';li.appendChild(a);ls.appendChild(li);}});
-  f1.style.display='none';f2.style.display='none';}}).catch(function(){{hata();}});}});
+  f1.style.display='none';f2.style.display='none';}}).catch(function(){{hata();}}).then(function(){{b2.disabled=false;}});}});
 }})();
 </script>
 """
