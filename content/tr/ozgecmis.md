@@ -88,6 +88,8 @@ sections:
         </details>
         <details class="cv-detay"><summary>Konuşmalar, Seminerler ve Atölyeler</summary>
 
+        - Çocuk ve Toplum: Çocuk, Politika ve Hukuk, Çocukluğun 100 Yılı Çalıştayı, Sakarya Üniversitesi (2026) — Çalıştay
+        - P4C ile Düşünen Sınıflar, Okul Öncesi Öğretmenlerine Hizmet İçi Eğitim Semineri, Afyonkarahisar İl Millî Eğitim Müdürlüğü (2026) — Seminer
         - Mutlak Ötekiden Trajik Öncüye: Honneth'in Hobbes Okumasında Conatus ve Tanınma Diyalektiği, Politik Felsefe Günleri 6: Çağımız ve Thomas Hobbes, MSGSÜ ve İstanbul Üniversitesi (2026) — Konuşma
         - The Normative Reconstruction of Freedom: Honneth's Dialogue with Hegel on the Ethical State, 35th International Hegel Congress, Tiflis (2024) — Konuşma
         - Yapay Zekâ, Etik ve Felsefeye Düşen Görev, 14. Tıp Bilişimi Kongresi, İzmir Ekonomi Üniversitesi (2023) — Panel
