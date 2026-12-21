@@ -54,3 +54,22 @@ footer .powered-by { display: none !important; }
 /* Ana sayfadaki atıf sayıları atıflar sayfasına götürür (altı çizgisiz) */
 #citations.atif-tik { cursor: pointer; }
 #citations.atif-tik:hover .rounded-xl, #citations.atif-tik:hover [class*="rounded-2xl"] { filter: brightness(1.12); }
+
+/* Yayın sayfası başlık bandı: lacivert zemin, sağda dergi/kitap kapağı */
+.pub-hero { display: flex; gap: 2.5rem; align-items: center; justify-content: space-between; margin: 1rem 0 3rem; padding: 2.5rem 2.75rem;
+  border-radius: 1.25rem; color: #f1f5f9; position: relative; overflow: hidden;
+  background: radial-gradient(120% 140% at 0% 0%, #1e3a6e 0%, #13264a 45%, #0b1730 100%); box-shadow: 0 10px 30px -12px rgba(2,8,23,.55); }
+.pub-hero::after { content: ""; position: absolute; inset: 0; pointer-events: none; opacity: .5;
+  background: repeating-radial-gradient(circle at 85% 120%, transparent 0 38px, rgba(148,163,184,.06) 39px 40px); }
+.pub-hero-txt { flex: 1 1 auto; min-width: 0; position: relative; z-index: 1; }
+.pub-hero-txt h1 { color: #fff !important; margin-top: 0 !important; }
+.pub-hero-txt .mb-16 { margin-bottom: 0 !important; }
+.pub-hero-txt .text-gray-500 { color: #cbd5e1 !important; font-size: .95rem; }
+.pub-hero .hb-attachment-link { color: #e2e8f0 !important; background: rgba(255,255,255,.06) !important; border: 1px solid rgba(226,232,240,.35) !important; border-radius: .6rem !important; }
+.pub-hero .hb-attachment-link:hover { background: rgba(255,255,255,.14) !important; }
+.pub-hero .hb-attachment-link.hb-pdf { background: #c2410c !important; border-color: #c2410c !important; color: #fff !important; font-weight: 600; }
+.pub-hero .hb-attachment-link.hb-pdf:hover { background: #ea580c !important; border-color: #ea580c !important; }
+.pub-hero-kapak { flex: none; width: 10.5rem; margin: 0; text-align: center; position: relative; z-index: 1; }
+.pub-hero-kapak img { width: 100%; height: auto; border-radius: .35rem; box-shadow: 0 12px 28px -8px rgba(0,0,0,.6); }
+.pub-hero-kapak figcaption { margin-top: .8rem; font-family: "Playfair Display", Georgia, serif; font-size: .95rem; line-height: 1.3; color: #f1f5f9; }
+@media (max-width: 768px) { .pub-hero { flex-direction: column-reverse; align-items: flex-start; padding: 1.75rem 1.4rem; gap: 1.5rem; } .pub-hero-kapak { width: 7.5rem; text-align: left; } .pub-hero-kapak figcaption { display: none; } }
