@@ -25,7 +25,7 @@ links:
 
 *English title:* The Intellectual Foundations of the Concept of Childhood
 
-**ISBN:** 978-975-06-4124-4  
+**E-ISBN:** 978-975-06-4124-4  
 [BookCites Index Record](https://bookcites.com/books/wlihGKABAtLz9tQ7nWBu/%C3%A7ocukluk-sosyolojisi)
 
 [Download PDF](/yayin/cocukluk-kavraminin-dusunsel-temelleri.pdf)

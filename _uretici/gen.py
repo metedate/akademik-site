@@ -96,6 +96,7 @@ ISBN = {"bulut-atlasi": "978-625-427-728-3", "edebiyatin-felsefi-yuzleri": "978-
         "normatif-felsefeden-real-politige": "978-625-7906-09-8", "pogge-rawls": "978-625-8393-54-5",
         "revisiting-kuhn": "978-3-631-78129-6"}
 # Kitabın kütüphane kataloğu kaydı (ISBN satırının altında): slug -> (adres, kaynak adı)
+EISBN = {"cocukluk-kavraminin-dusunsel-temelleri"}  # künyesinde yalnız E-ISBN bulunanlar
 # slug: (adres, TR katalog adı, EN katalog adı); kayıt künyedekinden başka bir baskıya aitse KATALOG_BASKI'ya da yazılır
 MK = lambda no: (f"https://kasif.mkutup.gov.tr/SonucDetay.aspx?MakId={no}&MatTip=1639", "Millî Kütüphane", "National Library of Türkiye")
 KATALOG = {"revisiting-kuhn": ("https://search.worldcat.org/title/1105199867", "WorldCat", "WorldCat"),
@@ -152,7 +153,7 @@ def pub_page(p, lang):
     if p["slug"] in ENDEKS:
         body.insert(0, f"**{'Endeksler' if lang == 'tr' else 'Indexed in'}:** " + ", ".join(ENDEKS[p["slug"]]))
     if p["slug"] in ISBN:
-        isbn = f"**ISBN:** {ISBN[p['slug']]}"
+        isbn = f"**{'E-ISBN' if p['slug'] in EISBN else 'ISBN'}:** {ISBN[p['slug']]}"
         if p["slug"] in KATALOG:
             u, ad_tr, ad_en = KATALOG[p["slug"]]
             b_tr, b_en = KATALOG_BASKI.get(p["slug"], ("", ""))
