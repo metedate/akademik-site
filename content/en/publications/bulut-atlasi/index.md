@@ -25,6 +25,7 @@ links:
 
 *English title:* Eternal Recurrence and Will to Power in Cloud Atlas: Recurring Lives, Recurring Times
 
-**ISBN:** 978-625-427-728-3
+**ISBN:** 978-625-427-728-3  
+[National Library of Türkiye Catalogue Record](https://kasif.mkutup.gov.tr/SonucDetay.aspx?MakId=2841316&MatTip=1639)
 
 [Download PDF](/yayin/bulut-atlasi.pdf)

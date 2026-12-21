@@ -23,6 +23,7 @@ links:
     url: /yayin/edebiyatin-felsefi-yuzleri.pdf
 ---
 
-**ISBN:** 978-625-427-728-3
+**ISBN:** 978-625-427-728-3  
+[Millî Kütüphane Kataloğundaki Kaydı](https://kasif.mkutup.gov.tr/SonucDetay.aspx?MakId=2841316&MatTip=1639)
 
 [PDF Olarak İndir](/yayin/edebiyatin-felsefi-yuzleri.pdf)

@@ -20,6 +20,7 @@ links:
     url: /yayin/iklim-krizindeki-etik-guclukler.pdf
 ---
 
-**ISBN:** 978-625-393-389-0
+**ISBN:** 978-625-393-389-0  
+[Millî Kütüphane Kataloğundaki Kaydı](https://kasif.mkutup.gov.tr/SonucDetay.aspx?MakId=3108752&MatTip=1639)
 
 [PDF Olarak İndir](/yayin/iklim-krizindeki-etik-guclukler.pdf)
