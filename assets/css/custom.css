@@ -47,3 +47,7 @@ footer .powered-by { display: none !important; }
 :is(#konusmalar,#hakemlik,#yonetilen,#gorev,#yurtdisi,#odul) > div { max-width: none !important; }
 :is(#konusmalar,#hakemlik,#yonetilen,#gorev,#yurtdisi,#odul) .prose { width: 100%; max-width: 48rem !important; margin: .5rem auto 0; font-size: 1rem; line-height: 1.75; }
 :is(#konusmalar,#hakemlik,#yonetilen,#gorev,#yurtdisi,#odul) .prose li { margin: 0 0 .6rem; }
+/* Profil düğmeleri: satırda en çok beş */
+[id^=section-resume-biography] .flex.flex-wrap.justify-center.gap-4 { display: grid; grid-template-columns: repeat(5, 2.5rem); justify-content: center; gap: .9rem 1.25rem; }
+/* Ana sayfa metni masaüstünde iki yana yaslı (heceleme açık) */
+@media (min-width: 768px) { #research .prose, .bio-text { text-align: justify; hyphens: auto; -webkit-hyphens: auto; } }
