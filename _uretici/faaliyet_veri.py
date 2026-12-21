@@ -2,28 +2,29 @@
 # Kaynak: Drive ana klasörleri 07 - Hakemlikler, 08 - Tamamlanan Tezler, 09 - Görevler, Ödüller ve Yurtdışı
 # (yalnız ana klasördeki belgeler; "Diğer" alt klasörleri kullanılmadı). Hakemlik yapılan makalelerin adları gizlilik gereği yok.
 
-# (dergi TR, dergi EN, yıllar, değerlendirme sayısı ya da None)
+# (dergi TR, dergi EN, yıllar, değerlendirme sayısı ya da None, başlıca dizinler)
+# Dizinler Aralık 2026'da derginin kendi sayfasından (DergiPark dizin sayfası, Springer, nature.com, dergi sitesi) alındı.
 HAKEM = [
- ("AI & Society (Springer Nature)", "AI & Society (Springer Nature)", "2026", 1),
- ("Artuklu Akademi", "Artuklu Akademi", "2026", 1),
- ("Bitig Edebiyat Fakültesi Dergisi", "Bitig Journal of the Faculty of Letters", "2026", 1),
- ("Dokuz Eylül Üniversitesi Edebiyat Fakültesi Dergisi", "Dokuz Eylül University Journal of Humanities", "2023–2024", 4),
- ("Dört Öge", "Dört Öge", "2025", 1),
- ("Felsefe Arkivi", "Felsefe Arkivi", "2022, 2025", 2),
- ("Felsefi Düşün", "Felsefi Düşün", "2022", 1),
- ("FLSF Felsefe ve Sosyal Bilimler Dergisi", "FLSF Journal of Philosophy and Social Sciences", "2025–2026", 3),
- ("Gaziantep Üniversitesi Sosyal Bilimler Dergisi", "Gaziantep University Journal of Social Sciences", "2023–2026", 4),
- ("Human Arenas (Springer Nature)", "Human Arenas (Springer Nature)", "2026", 1),
- ("Humanities and Social Sciences Communications (Springer Nature)", "Humanities and Social Sciences Communications (Springer Nature)", "2026", 1),
- ("Karadeniz Araştırmaları", "Journal of Black Sea Studies", "2025", 1),
- ("Kaygı. Bursa Uludağ Üniversitesi Fen-Edebiyat Fakültesi Felsefe Dergisi", "Kaygı. Bursa Uludağ University Journal of Philosophy", "2023–2024", 2),
- ("Kilikya Felsefe Dergisi", "Kilikya Journal of Philosophy", "2024", 1),
- ("Nişantaşı Üniversitesi Sosyal Bilimler Dergisi", "Nişantaşı University Journal of Social Sciences", "2024", 1),
- ("Society (Springer Nature)", "Society (Springer Nature)", "2026", 1),
- ("Sofist", "Sofist", "2026", 1),
- ("Temaşa Felsefe Dergisi", "Temaşa Journal of Philosophy", "2026", 1),
- ("Uluslararası İnsan Çalışmaları Dergisi", "International Journal of Human Studies", "2022", 1),
- ("ViraVerita E-Dergi", "ViraVerita E-Journal", "2026", 1),
+ ("AI & Society (Springer Nature)", "AI & Society (Springer Nature)", "2026", 1, "ESCI, Scopus"),
+ ("Artuklu Akademi", "Artuklu Akademi", "2026", 1, "TR Dizin"),
+ ("Bitig Edebiyat Fakültesi Dergisi", "Bitig Journal of the Faculty of Letters", "2026", 1, "DOAJ, MLA"),
+ ("Dokuz Eylül Üniversitesi Edebiyat Fakültesi Dergisi", "Dokuz Eylül University Journal of Humanities", "2023–2024", 4, "TR Dizin"),
+ ("Dört Öge", "Dört Öge", "2025", 1, "The Philosopher's Index"),
+ ("Felsefe Arkivi", "Felsefe Arkivi", "2022, 2025", 2, "TR Dizin, The Philosopher's Index"),
+ ("Felsefi Düşün", "Felsefi Düşün", "2022", 1, "TR Dizin, The Philosopher's Index"),
+ ("FLSF Felsefe ve Sosyal Bilimler Dergisi", "FLSF Journal of Philosophy and Social Sciences", "2025–2026", 3, "TR Dizin, The Philosopher's Index"),
+ ("Gaziantep Üniversitesi Sosyal Bilimler Dergisi", "Gaziantep University Journal of Social Sciences", "2023–2026", 4, "DOAJ, MLA"),
+ ("Human Arenas (Springer Nature)", "Human Arenas (Springer Nature)", "2026", 1, "ESCI, Scopus"),
+ ("Humanities and Social Sciences Communications (Springer Nature)", "Humanities and Social Sciences Communications (Springer Nature)", "2026", 1, "SSCI, AHCI, Scopus"),
+ ("Karadeniz Araştırmaları", "Journal of Black Sea Studies", "2025", 1, "TR Dizin"),
+ ("Kaygı. Bursa Uludağ Üniversitesi Fen-Edebiyat Fakültesi Felsefe Dergisi", "Kaygı. Bursa Uludağ University Journal of Philosophy", "2023–2024", 2, "TR Dizin, The Philosopher's Index"),
+ ("Kilikya Felsefe Dergisi", "Kilikya Journal of Philosophy", "2024", 1, "TR Dizin, The Philosopher's Index"),
+ ("Nişantaşı Üniversitesi Sosyal Bilimler Dergisi", "Nişantaşı University Journal of Social Sciences", "2024", 1, "TR Dizin"),
+ ("Society (Springer Nature)", "Society (Springer Nature)", "2026", 1, "SSCI, Scopus"),
+ ("Sofist", "Sofist", "2026", 1, "The Philosopher's Index"),
+ ("Temaşa Felsefe Dergisi", "Temaşa Journal of Philosophy", "2026", 1, "TR Dizin, The Philosopher's Index"),
+ ("Uluslararası İnsan Çalışmaları Dergisi", "International Journal of Human Studies", "2022", 1, "ERIH PLUS, MLA"),
+ ("ViraVerita E-Dergi", "ViraVerita E-Journal", "2026", 1, "TR Dizin, The Philosopher's Index"),
 ]
 
 YONETILEN = {

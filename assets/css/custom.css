@@ -194,3 +194,29 @@ dialog.not-pencere::backdrop { background: rgba(2,8,23,.65); }
 .etkinlik-gorsel .kareler-satir { max-width: 60rem; gap: 1.25rem; }
 .etkinlik-gorsel .kareler-satir a { box-shadow: 0 12px 30px -10px rgba(2,6,23,.45); }
 @media (max-width: 640px) { .etkinlik-gorsel .kareler-satir a { flex: none; width: 100%; } }
+
+/* Üst menüde açılır bölüm listesi */
+html { scroll-behavior: smooth; }
+.acilir { position: relative; }
+.acilir-ok { color: var(--hb-color-header-fg); cursor: pointer; }
+.acilir-ok svg { width: 1.1rem; height: 1.1rem; transition: transform .25s ease; }
+.acilir-kutu a { display: block; color: var(--hb-color-header-fg); transition: background-color .18s ease, color .18s ease; }
+@media (min-width: 1024px) {
+  .acilir { display: flex; align-items: center; }
+  .acilir-ok { margin-left: -.35rem; padding: .25rem .1rem; opacity: .65; }
+  .acilir-kutu { position: absolute; top: 100%; left: 50%; z-index: 40; padding-top: .55rem; visibility: hidden; opacity: 0; transform: translate(-50%, -.4rem); transition: opacity .22s ease, transform .22s ease, visibility 0s .22s; }
+  .acilir-kutu ul { margin: 0; padding: .45rem; list-style: none; border: 1px solid rgba(148,163,184,.28); border-radius: .8rem; background: var(--hb-color-header-bg); box-shadow: 0 18px 40px -14px rgba(2,6,23,.45); }
+  .acilir-kutu a { padding: .42rem .85rem; border-radius: .5rem; font-size: .93rem; white-space: nowrap; }
+  .acilir-kutu a:hover, .acilir-kutu a:focus-visible { background: rgba(96,165,250,.16); }
+  .acilir:not(.kapali):hover .acilir-kutu, .acilir.acik .acilir-kutu { visibility: visible; opacity: 1; transform: translate(-50%, 0); transition: opacity .22s ease, transform .22s ease, visibility 0s; }
+  .acilir:not(.kapali):hover .acilir-ok svg, .acilir.acik .acilir-ok svg { transform: rotate(180deg); }
+}
+@media (max-width: 1023.98px) {
+  .acilir-ok { position: absolute; top: .3rem; left: calc(50% + 6rem); padding: .6rem; line-height: 0; }
+  .acilir-kutu { display: grid; grid-template-rows: 0fr; visibility: hidden; transition: grid-template-rows .3s ease, visibility 0s .3s; }
+  .acilir-kutu ul { min-height: 0; overflow: hidden; margin: 0; padding: 0; list-style: none; }
+  .acilir-kutu a { padding: .5rem 1rem; font-size: .95rem; opacity: .85; }
+  .acilir.acik .acilir-kutu { grid-template-rows: 1fr; visibility: visible; transition: grid-template-rows .3s ease, visibility 0s; }
+  .acilir.acik .acilir-ok svg { transform: rotate(180deg); }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .acilir-kutu, .acilir-ok svg { transition: none !important; } }
