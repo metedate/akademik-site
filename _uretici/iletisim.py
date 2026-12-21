@@ -25,15 +25,16 @@ T = {
  "tr": dict(slug="iletisim", title="İletişim", oh="Görüşme Saatleri", hours=["Çarşamba 12.00–13.00", "Perşembe 12.00–13.00"],
    ohtext="Bu saatlerde 209 numaralı odama gelebilirsiniz. Başka bir saat için önceden e-posta ile yazmanız yeterli.",
    addr_t="Adres", addr=["Afyon Kocatepe Üniversitesi", "Fen-Edebiyat Fakültesi, Felsefe Bölümü", "Ahmet Necdet Sezer Kampüsü, Eğitim Binası 2, Oda 209", "Gazlıgöl Yolu, 03200 Afyonkarahisar"],
-   mail_t="E-posta", map_t="Harita", map_link="Google Haritalar'da Aç", prof_t="Akademik Profiller", form_t="Mesaj Gönderin", form_not="Bu formla gönderdiğiniz mesaj doğrudan AKÜ e-posta adresime ulaşır; yanıtım yazdığınız adrese gelir."),
+   mail_t="E-posta", map_t="Harita", map_link="Google Haritalar'da Aç", prof_t="Akademik Profiller", form_t="Mesaj Gönderin", form_not="Bu formla gönderdiğiniz mesaj doğrudan AKÜ e-posta adresime {kutu} ulaşır; yanıtım yazdığınız adrese gelir."),
  "en": dict(slug="contact", title="Contact", oh="Office Hours", hours=["Wednesday 12:00–13:00", "Thursday 12:00–13:00"],
    ohtext="You are welcome to visit my office (Room 209) at these times. For another time, please write to me by e-mail first.",
    addr_t="Address", addr=["Department of Philosophy", "Faculty of Science and Letters", "Afyon Kocatepe University", "Education Building 2, Room 209", "Ahmet Necdet Sezer Campus, Gazlıgöl Yolu", "03200 Afyonkarahisar, Türkiye"],
-   mail_t="E-mail", map_t="Map", map_link="Open in Google Maps", prof_t="Academic Profiles", form_t="Send a Message", form_not="Messages sent with this form go directly to my university email address, and I will reply to the address you enter."),
+   mail_t="E-mail", map_t="Map", map_link="Open in Google Maps", prof_t="Academic Profiles", form_t="Send a Message", form_not="Messages sent with this form go directly to my university email address {kutu}, and I will reply to the address you enter."),
 }
 for lang, t in T.items():
     q = lambda x: '"' + x.replace('"', '\\"') + '"'
     profs = "profiller:\n" + "".join(f"  - ad: {q(p[0] if lang == 'tr' else p[1])}\n    icon: {p[2]}\n    alt: {q(p[3])}\n    url: {p[4]}\n" for p in PROFILES)
+    KUTU = '<span class="eposta-kutu" role="img" aria-label="' + ('AKÜ e-posta adresi' if lang == 'tr' else 'University e-mail address') + '">' + open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'eposta.svg'), encoding='utf-8').read().strip() + '</span>'
     md = f"""---
 title: "{t['title']}"
 date: 2026-12-20
@@ -43,13 +44,9 @@ date: 2026-12-20
 
 {'  '+chr(10).join(t['addr'])}
 
-## {t['mail_t']}
-
-[mariturk@aku.edu.tr](mailto:mariturk@aku.edu.tr)
-
 ## {t['form_t']}
 
-{t['form_not']}
+{t['form_not'].format(kutu=KUTU)}
 
 {{{{< iletisim-formu >}}}}
 
