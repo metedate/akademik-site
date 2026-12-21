@@ -2,20 +2,22 @@
 # Her ders bir kart; "Notları Al" düğmesi yalnız o dersin notunu açar (okul e-postasına gelen kodla).
 # Not bağlantıları depoda değil, Cloudflare'deki NOTLAR değişkeninde durur: {"FEL207": "https://...", ...}
 import os, sys, json, html
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 SITE = sys.argv[1]
-D = [  # kod, TR ad, EN ad, TR düzey, EN düzey, T+U, AKTS
- ("FEL207", "Varlık Felsefesi", "Philosophy of Being", "Lisans · 2. Sınıf · Zorunlu", "Undergraduate · 2nd Year · Compulsory", "3+0", 5),
- ("SD207", "Metin Okuma ve Anlama I", "Text Reading and Comprehension I", "Lisans · Seçmeli", "Undergraduate · Elective", "3+0", 4),
- ("FEL307", "Felsefe Semineri I", "Philosophy Seminar I", "Lisans · Zorunlu", "Undergraduate · Compulsory", "3+0", 5),
- ("FEL321", "Felsefede Ütopyalar ve Distopyalar", "Utopias and Dystopias in Philosophy", "Lisans · Seçmeli", "Undergraduate · Elective", "3+0", 5),
- ("FEL403", "Bitirme Projesi I", "Graduation Project I", "Lisans · 4. Sınıf · Zorunlu", "Undergraduate · 4th Year · Compulsory", "0+2", 6),
- ("FEL423", "Teknoloji ve Felsefe", "Technology and Philosophy", "Lisans · Seçmeli", "Undergraduate · Elective", "3+0", 6),
- ("FEL709", "Bilimsel Araştırma Yöntemleri ve Yayın Etiği", "Scientific Research Methods and Publication Ethics", "Yüksek Lisans · Zorunlu", "MA · Compulsory", "3+0", 5),
+D = [  # kod, TR ad, EN ad, TR düzey, EN düzey, T+U, AKTS, eski/ikinci kod (izlence anahtarı)
+ ("FEL207", "Varlık Felsefesi", "Philosophy of Being", "Lisans · 2. Sınıf · Zorunlu", "Undergraduate · 2nd Year · Compulsory", "3+0", 5, None),
+ ("SD207", "Metin Okuma ve Anlama I", "Text Reading and Comprehension I", "Lisans · 2. Sınıf · Seçmeli", "Undergraduate · 2nd Year · Elective", "3+0", 4, None),
+ ("FEL307", "Felsefe Semineri I", "Philosophy Seminar I", "Lisans · 3. Sınıf · Zorunlu", "Undergraduate · 3rd Year · Compulsory", "3+0", 5, None),
+ ("FEL321", "Felsefede Ütopyalar ve Distopyalar", "Utopias and Dystopias in Philosophy", "Lisans · 3. Sınıf · Seçmeli", "Undergraduate · 3rd Year · Elective", "3+0", 5, "SD307"),
+ ("FEL403", "Bitirme Projesi I", "Graduation Project I", "Lisans · 4. Sınıf · Zorunlu", "Undergraduate · 4th Year · Compulsory", "0+2", 6, None),
+ ("FEL423", "Teknoloji ve Felsefe", "Technology and Philosophy", "Lisans · 4. Sınıf · Seçmeli", "Undergraduate · 4th Year · Elective", "3+0", 6, "SD417"),
+ ("FEL709", "Bilimsel Araştırma Yöntemleri ve Yayın Etiği", "Scientific Research Methods and Publication Ethics", "Yüksek Lisans · Zorunlu", "MA · Compulsory", "3+0", 5, None),
 ]
+def kodyaz(k, k2): return f"{k} ({k2})" if k2 else k
 T = {
  "tr": dict(slug="dersler", title="Dersler", akts="AKTS",
-   lead="2026–2027 güz döneminde Afyon Kocatepe Üniversitesi Felsefe Bölümü'nde verdiğim dersler aşağıda. Her dersin notunu, kartındaki düğmeden okul e-posta adresinizle alabilirsiniz.",
-   h_ders="Bu Dönemki Dersler", h_not="Ders Notları Nasıl Alınır?", al="Notları Al",
+   lead="2026–2027 güz döneminde Afyon Kocatepe Üniversitesi Felsefe Bölümü'nde verdiğim dersler aşağıda. Dersin adına tıklayarak izlencesine, haftalık konularına ve kaynaklarına ulaşabilirsiniz. Her dersin notunu, kartındaki düğmeden okul e-posta adresinizle alabilirsiniz.",
+   h_ders="Bu Dönemki Dersler", h_not="Ders Notları Nasıl Alınır?", al="Notları Al", ayr="Dersin Ayrıntıları",
    nasil="Notlar yalnız AKÜ öğrencilerine açık. Dersin kartındaki **Notları Al** düğmesine basın, okul e-posta adresinizi (ad.soyad@usr.aku.edu.tr) yazın ve adresinize gelen 6 haneli kodu girin. Yalnız o dersin notları açılır. Kod 10 dakika geçerlidir; bu süre içinde başka bir dersin notunu yeniden kod istemeden açabilirsiniz.",
    hesap="Okul e-posta adresiniz yoksa [usrpostakayit.aku.edu.tr](https://usrpostakayit.aku.edu.tr/) adresinden alabilirsiniz. e-Devlet ile giriş yapıp formu doldurduğunuzda sistem ad.soyad@usr.aku.edu.tr biçiminde bir hesap açar; aynı adı taşıyan başka biri varsa adresin sonuna 1, 2 gibi bir sayı eklenir. Bu hesabı yalnız öğrenciliği süren öğrenciler alabilir.",
    m=dict(eposta="Okul E-posta Adresiniz", kodgonder="Kod Gönder", kod="Doğrulama Kodu", dogrula="Notları Aç", kapat="Kapat",
@@ -25,8 +27,8 @@ T = {
      kapali="Not bölümü şu an hazırlanıyor.", hata="Bir sorun çıktı, biraz sonra yeniden deneyin.", bos="Bu dersin notu henüz eklenmedi.",
      yedek="Kod hiç gelmezse mariturk@aku.edu.tr adresine okul e-postanızdan yazabilirsiniz.", dil="tr")),
  "en": dict(slug="courses", title="Courses", akts="ECTS",
-   lead="These are the courses I teach in the Department of Philosophy at Afyon Kocatepe University in the 2026–2027 fall semester. Students can get the notes for each course from the button on its card, using their university e-mail address.",
-   h_ders="Courses This Semester", h_not="How to Get the Lecture Notes", al="Get Notes",
+   lead="These are the courses I teach in the Department of Philosophy at Afyon Kocatepe University in the 2026–2027 fall semester. Click a course title to see its syllabus, weekly topics and readings. Students can get the notes for each course from the button on its card, using their university e-mail address.",
+   h_ders="Courses This Semester", h_not="How to Get the Lecture Notes", al="Get Notes", ayr="Course Details",
    nasil="The notes are open to AKÜ students only. Press **Get Notes** on the course card, enter your university e-mail address (name.surname@usr.aku.edu.tr) and then the 6-digit code sent to it. Only the notes for that course are opened. The code is valid for 10 minutes; within that time you can open the notes for another course without requesting a new code.",
    hesap="If you do not have a university e-mail address yet, you can get one at [usrpostakayit.aku.edu.tr](https://usrpostakayit.aku.edu.tr/). Sign in with e-Devlet and fill in the form, and the system creates an address in the form name.surname@usr.aku.edu.tr; if someone with the same name already has one, a number such as 1 or 2 is added. Only currently enrolled students can get this account.",
    m=dict(eposta="University E-mail Address", kodgonder="Send Code", kod="Verification Code", dogrula="Open Notes", kapat="Close",
@@ -40,11 +42,13 @@ KILIT = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="cur
 
 def kartlar(lang, t):
     out = ['<div class="ders-grid">']
-    for k, tr, en, lt, le, tu, a in D:
+    for k, tr, en, lt, le, tu, a, k2 in D:
         ad = tr if lang == "tr" else en
-        out.append(f'<div class="ders-kart"><span class="ders-kod">{k}</span><p class="ders-ad">{html.escape(ad)}</p>'
+        u = f"/dersler/{k.lower()}/" if lang == "tr" else f"/en/courses/{k.lower()}/"
+        out.append(f'<div class="ders-kart"><span class="ders-kod">{kodyaz(k, k2)}</span><p class="ders-ad"><a href="{u}">{html.escape(ad)}</a></p>'
                    f'<p class="ders-alt">{lt if lang == "tr" else le}</p><p class="ders-alt ders-akts">{tu} · {a} {t["akts"]}</p>'
-                   f'<button type="button" class="ders-not" data-kod="{k}" data-ad="{html.escape(ad)}">{KILIT}<span>{t["al"]}</span></button></div>')
+                   f'<div class="ders-dugmeler"><button type="button" class="ders-not" data-kod="{k}" data-ad="{html.escape(ad)}">{KILIT}<span>{t["al"]}</span></button>'
+                   f'<a class="ders-ayr" href="{u}">{t["ayr"]} →</a></div></div>')
     out.append('</div>')
     return "\n".join(out)
 
@@ -94,7 +98,9 @@ f2.addEventListener('submit',function(e){{e.preventDefault();var b2=f2.querySele
 </script>
 """
 
+import ders_sayfa
 for lang, t in T.items():
+    ders_sayfa.yaz(SITE, lang, t, D, kodyaz, KILIT, pencere)
     md = f"""---
 title: "{t['title']}"
 date: 2026-12-20

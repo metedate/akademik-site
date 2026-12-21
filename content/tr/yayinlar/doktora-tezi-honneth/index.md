@@ -7,7 +7,7 @@ authors:
 date: "2022-01-28"
 publication_types: ["thesis"]
 publication:
-  name: "Doktora tezi, Dokuz Eylül Üniversitesi Sosyal Bilimler Enstitüsü (Danışman: Prof. Dr. Kubilay Aysevener)"
+  name: "Doktora Tezi, Dokuz Eylül Üniversitesi Sosyal Bilimler Enstitüsü (Danışman: Prof. Dr. Kubilay Aysevener)"
 tags:
   - "Tez"
 featured: false

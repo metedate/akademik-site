@@ -12,8 +12,8 @@ D = {
  "en/citations/index.md": "Full list of works citing Mete Han Arıtürk's publications, arranged by year in APA 7 style.",
  "tr/ozgecmis.md": "Mete Han Arıtürk'ün özgeçmişi: eğitim, akademik görevler, yönetilen tezler, verilen dersler, bildiriler ve konuşmalar. PDF olarak indirilebilir.",
  "en/cv.md": "CV of Mete Han Arıtürk: education, academic positions, supervised theses, teaching, conference papers and talks. Available as a PDF.",
- "tr/dersler/index.md": "Mete Han Arıtürk'ün Afyon Kocatepe Üniversitesi'nde verdiği dersler, görüşme saatleri ve öğrencilere açık ders notları.",
- "en/courses/index.md": "Courses taught by Mete Han Arıtürk at Afyon Kocatepe University, office hours and lecture notes for students.",
+ "tr/dersler/index.md": "Mete Han Arıtürk'ün Afyon Kocatepe Üniversitesi'nde verdiği dersler, izlenceleri ve öğrencilere açık ders notları.",
+ "en/courses/index.md": "Courses taught by Mete Han Arıtürk at Afyon Kocatepe University, with syllabi and lecture notes for students.",
  "tr/iletisim/index.md": "Mete Han Arıtürk ile iletişim: kurum adresi, e-posta, görüşme saatleri ve akademik profiller.",
  "en/contact/index.md": "Contact Mete Han Arıtürk: institutional address, e-mail, office hours and academic profiles.",
 }
