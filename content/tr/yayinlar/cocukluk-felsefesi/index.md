@@ -32,6 +32,7 @@ links:
     url: /yayin/cocukluk-felsefesi.pdf
 ---
 
-**ISBN:** 978-605-9278-01-0
+**ISBN:** 978-605-9278-01-0  
+[Millî Kütüphane Kataloğundaki Kaydı](https://kasif.mkutup.gov.tr/SonucDetay.aspx?MakId=2150793&MatTip=1639)
 
 [PDF Olarak İndir](/yayin/cocukluk-felsefesi.pdf)

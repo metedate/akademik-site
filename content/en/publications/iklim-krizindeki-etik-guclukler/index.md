@@ -22,6 +22,7 @@ links:
 
 *English title:* Ethical Challenges in the Climate Crisis: Thomas Pogge's Perspective and the Obstacles to Global Cooperation
 
-**ISBN:** 978-625-393-389-0
+**ISBN:** 978-625-393-389-0  
+[National Library of Türkiye Catalogue Record](https://kasif.mkutup.gov.tr/SonucDetay.aspx?MakId=3108752&MatTip=1639)
 
 [Download PDF](/yayin/iklim-krizindeki-etik-guclukler.pdf)

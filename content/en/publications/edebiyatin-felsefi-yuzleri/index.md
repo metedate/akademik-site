@@ -25,6 +25,7 @@ links:
 
 *English title:* The Philosophical Faces of Literature
 
-**ISBN:** 978-625-427-728-3
+**ISBN:** 978-625-427-728-3  
+[National Library of Türkiye Catalogue Record](https://kasif.mkutup.gov.tr/SonucDetay.aspx?MakId=2841316&MatTip=1639)
 
 [Download PDF](/yayin/edebiyatin-felsefi-yuzleri.pdf)

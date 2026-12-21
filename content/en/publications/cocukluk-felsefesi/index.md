@@ -25,6 +25,7 @@ links:
 
 *English title:* Philosophy of Childhood
 
-**ISBN:** 978-605-9278-01-0
+**ISBN:** 978-605-9278-01-0  
+[National Library of Türkiye Catalogue Record](https://kasif.mkutup.gov.tr/SonucDetay.aspx?MakId=2150793&MatTip=1639)
 
 [Download PDF](/yayin/cocukluk-felsefesi.pdf)

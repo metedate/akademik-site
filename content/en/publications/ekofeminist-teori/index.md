@@ -25,6 +25,7 @@ links:
 
 *English title:* Ecofeminist Theory and Ecological Transformation: The Relationship between Women and Nature
 
-**ISBN:** 978-625-393-389-0
+**ISBN:** 978-625-393-389-0  
+[National Library of Türkiye Catalogue Record](https://kasif.mkutup.gov.tr/SonucDetay.aspx?MakId=3108752&MatTip=1639)
 
 [Download PDF](/yayin/ekofeminist-teori.pdf)

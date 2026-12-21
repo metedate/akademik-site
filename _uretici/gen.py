@@ -96,7 +96,12 @@ ISBN = {"bulut-atlasi": "978-625-427-728-3", "edebiyatin-felsefi-yuzleri": "978-
         "normatif-felsefeden-real-politige": "978-625-7906-09-8", "pogge-rawls": "978-625-8393-54-5",
         "revisiting-kuhn": "978-3-631-78129-6"}
 # Kitabın kütüphane kataloğu kaydı (ISBN satırının altında): slug -> (adres, kaynak adı)
-KATALOG = {"revisiting-kuhn": ("https://search.worldcat.org/title/1105199867", "WorldCat")}
+# slug: (adres, TR katalog adı, EN katalog adı)
+MK = lambda no: (f"https://kasif.mkutup.gov.tr/SonucDetay.aspx?MakId={no}&MatTip=1639", "Millî Kütüphane", "National Library of Türkiye")
+KATALOG = {"revisiting-kuhn": ("https://search.worldcat.org/title/1105199867", "WorldCat", "WorldCat"),
+           "edebiyatin-felsefi-yuzleri": MK(2841316), "bulut-atlasi": MK(2841316),
+           "cocukluk-felsefesi": MK(2150793),
+           "ekofeminist-teori": MK(3108752), "iklim-krizindeki-etik-guclukler": MK(3108752)}
 # Yalnız yayının kendi sayfasında görünen ek bağlantılar: (TR etiket, EN etiket, adres, simge)
 EK = {"klu-ansiklopedi-maddeleri": [
   ("Aydınlanma", "Aydınlanma (Enlightenment)", "https://www.klufelsefe.com/kelime/aydinlanma/", "hero/book-open"),
@@ -142,8 +147,8 @@ def pub_page(p, lang):
     if p["slug"] in ISBN:
         isbn = f"**ISBN:** {ISBN[p['slug']]}"
         if p["slug"] in KATALOG:
-            u, ad = KATALOG[p["slug"]]
-            isbn += "  \n" + (f"[{ad} Kataloğundaki Kaydı]({u})" if lang == "tr" else f"[{ad} Catalogue Record]({u})")
+            u, ad_tr, ad_en = KATALOG[p["slug"]]
+            isbn += "  \n" + (f"[{ad_tr} Kataloğundaki Kaydı]({u})" if lang == "tr" else f"[{ad_en} Catalogue Record]({u})")
         body.insert(0, isbn)
     if os.path.exists(pdf):
         body.append(f"[{'PDF Olarak İndir' if lang == 'tr' else 'Download PDF'}](/yayin/{p['slug']}.pdf)")
