@@ -156,6 +156,7 @@ sections:
       text: |-
         - Misafir araştırmacı, Ruhr-Universität Bochum, Forschungszentrum für Klassische Deutsche Philosophie / Hegel-Archiv (Haziran–Eylül 2018)
         - Misafir araştırmacı, Universität Stuttgart, Institut für Philosophie (Haziran–Eylül 2018)
+        - Misafir araştırmacı, Batum Şota Rustaveli Devlet Üniversitesi, İnsani Bilimler Fakültesi Felsefe Bölümü ve Kütüphanesi (Ağustos 2021)
     design:
       columns: '2'
   - block: markdown

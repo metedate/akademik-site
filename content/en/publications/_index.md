@@ -158,6 +158,7 @@ sections:
       text: |-
         - Visiting researcher, Ruhr-Universität Bochum, Forschungszentrum für Klassische Deutsche Philosophie / Hegel-Archiv (June–September 2018)
         - Visiting researcher, Universität Stuttgart, Institut für Philosophie (June–September 2018)
+        - Visiting researcher, Batumi Shota Rustaveli State University, Faculty of Humanities, Department of Philosophy and Library (August 2021)
     design:
       columns: '2'
   - block: markdown
