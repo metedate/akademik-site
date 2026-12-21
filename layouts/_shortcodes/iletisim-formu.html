@@ -22,8 +22,8 @@
 (function(){
   var f=document.getElementById("mesaj-form"); if(!f) return;
   var t0=Date.now(), en={{ $en }}, d=f.querySelector(".mf-durum"), b=f.querySelector("button");
-  var M=en?{eksik:"Please fill in all fields with a valid email address.",gidiyor:"Sending…",tamam:"Thank you, your message has been sent.",hata:"The message could not be sent. Please write to mariturk@aku.edu.tr directly."}
-          :{eksik:"Lütfen bütün alanları doldurun ve geçerli bir e-posta adresi yazın.",gidiyor:"Gönderiliyor…",tamam:"Teşekkürler, mesajınız gönderildi.",hata:"Mesaj gönderilemedi. Lütfen doğrudan mariturk@aku.edu.tr adresine yazın."};
+  var M=en?{eksik:"Please fill in all fields with a valid email address.",gidiyor:"Sending…",tamam:"Thank you, your message has been sent.",hata:"The message could not be sent. Please try again a little later."}
+          :{eksik:"Lütfen bütün alanları doldurun ve geçerli bir e-posta adresi yazın.",gidiyor:"Gönderiliyor…",tamam:"Teşekkürler, mesajınız gönderildi.",hata:"Mesaj gönderilemedi. Lütfen biraz sonra yeniden deneyin."};
   f.addEventListener("submit",function(e){
     e.preventDefault();
     if(!f.checkValidity()){d.textContent=M.eksik;return;}
