@@ -30,21 +30,6 @@ links:
     url: https://doi.org/10.5281/zenodo.25460881
   - type: pdf
     url: /yayin/cocukluk-kavraminin-dusunsel-temelleri.pdf
-  - type: site
-    url: "https://www.amazon.com.tr/s?k=9789750641244"
-    label: "Amazon"
-    icon: hero/shopping-cart
-    contexts: [page]
-  - type: site
-    url: "https://www.kitapyurdu.com/index.php?route=product/search&filter_name=9789750641244"
-    label: "Kitapyurdu"
-    icon: hero/shopping-cart
-    contexts: [page]
-  - type: site
-    url: "https://www.dr.com.tr/search?q=9789750641244"
-    label: "D&R"
-    icon: hero/shopping-cart
-    contexts: [page]
 ---
 
 **ISBN:** 978-975-06-4124-4

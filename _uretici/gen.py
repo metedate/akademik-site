@@ -101,15 +101,6 @@ EK = {"klu-ansiklopedi-maddeleri": [
   ("Berlin, Isaiah", "Berlin, Isaiah", "https://www.klufelsefe.com/kelime/berlin-isaiah/", "hero/book-open"),
   ("Frankfurt Okulu", "Frankfurt Okulu (Frankfurt School)", "https://www.klufelsefe.com/kelime/frankfurt-okulu/", "hero/book-open"),
   ("Ansiklopedi Sitesi", "Encyclopedia Website", "https://www.klufelsefe.com/", "hero/globe-alt")]}
-SATILMAZ = {"klu-ansiklopedi-maddeleri"}  # ISBN var ama satışta değil
-def satis(slug):
-    if slug in SATILMAZ: return []
-    n = ISBN[slug].replace("-", "")
-    if n.startswith("9783"):  # yabancı yayınevi
-        return [("Amazon", f"https://www.amazon.com/s?k={n}")]
-    return [("Amazon", f"https://www.amazon.com.tr/s?k={n}"),
-            ("Kitapyurdu", f"https://www.kitapyurdu.com/index.php?route=product/search&filter_name={n}"),
-            ("D&R", f"https://www.dr.com.tr/search?q={n}")]
 def pub_page(p, lang):
     title = p.get("title_"+lang, p.get("title"))
     authors = "\n".join(f"  - {q(a)}" for a in p.get("goster", p["authors"]))
@@ -127,8 +118,6 @@ def pub_page(p, lang):
         links = (links or "links:\n") + f"  - type: pdf\n    url: /yayin/{p['slug']}.pdf\n"
     for lt, le, u, ic in EK.get(p["slug"], []):
         links = (links or "links:\n") + f"  - type: site\n    url: {q(u)}\n    label: {q(lt if lang == 'tr' else le)}\n    icon: {ic}\n    contexts: [page]\n"
-    if p["slug"] in ISBN and satis(p["slug"]):
-        links = (links or "links:\n") + "".join(f"  - type: site\n    url: {q(u)}\n    label: {q(l)}\n    icon: hero/shopping-cart\n    contexts: [page]\n" for l, u in satis(p["slug"]))
     # Google Akademik etiketleri yalnız eserin kendi dilindeki sayfada (aynı eser iki kez dizinlenmesin);
     # çeviri, editörlük ve yalnız özeti basılmış bildiri için hiç verilmez.
     own = "tr" if (p.get("en_title") or p.get("title_tr")) else "en"
