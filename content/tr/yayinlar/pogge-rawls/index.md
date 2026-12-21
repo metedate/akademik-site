@@ -35,6 +35,7 @@ links:
     url: /yayin/pogge-rawls.pdf
 ---
 
-**ISBN:** 978-625-8393-54-5
+**ISBN:** 978-625-8393-54-5  
+[Millî Kütüphane Kataloğundaki Kaydı](https://kasif.mkutup.gov.tr/SonucDetay.aspx?MakId=2850476&MatTip=1639)
 
 [PDF Olarak İndir](/yayin/pogge-rawls.pdf)
