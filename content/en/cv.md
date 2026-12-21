@@ -79,6 +79,7 @@ sections:
         - The Social Contract Theory Then and Now: The Search for Legitimacy from Leviathan to the Minimal State, Cumhuriyet 15th International Social Sciences Congress (2025)
         - Capitalism's Deepening of Forced Migration in the Context of Critical Theory and Social Inequalities (with Ceren Boyacı), USBK'25 (2025)
         - The Political and Aesthetic Dimensions of Freedom in Jean-Jacques Rousseau, 11th Contemporary Political Philosophy Symposium (2025)
+        - The Normative Reconstruction of Freedom: Honneth's Dialogue with Hegel on the Ethical State, 35th International Hegel Congress, Tbilisi (2024)
         - Machine Ethics and Utilitarianism: Social and Philosophical Implications of Artificial Intelligence, Latin American International Congress on Social Sciences and Humanities V (2023)
         - The Concept of Recognition in Axel Honneth's Social and Political Philosophy, 2nd National Contemporary Political Philosophy Symposium (2018)
         - Is Human Emancipation Through Technology Possible? (with Kurtul Gülenç), 23rd Days of Frane Petrić, Cres (2014)
@@ -91,7 +92,6 @@ sections:
         - Çocuk ve Toplum: Çocuk, Politika ve Hukuk, Workshop on 100 Years of Childhood, Sakarya University (2026) — Workshop
         - P4C ile Düşünen Sınıflar, In-Service Training Seminar for Preschool Teachers, Afyonkarahisar Provincial Directorate of National Education (2026) — Seminar
         - Mutlak Ötekiden Trajik Öncüye: Honneth'in Hobbes Okumasında Conatus ve Tanınma Diyalektiği, Political Philosophy Days 6: Our Age and Thomas Hobbes, MSGSÜ and Istanbul University (2026) — Talk
-        - The Normative Reconstruction of Freedom: Honneth's Dialogue with Hegel on the Ethical State, 35th International Hegel Congress, Tbilisi (2024) — Talk
         - Yapay Zekâ, Etik ve Felsefeye Düşen Görev, 14th Medical Informatics Congress, Izmir University of Economics (2023) — Panel
         - Toplum Sözleşmesi Kuramının Dünü ve Bugünü, Faculty of Science and Letters, Afyon Kocatepe University (2023) — Lecture
         - Felsefede Yeni Yaklaşımlar, Career Office, Dokuz Eylül University (2023) — Talk
