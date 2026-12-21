@@ -57,7 +57,7 @@ sections:
 
         Talk titles are given in the language in which they were delivered.
 
-        - **2026** [Çocuk ve Toplum: Çocuk, Politika ve Hukuk (theme session)](/en/event/cocuk-ve-toplum/). Workshop on 100 Years of Childhood, TÜBİTAK 1001 project, Sakarya University (online), 3–4 December 2026.
+        - **2026** [Çocuk ve Toplum: Çocuk, Politika ve Hukuk](/en/event/cocuk-ve-toplum/). Workshop on 100 Years of Childhood, TÜBİTAK 1001 project, Sakarya University (online), 3–4 December 2026.
         - **2026** [P4C ile Düşünen Sınıflar](/en/event/p4c-ile-dusunen-siniflar/). In-service training seminar for preschool teachers, Afyonkarahisar Provincial Directorate of National Education, 23–27 November 2026.
         - **2026** [Mutlak Ötekiden Trajik Öncüye: Honneth'in Hobbes Okumasında Conatus ve Tanınma Diyalektiği](/en/event/mutlak-otekiden-trajik-oncuye/). Political Philosophy Days 6: Our Age and Thomas Hobbes, Departments of Philosophy of MSGSÜ and Istanbul University, Istanbul, 20 April 2026.
         - **2023** [Toplum Sözleşmesi Kuramının Dünü ve Bugünü](/en/event/toplum-sozlesmesi-kurami/). Lecture at the Faculty of Science and Letters, Afyon Kocatepe University, 16 November 2023.
