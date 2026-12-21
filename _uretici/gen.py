@@ -69,6 +69,7 @@ JURL = {"habermas-gadamer": "https://dergipark.org.tr/tr/pub/deuefad/issue/84180
 
 # Derginin yayın yılındaki künyesinden ve Web of Science kayıtlarından (Drive: Editör Listesi, Endeks Çıktısı, Kapak)
 ENDEKS = {
+ "wmde-omelas": ["INSPEC", "DBLP", "EBSCO", "ProQuest", "Norwegian Register for Scientific Journals"],
  "bauer-marx-emancipation": ["ESCI", "TR Dizin", "ERIH PLUS", "The Philosopher's Index"],
  "plato-cave-tyranny": ["ESCI", "DOAJ"],
  "foucault-kendilik-kaygisi": ["TR Dizin", "MLA International Bibliography", "CEEOL"],
