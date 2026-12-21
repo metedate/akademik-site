@@ -1,2 +1,10 @@
 /tr/* /:splat 301
 /tr /  301
+/tags/* /yayinlar/ 301
+/tags /yayinlar/ 301
+/publication_types/* /yayinlar/ 301
+/en/tags/* /en/publications/ 301
+/en/tags /en/publications/ 301
+/en/publication_types/* /en/publications/ 301
+/authors/* / 301
+/en/authors/* /en/ 301
