@@ -45,14 +45,40 @@ def venue(p, lang):
         return {"name": name, "pages": tail}
     return {"name": p["venue_"+lang]}
 
+# DOI'si olmayan yayınların Zenodo DOI'leri (OpenAlex/ORCID kaydından, Aralık 2026) ve dergi sayfaları
+ZDOI = {"platon-kadin": "7419891", "habermas-gadamer": "25460869", "feyerabend-demokratiklesme": "25460865",
+  "rousseau-freedom-art": "25460855", "tocqueville-demokrasi-egitim": "25460863", "doktora-tezi-honneth": "25460899",
+  "yuksek-lisans-tezi-machiavelli": "25460897", "human-emancipation-technology-abstract": "25460915",
+  "honneth-taninma-kavrami-2018": "25460913", "revisiting-kuhn": "25460891", "cocukluk-felsefesi": "25460879",
+  "bulut-atlasi": "25460883", "normatif-felsefeden-real-politige": "25460889", "cocukluk-kavraminin-dusunsel-temelleri": "25460881",
+  "hoover-machiavelli-mansfield": "25460887", "machine-ethics-utilitarianism": "25460911", "normative-reconstruction-freedom": "25460917",
+  "honneth-taninma-ugruna-mucadele": "25460921", "eros-thanatos-state": "25460919", "ekofeminist-teori": "25460894",
+  "bilimsel-devrimler-politik-devrimler": "25460927", "edebiyatin-felsefi-yuzleri": "25460935", "machiavelli-prens-soylevler": "25460929",
+  "toplum-sozlesmesi-leviathan": "25460933", "pogge-rawls": "25460877", "ibn-haldun-toplum-sozlesmesi": "25460885",
+  "rousseau-ozgurlugun-boyutlari": "25460923"}
+JURL = {"habermas-gadamer": "https://dergipark.org.tr/tr/pub/deuefad/issue/84180/1401631",
+  "feyerabend-demokratiklesme": "https://dergipark.org.tr/tr/pub/kilikya/issue/87815/1493961",
+  "rousseau-freedom-art": "https://dergipark.org.tr/en/pub/kilikya/article/1772285",
+  "foucault-kendilik-kaygisi": "https://dergipark.org.tr/en/pub/karadearas/article/1678947",
+  "politics-of-being": "https://dergipark.org.tr/en/pub/flsf/article/1730320",
+  "marcuse-mefisto": "https://dergipark.org.tr/en/pub/sinefilozofi/article/1758306",
+  "critical-theory-legacy": "https://dergipark.org.tr/en/pub/deuefad/article/1687669",
+  "player-piano": "https://dergipark.org.tr/tr/pub/sefad/issue/85274/1343482",
+  "teknoloji-caginda-rasyonalite": "https://dergipark.org.tr/tr/pub/kaygi/issue/16207/169809",
+  "human-emancipation-technology": "https://hrcak.srce.hr/179895"}
+
 def pub_page(p, lang):
     title = p.get("title_"+lang, p.get("title"))
     authors = "\n".join(f"  - {q(a)}" for a in p["authors"])
     v = venue(p, lang)
     pubyaml = "\n".join(f"  {k}: {q(val)}" for k, val in v.items())
     links = ""
-    if p.get("doi"):
-        links = f"links:\n  - type: doi\n    url: https://doi.org/{p['doi']}\n"
+    d = p.get("doi") or (("10.5281/zenodo." + ZDOI[p["slug"]]) if p["slug"] in ZDOI else None)
+    if d:
+        links = f"links:\n  - type: doi\n    url: https://doi.org/{d}\n"
+    if p["slug"] in JURL:
+        lab = "Dergi Sayfası" if lang == "tr" else "Journal Page"
+        links = (links or "links:\n") + f"  - type: site\n    url: {JURL[p['slug']]}\n    label: {q(lab)}\n"
     pdf = os.path.join(SITE, "static", "yayin", p["slug"] + ".pdf")
     if os.path.exists(pdf):
         links = (links or "links:\n") + f"  - type: pdf\n    url: /yayin/{p['slug']}.pdf\n"

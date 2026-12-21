@@ -26,6 +26,8 @@ ld_lang: tr
 ld_authors:
   - "Mete Han Arıtürk"
 links:
+  - type: doi
+    url: https://doi.org/10.5281/zenodo.25460889
   - type: pdf
     url: /yayin/normatif-felsefeden-real-politige.pdf
 ---

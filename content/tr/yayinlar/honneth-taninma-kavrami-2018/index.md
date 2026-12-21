@@ -26,6 +26,8 @@ ld_lang: tr
 ld_authors:
   - "Mete Han Arıtürk"
 links:
+  - type: doi
+    url: https://doi.org/10.5281/zenodo.25460913
   - type: pdf
     url: /yayin/honneth-taninma-kavrami-2018.pdf
 ---

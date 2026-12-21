@@ -19,6 +19,8 @@ ld_authors:
   - "Kurtul Gülenç"
   - "Mete Han Arıtürk"
 links:
+  - type: doi
+    url: https://doi.org/10.5281/zenodo.25460915
   - type: pdf
     url: /yayin/human-emancipation-technology-abstract.pdf
 ---

@@ -1,4 +1,9 @@
 ---
+show_date: false
+reading_time: false
+share: false
+description: "Mete Han Arıtürk'ün yayınlarına gelen atıflar, yıllara göre APA 7 biçiminde listelenmiş tam liste."
+translationKey: atiflar
 title: "Atıflar"
 date: 2026-12-20
 ---

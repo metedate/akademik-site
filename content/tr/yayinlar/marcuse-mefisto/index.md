@@ -33,6 +33,9 @@ ld_doi: "10.31122/sinefilozofi.1758306"
 links:
   - type: doi
     url: https://doi.org/10.31122/sinefilozofi.1758306
+  - type: site
+    url: https://dergipark.org.tr/en/pub/sinefilozofi/article/1758306
+    label: "Dergi Sayfası"
   - type: pdf
     url: /yayin/marcuse-mefisto.pdf
 ---

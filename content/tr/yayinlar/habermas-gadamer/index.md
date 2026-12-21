@@ -29,6 +29,11 @@ ld_lang: tr
 ld_authors:
   - "Mete Han Arıtürk"
 links:
+  - type: doi
+    url: https://doi.org/10.5281/zenodo.25460869
+  - type: site
+    url: https://dergipark.org.tr/tr/pub/deuefad/issue/84180/1401631
+    label: "Dergi Sayfası"
   - type: pdf
     url: /yayin/habermas-gadamer.pdf
 ---

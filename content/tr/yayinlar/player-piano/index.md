@@ -23,6 +23,9 @@ ld_doi: "10.21497/sefad.1343482"
 links:
   - type: doi
     url: https://doi.org/10.21497/sefad.1343482
+  - type: site
+    url: https://dergipark.org.tr/tr/pub/sefad/issue/85274/1343482
+    label: "Dergi Sayfası"
   - type: pdf
     url: /yayin/player-piano.pdf
 ---

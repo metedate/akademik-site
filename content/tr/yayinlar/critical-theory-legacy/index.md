@@ -22,6 +22,9 @@ ld_doi: "10.69878/deuefad.1687669"
 links:
   - type: doi
     url: https://doi.org/10.69878/deuefad.1687669
+  - type: site
+    url: https://dergipark.org.tr/en/pub/deuefad/article/1687669
+    label: "Dergi Sayfası"
   - type: pdf
     url: /yayin/critical-theory-legacy.pdf
 ---

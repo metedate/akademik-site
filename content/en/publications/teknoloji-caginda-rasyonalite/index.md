@@ -23,6 +23,9 @@ ld_doi: "10.20981/kuufefd.66507"
 links:
   - type: doi
     url: https://doi.org/10.20981/kuufefd.66507
+  - type: site
+    url: https://dergipark.org.tr/tr/pub/kaygi/issue/16207/169809
+    label: "Journal Page"
   - type: pdf
     url: /yayin/teknoloji-caginda-rasyonalite.pdf
 ---

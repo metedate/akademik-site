@@ -24,6 +24,9 @@ ld_doi: "10.21464/sp31106"
 links:
   - type: doi
     url: https://doi.org/10.21464/sp31106
+  - type: site
+    url: https://hrcak.srce.hr/179895
+    label: "Dergi Sayfası"
   - type: pdf
     url: /yayin/human-emancipation-technology.pdf
 ---

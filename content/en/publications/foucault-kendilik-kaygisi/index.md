@@ -22,6 +22,9 @@ ld_doi: "10.56694/karadearas.1678947"
 links:
   - type: doi
     url: https://doi.org/10.56694/karadearas.1678947
+  - type: site
+    url: https://dergipark.org.tr/en/pub/karadearas/article/1678947
+    label: "Journal Page"
   - type: pdf
     url: /yayin/foucault-kendilik-kaygisi.pdf
 ---

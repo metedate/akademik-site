@@ -21,6 +21,9 @@ ld_doi: "10.53844/flsf.1730320"
 links:
   - type: doi
     url: https://doi.org/10.53844/flsf.1730320
+  - type: site
+    url: https://dergipark.org.tr/en/pub/flsf/article/1730320
+    label: "Dergi Sayfası"
   - type: pdf
     url: /yayin/politics-of-being.pdf
 ---
