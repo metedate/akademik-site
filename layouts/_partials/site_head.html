@@ -159,6 +159,7 @@
     {{ $title = .Title | default $branding.site_title }}
     {{ if eq .Kind "404" }}{{ $title = printf "404 – %s" (i18n "page_not_found" | default "Page Not Found") }}{{ end }}
     {{ if ne $title $branding.site_title }}{{ $title = printf "%s | %s" $title $branding.site_title }}{{ end }}
+    {{ if .IsHome }}{{ with site.Params.home_title }}{{ $title = . }}{{ end }}{{ end }}
   {{ end }}
   <meta property="twitter:card" content="{{ $twitter_card }}" />
   {{ with site.Params.hugoblox.identity.social.twitter }}

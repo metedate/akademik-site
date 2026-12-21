@@ -1,6 +1,6 @@
 // Ana sayfa (/) için dil seçimi: Türkiye dışından gelen ziyaretçi İngilizce sürüme (/en/) yönlenir.
 // Arama motoru botları, site içinden gelen tıklamalar (dil seçici) ve daha önce Türkçeyi seçenler yönlenmez.
-const BOT = /bot|crawl|spider|slurp|bingpreview|facebookexternalhit|embedly|preview|lighthouse|pagespeed/i;
+const BOT = /bot|google-inspectiontool|crawl|spider|slurp|bingpreview|facebookexternalhit|embedly|preview|lighthouse|pagespeed/i;
 
 export async function onRequestGet(context) {
   const { request } = context;
