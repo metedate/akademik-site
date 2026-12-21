@@ -25,6 +25,7 @@ links:
 
 *English title:* From Normative Philosophy to Realpolitik: Machiavelli
 
-**ISBN:** 978-625-7906-09-8
+**ISBN:** 978-625-7906-09-8  
+[National Library of Türkiye Catalogue Record](https://kasif.mkutup.gov.tr/SonucDetay.aspx?MakId=2700727&MatTip=1639)
 
 [Download PDF](/yayin/normatif-felsefeden-real-politige.pdf)

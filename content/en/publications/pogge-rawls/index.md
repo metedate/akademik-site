@@ -27,6 +27,7 @@ links:
 
 *English title:* Pogge's Rawls: On the Trail of Justice
 
-**ISBN:** 978-625-8393-54-5
+**ISBN:** 978-625-8393-54-5  
+[National Library of Türkiye Catalogue Record](https://kasif.mkutup.gov.tr/SonucDetay.aspx?MakId=2850476&MatTip=1639)
 
 [Download PDF](/yayin/pogge-rawls.pdf)

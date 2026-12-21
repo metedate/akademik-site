@@ -32,6 +32,7 @@ links:
     url: /yayin/normatif-felsefeden-real-politige.pdf
 ---
 
-**ISBN:** 978-625-7906-09-8
+**ISBN:** 978-625-7906-09-8  
+[Millî Kütüphane Kataloğundaki Kaydı](https://kasif.mkutup.gov.tr/SonucDetay.aspx?MakId=2700727&MatTip=1639)
 
 [PDF Olarak İndir](/yayin/normatif-felsefeden-real-politige.pdf)
