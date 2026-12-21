@@ -1,5 +1,4 @@
 main:
-  - {name: Ana Sayfa, url: /, weight: 10}
   - {name: Akademik Faaliyetler, url: yayinlar/, weight: 20}
   - {name: Atıflar, url: atiflar/, weight: 25}
   - {name: Dersler, url: dersler/, weight: 35}
