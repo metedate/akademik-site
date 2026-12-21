@@ -60,7 +60,7 @@ def pub_page(p, lang):
     # çeviri, editörlük ve yalnız özeti basılmış bildiri için hiç verilmez.
     own = "tr" if (p.get("en_title") or p.get("title_tr")) else "en"
     scholar_yaml = ""
-    if lang == own and p["cat"] not in ("ceviri", "editorluk") and not p.get("ozet"):
+    if lang == own and p["cat"] not in ("ceviri", "editorluk") and not p.get("ozet") and not p.get("lisans"):
         scholar_yaml = "scholar:\n" + "".join(f"  - [{q(k)}, {q(v)}]\n" for k, v in scholar(p, os.path.exists(pdf)))
     scholar_yaml += "ld_lang: " + own + "\nld_authors:\n" + "".join(f"  - {q('Mete Han Arıtürk' if a == ME else a)}\n" for a in p["authors"])
     if p.get("doi"): scholar_yaml += f"ld_doi: {q(p['doi'])}\n"
@@ -118,7 +118,7 @@ def bib(p):
         f["booktitle"] = p["venue"]; f["pages"] = p["pp"].replace("–","--")
         if p.get("publisher"): f["publisher"] = p["publisher"]
     elif p["cat"] == "tez":
-        f["school"] = "Dokuz Eylül Üniversitesi"
+        f["school"] = "Ankara Üniversitesi" if p.get("lisans") else "Dokuz Eylül Üniversitesi"
     else:
         f["note"] = p["venue_tr"]
     if p.get("doi"): f["doi"] = p["doi"]
@@ -148,7 +148,7 @@ T = {
    featured="Selected Publications", recent="Recent Publications", all_pubs="All Publications",
    contact="Contact", visit="Address", connect="Profiles",
    addr=["Department of Philosophy", "Faculty of Science and Letters", "Afyon Kocatepe University", "Education Building 2", "Ahmet Necdet Sezer Campus, Gazlıgöl Yolu", "03200 Afyonkarahisar, Türkiye"],
-   pubs_title="Publications", sec=dict(makale="Journal Articles", bolum="Book Chapters and Encyclopedia Entries", editorluk="Edited Volume", ceviri="Translations", bildiri="Conference Papers", tez="Theses"),
+   pubs_title="Publications", sec=dict(makale="Journal Articles", bolum="Book Chapters and Encyclopedia Entries", editorluk="Editorial Work", ceviri="Translations", bildiri="Conference Papers", tez="Theses"),
    cv_title="CV", awards="Awards", langs="Languages", lang_lines="**English:** YDS 96.25 (2022)<br>**German:** Academic Reading Proficiency (Six Semesters of Language Study)<br>**Latin:** Basic (Two Semesters of Language Study)", talks_title="Talks",
    menu=[("Home", "/", 10), ("Publications", "publications/", 20), ("Talks", "talks/", 30), ("CV", "cv/", 40), ("Contact", "contact/", 50)],
    pubs_slug="publications", cv_slug="cv", talks_slug="talks",

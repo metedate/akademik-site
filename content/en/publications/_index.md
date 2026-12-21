@@ -29,7 +29,7 @@ sections:
   - block: collection
     id: editorluk
     content:
-      title: "Edited Volume"
+      title: "Editorial Work"
       count: 0
       filters:
         folders:

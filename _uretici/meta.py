@@ -46,7 +46,11 @@ for lang, sec in (("tr", "yayinlar"), ("en", "publications")):
         if oz:
             koy(p, kisalt(oz.split("\n\n")[0])); continue
         m = re.search(r'^apa: (".*")$', s, flags=re.M)
-        if m: koy(p, kisalt(re.sub(r"<[^>]+>", "", json.loads(m.group(1)))))
+        apa_txt = re.sub(r"<[^>]+>", "", json.loads(m.group(1))) if m else ""
+        if not apa_txt:  # künyesi olmayan kayıt (dergi görevi): başlık + görev
+            t = re.search(r'^title: (".*")$', s, flags=re.M); n = re.search(r'^  name: (".*")$', s, flags=re.M)
+            apa_txt = json.loads(t.group(1)) + (". " + json.loads(n.group(1)) if n else "")
+        koy(p, kisalt(apa_txt))
 print("ok")
 # Bilgi sayfalarında tarih, okuma süresi ve paylaş düğmeleri olmasın
 for rel in ("tr/iletisim/index.md", "en/contact/index.md", "tr/dersler/index.md", "en/courses/index.md",
