@@ -63,8 +63,6 @@ date: 2026-12-20
 
 <iframe title="{t['map_t']}" src="{GMAP.format(dil=lang)}" style="width:100%;height:380px;border:0;border-radius:8px" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
 
-[{t['map_link']}]({GLINK})
-
 ## {t['prof_t']}
 
 {{{{< profiller >}}}}
