@@ -1,6 +1,6 @@
 ---
-title: "Çocuk ve Toplum: Çocuk, Politika ve Hukuk (tema oturumu)"
-description: "Mete Han Arıtürk, Çocuk ve Toplum: Çocuk, Politika ve Hukuk (tema oturumu). Çocukluğun 100 Yılı Çalıştayı, TÜBİTAK 1001 projesi, Sakarya Üniversitesi…"
+title: "Çocuk ve Toplum: Çocuk, Politika ve Hukuk"
+description: "Mete Han Arıtürk, Çocuk ve Toplum: Çocuk, Politika ve Hukuk. Çocukluğun 100 Yılı Çalıştayı, TÜBİTAK 1001 projesi, Sakarya Üniversitesi (çevrimiçi), 3–4…"
 translationKey: etkinlik-cocuk-ve-toplum
 type: etkinlik
 date: 2026-12-04
