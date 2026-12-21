@@ -3,6 +3,7 @@ show_date: false
 reading_time: false
 share: false
 description: "Courses taught by Mete Han Arıtürk at Afyon Kocatepe University, office hours and lecture notes for students."
+translationKey: dersler
 title: "Courses"
 date: 2026-12-20
 ---

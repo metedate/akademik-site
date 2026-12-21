@@ -3,6 +3,7 @@ show_date: false
 reading_time: false
 share: false
 description: "Mete Han Arıtürk'ün Afyon Kocatepe Üniversitesi'nde verdiği dersler, görüşme saatleri ve öğrencilere açık ders notları."
+translationKey: dersler
 title: "Dersler"
 date: 2026-12-20
 ---
