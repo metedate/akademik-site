@@ -14,6 +14,10 @@ PROFILES = [  # (ad TR, ad EN, simge, alt yazı, adres)
  ("Web of Science", "Web of Science", "academicons/researcherid", "R-9282-2018", "https://www.webofscience.com/wos/author/record/R-9282-2018"),
  ("Scopus", "Scopus", "academicons/scopus", "57194588795", "https://www.scopus.com/authid/detail.uri?authorId=57194588795"),
  ("YÖK Akademik", "YÖK Academic", "hero/building-library", "", "https://akademik.yok.gov.tr/academician-details?authorGuidId=290DCA069405659D"),
+ ("DergiPark", "DergiPark", "hero/book-open", "@metehanariturk", "https://dergipark.org.tr/tr/pub/@metehanariturk"),
+ ("TR Dizin", "TR Dizin", "hero/document-magnifying-glass", "", "https://search.trdizin.gov.tr/tr/yazar/detay/858741"),
+ ("OpenAlex", "OpenAlex", "academicons/open-data", "", "https://openalex.org/authors/A5077084680"),
+ ("LinkedIn", "LinkedIn", "brands/linkedin", "", "https://www.linkedin.com/in/metehanariturk/"),
 ]
 T = {
  "tr": dict(slug="iletisim", title="İletişim", oh="Görüşme Saatleri", hours=["Çarşamba 12.00–13.00", "Perşembe 12.00–13.00"],

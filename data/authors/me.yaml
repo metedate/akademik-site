@@ -18,6 +18,9 @@ links:
   - icon: brands/instagram
     url: https://www.instagram.com/metehanariturk/
     label: Instagram
+  - icon: brands/linkedin
+    url: https://www.linkedin.com/in/metehanariturk/
+    label: LinkedIn
   - icon: at-symbol
     url: mailto:mariturk@aku.edu.tr
     label: E-mail
@@ -45,6 +48,15 @@ links:
   - icon: hero/building-library
     url: https://akademik.yok.gov.tr/academician-details?authorGuidId=290DCA069405659D
     label: YÖK Akademik
+  - icon: hero/book-open
+    url: https://dergipark.org.tr/tr/pub/@metehanariturk
+    label: DergiPark
+  - icon: hero/document-magnifying-glass
+    url: https://search.trdizin.gov.tr/tr/yazar/detay/858741
+    label: TR Dizin
+  - icon: academicons/open-data
+    url: https://openalex.org/authors/A5077084680
+    label: OpenAlex
 
 education:
   - degree: PhD in Philosophy
