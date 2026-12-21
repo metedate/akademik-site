@@ -165,3 +165,24 @@ dialog.not-pencere::backdrop { background: rgba(2,8,23,.65); }
 .etkinlik-bilgi dt { font-size: .85rem; font-weight: 600; opacity: .7; }
 .etkinlik-bilgi dd { margin: .2rem 0 0; font-size: 1.1rem; line-height: 1.55; }
 @media (max-width: 768px) { .etkinlik-govde { flex-direction: column; gap: 1.75rem; } .etkinlik-afis, .etkinlik-afis.etkinlik-yatay, .etkinlik-bilgi { flex: none; width: 100%; } }
+
+/* Etkinlikten Kareler: satırları eşit yükseklikte dolduran fotoğraf galerisi */
+.kareler { margin: 2.5rem 0 3rem; }
+.kareler h2 { margin: 0 0 1.25rem; font-size: 1.6rem; font-weight: 700; line-height: 1.3; }
+.kareler-satir { display: flex; gap: .75rem; margin-bottom: .75rem; }
+.kareler-satir a { flex: var(--o) 1 0; min-width: 0; display: block; aspect-ratio: var(--o); overflow: hidden; border-radius: .5rem; background: rgba(148,163,184,.15); cursor: zoom-in; }
+.kareler-tek a { max-width: min(100%, var(--g), calc(var(--o) * 30rem)); }
+.kareler-satir img { width: 100%; height: 100%; margin: 0; object-fit: cover; transition: transform .5s ease; }
+.kareler-satir a:hover img { transform: scale(1.035); }
+.kareler-satir a:focus-visible { outline: 3px solid #60a5fa; outline-offset: 2px; }
+.kareler-buyuk { position: fixed; inset: 0; width: 100vw; height: 100dvh; max-width: none; max-height: none; margin: 0; padding: 0; border: 0; background: rgba(2,6,23,.94); }
+.kareler-buyuk[open] { display: flex; align-items: center; justify-content: center; }
+.kareler-buyuk img { max-width: 94vw; max-height: 90dvh; width: auto; height: auto; margin: 0; border-radius: .35rem; }
+.kareler-buyuk button { position: absolute; width: 3rem; height: 3rem; border: 0; border-radius: 50%; background: rgba(15,23,42,.65); color: #fff; font-size: 1.9rem; line-height: 1; cursor: pointer; }
+.kareler-buyuk button:hover { background: rgba(51,65,85,.9); }
+.kb-kapat { top: 1rem; right: 1rem; }
+.kb-geri { left: 1rem; top: calc(50% - 1.5rem); }
+.kb-ileri { right: 1rem; top: calc(50% - 1.5rem); }
+.kb-say { position: absolute; bottom: 1rem; left: 0; right: 0; text-align: center; color: #cbd5e1; font-size: .9rem; pointer-events: none; }
+@media (max-width: 640px) { .kareler-satir, .kareler-satir a { gap: .5rem; } .kareler-satir { flex-wrap: wrap; margin-bottom: .5rem; } .kareler-satir a { flex-basis: calc(var(--o) * 8rem); } }
+@media (prefers-reduced-motion: reduce) { .kareler-satir img { transition: none; } }
