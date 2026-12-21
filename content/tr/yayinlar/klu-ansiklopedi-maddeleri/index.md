@@ -26,6 +26,26 @@ ld_authors:
 links:
   - type: pdf
     url: /yayin/klu-ansiklopedi-maddeleri.pdf
+  - type: site
+    url: "https://www.klufelsefe.com/kelime/aydinlanma/"
+    label: "Aydınlanma"
+    icon: hero/book-open
+    contexts: [page]
+  - type: site
+    url: "https://www.klufelsefe.com/kelime/berlin-isaiah/"
+    label: "Berlin, Isaiah"
+    icon: hero/book-open
+    contexts: [page]
+  - type: site
+    url: "https://www.klufelsefe.com/kelime/frankfurt-okulu/"
+    label: "Frankfurt Okulu"
+    icon: hero/book-open
+    contexts: [page]
+  - type: site
+    url: "https://www.klufelsefe.com/"
+    label: "Ansiklopedi Sitesi"
+    icon: hero/globe-alt
+    contexts: [page]
 ---
 
 **ISBN:** 978-625-8393-52-1

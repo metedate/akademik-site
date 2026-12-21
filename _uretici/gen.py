@@ -95,6 +95,12 @@ ISBN = {"bulut-atlasi": "978-625-427-728-3", "edebiyatin-felsefi-yuzleri": "978-
         "klu-ansiklopedi-maddeleri": "978-625-8393-52-1", "neden-dusunmeliyiz": "978-625-7952-94-1",
         "normatif-felsefeden-real-politige": "978-625-7906-09-8", "pogge-rawls": "978-625-8393-54-5",
         "revisiting-kuhn": "978-3-631-78129-6"}
+# Yalnız yayının kendi sayfasında görünen ek bağlantılar: (TR etiket, EN etiket, adres, simge)
+EK = {"klu-ansiklopedi-maddeleri": [
+  ("Aydınlanma", "Aydınlanma (Enlightenment)", "https://www.klufelsefe.com/kelime/aydinlanma/", "hero/book-open"),
+  ("Berlin, Isaiah", "Berlin, Isaiah", "https://www.klufelsefe.com/kelime/berlin-isaiah/", "hero/book-open"),
+  ("Frankfurt Okulu", "Frankfurt Okulu (Frankfurt School)", "https://www.klufelsefe.com/kelime/frankfurt-okulu/", "hero/book-open"),
+  ("Ansiklopedi Sitesi", "Encyclopedia Website", "https://www.klufelsefe.com/", "hero/globe-alt")]}
 SATILMAZ = {"klu-ansiklopedi-maddeleri"}  # ISBN var ama satışta değil
 def satis(slug):
     if slug in SATILMAZ: return []
@@ -119,8 +125,10 @@ def pub_page(p, lang):
     pdf = os.path.join(SITE, "static", "yayin", p["slug"] + ".pdf")
     if os.path.exists(pdf):
         links = (links or "links:\n") + f"  - type: pdf\n    url: /yayin/{p['slug']}.pdf\n"
-    if p["slug"] in ISBN:
-        links = (links or "links:\n") + "".join(f"  - type: site\n    url: {q(u)}\n    label: {q(l)}\n    icon: hero/shopping-cart\n" for l, u in satis(p["slug"]))
+    for lt, le, u, ic in EK.get(p["slug"], []):
+        links = (links or "links:\n") + f"  - type: site\n    url: {q(u)}\n    label: {q(lt if lang == 'tr' else le)}\n    icon: {ic}\n    contexts: [page]\n"
+    if p["slug"] in ISBN and satis(p["slug"]):
+        links = (links or "links:\n") + "".join(f"  - type: site\n    url: {q(u)}\n    label: {q(l)}\n    icon: hero/shopping-cart\n    contexts: [page]\n" for l, u in satis(p["slug"]))
     # Google Akademik etiketleri yalnız eserin kendi dilindeki sayfada (aynı eser iki kez dizinlenmesin);
     # çeviri, editörlük ve yalnız özeti basılmış bildiri için hiç verilmez.
     own = "tr" if (p.get("en_title") or p.get("title_tr")) else "en"

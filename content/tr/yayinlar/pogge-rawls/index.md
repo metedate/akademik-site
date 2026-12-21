@@ -37,14 +37,17 @@ links:
     url: "https://www.amazon.com.tr/s?k=9786258393545"
     label: "Amazon"
     icon: hero/shopping-cart
+    contexts: [page]
   - type: site
     url: "https://www.kitapyurdu.com/index.php?route=product/search&filter_name=9786258393545"
     label: "Kitapyurdu"
     icon: hero/shopping-cart
+    contexts: [page]
   - type: site
     url: "https://www.dr.com.tr/search?q=9786258393545"
     label: "D&R"
     icon: hero/shopping-cart
+    contexts: [page]
 ---
 
 **ISBN:** 978-625-8393-54-5
