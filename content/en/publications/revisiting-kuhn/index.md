@@ -30,6 +30,12 @@ links:
     url: https://doi.org/10.5281/zenodo.25460891
   - type: pdf
     url: /yayin/revisiting-kuhn.pdf
+  - type: site
+    url: "https://www.amazon.com/s?k=9783631781296"
+    label: "Amazon"
+    icon: hero/shopping-cart
 ---
+
+**ISBN:** 978-3-631-78129-6
 
 [Download PDF](/yayin/revisiting-kuhn.pdf)

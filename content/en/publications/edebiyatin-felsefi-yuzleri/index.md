@@ -22,8 +22,22 @@ links:
     url: https://doi.org/10.5281/zenodo.25460935
   - type: pdf
     url: /yayin/edebiyatin-felsefi-yuzleri.pdf
+  - type: site
+    url: "https://www.amazon.com.tr/s?k=9786254277283"
+    label: "Amazon"
+    icon: hero/shopping-cart
+  - type: site
+    url: "https://www.kitapyurdu.com/index.php?route=product/search&filter_name=9786254277283"
+    label: "Kitapyurdu"
+    icon: hero/shopping-cart
+  - type: site
+    url: "https://www.dr.com.tr/search?q=9786254277283"
+    label: "D&R"
+    icon: hero/shopping-cart
 ---
 
 *English title:* The Philosophical Faces of Literature
+
+**ISBN:** 978-625-427-728-3
 
 [Download PDF](/yayin/edebiyatin-felsefi-yuzleri.pdf)
