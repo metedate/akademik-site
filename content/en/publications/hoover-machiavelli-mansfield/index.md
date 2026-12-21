@@ -24,5 +24,3 @@ links:
 *English title:* Reading the Hoover Institution through Niccolò Machiavelli and Harvey Mansfield
 
 [Download PDF](/yayin/hoover-machiavelli-mansfield.pdf)
-
-Citations: 2

@@ -40,5 +40,3 @@ Bu makale, modern endüstri toplumlarında yaşantı sahalarını birbirinden ke
 *Anahtar Kelimeler:* Teknolojik rasyonalite, yaşam-dünyasının sömürgeleştirilmesi, amaçsal-rasyonel eylem, iletişimsel eylem, Vonnegut
 
 [PDF Olarak İndir](/yayin/player-piano.pdf)
-
-Atıf Sayısı: 1

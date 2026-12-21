@@ -46,5 +46,3 @@ It is safe to propound that the quantity of studies on the amelioration of the p
 *Keywords:* Plato, Woman Rights, Republic, Feminism, Misogyny
 
 [PDF Olarak İndir](/yayin/platon-kadin.pdf)
-
-Atıf Sayısı: 43

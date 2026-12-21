@@ -26,5 +26,3 @@ links:
 *English title:* Pogge's Rawls: On the Trail of Justice
 
 [Download PDF](/yayin/pogge-rawls.pdf)
-
-Citations: 1

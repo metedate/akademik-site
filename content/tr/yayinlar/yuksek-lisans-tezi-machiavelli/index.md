@@ -39,5 +39,3 @@ The relationship between politics and virtue has always played a central role in
 *Keywords:* Politics, Liberty, Virtue, Fortune, Necessity, Common Good, Law, Modern Politics, History, The Reason of State, Machiavellism
 
 [PDF Olarak İndir](/yayin/yuksek-lisans-tezi-machiavelli.pdf)
-
-Atıf Sayısı: 8

@@ -24,5 +24,3 @@ links:
 *English title:* The Intellectual Foundations of the Concept of Childhood
 
 [Download PDF](/yayin/cocukluk-kavraminin-dusunsel-temelleri.pdf)
-
-Citations: 2

@@ -22,5 +22,3 @@ links:
 ---
 
 [Download PDF](/yayin/klu-ansiklopedi-maddeleri.pdf)
-
-Citations: 1

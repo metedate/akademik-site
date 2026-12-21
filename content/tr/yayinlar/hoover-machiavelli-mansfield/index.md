@@ -31,5 +31,3 @@ links:
 ---
 
 [PDF Olarak İndir](/yayin/hoover-machiavelli-mansfield.pdf)
-
-Atıf Sayısı: 2

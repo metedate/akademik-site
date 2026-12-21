@@ -50,5 +50,3 @@ This study aims to analyze Michel Foucault's investigation into the intricate re
 *Keywords:* Foucault, Care of the Self, Subjectivity, Technologies of the Self, Truth
 
 [PDF Olarak İndir](/yayin/foucault-kendilik-kaygisi.pdf)
-
-Atıf Sayısı: 1
