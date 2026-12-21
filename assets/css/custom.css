@@ -131,3 +131,5 @@ dialog.not-pencere::backdrop { background: rgba(2,8,23,.65); }
 .kilavuz-ornek { margin: 1rem 0; padding: .8rem 1.1rem; border: 1px solid rgba(148,163,184,.3); border-radius: .8rem; }
 .kilavuz-ornek summary { cursor: pointer; font-weight: 600; }
 .kilavuz-ornek li { text-align: left !important; }
+/* Ana sayfa ilk alan: alttaki boşluk üsttekine eşit */
+.resume-biography .md\:col-span-8 > :last-child { margin-bottom: 0 !important; }
