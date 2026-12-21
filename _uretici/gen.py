@@ -159,8 +159,8 @@ T = {
    featured="Öne Çıkan Yayınlar", recent="Son Yayınlar", all_pubs="Tüm Yayınlar",
    contact="İletişim", visit="Adres", connect="Bağlantılar",
    addr=["Afyon Kocatepe Üniversitesi", "Fen-Edebiyat Fakültesi, Felsefe Bölümü", "Ahmet Necdet Sezer Kampüsü, Eğitim Binası 2", "Gazlıgöl Yolu, 03200 Afyonkarahisar"],
-   pubs_title="Akademik Faaliyetler", sec=dict(makale="Makaleler", bolum="Kitap Çalışmaları", editorluk="Editörlük", ceviri="Çeviriler", bildiri="Bildiriler ve Etkinlikler", tez="Tezler"),
-   ek=dict(konusma="Davetli Konuşmalar", konusma_not="", hakem="Hakemlikler", hakem_n="{} değerlendirme", yonetilen="Yönetilen Tezler", gorev="Görevler", yurtdisi="Yurtdışı Akademik Faaliyetler", odul="Ödüller ve Teşvikler"),
+   pubs_title="Akademik Faaliyetler", sec=dict(makale="Makaleler", bolum="Kitap Çalışmaları", editorluk="Editörlük", ceviri="Çeviriler", bildiri="Bildiriler", tez="Tezler"),
+   ek=dict(konusma="Davetli Konuşmalar & Etkinlikler", konusma_not="", hakem="Hakemlikler", hakem_n="{} değerlendirme", yonetilen="Yönetilen Tezler", gorev="Görevler", yurtdisi="Yurtdışı Akademik Faaliyetler", odul="Ödüller ve Teşvikler"),
    cv_title="Özgeçmiş", awards="Ödüller", langs="Diller", lang_lines="**İngilizce:** YDS 96,25 (2022)<br>**Almanca:** Akademik Okuma Düzeyi (Altı Yarıyıl Dil Eğitimi)<br>**Latince:** Temel Düzey (İki Yarıyıl Dil Eğitimi)", talks_title="Konuşmalar",
    menu=[("Ana Sayfa", "/", 10), ("Yayınlar", "yayinlar/", 20), ("Konuşmalar", "konusmalar/", 30), ("Özgeçmiş", "ozgecmis/", 40), ("İletişim", "iletisim/", 50)],
    pubs_slug="yayinlar", cv_slug="ozgecmis", talks_slug="konusmalar",
@@ -173,8 +173,8 @@ T = {
    featured="Selected Publications", recent="Recent Publications", all_pubs="All Publications",
    contact="Contact", visit="Address", connect="Profiles",
    addr=["Department of Philosophy", "Faculty of Science and Letters", "Afyon Kocatepe University", "Education Building 2", "Ahmet Necdet Sezer Campus, Gazlıgöl Yolu", "03200 Afyonkarahisar, Türkiye"],
-   pubs_title="Academic Work", sec=dict(makale="Journal Articles", bolum="Book Chapters and Encyclopedia Entries", editorluk="Editorial Work", ceviri="Translations", bildiri="Conference Papers and Events", tez="Theses"),
-   ek=dict(konusma="Invited Talks", konusma_not="Talk titles are given in the language in which they were delivered.", hakem="Peer Review", hakem_n="{} reviews", yonetilen="Supervised Theses", gorev="Positions and Service", yurtdisi="Academic Activities Abroad", odul="Awards and Incentives"),
+   pubs_title="Academic Work", sec=dict(makale="Journal Articles", bolum="Book Chapters and Encyclopedia Entries", editorluk="Editorial Work", ceviri="Translations", bildiri="Conference Papers", tez="Theses"),
+   ek=dict(konusma="Invited Talks & Events", konusma_not="Talk titles are given in the language in which they were delivered.", hakem="Peer Review", hakem_n="{} reviews", yonetilen="Supervised Theses", gorev="Positions and Service", yurtdisi="Academic Activities Abroad", odul="Awards and Incentives"),
    cv_title="CV", awards="Awards", langs="Languages", lang_lines="**English:** YDS 96.25 (2022)<br>**German:** Academic Reading Proficiency (Six Semesters of Language Study)<br>**Latin:** Basic (Two Semesters of Language Study)", talks_title="Talks",
    menu=[("Home", "/", 10), ("Publications", "publications/", 20), ("Talks", "talks/", 30), ("CV", "cv/", 40), ("Contact", "contact/", 50)],
    pubs_slug="publications", cv_slug="cv", talks_slug="talks",
@@ -188,7 +188,8 @@ def konusmalar(lang, not_):
     t = open(os.path.join(os.path.dirname(__file__), f"talks_{lang}.md"), encoding="utf-8").read()
     body = t.split("\n---\n", 1)[1]
     lines = [l for l in body.splitlines() if l.startswith("- ")]
-    return ((not_ + "\n\n") if not_ else "") + "\n".join(lines)
+    css = "<style>#konusmalar ul{list-style:none!important;padding-left:0!important}#konusmalar li{padding-left:0!important}#konusmalar li::marker{content:none}</style>"
+    return css + "\n\n" + ((not_ + "\n\n") if not_ else "") + "\n".join(lines)
 def md_block(id_, title, text):
     ind = "".join("        " + l + "\n" if l else "\n" for l in text.splitlines())
     return f"""  - block: markdown
@@ -297,7 +298,9 @@ sections:
             blocks += md_block("konusmalar", t["ek"]["konusma"], konusmalar(lang, t["ek"]["konusma_not"]))
     E = t["ek"]
     hk = [f"*{tr if lang == 'tr' else en}*" + (f" ({yil}" + (f"; {E['hakem_n'].format(n)}" if n else "") + ")" if yil else (f" ({E['hakem_n'].format(n)})" if n else "")) for tr, en, yil, n in HAKEM]
-    blocks += md_block("hakemlik", E["hakem"], liste(hk))
+    top = sum(h[3] for h in HAKEM)
+    ozet = (f"{len(HAKEM)} dergide toplam {top} değerlendirme." if lang == "tr" else f"{top} reviews in total for {len(HAKEM)} journals.")
+    blocks += md_block("hakemlik", E["hakem"], ozet + "\n\n" + liste(hk))
     blocks += md_block("yonetilen", E["yonetilen"], liste(YONETILEN[lang]))
     blocks += md_block("gorev", E["gorev"], liste(GOREV[lang]))
     blocks += md_block("yurtdisi", E["yurtdisi"], liste(YURTDISI[lang]))

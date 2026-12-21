@@ -40,7 +40,7 @@ sections:
   - block: collection
     id: bildiri
     content:
-      title: "Bildiriler ve Etkinlikler"
+      title: "Bildiriler"
       count: 0
       filters:
         folders:
@@ -51,8 +51,10 @@ sections:
   - block: markdown
     id: konusmalar
     content:
-      title: "Davetli Konuşmalar"
+      title: "Davetli Konuşmalar & Etkinlikler"
       text: |-
+        <style>#konusmalar ul{list-style:none!important;padding-left:0!important}#konusmalar li{padding-left:0!important}#konusmalar li::marker{content:none}</style>
+
         - **2026** Mutlak Ötekiden Trajik Öncüye: Honneth'in Hobbes Okumasında Conatus ve Tanınma Diyalektiği. Politik Felsefe Günleri 6: Çağımız ve Thomas Hobbes, MSGSÜ ve İstanbul Üniversitesi Felsefe Bölümleri, İstanbul, 20 Nisan 2026.
         - **2024** The Normative Reconstruction of Freedom: Honneth's Dialogue with Hegel on the Ethical State. 35th International Hegel Congress, International Hegel Society, Tiflis, 30 Eylül – 4 Ekim 2024.
         - **2023** Yapay Zekâ, Etik ve Felsefeye Düşen Görev. 14. Tıp Bilişimi Kongresi paneli, İzmir Ekonomi Üniversitesi.
@@ -101,26 +103,28 @@ sections:
     content:
       title: "Hakemlikler"
       text: |-
-        - *AI & Society (Springer Nature)* (2026)
-        - *Artuklu Akademi* (2026)
-        - *Bitig Edebiyat Fakültesi Dergisi* (2026)
+        20 dergide toplam 30 değerlendirme.
+
+        - *AI & Society (Springer Nature)* (2026; 1 değerlendirme)
+        - *Artuklu Akademi* (2026; 1 değerlendirme)
+        - *Bitig Edebiyat Fakültesi Dergisi* (2026; 1 değerlendirme)
         - *Dokuz Eylül Üniversitesi Edebiyat Fakültesi Dergisi* (2023–2024; 4 değerlendirme)
-        - *Dört Öge*
+        - *Dört Öge* (2025; 1 değerlendirme)
         - *Felsefe Arkivi* (2022, 2025; 2 değerlendirme)
-        - *Felsefi Düşün* (2022)
+        - *Felsefi Düşün* (2022; 1 değerlendirme)
         - *FLSF Felsefe ve Sosyal Bilimler Dergisi* (2025–2026; 3 değerlendirme)
         - *Gaziantep Üniversitesi Sosyal Bilimler Dergisi* (2023–2026; 4 değerlendirme)
-        - *Human Arenas (Springer Nature)* (2026)
-        - *Humanities and Social Sciences Communications (Springer Nature)* (2026)
-        - *Karadeniz Araştırmaları* (2025)
+        - *Human Arenas (Springer Nature)* (2026; 1 değerlendirme)
+        - *Humanities and Social Sciences Communications (Springer Nature)* (2026; 1 değerlendirme)
+        - *Karadeniz Araştırmaları* (2025; 1 değerlendirme)
         - *Kaygı. Bursa Uludağ Üniversitesi Fen-Edebiyat Fakültesi Felsefe Dergisi* (2023–2024; 2 değerlendirme)
-        - *Kilikya Felsefe Dergisi* (2024)
-        - *Nişantaşı Üniversitesi Sosyal Bilimler Dergisi* (2024)
-        - *Society (Springer Nature)* (2026)
-        - *Sofist* (2026)
-        - *Temaşa Felsefe Dergisi* (2026)
-        - *Uluslararası İnsan Çalışmaları Dergisi* (2022)
-        - *ViraVerita E-Dergi* (2026)
+        - *Kilikya Felsefe Dergisi* (2024; 1 değerlendirme)
+        - *Nişantaşı Üniversitesi Sosyal Bilimler Dergisi* (2024; 1 değerlendirme)
+        - *Society (Springer Nature)* (2026; 1 değerlendirme)
+        - *Sofist* (2026; 1 değerlendirme)
+        - *Temaşa Felsefe Dergisi* (2026; 1 değerlendirme)
+        - *Uluslararası İnsan Çalışmaları Dergisi* (2022; 1 değerlendirme)
+        - *ViraVerita E-Dergi* (2026; 1 değerlendirme)
     design:
       columns: '2'
   - block: markdown
@@ -138,13 +142,10 @@ sections:
     content:
       title: "Görevler"
       text: |-
-        - Türk Dünyası Uygulama ve Araştırma Merkezi Yönetim Kurulu Üyesi, Dokuz Eylül Üniversitesi (2023–2026)
         - Dekan Yardımcısı, Dokuz Eylül Üniversitesi Edebiyat Fakültesi (2022–2023)
         - Fakülte Yönetim Kurulu Üyesi, Dokuz Eylül Üniversitesi Edebiyat Fakültesi (2022–2023)
-        - Fakülte Engelli Öğrenci Koordinatörü, Dokuz Eylül Üniversitesi Edebiyat Fakültesi (2022–2023)
         - Düzenleme Kurulu Üyesi, I. Uluslararası Sosyal Bilimler Kongresi, Dokuz Eylül Üniversitesi (2022)
         - Bologna Koordinatörü, Dokuz Eylül Üniversitesi Felsefe Bölümü (2017–2022)
-        - Fakülte Web Sayfası Görevlisi, Dokuz Eylül Üniversitesi Edebiyat Fakültesi (2016)
         - Erasmus Koordinatörü, Dokuz Eylül Üniversitesi Felsefe Bölümü (2012–2017)
         - Yayın Kurulu Üyesi, *Journal of Applied Philosophy of Education* (JOAPOE)
     design:
