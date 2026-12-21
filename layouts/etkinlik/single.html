@@ -26,6 +26,7 @@
           {{ with .Params.yer }}<div><dt>{{ if $tr }}Yer{{ else }}Venue{{ end }}</dt><dd>{{ . }}</dd></div>{{ end }}
         </dl>
       </div>
+      {{ partial "kareler.html" . }}
     </main>
   </article>
 </div>
