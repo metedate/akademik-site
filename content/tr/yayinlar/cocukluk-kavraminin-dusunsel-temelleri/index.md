@@ -32,6 +32,7 @@ links:
     url: /yayin/cocukluk-kavraminin-dusunsel-temelleri.pdf
 ---
 
-**ISBN:** 978-975-06-4124-4
+**ISBN:** 978-975-06-4124-4  
+[BookCites Dizinindeki Kaydı](https://bookcites.com/books/wlihGKABAtLz9tQ7nWBu/%C3%A7ocukluk-sosyolojisi)
 
 [PDF Olarak İndir](/yayin/cocukluk-kavraminin-dusunsel-temelleri.pdf)
