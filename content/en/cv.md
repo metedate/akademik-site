@@ -39,7 +39,7 @@ sections:
         </details>
         <details class="cv-detay"><summary>Academic Activities Abroad</summary>
 
-        - Invited Speaker, 35th International Hegel Congress, International Hegel Society, Tbilisi, Georgia (2024)
+        - Paper Presentation, 35th International Hegel Congress, International Hegel Society, Tbilisi, Georgia (2024)
         - Visiting Scholar, Batumi Shota Rustaveli State University, Department of Philosophy and Library, Batumi, Georgia (2021)
         - Visiting Scholar, Ruhr-Universität Bochum, Forschungszentrum für Klassische Deutsche Philosophie / Hegel-Archiv, Bochum, Germany (2018)
         - Visiting Scholar, Universität Stuttgart, Institut für Philosophie, Stuttgart, Germany (2018)
