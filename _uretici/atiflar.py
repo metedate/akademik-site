@@ -123,9 +123,12 @@ for lang, t in T.items():
             ref = kunye(apa)
             ref = ref if lang == "tr" else apa_en(ref)
             ks = list(dict.fromkeys(KAYIT.get(nk(apa), [])))
-            u = SRC.get(nk(apa))
+            mu = re.search(r"\s*(https?://\S+?)\.?$", ref)
+            u = mu.group(1) if mu else SRC.get(nk(apa))
+            if mu: ref = ref[:mu.start()].rstrip()
+            etiket = "DOI" if u and "doi.org/" in u else t["src"]
             ZN = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>'
-            kay = f'<a class="lnk" href="{html.escape(u)}" target="_blank" rel="noopener">{ZN}{t["src"]}</a>' if u else ""
+            kay = f'<a class="lnk" href="{html.escape(u)}" target="_blank" rel="noopener">{ZN}{etiket}</a>' if u else ""
             pdfs = [f'<a href="/atif/{k}.pdf" target="_blank" rel="noopener">{t["pdf"]}</a>' for k in ks[:1]]
             parts = ([kay] if kay else []) + pdfs
             pdf = ('</span><span class="ln">' + " · ".join(parts)) if parts else ""
