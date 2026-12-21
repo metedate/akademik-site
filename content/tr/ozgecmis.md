@@ -79,6 +79,7 @@ sections:
         - Toplum Sözleşmesi Teorisinin Dünü ve Bugünü: Leviathan'dan Minimal Devlete Meşruiyet Arayışı, Cumhuriyet 15. Uluslararası Sosyal Bilimler Kongresi (2025)
         - Eleştirel Teori ve Sosyal Eşitsizlikler Bağlamında Zorunlu Göçün Kapitalizm Tarafından Derinleştirilmesi (Ceren Boyacı ile), USBK'25 (2025)
         - Jean-Jacques Rousseau'da Özgürlüğün Politik ve Estetik Boyutları, 11. Çağdaş Siyaset Felsefesi Sempozyumu (2025)
+        - The Normative Reconstruction of Freedom: Honneth's Dialogue with Hegel on the Ethical State, 35th International Hegel Congress, Tiflis (2024)
         - Machine Ethics and Utilitarianism: Social and Philosophical Implications of Artificial Intelligence, Latin American International Congress on Social Sciences and Humanities V (2023)
         - Axel Honneth'in Toplum ve Politika Felsefesinde Tanınma Kavramı, 2. Ulusal Çağdaş Siyaset Felsefesi Sempozyumu (2018)
         - Is Human Emancipation Through Technology Possible? (Kurtul Gülenç ile), 23rd Days of Frane Petrić, Cres (2014)
@@ -91,7 +92,6 @@ sections:
         - Çocuk ve Toplum: Çocuk, Politika ve Hukuk, Çocukluğun 100 Yılı Çalıştayı, Sakarya Üniversitesi (2026) — Çalıştay
         - P4C ile Düşünen Sınıflar, Okul Öncesi Öğretmenlerine Hizmet İçi Eğitim Semineri, Afyonkarahisar İl Millî Eğitim Müdürlüğü (2026) — Seminer
         - Mutlak Ötekiden Trajik Öncüye: Honneth'in Hobbes Okumasında Conatus ve Tanınma Diyalektiği, Politik Felsefe Günleri 6: Çağımız ve Thomas Hobbes, MSGSÜ ve İstanbul Üniversitesi (2026) — Konuşma
-        - The Normative Reconstruction of Freedom: Honneth's Dialogue with Hegel on the Ethical State, 35th International Hegel Congress, Tiflis (2024) — Konuşma
         - Yapay Zekâ, Etik ve Felsefeye Düşen Görev, 14. Tıp Bilişimi Kongresi, İzmir Ekonomi Üniversitesi (2023) — Panel
         - Toplum Sözleşmesi Kuramının Dünü ve Bugünü, Afyon Kocatepe Üniversitesi Fen-Edebiyat Fakültesi (2023) — Konferans
         - Felsefede Yeni Yaklaşımlar, Dokuz Eylül Üniversitesi Kariyer Koordinatörlüğü (2023) — Konuşma

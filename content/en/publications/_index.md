@@ -60,7 +60,6 @@ sections:
         - **2026** [Çocuk ve Toplum: Çocuk, Politika ve Hukuk (theme session)](/en/event/cocuk-ve-toplum/). Workshop on 100 Years of Childhood, TÜBİTAK 1001 project, Sakarya University (online), 3–4 December 2026.
         - **2026** [P4C ile Düşünen Sınıflar](/en/event/p4c-ile-dusunen-siniflar/). In-service training seminar for preschool teachers, Afyonkarahisar Provincial Directorate of National Education, 23–27 November 2026.
         - **2026** [Mutlak Ötekiden Trajik Öncüye: Honneth'in Hobbes Okumasında Conatus ve Tanınma Diyalektiği](/en/event/mutlak-otekiden-trajik-oncuye/). Political Philosophy Days 6: Our Age and Thomas Hobbes, Departments of Philosophy of MSGSÜ and Istanbul University, Istanbul, 20 April 2026.
-        - **2024** [The Normative Reconstruction of Freedom: Honneth's Dialogue with Hegel on the Ethical State](/en/publications/normative-reconstruction-freedom/). 35th International Hegel Congress, International Hegel Society, Tbilisi, 2 October 2024.
         - **2023** [Toplum Sözleşmesi Kuramının Dünü ve Bugünü](/en/event/toplum-sozlesmesi-kurami/). Lecture at the Faculty of Science and Letters, Afyon Kocatepe University, 16 November 2023.
         - **2023** [Yapay Zekâ, Etik ve Felsefeye Düşen Görev](/en/event/yapay-zeka-etik-felsefe/). Panel at the 14th Medical Informatics Congress, Izmir University of Economics, 17 March 2023.
         - **2023** [Felsefede Yeni Yaklaşımlar](/en/event/felsefede-yeni-yaklasimlar/). Career Office, Dokuz Eylül University, 25 January 2023.

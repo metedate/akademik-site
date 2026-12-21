@@ -2,14 +2,12 @@
 # afiş assets/etkinlik/<ad>.jpg dosyasından gelir; görsel yoksa sayfa afişsiz üretilir. gen.py çağırır.
 import os, re, json, shutil
 BURA = os.path.dirname(os.path.abspath(__file__))
-YAYIN = {"normative-reconstruction-freedom"}  # kendi yayın sayfası olanlar oraya bağlanır
 BELGE = {"cocuk-ve-toplum"}  # afiş yerine katılım belgesi
 # talks_*.md ile aynı sırada: (ad, konu/üst etkinlik tr, en, yer tr, en)
 KAYIT = [
  ("cocuk-ve-toplum", "", "", "", ""),
  ("p4c-ile-dusunen-siniflar", "", "", "", ""),
  ("mutlak-otekiden-trajik-oncuye", "", "", "MSGSÜ Bomonti Konferans Salonu", "MSGSÜ Bomonti Conference Hall"),
- ("normative-reconstruction-freedom", "", "", "", ""),
  ("toplum-sozlesmesi-kurami", "", "", "Erdal Akar Konferans Salonu", "Erdal Akar Conference Hall"),
  ("yapay-zeka-etik-felsefe", "Panel: Yapay Zekâ ile Değişen Etik Değerlerimiz", "Panel: Yapay Zekâ ile Değişen Etik Değerlerimiz", "Konferans Salonu, Balçova, İzmir", "Conference Hall, Balçova, Izmir"),
  ("felsefede-yeni-yaklasimlar", "", "", "Çevrimiçi", "Online"),
@@ -30,8 +28,8 @@ KAYIT = [
 ]
 AY = {a: i + 1 for d in ("Ocak Şubat Mart Nisan Mayıs Haziran Temmuz Ağustos Eylül Ekim Kasım Aralık",
       "January February March April May June July August September October November December") for i, a in enumerate(d.split())}
-L = {"tr": dict(sec="etkinlik", on="/etkinlik/", yayin="/yayinlar/", not_=""),
-     "en": dict(sec="event", on="/en/event/", yayin="/en/publications/", not_="Talk titles are given in the language in which they were delivered.")}
+L = {"tr": dict(sec="etkinlik", on="/etkinlik/", not_=""),
+     "en": dict(sec="event", on="/en/event/", not_="Talk titles are given in the language in which they were delivered.")}
 
 def oku(lang):
     t = open(os.path.join(BURA, f"talks_{lang}.md"), encoding="utf-8").read()
@@ -47,14 +45,13 @@ def oku(lang):
 
 def liste(lang):
     x = L[lang]
-    return [f"- **{e['yil']}** [{e['baslik']}]({(x['yayin'] if e['ad'] in YAYIN else x['on']) + e['ad']}/). {e['etkinlik']}, {e['tarih']}." for e in oku(lang)]
+    return [f"- **{e['yil']}** [{e['baslik']}]({x['on'] + e['ad']}/). {e['etkinlik']}, {e['tarih']}." for e in oku(lang)]
 
 def sayfalar(site, lang):
     x = L[lang]; kok = os.path.join(site, "content", lang, x["sec"]); j = lambda s: json.dumps(s, ensure_ascii=False)
     shutil.rmtree(kok, ignore_errors=True); os.makedirs(kok)
     open(os.path.join(kok, "_index.md"), "w", encoding="utf-8").write('---\ntitle: "-"\nbuild:\n  render: never\n  list: never\n---\n')
     for e in oku(lang):
-        if e["ad"] in YAYIN: continue
         d = os.path.join(kok, e["ad"]); os.makedirs(d)
         ac = f"Mete Han Arıtürk, {e['baslik']}. {e['etkinlik']}, {e['tarih']}."
         if len(ac) > 158: ac = ac[:158].rsplit(" ", 1)[0].rstrip(",;:.") + "…"
