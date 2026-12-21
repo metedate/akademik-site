@@ -16,6 +16,10 @@ ld_lang: tr
 ld_authors:
   - "Matheus de Vilhena Moraes"
 links:
+  - type: site
+    url: "https://kasif.mkutup.gov.tr/SonucDetay.aspx?MakId=3108752&MatTip=1639"
+    label: ISBN
+    icon: hero/link
   - type: pdf
     url: /yayin/iklim-krizindeki-etik-guclukler.pdf
 ---

@@ -17,6 +17,10 @@ ld_lang: tr
 ld_authors:
   - "Mete Han Arıtürk"
 links:
+  - type: site
+    url: "https://kasif.mkutup.gov.tr/SonucDetay.aspx?MakId=3496230&MatTip=1639"
+    label: ISBN
+    icon: hero/link
   - type: pdf
     url: /yayin/klu-ansiklopedi-maddeleri.pdf
   - type: site

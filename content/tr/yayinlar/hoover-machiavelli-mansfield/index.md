@@ -26,13 +26,16 @@ ld_lang: tr
 ld_authors:
   - "Mete Han Arıtürk"
 links:
-  - type: doi
-    url: https://doi.org/10.5281/zenodo.25460887
+  - type: site
+    url: "https://kasif.mkutup.gov.tr/SonucDetay.aspx?MakId=2865687&MatTip=1639"
+    label: ISBN
+    icon: hero/link
   - type: pdf
     url: /yayin/hoover-machiavelli-mansfield.pdf
 ---
 
 **ISBN:** 978-625-8365-78-8  
-[Millî Kütüphane Kataloğundaki Kaydı](https://kasif.mkutup.gov.tr/SonucDetay.aspx?MakId=2865687&MatTip=1639)
+[Millî Kütüphane Kataloğundaki Kaydı](https://kasif.mkutup.gov.tr/SonucDetay.aspx?MakId=2865687&MatTip=1639)  
+**DOI:** [10.5281/zenodo.25460887](https://doi.org/10.5281/zenodo.25460887)
 
 [PDF Olarak İndir](/yayin/hoover-machiavelli-mansfield.pdf)

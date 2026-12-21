@@ -16,6 +16,10 @@ ld_lang: tr
 ld_authors:
   - "Sara Stanley"
 links:
+  - type: site
+    url: "https://kasif.mkutup.gov.tr/SonucDetay.aspx?MakId=3159052&MatTip=1639"
+    label: ISBN
+    icon: hero/link
   - type: pdf
     url: /yayin/neden-dusunmeliyiz.pdf
 ---

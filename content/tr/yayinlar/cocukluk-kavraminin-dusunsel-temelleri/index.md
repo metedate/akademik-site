@@ -26,13 +26,16 @@ ld_lang: tr
 ld_authors:
   - "Mete Han Arıtürk"
 links:
-  - type: doi
-    url: https://doi.org/10.5281/zenodo.25460881
+  - type: site
+    url: "https://bookcites.com/books/wlihGKABAtLz9tQ7nWBu/%C3%A7ocukluk-sosyolojisi"
+    label: ISBN
+    icon: hero/link
   - type: pdf
     url: /yayin/cocukluk-kavraminin-dusunsel-temelleri.pdf
 ---
 
 **E-ISBN:** 978-975-06-4124-4  
-[BookCites Dizinindeki Kaydı](https://bookcites.com/books/wlihGKABAtLz9tQ7nWBu/%C3%A7ocukluk-sosyolojisi)
+[BookCites Dizinindeki Kaydı](https://bookcites.com/books/wlihGKABAtLz9tQ7nWBu/%C3%A7ocukluk-sosyolojisi)  
+**DOI:** [10.5281/zenodo.25460881](https://doi.org/10.5281/zenodo.25460881)
 
 [PDF Olarak İndir](/yayin/cocukluk-kavraminin-dusunsel-temelleri.pdf)

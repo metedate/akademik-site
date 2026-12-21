@@ -17,8 +17,10 @@ ld_lang: tr
 ld_authors:
   - "Mete Han Arıtürk"
 links:
-  - type: doi
-    url: https://doi.org/10.5281/zenodo.25460887
+  - type: site
+    url: "https://kasif.mkutup.gov.tr/SonucDetay.aspx?MakId=2865687&MatTip=1639"
+    label: ISBN
+    icon: hero/link
   - type: pdf
     url: /yayin/hoover-machiavelli-mansfield.pdf
 ---
@@ -26,6 +28,7 @@ links:
 *English title:* Reading the Hoover Institution through Niccolò Machiavelli and Harvey Mansfield
 
 **ISBN:** 978-625-8365-78-8  
-[National Library of Türkiye Catalogue Record](https://kasif.mkutup.gov.tr/SonucDetay.aspx?MakId=2865687&MatTip=1639)
+[National Library of Türkiye Catalogue Record](https://kasif.mkutup.gov.tr/SonucDetay.aspx?MakId=2865687&MatTip=1639)  
+**DOI:** [10.5281/zenodo.25460887](https://doi.org/10.5281/zenodo.25460887)
 
 [Download PDF](/yayin/hoover-machiavelli-mansfield.pdf)

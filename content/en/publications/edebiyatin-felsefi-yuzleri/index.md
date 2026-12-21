@@ -17,8 +17,10 @@ ld_authors:
   - "Emine Cengiz"
   - "Mete Han Arıtürk"
 links:
-  - type: doi
-    url: https://doi.org/10.5281/zenodo.25460935
+  - type: site
+    url: "https://kasif.mkutup.gov.tr/SonucDetay.aspx?MakId=2841316&MatTip=1639"
+    label: ISBN
+    icon: hero/link
   - type: pdf
     url: /yayin/edebiyatin-felsefi-yuzleri.pdf
 ---
@@ -26,6 +28,7 @@ links:
 *English title:* The Philosophical Faces of Literature
 
 **ISBN:** 978-625-427-728-3  
-[National Library of Türkiye Catalogue Record](https://kasif.mkutup.gov.tr/SonucDetay.aspx?MakId=2841316&MatTip=1639)
+[National Library of Türkiye Catalogue Record](https://kasif.mkutup.gov.tr/SonucDetay.aspx?MakId=2841316&MatTip=1639)  
+**DOI:** [10.5281/zenodo.25460935](https://doi.org/10.5281/zenodo.25460935)
 
 [Download PDF](/yayin/edebiyatin-felsefi-yuzleri.pdf)
