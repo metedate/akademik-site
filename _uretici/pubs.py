@@ -45,7 +45,7 @@ PUBS = [
       venue="MSGSÜ Sosyal Bilimler Dergisi", volume="1", issue="23", pages="15–27", cites=4, featured=True),
  dict(slug="platon-kadin", en_title="The Place of the Woman in Plato's Ideal Society", cat="makale", date="2017-01-01", authors=[ME],
       title="Platon'un Toplum İdeali İçerisinde Kadının Yeri",
-      venue="Posseible: Düşünme Dergisi", volume="5", issue="10", pages="28–38", cites=43),
+      venue="Posseible: Düşünme Dergisi", volume="5", issue="10", pages="28–38", cites=42),
  dict(slug="human-emancipation-technology", cat="makale", date="2016-01-01", authors=["Kurtul Gülenç", ME],
       title="Is Human Emancipation through Technology Possible?",
       venue="Synthesis Philosophica", volume="31", issue="1", pages="83–103", doi="10.21464/sp31106", cites=10, featured=True),
