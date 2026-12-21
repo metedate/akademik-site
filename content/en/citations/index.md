@@ -18,14 +18,14 @@ This page lists the works that cite my publications, grouped by year. Under each
 .cit-list .w{display:block;text-indent:0;font-size:.9em;opacity:.75;margin-top:.2rem}
 </style>
 <div class="cit-stats">
-<div><b>142</b>Total citations</div>
+<div><b>142</b>Total Citations</div>
 <div><b>7</b>h-index</div>
 <div><b>5</b>i10-index</div>
-<div><b>19</b>Cited works</div>
-<div><b>139</b>Citing publications</div>
+<div><b>19</b>Cited Works</div>
+<div><b>139</b>Citing Publications</div>
 </div>
 
-## Citations by year
+## Citations by Year
 
 <div class="cit-bars">
 <div class="row"><a href="#y2026">2026</a><div class="bar" style="width:71%"></div><span>17</span></div>

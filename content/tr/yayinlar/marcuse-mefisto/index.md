@@ -19,4 +19,4 @@ links:
     url: https://doi.org/10.31122/sinefilozofi.1758306
 ---
 
-Atıf sayısı: 2
+Atıf Sayısı: 2

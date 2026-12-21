@@ -13,4 +13,4 @@ featured: false
 apa: "Arıtürk, M. H. (2015). <i>Siyaset, Erdem ve Özgürlük İlişkisi Bağlamında Niccolò Machiavelli</i> [Yüksek lisans tezi, Dokuz Eylül Üniversitesi]."
 ---
 
-Atıf sayısı: 8
+Atıf Sayısı: 8

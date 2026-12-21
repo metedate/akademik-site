@@ -20,4 +20,4 @@ links:
     url: https://doi.org/10.21464/sp31106
 ---
 
-Atıf sayısı: 10
+Atıf Sayısı: 10

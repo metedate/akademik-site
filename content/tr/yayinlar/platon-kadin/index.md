@@ -16,4 +16,4 @@ featured: false
 apa: "Arıtürk, M. H. (2017). Platon'un Toplum İdeali İçerisinde Kadının Yeri. <i>Posseible: Düşünme Dergisi</i>, <i>5</i>(10), 28–38."
 ---
 
-Atıf sayısı: 43
+Atıf Sayısı: 43

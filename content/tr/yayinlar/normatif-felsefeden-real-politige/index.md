@@ -9,7 +9,7 @@ publication:
   name: "Patikalar ve Yollar: Felsefe Araştırmaları I (K. Gülenç & K. Mutluer, Ed.)"
   pages: "ss. 31–57, Sentez Yayıncılık"
 tags:
-  - "Kitap bölümü"
+  - "Kitap Bölümü"
 featured: false
 apa: "Arıtürk, M. H. (2020). Normatif Felsefeden Real-Politiğe: Machiavelli. K. Gülenç & K. Mutluer (Ed.), <i>Patikalar ve Yollar: Felsefe Araştırmaları I</i> içinde (ss. 31–57). Sentez Yayıncılık."
 ---

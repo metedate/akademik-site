@@ -29,6 +29,6 @@ This study explores Karl Marx’s “On the Jewish Question,” positioning his 
 
 Bu çalışma, Karl Marx’ın “Yahudi Sorunu Üzerine” adlı metnini, Bruno Bauer’e karşı geliştirdiği argümanları siyasal özgürleşmenin doğasındaki sınırların daha geniş bir eleştirisi olarak konumlandırarak ele almaktadır. Marx, siyasal özgürleşmenin yetersiz olduğunu savunur; devletin toplumsal ayrımları özel alana iterek egoizm ve mülkiyetten kaynaklanan derin toplumsal yabancılaşmayı çözmediğini belirtir. Bunu, yabancılaşmayı, özel mülkiyeti ve sınıf ayrımlarını aşarak gerçek toplumsal kendini gerçekleştirmeye olanak tanıyan köklü bir toplumsal dönüşüm olan “insan özgürleşmesi” ile karşılaştırır. Marx’ın eleştirisi nihayetinde kapitalizmin meta merkezli doğasını hedefler.
 
-*Anahtar kelimeler:* Marx, Bauer, Yahudi sorunu, siyasal özgürleşme, insan özgürleşmesi
+*Anahtar Kelimeler:* Marx, Bauer, Yahudi sorunu, siyasal özgürleşme, insan özgürleşmesi
 
-[Tam metni PDF olarak indir](/yayin/bauer-marx-emancipation.pdf)
+[Tam Metni PDF Olarak İndir](/yayin/bauer-marx-emancipation.pdf)

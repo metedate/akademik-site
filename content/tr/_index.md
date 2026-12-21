@@ -39,7 +39,7 @@ sections:
       text: "Sayılar Aralık 2026 itibarıyladır."
       items:
         - statistic: "142"
-          description: "Toplam atıf"
+          description: "Toplam Atıf"
           icon: hero/chat-bubble-left-right
         - statistic: "7"
           description: "h-indeksi"
@@ -48,21 +48,21 @@ sections:
           description: "i10-indeksi"
           icon: hero/chart-bar-square
         - statistic: "19"
-          description: "Atıf alan yayın"
+          description: "Atıf Alan Yayın"
           icon: hero/document-text
     design:
       layout: compact
   - block: collection
     id: yayinlar
     content:
-      title: "Son yayınlar"
+      title: "Son Yayınlar"
       count: 8
       filters:
         folders:
           - yayinlar
       archive:
         enable: true
-        text: "Tüm yayınlar"
+        text: "Tüm Yayınlar"
         link: yayinlar/
     design:
       view: citation

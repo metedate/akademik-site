@@ -9,7 +9,7 @@ publication:
   name: "ABD Merkezli Düşünce Kuruluşlarının Türkiye Raporları (T. Töreli, Ed.)"
   pages: "pp. 131–155, Berikan Yayınevi"
 tags:
-  - "Book chapter"
+  - "Book Chapter"
 featured: false
 apa: "Arıtürk, M. H. (2022). Hoover Enstitüsünü Niccolò Machiavelli ve Harvey Mansfield Üzerinden Okumak. In T. Töreli (Ed.), <i>ABD Merkezli Düşünce Kuruluşlarının Türkiye Raporları</i> (pp. 131–155). Berikan Yayınevi."
 ---

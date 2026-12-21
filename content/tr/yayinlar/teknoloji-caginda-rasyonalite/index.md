@@ -19,4 +19,4 @@ links:
     url: https://doi.org/10.20981/kuufefd.66507
 ---
 
-Atıf sayısı: 33
+Atıf Sayısı: 33

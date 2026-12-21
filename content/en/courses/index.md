@@ -9,21 +9,21 @@ These are the courses I teach in the Department of Philosophy at Afyon Kocatepe 
 | Code | Course | Level | T+P | ECTS |
 |---|---|---|---|---|
 | FEL207 | Philosophy of Being | Undergraduate, 2nd year, compulsory | 3+0 | 5 |
-| SD207 | Text Reading and Comprehension I | Undergraduate, elective | 3+0 | 4 |
-| FEL307 | Philosophy Seminar I | Undergraduate, compulsory | 3+0 | 5 |
-| FEL321 | Utopias and Dystopias in Philosophy | Undergraduate, elective | 3+0 | 5 |
+| SD207 | Text Reading and Comprehension I | Undergraduate, Elective | 3+0 | 4 |
+| FEL307 | Philosophy Seminar I | Undergraduate, Compulsory | 3+0 | 5 |
+| FEL321 | Utopias and Dystopias in Philosophy | Undergraduate, Elective | 3+0 | 5 |
 | FEL403 | Graduation Project I | Undergraduate, 4th year, compulsory | 0+2 | 6 |
-| FEL423 | Technology and Philosophy | Undergraduate, elective | 3+0 | 6 |
-| FEL-709 | Scientific Research Methods and Publication Ethics | MA, compulsory | 3+0 | 5 |
+| FEL423 | Technology and Philosophy | Undergraduate, Elective | 3+0 | 6 |
+| FEL-709 | Scientific Research Methods and Publication Ethics | MA, Compulsory | 3+0 | 5 |
 
-## Office hours
+## Office Hours
 
 - Wednesday 12:00–13:00
 - Thursday 12:00–13:00
 
 You can visit my office at these times or write to mariturk@aku.edu.tr.
 
-## Lecture notes
+## Lecture Notes
 
 The notes are open to AKÜ students only. Enter your university e-mail address (name.surname@usr.aku.edu.tr) and then the 6-digit code sent to it.
 
@@ -31,12 +31,12 @@ If you do not have a university e-mail address yet, you can get one at [usrposta
 
 <div id="notlar" class="not-kutu" style="max-width:32rem">
 <form id="f1" style="display:flex;gap:.5rem;flex-wrap:wrap">
-<input id="ep" type="email" required autocomplete="email" placeholder="ad.soyad@usr.aku.edu.tr" aria-label="University e-mail address" style="flex:1;min-width:14rem;padding:.5rem;border-radius:6px;border:1px solid #555;background:transparent;color:inherit">
-<button type="submit" style="padding:.5rem 1rem;border-radius:6px;background:#2563eb;color:#fff">Send code</button>
+<input id="ep" type="email" required autocomplete="email" placeholder="ad.soyad@usr.aku.edu.tr" aria-label="University E-mail Address" style="flex:1;min-width:14rem;padding:.5rem;border-radius:6px;border:1px solid #555;background:transparent;color:inherit">
+<button type="submit" style="padding:.5rem 1rem;border-radius:6px;background:#2563eb;color:#fff">Send Code</button>
 </form>
 <form id="f2" style="display:none;gap:.5rem;flex-wrap:wrap;margin-top:.75rem">
-<input id="kd" inputmode="numeric" autocomplete="one-time-code" maxlength="6" placeholder="123456" aria-label="Verification code" style="width:9rem;padding:.5rem;border-radius:6px;border:1px solid #555;background:transparent;color:inherit;letter-spacing:.2em">
-<button type="submit" style="padding:.5rem 1rem;border-radius:6px;background:#2563eb;color:#fff">Open notes</button>
+<input id="kd" inputmode="numeric" autocomplete="one-time-code" maxlength="6" placeholder="123456" aria-label="Verification Code" style="width:9rem;padding:.5rem;border-radius:6px;border:1px solid #555;background:transparent;color:inherit;letter-spacing:.2em">
+<button type="submit" style="padding:.5rem 1rem;border-radius:6px;background:#2563eb;color:#fff">Open Notes</button>
 </form>
 <p id="ms" role="status" style="margin-top:.75rem"></p>
 <ul id="ls"></ul>

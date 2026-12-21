@@ -19,10 +19,10 @@ counts = {y: sum(len(v) for v in d.values()) for y, d in years.items()}
 STATS = dict(h=7, i10=5)
 T = {
  "tr": dict(slug="atiflar", title="Atıflar", lead="Yayınlarıma yapılan atıfları yıllara göre burada topluyorum. Her künyenin altında hangi çalışmama atıf yapıldığı yazıyor. Liste Aralık 2026 itibarıyladır.",
-            s=["Toplam atıf", "h-indeksi", "i10-indeksi", "Atıf alan çalışma", "Atıf yapan yayın"], peryear="Yıllara göre atıflar",
-            cited="Atıf yapılan çalışma", n=lambda c: f"{c} atıf"),
+            s=["Toplam Atıf", "h-indeksi", "i10-indeksi", "Atıf Alan Çalışma", "Atıf Yapan Yayın"], peryear="Yıllara Göre Atıflar",
+            cited="Atıf Yapılan Çalışma", n=lambda c: f"{c} atıf"),
  "en": dict(slug="citations", title="Citations", lead="This page lists the works that cite my publications, grouped by year. Under each reference you can see which of my works it cites. The list is current as of December 2026.",
-            s=["Total citations", "h-index", "i10-index", "Cited works", "Citing publications"], peryear="Citations by year",
+            s=["Total Citations", "h-index", "i10-index", "Cited Works", "Citing Publications"], peryear="Citations by Year",
             cited="Cites", n=lambda c: f"{c} citation" + ("" if c == 1 else "s")),
 }
 CSS = """<style>

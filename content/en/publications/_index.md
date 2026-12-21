@@ -6,7 +6,7 @@ sections:
   - block: collection
     id: makale
     content:
-      title: "Journal articles"
+      title: "Journal Articles"
       count: 0
       filters:
         folders:
@@ -17,23 +17,23 @@ sections:
   - block: collection
     id: bolum
     content:
-      title: "Book chapters and encyclopedia entries"
+      title: "Book Chapters and Encyclopedia Entries"
       count: 0
       filters:
         folders:
           - publications
-        tag: "Book chapter"
+        tag: "Book Chapter"
     design:
       view: citation
   - block: collection
     id: editorluk
     content:
-      title: "Edited volume"
+      title: "Edited Volume"
       count: 0
       filters:
         folders:
           - publications
-        tag: "Edited volume"
+        tag: "Edited Volume"
     design:
       view: citation
   - block: collection
@@ -55,7 +55,7 @@ sections:
       filters:
         folders:
           - publications
-        tag: "Conference paper"
+        tag: "Conference Paper"
     design:
       view: citation
   - block: collection

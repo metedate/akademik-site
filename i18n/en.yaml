@@ -1,0 +1,38 @@
+- {id: toggle_navigation, translation: Toggle Navigation}
+- {id: on_this_page, translation: On This Page}
+- {id: back_to_top, translation: Back to Top}
+- {id: minute_read, translation: Min Read}
+- {id: edit_page, translation: Edit This Page}
+- {id: theme_selector, translation: Display Preferences}
+- {id: see_certificate, translation: See Certificate}
+- {id: read_more, translation: Read More}
+- {id: more_pages, translation: See All}
+- {id: more_posts, translation: See All Posts}
+- {id: more_talks, translation: See All Events}
+- {id: more_publications, translation: See All Publications}
+- {id: contact_attachment, translation: Attach File}
+- {id: book_appointment, translation: Book an Appointment}
+- {id: block_contact_follow_me, translation: Find Me on}
+- {id: block_contact_form_title, translation: Send Us a Message}
+- {id: open_access, translation: Open Access}
+- {id: award_level_honorable_mention, translation: Honorable Mention}
+- {id: last_updated, translation: Last Updated on}
+- {id: pub_paper_conference, translation: Conference Paper}
+- {id: pub_article_journal, translation: Journal Article}
+- {id: pub_chapter, translation: Book Section}
+- {id: slides_no_decks, translation: No Slide Decks Found}
+- {id: slides_no_matches, translation: No Decks Match Your Filters}
+- {id: clear_filters, translation: Clear Filters}
+- {id: copy_citation, translation: Copy Citation}
+- {id: how_to_cite, translation: How to Cite}
+- {id: enter_fullscreen, translation: Enter Fullscreen}
+- {id: exit_fullscreen, translation: Exit Fullscreen}
+- {id: speaker_notes_hint, translation: For Speaker Notes}
+- {id: slides_not_found, translation: Slides Not Found}
+- {id: search_results, translation: Results Found}
+- {id: search_no_results, translation: No Results Found}
+- {id: search_common_queries, translation: Common Searches}
+- {id: page_not_found, translation: Page Not Found}
+- {id: cookie_learn, translation: Learn More}
+- {id: poweredby_button, translation: Build Yours →}
+- {id: scroll_to_content, translation: Scroll to Content}

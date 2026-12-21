@@ -1,15 +1,15 @@
-- {id: toggle_navigation, translation: Menüyü aç}
+- {id: toggle_navigation, translation: Menüyü Aç}
 - {id: table_of_contents, translation: İçindekiler}
-- {id: on_this_page, translation: Bu sayfada}
-- {id: back_to_top, translation: Başa dön}
-- {id: home, translation: Ana sayfa}
+- {id: on_this_page, translation: Bu Sayfada}
+- {id: back_to_top, translation: Başa Dön}
+- {id: home, translation: Ana Sayfa}
 - {id: close, translation: Kapat}
 - {id: languages, translation: Diller}
 - {id: related, translation: İlgili}
 - {id: minute_read, translation: dk okuma}
 - {id: previous, translation: Önceki}
 - {id: next, translation: Sonraki}
-- {id: edit_page, translation: Bu sayfayı düzenle}
+- {id: edit_page, translation: Bu Sayfayı Düzenle}
 - {id: theme_selector, translation: Görünüm}
 - {id: theme_light, translation: Açık}
 - {id: theme_dark, translation: Koyu}
@@ -21,61 +21,61 @@
 - {id: btn_copy, translation: Kopyala}
 - {id: btn_copied, translation: Kopyalandı}
 - {id: btn_download, translation: İndir}
-- {id: interests, translation: Çalışma alanları}
+- {id: interests, translation: Çalışma Alanları}
 - {id: education, translation: Eğitim}
 - {id: about_me, translation: Hakkımda}
 - {id: experience, translation: Deneyim}
 - {id: present, translation: Günümüz}
 - {id: read_more, translation: Devamı}
 - {id: more_pages, translation: Tümü}
-- {id: more_publications, translation: Tüm yayınlar}
-- {id: more_talks, translation: Tüm konuşmalar}
+- {id: more_publications, translation: Tüm Yayınlar}
+- {id: more_talks, translation: Tüm Konuşmalar}
 - {id: block_contact_title, translation: İletişim}
 - {id: block_contact_visit_title, translation: Adres}
-- {id: block_contact_office_hours, translation: Görüşme saatleri}
-- {id: block_contact_view_on_map, translation: Haritada göster}
+- {id: block_contact_office_hours, translation: Görüşme Saatleri}
+- {id: block_contact_view_on_map, translation: Haritada Göster}
 - {id: block_contact_connect_title, translation: Bağlantılar}
 - {id: block_contact_follow_us, translation: Profiller}
 - {id: block_contact_follow_me, translation: Profillerim}
 - {id: abstract, translation: Özet}
 - {id: publication, translation: Yayın}
-- {id: publication_type, translation: Yayın türü}
+- {id: publication_type, translation: Yayın Türü}
 - {id: awards, translation: Ödüller}
 - {id: license, translation: Lisans}
 - {id: status, translation: Durum}
 - {id: peer_reviewed, translation: Hakemli}
-- {id: open_access, translation: Açık erişim}
-- {id: featured, translation: Öne çıkan}
+- {id: open_access, translation: Açık Erişim}
+- {id: featured, translation: Öne Çıkan}
 - {id: details, translation: Ayrıntılar}
 - {id: date, translation: Tarih}
-- {id: last_updated, translation: Son güncelleme}
+- {id: last_updated, translation: Son Güncelleme}
 - {id: event, translation: Etkinlik}
 - {id: location, translation: Yer}
 - {id: pub_paper_conference, translation: Bildiri}
 - {id: pub_article_journal, translation: Makale}
-- {id: pub_article, translation: Ön baskı}
+- {id: pub_article, translation: Ön Baskı}
 - {id: pub_report, translation: Rapor}
 - {id: pub_book, translation: Kitap}
-- {id: pub_chapter, translation: Kitap bölümü}
+- {id: pub_chapter, translation: Kitap Bölümü}
 - {id: pub_thesis, translation: Tez}
 - {id: publications, translation: Yayınlar}
 - {id: events, translation: Etkinlikler}
 - {id: authors, translation: Yazarlar}
 - {id: topics, translation: Konular}
-- {id: copy_link, translation: Bağlantıyı kopyala}
-- {id: copy_citation, translation: Künyeyi kopyala}
-- {id: how_to_cite, translation: Nasıl atıf yapılır}
+- {id: copy_link, translation: Bağlantıyı Kopyala}
+- {id: copy_citation, translation: Künyeyi Kopyala}
+- {id: how_to_cite, translation: Nasıl Atıf Yapılır}
 - {id: citation, translation: Künye}
 - {id: bibtex, translation: BibTeX}
 - {id: download_cite_bib, translation: cite.bib indir}
 - {id: search, translation: Ara}
 - {id: search_placeholder, translation: Ara...}
-- {id: search_results, translation: sonuç bulundu}
-- {id: search_no_results, translation: Sonuç bulunamadı}
-- {id: search_common_queries, translation: Sık aramalar}
-- {id: page_not_found, translation: Sayfa bulunamadı}
-- {id: 404_recommendations, translation: Belki şu sayfalardan birini arıyordunuz}
+- {id: search_results, translation: Sonuç Bulundu}
+- {id: search_no_results, translation: Sonuç Bulunamadı}
+- {id: search_common_queries, translation: Sık Aramalar}
+- {id: page_not_found, translation: Sayfa Bulunamadı}
+- {id: 404_recommendations, translation: Belki Şu Sayfalardan Birini Arıyordunuz}
 - {id: published_with, translation: '{hugoblox} ile yapıldı.'}
 - {id: all, translation: Tümü}
-- {id: browse, translation: Göz at}
-- {id: clear_filters, translation: Filtreleri temizle}
+- {id: browse, translation: Göz At}
+- {id: clear_filters, translation: Filtreleri Temizle}

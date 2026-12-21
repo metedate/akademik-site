@@ -16,7 +16,7 @@ Ahmet Necdet Sezer Campus, Gazlıgöl Yolu
 
 [mariturk@aku.edu.tr](mailto:mariturk@aku.edu.tr)
 
-## Office hours
+## Office Hours
 
 - Wednesday 12:00–13:00
 - Thursday 12:00–13:00
@@ -27,9 +27,9 @@ You are welcome to visit my office at these times. For another time, please writ
 
 <iframe title="Map" src="https://www.openstreetmap.org/export/embed.html?bbox=30.528445%2C38.8057352%2C30.540445000000002%2C38.813735199999996&layer=mapnik&marker=38.8097352%2C30.534445" style="width:100%;height:360px;border:0;border-radius:8px" loading="lazy"></iframe>
 
-[Open a larger map](https://www.openstreetmap.org/?mlat=38.8097352&mlon=30.534445#map=17/38.8097352/30.534445)
+[Open a Larger Map](https://www.openstreetmap.org/?mlat=38.8097352&mlon=30.534445#map=17/38.8097352/30.534445)
 
-## Academic profiles
+## Academic Profiles
 
 - [ORCID](https://orcid.org/0000-0003-3773-9610)
 - [Google Scholar](https://scholar.google.com/citations?user=y1ERKLUAAAAJ)

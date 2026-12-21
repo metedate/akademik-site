@@ -9,7 +9,7 @@ publication_types: ["book"]
 publication:
   name: "Editor (with Emine Cengiz). Nobel Akademik Yayıncılık"
 tags:
-  - "Edited volume"
+  - "Edited Volume"
 featured: false
 apa: "Cengiz, E., & Arıtürk, M. H. (Eds.). (2022). <i>Edebiyatın Felsefi Yüzleri</i>. Nobel Akademik Yayıncılık."
 ---

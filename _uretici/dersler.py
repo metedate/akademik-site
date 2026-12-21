@@ -3,32 +3,32 @@ import os, sys
 SITE = sys.argv[1]
 D = [  # kod, TR ad, EN ad, düzey, T+U, AKTS
  ("FEL207", "Varlık Felsefesi", "Philosophy of Being", "Lisans, 2. sınıf, zorunlu", "Undergraduate, 2nd year, compulsory", "3+0", 5),
- ("SD207", "Metin Okuma ve Anlama I", "Text Reading and Comprehension I", "Lisans, seçmeli", "Undergraduate, elective", "3+0", 4),
- ("FEL307", "Felsefe Semineri I", "Philosophy Seminar I", "Lisans, zorunlu", "Undergraduate, compulsory", "3+0", 5),
- ("FEL321", "Felsefede Ütopyalar ve Distopyalar", "Utopias and Dystopias in Philosophy", "Lisans, seçmeli", "Undergraduate, elective", "3+0", 5),
+ ("SD207", "Metin Okuma ve Anlama I", "Text Reading and Comprehension I", "Lisans, Seçmeli", "Undergraduate, Elective", "3+0", 4),
+ ("FEL307", "Felsefe Semineri I", "Philosophy Seminar I", "Lisans, Zorunlu", "Undergraduate, Compulsory", "3+0", 5),
+ ("FEL321", "Felsefede Ütopyalar ve Distopyalar", "Utopias and Dystopias in Philosophy", "Lisans, Seçmeli", "Undergraduate, Elective", "3+0", 5),
  ("FEL403", "Bitirme Projesi I", "Graduation Project I", "Lisans, 4. sınıf, zorunlu", "Undergraduate, 4th year, compulsory", "0+2", 6),
- ("FEL423", "Teknoloji ve Felsefe", "Technology and Philosophy", "Lisans, seçmeli", "Undergraduate, elective", "3+0", 6),
- ("FEL-709", "Bilimsel Araştırma Yöntemleri ve Yayın Etiği", "Scientific Research Methods and Publication Ethics", "Yüksek lisans, zorunlu", "MA, compulsory", "3+0", 5),
+ ("FEL423", "Teknoloji ve Felsefe", "Technology and Philosophy", "Lisans, Seçmeli", "Undergraduate, Elective", "3+0", 6),
+ ("FEL-709", "Bilimsel Araştırma Yöntemleri ve Yayın Etiği", "Scientific Research Methods and Publication Ethics", "Yüksek Lisans, Zorunlu", "MA, Compulsory", "3+0", 5),
 ]
 T = {
  "tr": ("dersler", "Dersler", "2026–2027 güz döneminde Afyon Kocatepe Üniversitesi Felsefe Bölümü'nde verdiğim dersler aşağıda. Ders notlarını aşağıdaki bölümden, okul e-posta adresinizle alabilirsiniz.",
-        ["Kod", "Ders", "Düzey", "T+U", "AKTS"], "Görüşme saatleri", ["Çarşamba 12.00–13.00", "Perşembe 12.00–13.00"],
+        ["Kod", "Ders", "Düzey", "T+U", "AKTS"], "Görüşme Saatleri", ["Çarşamba 12.00–13.00", "Perşembe 12.00–13.00"],
         "Görüşme için bu saatlerde odama gelebilir ya da mariturk@aku.edu.tr adresine yazabilirsiniz."),
  "en": ("courses", "Courses", "These are the courses I teach in the Department of Philosophy at Afyon Kocatepe University in the 2026–2027 fall semester. Students can get the lecture notes below with their university e-mail address.",
-        ["Code", "Course", "Level", "T+P", "ECTS"], "Office hours", ["Wednesday 12:00–13:00", "Thursday 12:00–13:00"],
+        ["Code", "Course", "Level", "T+P", "ECTS"], "Office Hours", ["Wednesday 12:00–13:00", "Thursday 12:00–13:00"],
         "You can visit my office at these times or write to mariturk@aku.edu.tr."),
 }
 
 NOTLAR = {
- "tr": dict(baslik="Ders notları", aciklama="Notlar yalnız AKÜ öğrencilerine açık. Okul e-posta adresinizi (ad.soyad@usr.aku.edu.tr) yazın, adresinize gelen 6 haneli kodu girin.",
-   eposta="Okul e-posta adresiniz", kodgonder="Kod gönder", kod="Doğrulama kodu", dogrula="Notları aç",
+ "tr": dict(baslik="Ders Notları", aciklama="Notlar yalnız AKÜ öğrencilerine açık. Okul e-posta adresinizi (ad.soyad@usr.aku.edu.tr) yazın, adresinize gelen 6 haneli kodu girin.",
+   eposta="Okul E-posta Adresiniz", kodgonder="Kod Gönder", kod="Doğrulama Kodu", dogrula="Notları Aç",
    gonderildi="Kod gönderildi. Birkaç dakika içinde gelmezse spam (gereksiz) klasörüne bakın.",
    alan="Yalnız @usr.aku.edu.tr uzantılı öğrenci adresleri kabul ediliyor.", yanlis="Kod yanlış ya da süresi dolmuş. Yeni kod isteyebilirsiniz.",
    kapali="Not bölümü şu an hazırlanıyor.", hata="Bir sorun çıktı, biraz sonra yeniden deneyin.", bos="Henüz not eklenmedi.",
    yedek="Kod hiç gelmezse mariturk@aku.edu.tr adresine okul e-postanızdan yazabilirsiniz.",
    hesap="Okul e-posta adresiniz yoksa [usrpostakayit.aku.edu.tr](https://usrpostakayit.aku.edu.tr/) adresinden alabilirsiniz. e-Devlet ile giriş yapıp formu doldurduğunuzda sistem ad.soyad@usr.aku.edu.tr biçiminde bir hesap açar; aynı adı taşıyan başka biri varsa adresin sonuna 1, 2 gibi bir sayı eklenir. Bu hesabı yalnız öğrenciliği süren öğrenciler alabilir.", dil="tr"),
- "en": dict(baslik="Lecture notes", aciklama="The notes are open to AKÜ students only. Enter your university e-mail address (name.surname@usr.aku.edu.tr) and then the 6-digit code sent to it.",
-   eposta="University e-mail address", kodgonder="Send code", kod="Verification code", dogrula="Open notes",
+ "en": dict(baslik="Lecture Notes", aciklama="The notes are open to AKÜ students only. Enter your university e-mail address (name.surname@usr.aku.edu.tr) and then the 6-digit code sent to it.",
+   eposta="University E-mail Address", kodgonder="Send Code", kod="Verification Code", dogrula="Open Notes",
    gonderildi="The code has been sent. If it does not arrive within a few minutes, check your spam folder.",
    alan="Only student addresses ending in @usr.aku.edu.tr are accepted.", yanlis="The code is wrong or has expired. You can request a new one.",
    kapali="The notes section is being prepared.", hata="Something went wrong. Please try again shortly.", bos="No notes have been added yet.",
