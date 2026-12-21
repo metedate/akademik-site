@@ -328,7 +328,9 @@
                class="w-12 h-12 flex items-center justify-center rounded-full bg-white dark:bg-gray-800 text-gray-600 dark:text-gray-400 
                       shadow-md hover:shadow-xl hover:scale-110 hover:-translate-y-1 
                       transition-all duration-300 border border-gray-200 dark:border-gray-700">
-              {{ partial "functions/get_icon" (dict "name" $iconName "attributes" "class=\"w-6 h-6\"")  }}
+              {{/* Geniş MHA amblemi, öteki simgelerle aynı yükseklikte görünsün diye daha geniş çizilir */}}
+              {{ $iconAttr := cond (eq $iconName "custom/mha") "style=\"width:2.25rem;height:2.25rem\"" "class=\"w-6 h-6\"" }}
+              {{ partial "functions/get_icon" (dict "name" $iconName "attributes" $iconAttr) }}
             </a>
           {{ end }}
           {{ end }}
