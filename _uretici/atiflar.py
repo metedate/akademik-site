@@ -29,6 +29,9 @@ TYPES = {"tr": ["Makale", "Yüksek Lisans Tezi", "Doktora Tezi", "Kitap ve Kitap
          "en": ["Articles", "Master's Theses", "PhD Theses", "Books and Chapters", "Papers and Other", "Websites"]}
 NITS = {"tr": ["SSCI / AHCI", "ESCI", "Scopus", "TR Dizin", "Doktora Tezi", "Yüksek Lisans Tezi", "Kitap ve Kitap Bölümü", "Diğer"],
         "en": ["SSCI / AHCI", "ESCI", "Scopus", "TR Dizin", "PhD Theses", "Master's Theses", "Books and Chapters", "Other"]}
+def sirala(adlar, sayilar):
+    # Dağılım listeleri çoktan aza doğru dizilir
+    return zip(*sorted(zip(adlar, sayilar), key=lambda x: -x[1]))
 def kisa(t):
     # Her başlığa boşluk dahil 16 karakter; uzunsa kesilip "…" eklenir
     return t if len(t) <= 16 else t[:16].rstrip(" ,:;") + "…"
@@ -130,7 +133,7 @@ for lang, t in T.items():
     base = "/yayinlar/" if lang == "tr" else "/en/publications/"
     top = [(x, n) for x, n in WC if n >= 4]; rest = [n for x, n in WC if n < 4]
     wn = [f'<a href="{base}{SLUG[x]}/" title="{html.escape(W[x])}">{html.escape(kisa(W[x]), quote=False)}</a>' for x, _ in top] + [t["rest"].format(len(rest))]
-    out.append('<div class="cit-pies">' + pasta(t["bylang"], LANGS[lang], DIL) + pasta(t["bytype"], TYPES[lang], TUR)
+    out.append('<div class="cit-pies">' + pasta(t["bylang"], *sirala(LANGS[lang], DIL)) + pasta(t["bytype"], *sirala(TYPES[lang], TUR))
                + pasta(t["bywork"], wn, [n for _, n in top] + [sum(rest)]) + '</div>')
     for y in sorted(years, reverse=True):
         out.append(f'\n## {y} ({t["n"](counts[y])}) {{#y{y}}}\n')
