@@ -39,6 +39,22 @@ profiller:
     icon: hero/building-library
     alt: ""
     url: https://akademik.yok.gov.tr/academician-details?authorGuidId=290DCA069405659D
+  - ad: "DergiPark"
+    icon: hero/book-open
+    alt: "@metehanariturk"
+    url: https://dergipark.org.tr/tr/pub/@metehanariturk
+  - ad: "TR Dizin"
+    icon: hero/document-magnifying-glass
+    alt: ""
+    url: https://search.trdizin.gov.tr/tr/yazar/detay/858741
+  - ad: "OpenAlex"
+    icon: academicons/open-data
+    alt: ""
+    url: https://openalex.org/authors/A5077084680
+  - ad: "LinkedIn"
+    icon: brands/linkedin
+    alt: ""
+    url: https://www.linkedin.com/in/metehanariturk/
 ---
 
 ## Address
