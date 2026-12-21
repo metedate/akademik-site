@@ -25,6 +25,7 @@ links:
 
 *English title:* Reading the Hoover Institution through Niccolò Machiavelli and Harvey Mansfield
 
-**ISBN:** 978-625-8365-78-8
+**ISBN:** 978-625-8365-78-8  
+[National Library of Türkiye Catalogue Record](https://kasif.mkutup.gov.tr/SonucDetay.aspx?MakId=2865687&MatTip=1639)
 
 [Download PDF](/yayin/hoover-machiavelli-mansfield.pdf)

@@ -32,6 +32,7 @@ links:
     url: /yayin/hoover-machiavelli-mansfield.pdf
 ---
 
-**ISBN:** 978-625-8365-78-8
+**ISBN:** 978-625-8365-78-8  
+[Millî Kütüphane Kataloğundaki Kaydı](https://kasif.mkutup.gov.tr/SonucDetay.aspx?MakId=2865687&MatTip=1639)
 
 [PDF Olarak İndir](/yayin/hoover-machiavelli-mansfield.pdf)

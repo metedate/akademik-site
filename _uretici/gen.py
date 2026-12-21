@@ -101,6 +101,7 @@ MK = lambda no: (f"https://kasif.mkutup.gov.tr/SonucDetay.aspx?MakId={no}&MatTip
 KATALOG = {"revisiting-kuhn": ("https://search.worldcat.org/title/1105199867", "WorldCat", "WorldCat"),
            "edebiyatin-felsefi-yuzleri": MK(2841316), "bulut-atlasi": MK(2841316),
            "cocukluk-felsefesi": MK(2150793),
+           "hoover-machiavelli-mansfield": MK(2865687),
            "ekofeminist-teori": MK(3108752), "iklim-krizindeki-etik-guclukler": MK(3108752)}
 # Yalnız yayının kendi sayfasında görünen ek bağlantılar: (TR etiket, EN etiket, adres, simge)
 EK = {"klu-ansiklopedi-maddeleri": [
