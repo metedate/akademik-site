@@ -17,8 +17,10 @@ ld_lang: tr
 ld_authors:
   - "Mete Han Arıtürk"
 links:
-  - type: doi
-    url: https://doi.org/10.5281/zenodo.25460889
+  - type: site
+    url: "https://kasif.mkutup.gov.tr/SonucDetay.aspx?MakId=2700727&MatTip=1639"
+    label: ISBN
+    icon: hero/link
   - type: pdf
     url: /yayin/normatif-felsefeden-real-politige.pdf
 ---
@@ -26,6 +28,7 @@ links:
 *English title:* From Normative Philosophy to Realpolitik: Machiavelli
 
 **ISBN:** 978-625-7906-09-8  
-[National Library of Türkiye Catalogue Record](https://kasif.mkutup.gov.tr/SonucDetay.aspx?MakId=2700727&MatTip=1639)
+[National Library of Türkiye Catalogue Record](https://kasif.mkutup.gov.tr/SonucDetay.aspx?MakId=2700727&MatTip=1639)  
+**DOI:** [10.5281/zenodo.25460889](https://doi.org/10.5281/zenodo.25460889)
 
 [Download PDF](/yayin/normatif-felsefeden-real-politige.pdf)

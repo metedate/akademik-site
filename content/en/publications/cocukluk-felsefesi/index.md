@@ -17,8 +17,10 @@ ld_lang: tr
 ld_authors:
   - "Mete Han Arıtürk"
 links:
-  - type: doi
-    url: https://doi.org/10.5281/zenodo.25460879
+  - type: site
+    url: "https://kasif.mkutup.gov.tr/SonucDetay.aspx?MakId=2150793&MatTip=1639"
+    label: ISBN
+    icon: hero/link
   - type: pdf
     url: /yayin/cocukluk-felsefesi.pdf
 ---
@@ -26,6 +28,7 @@ links:
 *English title:* Philosophy of Childhood
 
 **ISBN:** 978-605-9278-01-0  
-[National Library of Türkiye Catalogue Record](https://kasif.mkutup.gov.tr/SonucDetay.aspx?MakId=2150793&MatTip=1639)
+[National Library of Türkiye Catalogue Record](https://kasif.mkutup.gov.tr/SonucDetay.aspx?MakId=2150793&MatTip=1639)  
+**DOI:** [10.5281/zenodo.25460879](https://doi.org/10.5281/zenodo.25460879)
 
 [Download PDF](/yayin/cocukluk-felsefesi.pdf)

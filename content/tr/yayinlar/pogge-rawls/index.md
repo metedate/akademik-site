@@ -29,13 +29,16 @@ ld_authors:
   - "Mete Han Arıtürk"
   - "Kurtul Gülenç"
 links:
-  - type: doi
-    url: https://doi.org/10.5281/zenodo.25460877
+  - type: site
+    url: "https://kasif.mkutup.gov.tr/SonucDetay.aspx?MakId=2850476&MatTip=1639"
+    label: ISBN
+    icon: hero/link
   - type: pdf
     url: /yayin/pogge-rawls.pdf
 ---
 
 **ISBN:** 978-625-8393-54-5  
-[Millî Kütüphane Kataloğundaki Kaydı](https://kasif.mkutup.gov.tr/SonucDetay.aspx?MakId=2850476&MatTip=1639)
+[Millî Kütüphane Kataloğundaki Kaydı](https://kasif.mkutup.gov.tr/SonucDetay.aspx?MakId=2850476&MatTip=1639)  
+**DOI:** [10.5281/zenodo.25460877](https://doi.org/10.5281/zenodo.25460877)
 
 [PDF Olarak İndir](/yayin/pogge-rawls.pdf)

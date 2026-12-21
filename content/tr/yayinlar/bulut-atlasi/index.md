@@ -26,13 +26,16 @@ ld_lang: tr
 ld_authors:
   - "Mete Han Arıtürk"
 links:
-  - type: doi
-    url: https://doi.org/10.5281/zenodo.25460883
+  - type: site
+    url: "https://kasif.mkutup.gov.tr/SonucDetay.aspx?MakId=2841316&MatTip=1639"
+    label: ISBN
+    icon: hero/link
   - type: pdf
     url: /yayin/bulut-atlasi.pdf
 ---
 
 **ISBN:** 978-625-427-728-3  
-[Millî Kütüphane Kataloğundaki Kaydı](https://kasif.mkutup.gov.tr/SonucDetay.aspx?MakId=2841316&MatTip=1639)
+[Millî Kütüphane Kataloğundaki Kaydı](https://kasif.mkutup.gov.tr/SonucDetay.aspx?MakId=2841316&MatTip=1639)  
+**DOI:** [10.5281/zenodo.25460883](https://doi.org/10.5281/zenodo.25460883)
 
 [PDF Olarak İndir](/yayin/bulut-atlasi.pdf)

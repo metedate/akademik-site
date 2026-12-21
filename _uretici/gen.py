@@ -123,7 +123,11 @@ def pub_page(p, lang):
     pubyaml = "\n".join(f"  {k}: {q(val)}" for k, val in v.items())
     links = ""
     d = p.get("doi") or (("10.5281/zenodo." + ZDOI[p["slug"]]) if p["slug"] in ZDOI else None)
-    if d:
+    # Kitap ve bölümlerde DOI düğmesinin yerini katalog kaydına giden ISBN düğmesi alır; DOI yayın sayfasında satır olarak durur
+    kayit = KATALOG.get(p["slug"]) or DIZIN.get(p["slug"])
+    if kayit:
+        links = f"links:\n  - type: site\n    url: {q(kayit[0])}\n    label: ISBN\n    icon: hero/link\n"
+    elif d:
         links = f"links:\n  - type: doi\n    url: https://doi.org/{d}\n"
     if p["slug"] in JURL:
         lab = "Dergi Sayfası" if lang == "tr" else "Journal Page"
@@ -161,6 +165,8 @@ def pub_page(p, lang):
         if p["slug"] in DIZIN:
             u, d_tr, d_en = DIZIN[p["slug"]]
             isbn += f"  \n[{d_tr if lang == 'tr' else d_en}]({u})"
+        if kayit and d:
+            isbn += f"  \n**DOI:** [{d}](https://doi.org/{d})"
         body.insert(0, isbn)
     if os.path.exists(pdf):
         body.append(f"[{'PDF Olarak İndir' if lang == 'tr' else 'Download PDF'}](/yayin/{p['slug']}.pdf)")

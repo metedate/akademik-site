@@ -17,8 +17,10 @@ ld_lang: tr
 ld_authors:
   - "Mete Han Arıtürk"
 links:
-  - type: doi
-    url: https://doi.org/10.5281/zenodo.25460894
+  - type: site
+    url: "https://kasif.mkutup.gov.tr/SonucDetay.aspx?MakId=3108752&MatTip=1639"
+    label: ISBN
+    icon: hero/link
   - type: pdf
     url: /yayin/ekofeminist-teori.pdf
 ---
@@ -26,6 +28,7 @@ links:
 *English title:* Ecofeminist Theory and Ecological Transformation: The Relationship between Women and Nature
 
 **ISBN:** 978-625-393-389-0  
-[National Library of Türkiye Catalogue Record](https://kasif.mkutup.gov.tr/SonucDetay.aspx?MakId=3108752&MatTip=1639)
+[National Library of Türkiye Catalogue Record](https://kasif.mkutup.gov.tr/SonucDetay.aspx?MakId=3108752&MatTip=1639)  
+**DOI:** [10.5281/zenodo.25460894](https://doi.org/10.5281/zenodo.25460894)
 
 [Download PDF](/yayin/ekofeminist-teori.pdf)

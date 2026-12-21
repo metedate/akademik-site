@@ -26,13 +26,16 @@ ld_lang: en
 ld_authors:
   - "Mete Han Arıtürk"
 links:
-  - type: doi
-    url: https://doi.org/10.5281/zenodo.25460891
+  - type: site
+    url: "https://search.worldcat.org/title/1105199867"
+    label: ISBN
+    icon: hero/link
   - type: pdf
     url: /yayin/revisiting-kuhn.pdf
 ---
 
 **ISBN:** 978-3-631-78129-6  
-[WorldCat Catalogue Record](https://search.worldcat.org/title/1105199867)
+[WorldCat Catalogue Record](https://search.worldcat.org/title/1105199867)  
+**DOI:** [10.5281/zenodo.25460891](https://doi.org/10.5281/zenodo.25460891)
 
 [Download PDF](/yayin/revisiting-kuhn.pdf)

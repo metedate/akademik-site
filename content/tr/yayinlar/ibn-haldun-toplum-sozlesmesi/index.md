@@ -26,13 +26,16 @@ ld_lang: tr
 ld_authors:
   - "Mete Han Arıtürk"
 links:
-  - type: doi
-    url: https://doi.org/10.5281/zenodo.25460885
+  - type: site
+    url: "https://kasif.mkutup.gov.tr/SonucDetay.aspx?MakId=2687188&MatTip=1639"
+    label: ISBN
+    icon: hero/link
   - type: pdf
     url: /yayin/ibn-haldun-toplum-sozlesmesi.pdf
 ---
 
 **ISBN:** 978-625-439-429-4  
-[Millî Kütüphane Kataloğundaki Kaydı (1. Baskı)](https://kasif.mkutup.gov.tr/SonucDetay.aspx?MakId=2687188&MatTip=1639)
+[Millî Kütüphane Kataloğundaki Kaydı (1. Baskı)](https://kasif.mkutup.gov.tr/SonucDetay.aspx?MakId=2687188&MatTip=1639)  
+**DOI:** [10.5281/zenodo.25460885](https://doi.org/10.5281/zenodo.25460885)
 
 [PDF Olarak İndir](/yayin/ibn-haldun-toplum-sozlesmesi.pdf)

@@ -17,8 +17,10 @@ ld_lang: tr
 ld_authors:
   - "Mete Han Arıtürk"
 links:
-  - type: doi
-    url: https://doi.org/10.5281/zenodo.25460883
+  - type: site
+    url: "https://kasif.mkutup.gov.tr/SonucDetay.aspx?MakId=2841316&MatTip=1639"
+    label: ISBN
+    icon: hero/link
   - type: pdf
     url: /yayin/bulut-atlasi.pdf
 ---
@@ -26,6 +28,7 @@ links:
 *English title:* Eternal Recurrence and Will to Power in Cloud Atlas: Recurring Lives, Recurring Times
 
 **ISBN:** 978-625-427-728-3  
-[National Library of Türkiye Catalogue Record](https://kasif.mkutup.gov.tr/SonucDetay.aspx?MakId=2841316&MatTip=1639)
+[National Library of Türkiye Catalogue Record](https://kasif.mkutup.gov.tr/SonucDetay.aspx?MakId=2841316&MatTip=1639)  
+**DOI:** [10.5281/zenodo.25460883](https://doi.org/10.5281/zenodo.25460883)
 
 [Download PDF](/yayin/bulut-atlasi.pdf)
