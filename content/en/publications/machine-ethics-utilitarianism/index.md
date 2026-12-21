@@ -21,6 +21,9 @@ scholar:
   - ["citation_publisher", "IKSAD"]
   - ["citation_firstpage", "103"]
   - ["citation_pdf_url", "https://metehanariturk.com/yayin/machine-ethics-utilitarianism.pdf"]
+ld_lang: en
+ld_authors:
+  - "Mete Han Arıtürk"
 links:
   - type: pdf
     url: /yayin/machine-ethics-utilitarianism.pdf
@@ -34,4 +37,4 @@ With the rapid development of artificial intelligence, concerns about how machin
 
 *Keywords:* Utilitarianism, Machine Ethics, Artificial Intelligence, Moral Machine
 
-[Download the Full Text (PDF)](/yayin/machine-ethics-utilitarianism.pdf)
+[Download PDF](/yayin/machine-ethics-utilitarianism.pdf)

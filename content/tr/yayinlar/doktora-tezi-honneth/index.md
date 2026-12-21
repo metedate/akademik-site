@@ -18,11 +18,14 @@ scholar:
   - ["citation_publication_date", "2022"]
   - ["citation_dissertation_institution", "Dokuz Eylül Üniversitesi"]
   - ["citation_pdf_url", "https://metehanariturk.com/yayin/doktora-tezi-honneth.pdf"]
+ld_lang: tr
+ld_authors:
+  - "Mete Han Arıtürk"
 links:
   - type: pdf
     url: /yayin/doktora-tezi-honneth.pdf
 ---
 
-[Tam Metni PDF Olarak İndir](/yayin/doktora-tezi-honneth.pdf)
+[PDF Olarak İndir](/yayin/doktora-tezi-honneth.pdf)
 
 Atıf Sayısı: 10

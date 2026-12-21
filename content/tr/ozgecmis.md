@@ -79,7 +79,7 @@ sections:
         - Axel Honneth'in Toplum ve Politika Felsefesinde Tanınma Kavramı, 2. Ulusal Çağdaş Siyaset Felsefesi Sempozyumu (2018)
         - Is Human Emancipation Through Technology Possible? (Kurtul Gülenç ile), 23rd Days of Frane Petrić, Cres (2014)
 
-        Bildirilerin tam listesi ve metinleri [Yayınlar](/yayinlar/#bildiri) sayfasındadır.
+        Bildirilerin tam listesi ve PDF'leri [Yayınlar](/yayinlar/#bildiri) sayfasındadır.
 
         </details>
         <details class="cv-detay"><summary>Seçilmiş Davetli Konuşmalar</summary>

@@ -17,7 +17,7 @@
 - {id: award_level_honorable_mention, translation: Honorable Mention}
 - {id: pub_paper_conference, translation: Conference Paper}
 - {id: pub_article_journal, translation: Journal Article}
-- {id: pub_chapter, translation: Book Section}
+- {id: pub_chapter, translation: Book Chapter}
 - {id: slides_no_decks, translation: No Slide Decks Found}
 - {id: slides_no_matches, translation: No Decks Match Your Filters}
 - {id: clear_filters, translation: Clear Filters}

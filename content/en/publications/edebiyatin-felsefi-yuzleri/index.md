@@ -13,12 +13,10 @@ tags:
   - "Edited Volume"
 featured: false
 apa: "Cengiz, E., & Arıtürk, M. H. (Eds.). (2022). <i>Edebiyatın Felsefi Yüzleri</i> [The Philosophical Faces of Literature]. Nobel Akademik Yayıncılık."
-scholar:
-  - ["citation_title", "Edebiyatın Felsefi Yüzleri"]
-  - ["citation_author", "Cengiz, Emine"]
-  - ["citation_author", "Arıtürk, Mete Han"]
-  - ["citation_publication_date", "2022"]
-  - ["citation_pdf_url", "https://metehanariturk.com/yayin/edebiyatin-felsefi-yuzleri.pdf"]
+ld_lang: tr
+ld_authors:
+  - "Emine Cengiz"
+  - "Mete Han Arıtürk"
 links:
   - type: pdf
     url: /yayin/edebiyatin-felsefi-yuzleri.pdf
@@ -26,4 +24,4 @@ links:
 
 *English title:* The Philosophical Faces of Literature
 
-[Download the Full Text (PDF)](/yayin/edebiyatin-felsefi-yuzleri.pdf)
+[Download PDF](/yayin/edebiyatin-felsefi-yuzleri.pdf)

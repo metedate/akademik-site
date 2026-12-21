@@ -22,6 +22,9 @@ scholar:
   - ["citation_firstpage", "137"]
   - ["citation_lastpage", "138"]
   - ["citation_pdf_url", "https://metehanariturk.com/yayin/honneth-taninma-ugruna-mucadele.pdf"]
+ld_lang: tr
+ld_authors:
+  - "Mete Han Arıtürk"
 links:
   - type: pdf
     url: /yayin/honneth-taninma-ugruna-mucadele.pdf
@@ -39,4 +42,4 @@ This study examines the theory of recognition and the method of normative recons
 
 *Keywords:* Axel Honneth, Theory of Recognition, Critical Theory, Normative Reconstruction
 
-[Tam Metni PDF Olarak İndir](/yayin/honneth-taninma-ugruna-mucadele.pdf)
+[PDF Olarak İndir](/yayin/honneth-taninma-ugruna-mucadele.pdf)

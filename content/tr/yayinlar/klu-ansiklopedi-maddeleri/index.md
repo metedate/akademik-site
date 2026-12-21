@@ -20,11 +20,14 @@ scholar:
   - ["citation_inbook_title", "KLÜ Felsefe Ansiklopedisi"]
   - ["citation_publisher", "Pinhan Yayıncılık"]
   - ["citation_pdf_url", "https://metehanariturk.com/yayin/klu-ansiklopedi-maddeleri.pdf"]
+ld_lang: tr
+ld_authors:
+  - "Mete Han Arıtürk"
 links:
   - type: pdf
     url: /yayin/klu-ansiklopedi-maddeleri.pdf
 ---
 
-[Tam Metni PDF Olarak İndir](/yayin/klu-ansiklopedi-maddeleri.pdf)
+[PDF Olarak İndir](/yayin/klu-ansiklopedi-maddeleri.pdf)
 
 Atıf Sayısı: 1

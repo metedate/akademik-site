@@ -15,16 +15,9 @@ tags:
   - "Article"
 featured: false
 apa: "Arıtürk, M. H. (2017). Platon'un Toplum İdeali İçerisinde Kadının Yeri [The Place of the Woman in Plato's Ideal Society]. <i>Posseible: Düşünme Dergisi</i>, <i>5</i>(10), 28–38."
-scholar:
-  - ["citation_title", "Platon'un Toplum İdeali İçerisinde Kadının Yeri"]
-  - ["citation_author", "Arıtürk, Mete Han"]
-  - ["citation_publication_date", "2017"]
-  - ["citation_journal_title", "Posseible: Düşünme Dergisi"]
-  - ["citation_volume", "5"]
-  - ["citation_issue", "10"]
-  - ["citation_firstpage", "28"]
-  - ["citation_lastpage", "38"]
-  - ["citation_pdf_url", "https://metehanariturk.com/yayin/platon-kadin.pdf"]
+ld_lang: tr
+ld_authors:
+  - "Mete Han Arıtürk"
 links:
   - type: pdf
     url: /yayin/platon-kadin.pdf
@@ -44,6 +37,6 @@ It is safe to propound that the quantity of studies on the amelioration of the p
 
 *Keywords:* Plato, Woman Rights, Republic, Feminism, Misogyny
 
-[Download the Full Text (PDF)](/yayin/platon-kadin.pdf)
+[Download PDF](/yayin/platon-kadin.pdf)
 
 Citations: 43

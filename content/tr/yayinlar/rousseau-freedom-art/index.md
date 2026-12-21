@@ -14,15 +14,9 @@ tags:
   - "Makale"
 featured: false
 apa: "Arıtürk, M. H. (2025). Political Freedom vs. Art: The Core Conflict in Rousseau's Social Theory. <i>Kilikya Felsefe Dergisi</i>, (2), 358–373."
-scholar:
-  - ["citation_title", "Political Freedom vs. Art: The Core Conflict in Rousseau's Social Theory"]
-  - ["citation_author", "Arıtürk, Mete Han"]
-  - ["citation_publication_date", "2025"]
-  - ["citation_journal_title", "Kilikya Felsefe Dergisi"]
-  - ["citation_issue", "2"]
-  - ["citation_firstpage", "358"]
-  - ["citation_lastpage", "373"]
-  - ["citation_pdf_url", "https://metehanariturk.com/yayin/rousseau-freedom-art.pdf"]
+ld_lang: en
+ld_authors:
+  - "Mete Han Arıtürk"
 links:
   - type: pdf
     url: /yayin/rousseau-freedom-art.pdf
@@ -40,4 +34,4 @@ Bu makale, Jean-Jacques Rousseau'nun düşünce sisteminde sanat, özgürlük ve
 
 *Anahtar Kelimeler:* Rousseau, Özgürlük, Sanat, Politika, Toplum
 
-[Tam Metni PDF Olarak İndir](/yayin/rousseau-freedom-art.pdf)
+[PDF Olarak İndir](/yayin/rousseau-freedom-art.pdf)

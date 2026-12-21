@@ -26,6 +26,11 @@ scholar:
   - ["citation_lastpage", "131"]
   - ["citation_doi", "10.20981/kuufefd.66507"]
   - ["citation_pdf_url", "https://metehanariturk.com/yayin/teknoloji-caginda-rasyonalite.pdf"]
+ld_lang: tr
+ld_authors:
+  - "Kurtul Gülenç"
+  - "Mete Han Arıtürk"
+ld_doi: "10.20981/kuufefd.66507"
 links:
   - type: doi
     url: https://doi.org/10.20981/kuufefd.66507
@@ -39,6 +44,6 @@ Bu çalışmada modern endüstri toplumlarında teknolojinin, bireylerin ve bir 
 
 *Anahtar Kelimeler:* Teknoloji, Bilgi, Eleştiri, Pratik, Kapitalist Toplum, Politika, Rasyonalite
 
-[Tam Metni PDF Olarak İndir](/yayin/teknoloji-caginda-rasyonalite.pdf)
+[PDF Olarak İndir](/yayin/teknoloji-caginda-rasyonalite.pdf)
 
 Atıf Sayısı: 33

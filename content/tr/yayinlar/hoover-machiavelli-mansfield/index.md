@@ -22,11 +22,14 @@ scholar:
   - ["citation_firstpage", "131"]
   - ["citation_lastpage", "155"]
   - ["citation_pdf_url", "https://metehanariturk.com/yayin/hoover-machiavelli-mansfield.pdf"]
+ld_lang: tr
+ld_authors:
+  - "Mete Han Arıtürk"
 links:
   - type: pdf
     url: /yayin/hoover-machiavelli-mansfield.pdf
 ---
 
-[Tam Metni PDF Olarak İndir](/yayin/hoover-machiavelli-mansfield.pdf)
+[PDF Olarak İndir](/yayin/hoover-machiavelli-mansfield.pdf)
 
 Atıf Sayısı: 2

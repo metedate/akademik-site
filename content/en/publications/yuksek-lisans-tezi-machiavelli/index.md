@@ -12,12 +12,9 @@ tags:
   - "Thesis"
 featured: false
 apa: "Arıtürk, M. H. (2015). <i>Siyaset, Erdem ve Özgürlük İlişkisi Bağlamında Niccolò Machiavelli</i> [Niccolò Machiavelli in the Context of Politics, Virtue and Liberty] [Master's thesis, Dokuz Eylül University]."
-scholar:
-  - ["citation_title", "Siyaset, Erdem ve Özgürlük İlişkisi Bağlamında Niccolò Machiavelli"]
-  - ["citation_author", "Arıtürk, Mete Han"]
-  - ["citation_publication_date", "2015"]
-  - ["citation_dissertation_institution", "Dokuz Eylül Üniversitesi"]
-  - ["citation_pdf_url", "https://metehanariturk.com/yayin/yuksek-lisans-tezi-machiavelli.pdf"]
+ld_lang: tr
+ld_authors:
+  - "Mete Han Arıtürk"
 links:
   - type: pdf
     url: /yayin/yuksek-lisans-tezi-machiavelli.pdf
@@ -37,6 +34,6 @@ The relationship between politics and virtue has always played a central role in
 
 *Keywords:* Politics, Liberty, Virtue, Fortune, Necessity, Common Good, Law, Modern Politics, History, The Reason of State, Machiavellism
 
-[Download the Full Text (PDF)](/yayin/yuksek-lisans-tezi-machiavelli.pdf)
+[Download PDF](/yayin/yuksek-lisans-tezi-machiavelli.pdf)
 
 Citations: 8

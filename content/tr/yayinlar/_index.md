@@ -1,5 +1,5 @@
 ---
-description: "Mete Han Arıtürk'ün makaleleri, kitap bölümleri, çevirileri, bildirileri ve tezleri; özet, APA 7 künye ve tam metin bağlantılarıyla."
+description: "Mete Han Arıtürk'ün makaleleri, kitap bölümleri, çevirileri, bildirileri ve tezleri; özet, APA 7 künye ve PDF bağlantılarıyla."
 translationKey: yayinlar
 title: "Yayınlar"
 type: landing

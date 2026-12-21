@@ -22,6 +22,9 @@ scholar:
   - ["citation_firstpage", "17"]
   - ["citation_lastpage", "18"]
   - ["citation_pdf_url", "https://metehanariturk.com/yayin/honneth-taninma-kavrami-2018.pdf"]
+ld_lang: tr
+ld_authors:
+  - "Mete Han Arıtürk"
 links:
   - type: pdf
     url: /yayin/honneth-taninma-kavrami-2018.pdf
@@ -37,4 +40,4 @@ Tüm bunların ışığında çalışmada ele alınacak temel konu, Hegel’den 
 
 *Anahtar Kelimeler:* Tanınma, Mücadele, Kendini Koruma, Özneler-arasılık, Çokkültürlülük
 
-[Tam Metni PDF Olarak İndir](/yayin/honneth-taninma-kavrami-2018.pdf)
+[PDF Olarak İndir](/yayin/honneth-taninma-kavrami-2018.pdf)

@@ -98,8 +98,8 @@ for lang, s in S.items():
     # 1) Sayfaya açılır bölümler
     tr = lang == "tr"
     parts = [f"\n## {s['baslik']}\n", f"\n[{s['pdf']}](/cv/{s['dosya']})\n\n"]
-    EK = {"Bildiriler": "Bildirilerin tam listesi ve metinleri [Yayınlar](/yayinlar/#bildiri) sayfasındadır.",
-          "Conference Papers": "The full list of papers, with their texts, is on the [Publications](/en/publications/#bildiri) page.",
+    EK = {"Bildiriler": "Bildirilerin tam listesi ve PDF'leri [Yayınlar](/yayinlar/#bildiri) sayfasındadır.",
+          "Conference Papers": "The full list of papers, with PDFs, is on the [Publications](/en/publications/#bildiri) page.",
           "Seçilmiş Davetli Konuşmalar": "Bütün konuşmalar [Konuşmalar](/konusmalar/) sayfasındadır.",
           "Selected Invited Talks": "All talks are listed on the [Talks](/en/talks/) page."}
     for h, items in s["bolumler"]:

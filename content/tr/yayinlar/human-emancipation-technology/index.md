@@ -16,18 +16,11 @@ tags:
   - "Makale"
 featured: true
 apa: "Gülenç, K., & Arıtürk, M. H. (2016). Is Human Emancipation through Technology Possible? <i>Synthesis Philosophica</i>, <i>31</i>(1), 83–103. https://doi.org/10.21464/sp31106"
-scholar:
-  - ["citation_title", "Is Human Emancipation through Technology Possible?"]
-  - ["citation_author", "Gülenç, Kurtul"]
-  - ["citation_author", "Arıtürk, Mete Han"]
-  - ["citation_publication_date", "2016"]
-  - ["citation_journal_title", "Synthesis Philosophica"]
-  - ["citation_volume", "31"]
-  - ["citation_issue", "1"]
-  - ["citation_firstpage", "83"]
-  - ["citation_lastpage", "103"]
-  - ["citation_doi", "10.21464/sp31106"]
-  - ["citation_pdf_url", "https://metehanariturk.com/yayin/human-emancipation-technology.pdf"]
+ld_lang: en
+ld_authors:
+  - "Kurtul Gülenç"
+  - "Mete Han Arıtürk"
+ld_doi: "10.21464/sp31106"
 links:
   - type: doi
     url: https://doi.org/10.21464/sp31106
@@ -41,6 +34,6 @@ In the paper “The ‘Bubbling Up’ of Subterranean Politics in Europe”, whi
 
 *Keywords:* technology, rationality, freedom, enframing, criticism, revolt movements, Internet, politics
 
-[Tam Metni PDF Olarak İndir](/yayin/human-emancipation-technology.pdf)
+[PDF Olarak İndir](/yayin/human-emancipation-technology.pdf)
 
 Atıf Sayısı: 10

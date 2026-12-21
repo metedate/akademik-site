@@ -26,6 +26,12 @@ scholar:
   - ["citation_volume", "6"]
   - ["citation_doi", "10.1007/s43681-026-01356-0"]
   - ["citation_pdf_url", "https://metehanariturk.com/yayin/wmde-omelas.pdf"]
+ld_lang: en
+ld_authors:
+  - "Ahmet Göçen"
+  - "Mete Han Arıtürk"
+  - "Mohannad Alhanahnah"
+ld_doi: "10.1007/s43681-026-01356-0"
 links:
   - type: doi
     url: https://doi.org/10.1007/s43681-026-01356-0
@@ -39,4 +45,4 @@ Artificial intelligence (AI) systems are increasingly involved in decisions with
 
 *Keywords:* AI ethics · Ethical theories · Human–AI decision support · Normative pluralism · Weighted decision making · Weighted meta-decision engine · WMDE
 
-[Download the Full Text (PDF)](/yayin/wmde-omelas.pdf)
+[Download PDF](/yayin/wmde-omelas.pdf)

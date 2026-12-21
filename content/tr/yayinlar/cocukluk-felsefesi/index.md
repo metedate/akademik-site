@@ -22,11 +22,14 @@ scholar:
   - ["citation_firstpage", "93"]
   - ["citation_lastpage", "109"]
   - ["citation_pdf_url", "https://metehanariturk.com/yayin/cocukluk-felsefesi.pdf"]
+ld_lang: tr
+ld_authors:
+  - "Mete Han Arıtürk"
 links:
   - type: pdf
     url: /yayin/cocukluk-felsefesi.pdf
 ---
 
-[Tam Metni PDF Olarak İndir](/yayin/cocukluk-felsefesi.pdf)
+[PDF Olarak İndir](/yayin/cocukluk-felsefesi.pdf)
 
 Atıf Sayısı: 13

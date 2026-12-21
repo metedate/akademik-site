@@ -14,7 +14,7 @@ hugoblox:
     code: "Source Code Pro"
   weights:
     heading: [600, 700]
-    body: [400, 600]
+    body: [400, 600, 700]
     code: [400]
   leading:
     heading: 1.15
@@ -24,6 +24,6 @@ hugoblox:
     heading: "-0.01em"
     body: "0"
   variable:
-    heading: true
-    body: true
+    heading: false
+    body: false
     code: false

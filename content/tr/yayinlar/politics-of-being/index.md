@@ -14,16 +14,10 @@ tags:
   - "Makale"
 featured: false
 apa: "Arıtürk, M. H. (2025). The Politics of Being, the Being of Politics: A Critical Analysis of Political Ontology and New Ontologies of Becoming. <i>FLSF Felsefe ve Sosyal Bilimler Dergisi</i>, (41), 281–302. https://doi.org/10.53844/flsf.1730320"
-scholar:
-  - ["citation_title", "The Politics of Being, the Being of Politics: A Critical Analysis of Political Ontology and New Ontologies of Becoming"]
-  - ["citation_author", "Arıtürk, Mete Han"]
-  - ["citation_publication_date", "2025"]
-  - ["citation_journal_title", "FLSF Felsefe ve Sosyal Bilimler Dergisi"]
-  - ["citation_issue", "41"]
-  - ["citation_firstpage", "281"]
-  - ["citation_lastpage", "302"]
-  - ["citation_doi", "10.53844/flsf.1730320"]
-  - ["citation_pdf_url", "https://metehanariturk.com/yayin/politics-of-being.pdf"]
+ld_lang: en
+ld_authors:
+  - "Mete Han Arıtürk"
+ld_doi: "10.53844/flsf.1730320"
 links:
   - type: doi
     url: https://doi.org/10.53844/flsf.1730320
@@ -43,4 +37,4 @@ Bu çalışma, yirmi birinci yüzyıl düşüncesindeki ‘ontolojik dönüş’
 
 *Anahtar Kelimeler:* Politik Ontoloji, Yeni Ontolojiler, Ontolojik Dönüş, Spekülatif Gerçekçilik, Yeni Materyalizm
 
-[Tam Metni PDF Olarak İndir](/yayin/politics-of-being.pdf)
+[PDF Olarak İndir](/yayin/politics-of-being.pdf)

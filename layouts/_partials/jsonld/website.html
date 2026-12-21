@@ -1,0 +1,3 @@
+{{- /* Yerel: her dilin kendi ana sayfası */ -}}
+{{- $ws := dict "@context" "https://schema.org" "@type" "WebSite" "url" .Permalink "name" site.Title "inLanguage" .Language.Lang -}}
+<script type="application/ld+json">{{ $ws | jsonify | safeJS }}</script>

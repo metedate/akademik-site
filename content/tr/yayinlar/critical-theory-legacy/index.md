@@ -15,17 +15,10 @@ tags:
   - "Makale"
 featured: false
 apa: "Arıtürk, M. H. (2025). The Intellectual Legacy of Critical Theory: Origins, Transformations, and Intergenerational Dialogues. <i>Dokuz Eylül Üniversitesi Edebiyat Fakültesi Dergisi</i>, <i>12</i>(2), 724–746. https://doi.org/10.69878/deuefad.1687669"
-scholar:
-  - ["citation_title", "The Intellectual Legacy of Critical Theory: Origins, Transformations, and Intergenerational Dialogues"]
-  - ["citation_author", "Arıtürk, Mete Han"]
-  - ["citation_publication_date", "2025"]
-  - ["citation_journal_title", "Dokuz Eylül Üniversitesi Edebiyat Fakültesi Dergisi"]
-  - ["citation_volume", "12"]
-  - ["citation_issue", "2"]
-  - ["citation_firstpage", "724"]
-  - ["citation_lastpage", "746"]
-  - ["citation_doi", "10.69878/deuefad.1687669"]
-  - ["citation_pdf_url", "https://metehanariturk.com/yayin/critical-theory-legacy.pdf"]
+ld_lang: en
+ld_authors:
+  - "Mete Han Arıtürk"
+ld_doi: "10.69878/deuefad.1687669"
 links:
   - type: doi
     url: https://doi.org/10.69878/deuefad.1687669
@@ -45,4 +38,4 @@ Bu makale, Frankfurt Okulu ve Eleştirel Kuram'ın entelektüel mirasını, kök
 
 *Anahtar Kelimeler:* Frankfurt Okulu, Eleştirel Teori, Toplumsal Patoloji, Tanınma Teorisi, Kapitalizm
 
-[Tam Metni PDF Olarak İndir](/yayin/critical-theory-legacy.pdf)
+[PDF Olarak İndir](/yayin/critical-theory-legacy.pdf)

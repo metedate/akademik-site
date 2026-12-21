@@ -15,17 +15,10 @@ tags:
   - "Article"
 featured: false
 apa: "Arıtürk, M. H. (2025). Öznenin Yorumbilgisi Işığında Foucault'da Özne, Hakikat ve Kendilik Kaygısı: \"Kendini Tanı\"dan \"Kendinle İlgilen\"e [In Light of the Hermeneutics of the Subject: Subject, Truth, and Care of the Self in Foucault – From 'Know Thyself' to 'Care for Thyself']. <i>Karadeniz Araştırmaları</i>, <i>22</i>(87), 947–962. https://doi.org/10.56694/karadearas.1678947"
-scholar:
-  - ["citation_title", "Öznenin Yorumbilgisi Işığında Foucault'da Özne, Hakikat ve Kendilik Kaygısı: \"Kendini Tanı\"dan \"Kendinle İlgilen\"e"]
-  - ["citation_author", "Arıtürk, Mete Han"]
-  - ["citation_publication_date", "2025"]
-  - ["citation_journal_title", "Karadeniz Araştırmaları"]
-  - ["citation_volume", "22"]
-  - ["citation_issue", "87"]
-  - ["citation_firstpage", "947"]
-  - ["citation_lastpage", "962"]
-  - ["citation_doi", "10.56694/karadearas.1678947"]
-  - ["citation_pdf_url", "https://metehanariturk.com/yayin/foucault-kendilik-kaygisi.pdf"]
+ld_lang: tr
+ld_authors:
+  - "Mete Han Arıtürk"
+ld_doi: "10.56694/karadearas.1678947"
 links:
   - type: doi
     url: https://doi.org/10.56694/karadearas.1678947
@@ -47,6 +40,6 @@ This study aims to analyze Michel Foucault's investigation into the intricate re
 
 *Keywords:* Foucault, Care of the Self, Subjectivity, Technologies of the Self, Truth
 
-[Download the Full Text (PDF)](/yayin/foucault-kendilik-kaygisi.pdf)
+[Download PDF](/yayin/foucault-kendilik-kaygisi.pdf)
 
 Citations: 1

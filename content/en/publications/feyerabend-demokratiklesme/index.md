@@ -15,16 +15,10 @@ tags:
   - "Article"
 featured: false
 apa: "Büyüktuncay, M., & Arıtürk, M. H. (2024). Bilimsel Çoğulculuğun Politik Yansımaları: Feyerabend'in Bilim Anlayışında Araştırmanın Demokratikleşmesi [The Political Implications of Scientific Pluralism: The Democratisation of Scientific Inquiry in Feyerabend's Understanding of Science]. <i>Kilikya Felsefe Dergisi</i>, (2), 215–240."
-scholar:
-  - ["citation_title", "Bilimsel Çoğulculuğun Politik Yansımaları: Feyerabend'in Bilim Anlayışında Araştırmanın Demokratikleşmesi"]
-  - ["citation_author", "Büyüktuncay, Mehmet"]
-  - ["citation_author", "Arıtürk, Mete Han"]
-  - ["citation_publication_date", "2024"]
-  - ["citation_journal_title", "Kilikya Felsefe Dergisi"]
-  - ["citation_issue", "2"]
-  - ["citation_firstpage", "215"]
-  - ["citation_lastpage", "240"]
-  - ["citation_pdf_url", "https://metehanariturk.com/yayin/feyerabend-demokratiklesme.pdf"]
+ld_lang: tr
+ld_authors:
+  - "Mehmet Büyüktuncay"
+  - "Mete Han Arıtürk"
 links:
   - type: pdf
     url: /yayin/feyerabend-demokratiklesme.pdf
@@ -44,4 +38,4 @@ Beginning his career in Austria after World War II with his writings on empirici
 
 *Keywords:* Paul Feyerabend, enemy of science, methodological anarchism, scientific pluralism, contextual rules, incommensurability
 
-[Download the Full Text (PDF)](/yayin/feyerabend-demokratiklesme.pdf)
+[Download PDF](/yayin/feyerabend-demokratiklesme.pdf)

@@ -22,9 +22,12 @@ scholar:
   - ["citation_firstpage", "11"]
   - ["citation_lastpage", "23"]
   - ["citation_pdf_url", "https://metehanariturk.com/yayin/revisiting-kuhn.pdf"]
+ld_lang: en
+ld_authors:
+  - "Mete Han Arıtürk"
 links:
   - type: pdf
     url: /yayin/revisiting-kuhn.pdf
 ---
 
-[Download the Full Text (PDF)](/yayin/revisiting-kuhn.pdf)
+[Download PDF](/yayin/revisiting-kuhn.pdf)

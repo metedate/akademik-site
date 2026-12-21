@@ -15,16 +15,11 @@ tags:
   - "Article"
 featured: false
 apa: "Büyüktuncay, M., & Arıtürk, M. H. (2025). Burjuva Kültürü ve Faşist Sanatın Eleştirisi: Herbert Marcuse'de Kültürün Olumlayıcı Karakteri ve Istvan Szabo'nun Mefisto'su [Bourgeois Culture and Fascist Art Criticism: The Affirmative Character of Culture in Herbert Marcuse and István Szabó's Mephisto]. <i>SineFilozofi</i>, (2025 10th Anniversary Special Issue), 210–230. https://doi.org/10.31122/sinefilozofi.1758306"
-scholar:
-  - ["citation_title", "Burjuva Kültürü ve Faşist Sanatın Eleştirisi: Herbert Marcuse'de Kültürün Olumlayıcı Karakteri ve Istvan Szabo'nun Mefisto'su"]
-  - ["citation_author", "Büyüktuncay, Mehmet"]
-  - ["citation_author", "Arıtürk, Mete Han"]
-  - ["citation_publication_date", "2025"]
-  - ["citation_journal_title", "SineFilozofi"]
-  - ["citation_firstpage", "210"]
-  - ["citation_lastpage", "230"]
-  - ["citation_doi", "10.31122/sinefilozofi.1758306"]
-  - ["citation_pdf_url", "https://metehanariturk.com/yayin/marcuse-mefisto.pdf"]
+ld_lang: tr
+ld_authors:
+  - "Mehmet Büyüktuncay"
+  - "Mete Han Arıtürk"
+ld_doi: "10.31122/sinefilozofi.1758306"
 links:
   - type: doi
     url: https://doi.org/10.31122/sinefilozofi.1758306
@@ -46,6 +41,6 @@ This study analyzes the evolution of bourgeois culture into a fascist conception
 
 *Keywords:* Affirmative Culture, Fascist Art, Herbert Marcuse, Mephisto, Ideology
 
-[Download the Full Text (PDF)](/yayin/marcuse-mefisto.pdf)
+[Download PDF](/yayin/marcuse-mefisto.pdf)
 
 Citations: 2

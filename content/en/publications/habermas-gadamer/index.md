@@ -15,16 +15,9 @@ tags:
   - "Article"
 featured: false
 apa: "Arıtürk, M. H. (2024). Eleştirel Bir Hermeneutik Teoriye Doğru: Habermas-Gadamer Tartışmasının Yeniden Değerlendirilmesi [Towards a Critical Hermeneutic Theory: Revisiting the Habermas-Gadamer Debate]. <i>Dokuz Eylül Üniversitesi Edebiyat Fakültesi Dergisi</i>, <i>11</i>(1), 74–87."
-scholar:
-  - ["citation_title", "Eleştirel Bir Hermeneutik Teoriye Doğru: Habermas-Gadamer Tartışmasının Yeniden Değerlendirilmesi"]
-  - ["citation_author", "Arıtürk, Mete Han"]
-  - ["citation_publication_date", "2024"]
-  - ["citation_journal_title", "Dokuz Eylül Üniversitesi Edebiyat Fakültesi Dergisi"]
-  - ["citation_volume", "11"]
-  - ["citation_issue", "1"]
-  - ["citation_firstpage", "74"]
-  - ["citation_lastpage", "87"]
-  - ["citation_pdf_url", "https://metehanariturk.com/yayin/habermas-gadamer.pdf"]
+ld_lang: tr
+ld_authors:
+  - "Mete Han Arıtürk"
 links:
   - type: pdf
     url: /yayin/habermas-gadamer.pdf
@@ -44,6 +37,6 @@ This study aims to compare the hermeneutical perspectives of Jürgen Habermas an
 
 *Keywords:* Habermas, Gadamer, critical theory, hermeneutics, tradition
 
-[Download the Full Text (PDF)](/yayin/habermas-gadamer.pdf)
+[Download PDF](/yayin/habermas-gadamer.pdf)
 
 Citations: 7

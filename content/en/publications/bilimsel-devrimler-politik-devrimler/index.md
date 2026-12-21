@@ -13,15 +13,9 @@ tags:
   - "Conference Paper"
 featured: false
 apa: "Arıtürk, M. H. (2025). Bilimsel Devrimleri Politik Devrimlerin Gölgesinde Yeniden Düşünmek [Rethinking Scientific Revolutions in the Shadow of Political Revolutions]. In <i>Efes International Scientific Research and Innovation Congress-III</i> (pp. 558–559). Liberty Publishing House."
-scholar:
-  - ["citation_title", "Bilimsel Devrimleri Politik Devrimlerin Gölgesinde Yeniden Düşünmek"]
-  - ["citation_author", "Arıtürk, Mete Han"]
-  - ["citation_publication_date", "2025"]
-  - ["citation_conference_title", "Efes International Scientific Research and Innovation Congress-III"]
-  - ["citation_publisher", "Liberty Publishing House"]
-  - ["citation_firstpage", "558"]
-  - ["citation_lastpage", "559"]
-  - ["citation_pdf_url", "https://metehanariturk.com/yayin/bilimsel-devrimler-politik-devrimler.pdf"]
+ld_lang: tr
+ld_authors:
+  - "Mete Han Arıtürk"
 links:
   - type: pdf
     url: /yayin/bilimsel-devrimler-politik-devrimler.pdf
@@ -45,4 +39,4 @@ Today, in the face of problems such as global warming and the daily consumption 
 
 *Keywords:* Scientific Revolution, Political Revolution, Kuhn, Copernicus
 
-[Download the Full Text (PDF)](/yayin/bilimsel-devrimler-politik-devrimler.pdf)
+[Download PDF](/yayin/bilimsel-devrimler-politik-devrimler.pdf)

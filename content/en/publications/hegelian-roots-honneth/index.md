@@ -25,6 +25,9 @@ scholar:
   - ["citation_firstpage", "15"]
   - ["citation_lastpage", "27"]
   - ["citation_pdf_url", "https://metehanariturk.com/yayin/hegelian-roots-honneth.pdf"]
+ld_lang: en
+ld_authors:
+  - "Mete Han Arıtürk"
 links:
   - type: pdf
     url: /yayin/hegelian-roots-honneth.pdf
@@ -40,6 +43,6 @@ This study attempts to understand whether there were changes over time in Hegel�
 
 Bu çalışma, Axel Honneth’in tanınma kuramına temel teşkil eden Hegel'in tanınma ve öznelerarasılık üzerine görüşlerinin zaman içinde değişip değişmediğini; tanınma üzerine yazan sonraki kuşak düşünürlerin Hegel’in düşünsel mirasını nasıl algıladıklarını ve görüşlerini hangi açılardan eleştirdiklerini anlamaya çalışmaktadır. Bu bakımdan, Honneth’in tanınma kuramını anlayabilmek için onun Hegel ile düşünsel bağlamda ilişkisinin sorgulanması gerektiğini ileri sürmektedir. Mevcut sorgulama, Honneth’in Hegel’den ne bağlamda ve ne şekilde etkilendiğiyle ilgili olmakla birlikte özellikle Hegel’in Jena dönemine odaklanmaktadır. Bu bağlamda, bu makalede, Hegel’in Jena dönemi sonrası felsefesinde öznelerarasılık ve tanınma kuramlarını terk edip etmediği üzerinde durulmaktadır. Bu sebeple ilk önce Hegel’in Jena dönemi ile bu dönemi farklı kılan yönler ele alınmaktadır. Bununla birlikte, Jena dönemi sonrasında, Tinin Fenomenolojisi’nde tanınma ve öznelerarasılığın terk edildiğine dair görüşlerin yeniden gözden geçirilmesi gerektiği; Hegel’in felsefesinde Jena döneminin bitişine tarihlenen ve Jena Fenomenolojisi olarak da bilinen bu eserde tanınma ve öznelerarasılığın halen gücünü koruduğu savunulmaktadır.
 
-[Download the Full Text (PDF)](/yayin/hegelian-roots-honneth.pdf)
+[Download PDF](/yayin/hegelian-roots-honneth.pdf)
 
 Citations: 4

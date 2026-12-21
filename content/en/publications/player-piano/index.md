@@ -26,6 +26,11 @@ scholar:
   - ["citation_lastpage", "84"]
   - ["citation_doi", "10.21497/sefad.1343482"]
   - ["citation_pdf_url", "https://metehanariturk.com/yayin/player-piano.pdf"]
+ld_lang: en
+ld_authors:
+  - "Mete Han Arıtürk"
+  - "Mehmet Büyüktuncay"
+ld_doi: "10.21497/sefad.1343482"
 links:
   - type: doi
     url: https://doi.org/10.21497/sefad.1343482
@@ -45,6 +50,6 @@ Bu makale, modern endüstri toplumlarında yaşantı sahalarını birbirinden ke
 
 *Anahtar Kelimeler:* Teknolojik rasyonalite, yaşam-dünyasının sömürgeleştirilmesi, amaçsal-rasyonel eylem, iletişimsel eylem, Vonnegut
 
-[Download the Full Text (PDF)](/yayin/player-piano.pdf)
+[Download PDF](/yayin/player-piano.pdf)
 
 Citations: 1

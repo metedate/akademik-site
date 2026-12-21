@@ -24,11 +24,15 @@ scholar:
   - ["citation_firstpage", "295"]
   - ["citation_lastpage", "313"]
   - ["citation_pdf_url", "https://metehanariturk.com/yayin/pogge-rawls.pdf"]
+ld_lang: tr
+ld_authors:
+  - "Mete Han Arıtürk"
+  - "Kurtul Gülenç"
 links:
   - type: pdf
     url: /yayin/pogge-rawls.pdf
 ---
 
-[Tam Metni PDF Olarak İndir](/yayin/pogge-rawls.pdf)
+[PDF Olarak İndir](/yayin/pogge-rawls.pdf)
 
 Atıf Sayısı: 1

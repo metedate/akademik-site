@@ -13,15 +13,9 @@ tags:
   - "Bildiri"
 featured: false
 apa: "Arıtürk, M. H. (2025). Eros, Thanatos, and the State: The Inevitable Tragedy of Political Life. <i>16th International Başkent Congress on Social, Humanities, Administrative, and Educational Sciences</i> içinde (ss. 79–80). BZT Turan Publishing House."
-scholar:
-  - ["citation_title", "Eros, Thanatos, and the State: The Inevitable Tragedy of Political Life"]
-  - ["citation_author", "Arıtürk, Mete Han"]
-  - ["citation_publication_date", "2025"]
-  - ["citation_conference_title", "16th International Başkent Congress on Social, Humanities, Administrative, and Educational Sciences"]
-  - ["citation_publisher", "BZT Turan Publishing House"]
-  - ["citation_firstpage", "79"]
-  - ["citation_lastpage", "80"]
-  - ["citation_pdf_url", "https://metehanariturk.com/yayin/eros-thanatos-state.pdf"]
+ld_lang: en
+ld_authors:
+  - "Mete Han Arıtürk"
 links:
   - type: pdf
     url: /yayin/eros-thanatos-state.pdf
@@ -39,4 +33,4 @@ As a result, civilisation remains a necessary evil in which the individual excha
 
 *Keywords:* Freud, Civilization, Repression, Authority, Politics
 
-[Tam Metni PDF Olarak İndir](/yayin/eros-thanatos-state.pdf)
+[PDF Olarak İndir](/yayin/eros-thanatos-state.pdf)

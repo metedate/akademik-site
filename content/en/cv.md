@@ -79,7 +79,7 @@ sections:
         - The Concept of Recognition in Axel Honneth's Social and Political Philosophy, 2nd National Contemporary Political Philosophy Symposium (2018)
         - Is Human Emancipation Through Technology Possible? (with Kurtul Gülenç), 23rd Days of Frane Petrić, Cres (2014)
 
-        The full list of papers, with their texts, is on the [Publications](/en/publications/#bildiri) page.
+        The full list of papers, with PDFs, is on the [Publications](/en/publications/#bildiri) page.
 
         </details>
         <details class="cv-detay"><summary>Selected Invited Talks</summary>

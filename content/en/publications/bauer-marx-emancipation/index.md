@@ -26,6 +26,10 @@ scholar:
   - ["citation_lastpage", "1174"]
   - ["citation_doi", "10.29228/beytulhikme.82307"]
   - ["citation_pdf_url", "https://metehanariturk.com/yayin/bauer-marx-emancipation.pdf"]
+ld_lang: en
+ld_authors:
+  - "Mete Han Arıtürk"
+ld_doi: "10.29228/beytulhikme.82307"
 links:
   - type: doi
     url: https://doi.org/10.29228/beytulhikme.82307
@@ -45,4 +49,4 @@ Bu çalışma, Karl Marx’ın “Yahudi Sorunu Üzerine” adlı metnini, Bruno
 
 *Anahtar Kelimeler:* Marx, Bauer, Yahudi sorunu, siyasal özgürleşme, insan özgürleşmesi
 
-[Download the Full Text (PDF)](/yayin/bauer-marx-emancipation.pdf)
+[Download PDF](/yayin/bauer-marx-emancipation.pdf)

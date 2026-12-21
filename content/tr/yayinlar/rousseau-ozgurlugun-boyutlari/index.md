@@ -21,6 +21,9 @@ scholar:
   - ["citation_publisher", "Mantık Derneği Yayınları"]
   - ["citation_firstpage", "23"]
   - ["citation_pdf_url", "https://metehanariturk.com/yayin/rousseau-ozgurlugun-boyutlari.pdf"]
+ld_lang: tr
+ld_authors:
+  - "Mete Han Arıtürk"
 links:
   - type: pdf
     url: /yayin/rousseau-ozgurlugun-boyutlari.pdf
@@ -36,4 +39,4 @@ Bu bildiri, Rousseau'nun düşüncesinde sanatın, hizmet ettiği amaca bağlı 
 
 *Anahtar Kelimeler:* Rousseau, Özgürlük, Sanat, Soylu Vahşi, Medeniyet Eleştirisi
 
-[Tam Metni PDF Olarak İndir](/yayin/rousseau-ozgurlugun-boyutlari.pdf)
+[PDF Olarak İndir](/yayin/rousseau-ozgurlugun-boyutlari.pdf)
