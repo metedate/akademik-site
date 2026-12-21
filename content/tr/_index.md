@@ -23,6 +23,23 @@ sections:
       avatar:
         size: medium
         shape: circle
+  - block: collection
+    id: yayinlar
+    content:
+      title: "Son Yayınlar"
+      count: 8
+      filters:
+        folders:
+          - yayinlar
+        tags:
+          - "Makale"
+          - "Kitap Bölümü"
+      archive:
+        enable: true
+        text: "Tüm Yayınlar"
+        link: yayinlar/
+    design:
+      view: citation
   - block: stats
     id: citations
     content:
@@ -43,21 +60,4 @@ sections:
           icon: hero/document-text
     design:
       layout: compact
-  - block: collection
-    id: yayinlar
-    content:
-      title: "Son Yayınlar"
-      count: 8
-      filters:
-        folders:
-          - yayinlar
-        tags:
-          - "Makale"
-          - "Kitap Bölümü"
-      archive:
-        enable: true
-        text: "Tüm Yayınlar"
-        link: yayinlar/
-    design:
-      view: citation
 ---

@@ -215,6 +215,23 @@ sections:
       avatar:
         size: medium
         shape: circle
+  - block: collection
+    id: {t['pubs_slug']}
+    content:
+      title: {q(t['recent'])}
+      count: 8
+      filters:
+        folders:
+          - {t['pubs_slug']}
+        tags:
+          - {q(CAT[lang]['makale'])}
+          - {q(CAT[lang]['bolum'])}
+      archive:
+        enable: true
+        text: {q(t['all_pubs'])}
+        link: {t['pubs_slug']}/
+    design:
+      view: citation
   - block: stats
     id: citations
     content:
@@ -235,23 +252,6 @@ sections:
           icon: hero/document-text
     design:
       layout: compact
-  - block: collection
-    id: {t['pubs_slug']}
-    content:
-      title: {q(t['recent'])}
-      count: 8
-      filters:
-        folders:
-          - {t['pubs_slug']}
-        tags:
-          - {q(CAT[lang]['makale'])}
-          - {q(CAT[lang]['bolum'])}
-      archive:
-        enable: true
-        text: {q(t['all_pubs'])}
-        link: {t['pubs_slug']}/
-    design:
-      view: citation
 ---
 """)
     # Yayınlar sayfası
