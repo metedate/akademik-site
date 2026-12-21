@@ -136,3 +136,13 @@ dialog.not-pencere::backdrop { background: rgba(2,8,23,.65); }
 /* Ana sayfa: Son Yayınlar başlığı ortada */
 #yayinlar > .max-w-prose { max-width: none !important; width: 100%; align-items: center !important; }
 #yayinlar > .max-w-prose > .text-3xl { text-align: center; width: 100%; }
+/* Dersler: önceki dönemler */
+.gecmis-ders { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .5rem 2.5rem; margin: 1rem 0 1.5rem; }
+@media (max-width: 760px) { .gecmis-ders { grid-template-columns: minmax(0, 1fr); } }
+.prose .gd-yil h3 { margin: 1rem 0 .4rem; font-size: 1.1rem; }
+.gd-kurum { font-weight: 400; font-size: .95rem; opacity: .75; }
+.prose .gd-duzey { margin: .5rem 0 .2rem; font-size: .78rem; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; opacity: .7; text-align: left; }
+.prose .gd-liste { list-style: none; padding-left: 0; margin: 0; }
+.prose .gd-liste li { padding-left: 0; margin: .25rem 0; text-align: left; }
+.gd-liste .ders-kod { display: inline-block; margin-right: .35rem; font-size: .7rem; padding: .1rem .45rem; }
+.gd-prg { font-size: .85em; opacity: .7; }
