@@ -56,7 +56,8 @@ ZDOI = {"platon-kadin": "7419891", "habermas-gadamer": "25460869", "feyerabend-d
   "bilimsel-devrimler-politik-devrimler": "25460927", "edebiyatin-felsefi-yuzleri": "25460935", "machiavelli-prens-soylevler": "25460929",
   "toplum-sozlesmesi-leviathan": "25460933", "pogge-rawls": "25460877", "ibn-haldun-toplum-sozlesmesi": "25460885",
   "rousseau-ozgurlugun-boyutlari": "25460923"}
-JURL = {"habermas-gadamer": "https://dergipark.org.tr/tr/pub/deuefad/issue/84180/1401631",
+JURL = {"plato-cave-tyranny": "https://seer.ucp.br/seer/index.php/synesis/article/view/3359",
+        "habermas-gadamer": "https://dergipark.org.tr/tr/pub/deuefad/issue/84180/1401631",
   "feyerabend-demokratiklesme": "https://dergipark.org.tr/tr/pub/kilikya/issue/87815/1493961",
   "rousseau-freedom-art": "https://dergipark.org.tr/en/pub/kilikya/article/1772285",
   "foucault-kendilik-kaygisi": "https://dergipark.org.tr/en/pub/karadearas/article/1678947",

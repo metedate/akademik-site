@@ -19,6 +19,9 @@ ld_lang: en
 ld_authors:
   - "Mete Han Arıtürk"
 links:
+  - type: site
+    url: https://seer.ucp.br/seer/index.php/synesis/article/view/3359
+    label: "Dergi Sayfası"
   - type: pdf
     url: /yayin/plato-cave-tyranny.pdf
 ---
