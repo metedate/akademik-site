@@ -59,6 +59,10 @@ profiller:
     icon: brands/linkedin
     alt: ""
     url: https://www.linkedin.com/in/metehanariturk/
+  - ad: "Instagram"
+    icon: brands/instagram
+    alt: "@metehanariturk"
+    url: https://www.instagram.com/metehanariturk/
 ---
 
 ## Adres
