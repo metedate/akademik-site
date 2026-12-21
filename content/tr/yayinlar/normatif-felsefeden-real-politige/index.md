@@ -22,9 +22,12 @@ scholar:
   - ["citation_firstpage", "31"]
   - ["citation_lastpage", "57"]
   - ["citation_pdf_url", "https://metehanariturk.com/yayin/normatif-felsefeden-real-politige.pdf"]
+ld_lang: tr
+ld_authors:
+  - "Mete Han Arıtürk"
 links:
   - type: pdf
     url: /yayin/normatif-felsefeden-real-politige.pdf
 ---
 
-[Tam Metni PDF Olarak İndir](/yayin/normatif-felsefeden-real-politige.pdf)
+[PDF Olarak İndir](/yayin/normatif-felsefeden-real-politige.pdf)

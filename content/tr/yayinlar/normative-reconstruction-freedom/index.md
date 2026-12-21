@@ -13,13 +13,9 @@ tags:
   - "Bildiri"
 featured: false
 apa: "Arıtürk, M. H. (2024). The Normative Reconstruction of Freedom: Honneth's Dialogue with Hegel on the Ethical State. <i>35th International Hegel Congress of the International Hegel Society, Tiflis</i> içinde (s. 86)."
-scholar:
-  - ["citation_title", "The Normative Reconstruction of Freedom: Honneth's Dialogue with Hegel on the Ethical State"]
-  - ["citation_author", "Arıtürk, Mete Han"]
-  - ["citation_publication_date", "2024"]
-  - ["citation_conference_title", "35th International Hegel Congress of the International Hegel Society, Tiflis"]
-  - ["citation_firstpage", "86"]
-  - ["citation_pdf_url", "https://metehanariturk.com/yayin/normative-reconstruction-freedom.pdf"]
+ld_lang: en
+ld_authors:
+  - "Mete Han Arıtürk"
 links:
   - type: pdf
     url: /yayin/normative-reconstruction-freedom.pdf
@@ -33,4 +29,4 @@ The paper's central inquiry revolves around Honneth's success in establishing a 
 
 The relevance of this paper to the congress's theme, 'The Idea of the Good and Ethical Life in Hegel's Philosophy,' is significant. The paper's exploration of recognition as a fundamental prerequisite for the realization of freedom directly resonates with Hegel's concept of 'ethical life' (Sittlichkeit) and the 'Idea of the Good.' It provides a nuanced perspective on the role of the state in fostering an environment conducive to individual flourishing, thereby offering valuable insights into the ongoing discourse on the interplay between individual autonomy and societal structures within Hegelian philosophy. Furthermore, the paper's emphasis on the potential for 'normative reconstruction' of societal institutions aligns with Hegel's dialectical understanding of ethical progress and the evolving nature of the 'Idea of the Good.' The paper's critical examination of Honneth's success in reconciling Hegelian thought with contemporary social theory adds another layer of complexity to the discussion, highlighting the challenges and nuances inherent in interpreting and applying Hegelian philosophy in the 21st century.
 
-[Tam Metni PDF Olarak İndir](/yayin/normative-reconstruction-freedom.pdf)
+[PDF Olarak İndir](/yayin/normative-reconstruction-freedom.pdf)

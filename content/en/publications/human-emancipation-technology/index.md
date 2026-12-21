@@ -28,6 +28,11 @@ scholar:
   - ["citation_lastpage", "103"]
   - ["citation_doi", "10.21464/sp31106"]
   - ["citation_pdf_url", "https://metehanariturk.com/yayin/human-emancipation-technology.pdf"]
+ld_lang: en
+ld_authors:
+  - "Kurtul Gülenç"
+  - "Mete Han Arıtürk"
+ld_doi: "10.21464/sp31106"
 links:
   - type: doi
     url: https://doi.org/10.21464/sp31106
@@ -41,6 +46,6 @@ In the paper “The ‘Bubbling Up’ of Subterranean Politics in Europe”, whi
 
 *Keywords:* technology, rationality, freedom, enframing, criticism, revolt movements, Internet, politics
 
-[Download the Full Text (PDF)](/yayin/human-emancipation-technology.pdf)
+[Download PDF](/yayin/human-emancipation-technology.pdf)
 
 Citations: 10

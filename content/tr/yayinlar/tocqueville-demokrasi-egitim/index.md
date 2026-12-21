@@ -23,6 +23,9 @@ scholar:
   - ["citation_firstpage", "328"]
   - ["citation_lastpage", "345"]
   - ["citation_pdf_url", "https://metehanariturk.com/yayin/tocqueville-demokrasi-egitim.pdf"]
+ld_lang: tr
+ld_authors:
+  - "Mete Han Arıtürk"
 links:
   - type: pdf
     url: /yayin/tocqueville-demokrasi-egitim.pdf
@@ -40,6 +43,6 @@ This study analyzes Alexis de Tocqueville's understanding of democracy and educa
 
 *Keywords:* Tocqueville, democracy, education, equality, liberty, individuality
 
-[Tam Metni PDF Olarak İndir](/yayin/tocqueville-demokrasi-egitim.pdf)
+[PDF Olarak İndir](/yayin/tocqueville-demokrasi-egitim.pdf)
 
 Atıf Sayısı: 1

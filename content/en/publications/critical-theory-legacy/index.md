@@ -26,6 +26,10 @@ scholar:
   - ["citation_lastpage", "746"]
   - ["citation_doi", "10.69878/deuefad.1687669"]
   - ["citation_pdf_url", "https://metehanariturk.com/yayin/critical-theory-legacy.pdf"]
+ld_lang: en
+ld_authors:
+  - "Mete Han Arıtürk"
+ld_doi: "10.69878/deuefad.1687669"
 links:
   - type: doi
     url: https://doi.org/10.69878/deuefad.1687669
@@ -45,4 +49,4 @@ Bu makale, Frankfurt Okulu ve Eleştirel Kuram'ın entelektüel mirasını, kök
 
 *Anahtar Kelimeler:* Frankfurt Okulu, Eleştirel Teori, Toplumsal Patoloji, Tanınma Teorisi, Kapitalizm
 
-[Download the Full Text (PDF)](/yayin/critical-theory-legacy.pdf)
+[Download PDF](/yayin/critical-theory-legacy.pdf)

@@ -22,6 +22,9 @@ scholar:
   - ["citation_firstpage", "558"]
   - ["citation_lastpage", "559"]
   - ["citation_pdf_url", "https://metehanariturk.com/yayin/bilimsel-devrimler-politik-devrimler.pdf"]
+ld_lang: tr
+ld_authors:
+  - "Mete Han Arıtürk"
 links:
   - type: pdf
     url: /yayin/bilimsel-devrimler-politik-devrimler.pdf
@@ -43,4 +46,4 @@ Today, in the face of problems such as global warming and the daily consumption 
 
 *Keywords:* Scientific Revolution, Political Revolution, Kuhn, Copernicus
 
-[Tam Metni PDF Olarak İndir](/yayin/bilimsel-devrimler-politik-devrimler.pdf)
+[PDF Olarak İndir](/yayin/bilimsel-devrimler-politik-devrimler.pdf)

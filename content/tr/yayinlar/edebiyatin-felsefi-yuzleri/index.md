@@ -13,15 +13,13 @@ tags:
   - "Editörlük"
 featured: false
 apa: "Cengiz, E., & Arıtürk, M. H. (Ed.). (2022). <i>Edebiyatın Felsefi Yüzleri</i>. Nobel Akademik Yayıncılık."
-scholar:
-  - ["citation_title", "Edebiyatın Felsefi Yüzleri"]
-  - ["citation_author", "Cengiz, Emine"]
-  - ["citation_author", "Arıtürk, Mete Han"]
-  - ["citation_publication_date", "2022"]
-  - ["citation_pdf_url", "https://metehanariturk.com/yayin/edebiyatin-felsefi-yuzleri.pdf"]
+ld_lang: tr
+ld_authors:
+  - "Emine Cengiz"
+  - "Mete Han Arıtürk"
 links:
   - type: pdf
     url: /yayin/edebiyatin-felsefi-yuzleri.pdf
 ---
 
-[Tam Metni PDF Olarak İndir](/yayin/edebiyatin-felsefi-yuzleri.pdf)
+[PDF Olarak İndir](/yayin/edebiyatin-felsefi-yuzleri.pdf)

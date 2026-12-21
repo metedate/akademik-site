@@ -22,6 +22,9 @@ scholar:
   - ["citation_firstpage", "79"]
   - ["citation_lastpage", "80"]
   - ["citation_pdf_url", "https://metehanariturk.com/yayin/eros-thanatos-state.pdf"]
+ld_lang: en
+ld_authors:
+  - "Mete Han Arıtürk"
 links:
   - type: pdf
     url: /yayin/eros-thanatos-state.pdf
@@ -39,4 +42,4 @@ As a result, civilisation remains a necessary evil in which the individual excha
 
 *Keywords:* Freud, Civilization, Repression, Authority, Politics
 
-[Download the Full Text (PDF)](/yayin/eros-thanatos-state.pdf)
+[Download PDF](/yayin/eros-thanatos-state.pdf)

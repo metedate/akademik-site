@@ -15,16 +15,9 @@ tags:
   - "Makale"
 featured: false
 apa: "Arıtürk, M. H. (2025). From the Idea of the Good to the Darkness of Tyranny: A Reading of Politics through Plato's Allegory of the Cave and the Analogy of the Divided Line. <i>Synesis</i>, <i>17</i>(2), 72–95."
-scholar:
-  - ["citation_title", "From the Idea of the Good to the Darkness of Tyranny: A Reading of Politics through Plato's Allegory of the Cave and the Analogy of the Divided Line"]
-  - ["citation_author", "Arıtürk, Mete Han"]
-  - ["citation_publication_date", "2025"]
-  - ["citation_journal_title", "Synesis"]
-  - ["citation_volume", "17"]
-  - ["citation_issue", "2"]
-  - ["citation_firstpage", "72"]
-  - ["citation_lastpage", "95"]
-  - ["citation_pdf_url", "https://metehanariturk.com/yayin/plato-cave-tyranny.pdf"]
+ld_lang: en
+ld_authors:
+  - "Mete Han Arıtürk"
 links:
   - type: pdf
     url: /yayin/plato-cave-tyranny.pdf
@@ -36,4 +29,4 @@ This article argues that Plato's political philosophy in the Republic is insepar
 
 *Keywords:* Allegory of the Cave, Analogy of the Divided Line, Republic, Political Decay
 
-[Tam Metni PDF Olarak İndir](/yayin/plato-cave-tyranny.pdf)
+[PDF Olarak İndir](/yayin/plato-cave-tyranny.pdf)

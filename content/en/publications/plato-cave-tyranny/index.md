@@ -25,6 +25,9 @@ scholar:
   - ["citation_firstpage", "72"]
   - ["citation_lastpage", "95"]
   - ["citation_pdf_url", "https://metehanariturk.com/yayin/plato-cave-tyranny.pdf"]
+ld_lang: en
+ld_authors:
+  - "Mete Han Arıtürk"
 links:
   - type: pdf
     url: /yayin/plato-cave-tyranny.pdf
@@ -36,4 +39,4 @@ This article argues that Plato's political philosophy in the Republic is insepar
 
 *Keywords:* Allegory of the Cave, Analogy of the Divided Line, Republic, Political Decay
 
-[Download the Full Text (PDF)](/yayin/plato-cave-tyranny.pdf)
+[Download PDF](/yayin/plato-cave-tyranny.pdf)

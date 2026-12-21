@@ -26,6 +26,10 @@ scholar:
   - ["citation_lastpage", "962"]
   - ["citation_doi", "10.56694/karadearas.1678947"]
   - ["citation_pdf_url", "https://metehanariturk.com/yayin/foucault-kendilik-kaygisi.pdf"]
+ld_lang: tr
+ld_authors:
+  - "Mete Han Arıtürk"
+ld_doi: "10.56694/karadearas.1678947"
 links:
   - type: doi
     url: https://doi.org/10.56694/karadearas.1678947
@@ -45,6 +49,6 @@ This study aims to analyze Michel Foucault's investigation into the intricate re
 
 *Keywords:* Foucault, Care of the Self, Subjectivity, Technologies of the Self, Truth
 
-[Tam Metni PDF Olarak İndir](/yayin/foucault-kendilik-kaygisi.pdf)
+[PDF Olarak İndir](/yayin/foucault-kendilik-kaygisi.pdf)
 
 Atıf Sayısı: 1

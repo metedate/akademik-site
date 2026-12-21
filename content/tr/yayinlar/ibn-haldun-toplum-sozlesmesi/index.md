@@ -22,11 +22,14 @@ scholar:
   - ["citation_firstpage", "249"]
   - ["citation_lastpage", "259"]
   - ["citation_pdf_url", "https://metehanariturk.com/yayin/ibn-haldun-toplum-sozlesmesi.pdf"]
+ld_lang: tr
+ld_authors:
+  - "Mete Han Arıtürk"
 links:
   - type: pdf
     url: /yayin/ibn-haldun-toplum-sozlesmesi.pdf
 ---
 
-[Tam Metni PDF Olarak İndir](/yayin/ibn-haldun-toplum-sozlesmesi.pdf)
+[PDF Olarak İndir](/yayin/ibn-haldun-toplum-sozlesmesi.pdf)
 
 Atıf Sayısı: 1

@@ -21,3 +21,20 @@ dialog.atif-kutu::backdrop { background: rgba(0,0,0,.6); }
 .atif-kopyala { padding: .4rem 1rem; border-radius: .5rem; background: #10182b; color: #e5e7eb; font-weight: 600; cursor: pointer; border: 0; }
 
 .dark .atif-kopyala { background: #e5e7eb; color: #10182b; }
+
+/* Boş sol sütun (belge kenar çubuğu) geniş ekranda yer kaplamasın; mobil menü olarak kalır */
+@media (min-width: 1024px) { aside.hb-sidebar-container.lg\:hidden { display: none !important; } }
+/* Başlık hiyerarşisi: sayfa başlığı ara başlıklardan belirgin biçimde büyük */
+article main > h1 { font-size: clamp(2rem, 1.4rem + 2.4vw, 2.85rem); line-height: 1.15; }
+.prose :where(h2):not(:where([class~="not-prose"] *)) { font-size: 1.6em; }
+@media (min-width: 1024px) { .lg\:prose-xl :where(h2):not(:where([class~="not-prose"] *)) { font-size: 1.55em; } }
+/* Geniş tablolar dar ekranda kaydırılsın */
+.prose table { display: block; overflow-x: auto; max-width: 100%; }
+/* Yayın düğmeleri: okunur boyut ve dokunma alanı */
+.hb-attachment-link { display: inline-flex; align-items: center; gap: .3rem; line-height: 1.2; }
+.hb-attachment-link-small { font-size: .8125rem !important; padding: .3rem .65rem !important; min-height: 1.9rem; }
+.hb-attachment-link-large { font-size: .9rem !important; padding: .45rem .9rem !important; min-height: 2.25rem; }
+/* Alt bilgideki tanıtım düğmesi gizli (Hugo Blox atfı yerinde kalır) */
+[data-hbx="poweredby_cta"] { display: none !important; }
+/* Çok dar ekranda üst menü taşmasın */
+@media (max-width: 360px) { header nav a, header nav button { font-size: .875rem; } }

@@ -25,6 +25,10 @@ scholar:
   - ["citation_firstpage", "215"]
   - ["citation_lastpage", "240"]
   - ["citation_pdf_url", "https://metehanariturk.com/yayin/feyerabend-demokratiklesme.pdf"]
+ld_lang: tr
+ld_authors:
+  - "Mehmet Büyüktuncay"
+  - "Mete Han Arıtürk"
 links:
   - type: pdf
     url: /yayin/feyerabend-demokratiklesme.pdf
@@ -42,4 +46,4 @@ Beginning his career in Austria after World War II with his writings on empirici
 
 *Keywords:* Paul Feyerabend, enemy of science, methodological anarchism, scientific pluralism, contextual rules, incommensurability
 
-[Tam Metni PDF Olarak İndir](/yayin/feyerabend-demokratiklesme.pdf)
+[PDF Olarak İndir](/yayin/feyerabend-demokratiklesme.pdf)

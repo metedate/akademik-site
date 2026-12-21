@@ -24,6 +24,10 @@ scholar:
   - ["citation_lastpage", "302"]
   - ["citation_doi", "10.53844/flsf.1730320"]
   - ["citation_pdf_url", "https://metehanariturk.com/yayin/politics-of-being.pdf"]
+ld_lang: en
+ld_authors:
+  - "Mete Han Arıtürk"
+ld_doi: "10.53844/flsf.1730320"
 links:
   - type: doi
     url: https://doi.org/10.53844/flsf.1730320
@@ -43,4 +47,4 @@ Bu çalışma, yirmi birinci yüzyıl düşüncesindeki ‘ontolojik dönüş’
 
 *Anahtar Kelimeler:* Politik Ontoloji, Yeni Ontolojiler, Ontolojik Dönüş, Spekülatif Gerçekçilik, Yeni Materyalizm
 
-[Download the Full Text (PDF)](/yayin/politics-of-being.pdf)
+[Download PDF](/yayin/politics-of-being.pdf)

@@ -14,17 +14,11 @@ tags:
   - "Conference Paper"
 featured: false
 apa: "Arıtürk, M. H., & Boyacı, C. (2025). Eleştirel Teori ve Sosyal Eşitsizlikler: Zorunlu Göçün Kapitalizm Tarafından Derinleştirilmesi [Critical Theory and Social Inequalities: The Deepening of Forced Migration by Capitalism]. In <i>3. Uluslararası Sosyal Bilimler Kongresi</i> (pp. 95–103). Istanbul University Press. https://doi.org/10.26650/PB/SSc21.2026.004.010"
-scholar:
-  - ["citation_title", "Eleştirel Teori ve Sosyal Eşitsizlikler: Zorunlu Göçün Kapitalizm Tarafından Derinleştirilmesi"]
-  - ["citation_author", "Arıtürk, Mete Han"]
-  - ["citation_author", "Boyacı, Ceren"]
-  - ["citation_publication_date", "2025"]
-  - ["citation_conference_title", "3. Uluslararası Sosyal Bilimler Kongresi"]
-  - ["citation_publisher", "Istanbul University Press"]
-  - ["citation_firstpage", "95"]
-  - ["citation_lastpage", "103"]
-  - ["citation_doi", "10.26650/PB/SSc21.2026.004.010"]
-  - ["citation_pdf_url", "https://metehanariturk.com/yayin/elestirel-teori-zorunlu-goc.pdf"]
+ld_lang: tr
+ld_authors:
+  - "Mete Han Arıtürk"
+  - "Ceren Boyacı"
+ld_doi: "10.26650/PB/SSc21.2026.004.010"
 links:
   - type: doi
     url: https://doi.org/10.26650/PB/SSc21.2026.004.010
@@ -46,4 +40,4 @@ This article examines forced migration through the lens of Critical Theory, focu
 
 *Keywords:* Forced migration, critical theory, social inequalities, capitalism, refugees
 
-[Download the Full Text (PDF)](/yayin/elestirel-teori-zorunlu-goc.pdf)
+[Download PDF](/yayin/elestirel-teori-zorunlu-goc.pdf)

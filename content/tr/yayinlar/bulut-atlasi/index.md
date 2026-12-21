@@ -22,11 +22,14 @@ scholar:
   - ["citation_firstpage", "191"]
   - ["citation_lastpage", "209"]
   - ["citation_pdf_url", "https://metehanariturk.com/yayin/bulut-atlasi.pdf"]
+ld_lang: tr
+ld_authors:
+  - "Mete Han Arıtürk"
 links:
   - type: pdf
     url: /yayin/bulut-atlasi.pdf
 ---
 
-[Tam Metni PDF Olarak İndir](/yayin/bulut-atlasi.pdf)
+[PDF Olarak İndir](/yayin/bulut-atlasi.pdf)
 
 Atıf Sayısı: 1

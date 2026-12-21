@@ -5,10 +5,13 @@
   {{- end }}
 <meta name="citation_language" content="{{ $.Site.Language.Lang }}">
 <meta name="citation_abstract_html_url" content="{{ $.Permalink }}">
+{{- end }}
+{{- with .Params.ld_authors }}
 {{- $authors := slice }}
-{{- range . }}{{ if eq (index . 0) "citation_author" }}{{ $authors = $authors | append (dict "@type" "Person" "name" (index . 1)) }}{{ end }}{{ end }}
-{{- $ld := dict "@context" "https://schema.org" "@type" "ScholarlyArticle" "headline" $.Title "name" $.Title "author" $authors "datePublished" ($.Date.Format "2006") "url" $.Permalink "inLanguage" $.Site.Language.Lang }}
-{{- range . }}{{ if eq (index . 0) "citation_doi" }}{{ $ld = merge $ld (dict "sameAs" (printf "https://doi.org/%s" (index . 1))) }}{{ end }}{{ end }}
+{{- range . }}{{ $authors = $authors | append (dict "@type" "Person" "name" .) }}{{ end }}
+{{- $ld := dict "@context" "https://schema.org" "@type" "ScholarlyArticle" "headline" $.Title "name" $.Title "author" $authors "datePublished" ($.Date.Format "2006") "url" $.Permalink "inLanguage" ($.Params.ld_lang | default $.Site.Language.Lang) }}
+{{- with $.Params.ld_doi }}{{ $ld = merge $ld (dict "sameAs" (printf "https://doi.org/%s" .)) }}{{ end }}
+{{- with $.Description }}{{ $ld = merge $ld (dict "description" .) }}{{ end }}
 <script type="application/ld+json">{{ $ld | jsonify | safeJS }}</script>
 {{- end }}
 {{- if .IsHome }}

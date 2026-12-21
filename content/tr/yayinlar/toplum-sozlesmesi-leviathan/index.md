@@ -21,6 +21,9 @@ scholar:
   - ["citation_publisher", "Academy Global Publishing House"]
   - ["citation_firstpage", "269"]
   - ["citation_pdf_url", "https://metehanariturk.com/yayin/toplum-sozlesmesi-leviathan.pdf"]
+ld_lang: tr
+ld_authors:
+  - "Mete Han Arıtürk"
 links:
   - type: pdf
     url: /yayin/toplum-sozlesmesi-leviathan.pdf
@@ -32,4 +35,4 @@ Toplum Sözleşmesi teorisinin kökenlerindeki bazı fikirler Antik Çağ'a, öz
 
 *Anahtar Kelimeler:* Toplum Sözleşmesi, Doğa Durumu, Devlet, Meşruiyet
 
-[Tam Metni PDF Olarak İndir](/yayin/toplum-sozlesmesi-leviathan.pdf)
+[PDF Olarak İndir](/yayin/toplum-sozlesmesi-leviathan.pdf)

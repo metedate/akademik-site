@@ -22,11 +22,14 @@ scholar:
   - ["citation_firstpage", "80"]
   - ["citation_lastpage", "101"]
   - ["citation_pdf_url", "https://metehanariturk.com/yayin/cocukluk-kavraminin-dusunsel-temelleri.pdf"]
+ld_lang: tr
+ld_authors:
+  - "Mete Han Arıtürk"
 links:
   - type: pdf
     url: /yayin/cocukluk-kavraminin-dusunsel-temelleri.pdf
 ---
 
-[Tam Metni PDF Olarak İndir](/yayin/cocukluk-kavraminin-dusunsel-temelleri.pdf)
+[PDF Olarak İndir](/yayin/cocukluk-kavraminin-dusunsel-temelleri.pdf)
 
 Atıf Sayısı: 2

@@ -18,6 +18,9 @@ scholar:
   - ["citation_publication_date", "2015"]
   - ["citation_dissertation_institution", "Dokuz Eylül Üniversitesi"]
   - ["citation_pdf_url", "https://metehanariturk.com/yayin/yuksek-lisans-tezi-machiavelli.pdf"]
+ld_lang: tr
+ld_authors:
+  - "Mete Han Arıtürk"
 links:
   - type: pdf
     url: /yayin/yuksek-lisans-tezi-machiavelli.pdf
@@ -35,6 +38,6 @@ The relationship between politics and virtue has always played a central role in
 
 *Keywords:* Politics, Liberty, Virtue, Fortune, Necessity, Common Good, Law, Modern Politics, History, The Reason of State, Machiavellism
 
-[Tam Metni PDF Olarak İndir](/yayin/yuksek-lisans-tezi-machiavelli.pdf)
+[PDF Olarak İndir](/yayin/yuksek-lisans-tezi-machiavelli.pdf)
 
 Atıf Sayısı: 8

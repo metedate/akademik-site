@@ -23,6 +23,9 @@ scholar:
   - ["citation_firstpage", "358"]
   - ["citation_lastpage", "373"]
   - ["citation_pdf_url", "https://metehanariturk.com/yayin/rousseau-freedom-art.pdf"]
+ld_lang: en
+ld_authors:
+  - "Mete Han Arıtürk"
 links:
   - type: pdf
     url: /yayin/rousseau-freedom-art.pdf
@@ -40,4 +43,4 @@ Bu makale, Jean-Jacques Rousseau'nun düşünce sisteminde sanat, özgürlük ve
 
 *Anahtar Kelimeler:* Rousseau, Özgürlük, Sanat, Politika, Toplum
 
-[Download the Full Text (PDF)](/yayin/rousseau-freedom-art.pdf)
+[Download PDF](/yayin/rousseau-freedom-art.pdf)

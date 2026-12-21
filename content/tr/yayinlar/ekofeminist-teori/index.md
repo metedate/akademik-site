@@ -22,11 +22,14 @@ scholar:
   - ["citation_firstpage", "189"]
   - ["citation_lastpage", "206"]
   - ["citation_pdf_url", "https://metehanariturk.com/yayin/ekofeminist-teori.pdf"]
+ld_lang: tr
+ld_authors:
+  - "Mete Han Arıtürk"
 links:
   - type: pdf
     url: /yayin/ekofeminist-teori.pdf
 ---
 
-[Tam Metni PDF Olarak İndir](/yayin/ekofeminist-teori.pdf)
+[PDF Olarak İndir](/yayin/ekofeminist-teori.pdf)
 
 Atıf Sayısı: 1

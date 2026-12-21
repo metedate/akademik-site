@@ -25,6 +25,11 @@ scholar:
   - ["citation_lastpage", "230"]
   - ["citation_doi", "10.31122/sinefilozofi.1758306"]
   - ["citation_pdf_url", "https://metehanariturk.com/yayin/marcuse-mefisto.pdf"]
+ld_lang: tr
+ld_authors:
+  - "Mehmet Büyüktuncay"
+  - "Mete Han Arıtürk"
+ld_doi: "10.31122/sinefilozofi.1758306"
 links:
   - type: doi
     url: https://doi.org/10.31122/sinefilozofi.1758306
@@ -44,6 +49,6 @@ This study analyzes the evolution of bourgeois culture into a fascist conception
 
 *Keywords:* Affirmative Culture, Fascist Art, Herbert Marcuse, Mephisto, Ideology
 
-[Tam Metni PDF Olarak İndir](/yayin/marcuse-mefisto.pdf)
+[PDF Olarak İndir](/yayin/marcuse-mefisto.pdf)
 
 Atıf Sayısı: 2

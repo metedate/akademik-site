@@ -25,6 +25,11 @@ scholar:
   - ["citation_lastpage", "103"]
   - ["citation_doi", "10.26650/PB/SSc21.2026.004.010"]
   - ["citation_pdf_url", "https://metehanariturk.com/yayin/elestirel-teori-zorunlu-goc.pdf"]
+ld_lang: tr
+ld_authors:
+  - "Mete Han Arıtürk"
+  - "Ceren Boyacı"
+ld_doi: "10.26650/PB/SSc21.2026.004.010"
 links:
   - type: doi
     url: https://doi.org/10.26650/PB/SSc21.2026.004.010
@@ -44,4 +49,4 @@ This article examines forced migration through the lens of Critical Theory, focu
 
 *Keywords:* Forced migration, critical theory, social inequalities, capitalism, refugees
 
-[Tam Metni PDF Olarak İndir](/yayin/elestirel-teori-zorunlu-goc.pdf)
+[PDF Olarak İndir](/yayin/elestirel-teori-zorunlu-goc.pdf)

@@ -13,14 +13,9 @@ tags:
   - "Conference Paper"
 featured: false
 apa: "Arıtürk, M. H. (2025). Jean-Jacques Rousseau'da Özgürlüğün Politik ve Estetik Boyutları [The Political and Aesthetic Dimensions of Freedom in Jean-Jacques Rousseau]. In <i>11. Çağdaş Siyaset Felsefesi Sempozyumu</i> (p. 23). Mantık Derneği Yayınları."
-scholar:
-  - ["citation_title", "Jean-Jacques Rousseau'da Özgürlüğün Politik ve Estetik Boyutları"]
-  - ["citation_author", "Arıtürk, Mete Han"]
-  - ["citation_publication_date", "2025"]
-  - ["citation_conference_title", "11. Çağdaş Siyaset Felsefesi Sempozyumu"]
-  - ["citation_publisher", "Mantık Derneği Yayınları"]
-  - ["citation_firstpage", "23"]
-  - ["citation_pdf_url", "https://metehanariturk.com/yayin/rousseau-ozgurlugun-boyutlari.pdf"]
+ld_lang: tr
+ld_authors:
+  - "Mete Han Arıtürk"
 links:
   - type: pdf
     url: /yayin/rousseau-ozgurlugun-boyutlari.pdf
@@ -38,4 +33,4 @@ Bu bildiri, Rousseau'nun düşüncesinde sanatın, hizmet ettiği amaca bağlı 
 
 *Anahtar Kelimeler:* Rousseau, Özgürlük, Sanat, Soylu Vahşi, Medeniyet Eleştirisi
 
-[Download the Full Text (PDF)](/yayin/rousseau-ozgurlugun-boyutlari.pdf)
+[Download PDF](/yayin/rousseau-ozgurlugun-boyutlari.pdf)

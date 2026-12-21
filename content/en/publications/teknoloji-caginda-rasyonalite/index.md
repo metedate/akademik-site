@@ -15,17 +15,11 @@ tags:
   - "Article"
 featured: false
 apa: "Gülenç, K., & Arıtürk, M. H. (2014). Teknoloji Çağında Rasyonalite, Deneyim ve Bilgi: Sorunlar & Eleştiriler [Rationality, Experience and Knowledge in the Age of Technology: Problems & Criticisms]. <i>Kaygı. Uludağ Üniversitesi Fen-Edebiyat Fakültesi Felsefe Dergisi</i>, (22), 113–131. https://doi.org/10.20981/kuufefd.66507"
-scholar:
-  - ["citation_title", "Teknoloji Çağında Rasyonalite, Deneyim ve Bilgi: Sorunlar & Eleştiriler"]
-  - ["citation_author", "Gülenç, Kurtul"]
-  - ["citation_author", "Arıtürk, Mete Han"]
-  - ["citation_publication_date", "2014"]
-  - ["citation_journal_title", "Kaygı. Uludağ Üniversitesi Fen-Edebiyat Fakültesi Felsefe Dergisi"]
-  - ["citation_issue", "22"]
-  - ["citation_firstpage", "113"]
-  - ["citation_lastpage", "131"]
-  - ["citation_doi", "10.20981/kuufefd.66507"]
-  - ["citation_pdf_url", "https://metehanariturk.com/yayin/teknoloji-caginda-rasyonalite.pdf"]
+ld_lang: tr
+ld_authors:
+  - "Kurtul Gülenç"
+  - "Mete Han Arıtürk"
+ld_doi: "10.20981/kuufefd.66507"
 links:
   - type: doi
     url: https://doi.org/10.20981/kuufefd.66507
@@ -41,6 +35,6 @@ Bu çalışmada modern endüstri toplumlarında teknolojinin, bireylerin ve bir 
 
 *Anahtar Kelimeler:* Teknoloji, Bilgi, Eleştiri, Pratik, Kapitalist Toplum, Politika, Rasyonalite
 
-[Download the Full Text (PDF)](/yayin/teknoloji-caginda-rasyonalite.pdf)
+[Download PDF](/yayin/teknoloji-caginda-rasyonalite.pdf)
 
 Citations: 33

@@ -22,6 +22,9 @@ scholar:
   - ["citation_firstpage", "109"]
   - ["citation_lastpage", "110"]
   - ["citation_pdf_url", "https://metehanariturk.com/yayin/machiavelli-prens-soylevler.pdf"]
+ld_lang: tr
+ld_authors:
+  - "Mete Han Arıtürk"
 links:
   - type: pdf
     url: /yayin/machiavelli-prens-soylevler.pdf
@@ -39,4 +42,4 @@ Niccolò Machiavelli, considered one of the founders of modern political philoso
 
 *Keywords:* Machiavelli, The Prince, Political Philosophy, Virtù
 
-[Tam Metni PDF Olarak İndir](/yayin/machiavelli-prens-soylevler.pdf)
+[PDF Olarak İndir](/yayin/machiavelli-prens-soylevler.pdf)

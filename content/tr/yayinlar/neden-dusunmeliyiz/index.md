@@ -12,14 +12,12 @@ tags:
   - "Çeviri"
 featured: false
 apa: "Stanley, S. (2025). <i>Neden Düşünmeliyiz? 3 Yaştan 11 Yaşa Kadar Felsefi Oyunlar</i> (N. P. Boyacı, K. Gülenç & M. H. Arıtürk, Çev.). Dinozor Çocuk. (Özgün eser 2012)"
-scholar:
-  - ["citation_title", "Neden Düşünmeliyiz? 3 Yaştan 11 Yaşa Kadar Felsefi Oyunlar"]
-  - ["citation_author", "Stanley, Sara"]
-  - ["citation_publication_date", "2025"]
-  - ["citation_pdf_url", "https://metehanariturk.com/yayin/neden-dusunmeliyiz.pdf"]
+ld_lang: tr
+ld_authors:
+  - "Sara Stanley"
 links:
   - type: pdf
     url: /yayin/neden-dusunmeliyiz.pdf
 ---
 
-[Tam Metni PDF Olarak İndir](/yayin/neden-dusunmeliyiz.pdf)
+[PDF Olarak İndir](/yayin/neden-dusunmeliyiz.pdf)

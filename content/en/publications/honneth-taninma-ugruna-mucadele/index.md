@@ -13,15 +13,9 @@ tags:
   - "Conference Paper"
 featured: false
 apa: "Arıtürk, M. H. (2025). Axel Honneth, Eleştirel Teori ve Tanınma Uğruna Mücadele [Axel Honneth, Critical Theory, and the Struggle for Recognition]. In <i>7. Bilsel Uluslararası Sümela Bilimsel Araştırmalar Kongresi</i> (pp. 137–138). Bilsel Publishing."
-scholar:
-  - ["citation_title", "Axel Honneth, Eleştirel Teori ve Tanınma Uğruna Mücadele"]
-  - ["citation_author", "Arıtürk, Mete Han"]
-  - ["citation_publication_date", "2025"]
-  - ["citation_conference_title", "7. Bilsel Uluslararası Sümela Bilimsel Araştırmalar Kongresi"]
-  - ["citation_publisher", "Bilsel Publishing"]
-  - ["citation_firstpage", "137"]
-  - ["citation_lastpage", "138"]
-  - ["citation_pdf_url", "https://metehanariturk.com/yayin/honneth-taninma-ugruna-mucadele.pdf"]
+ld_lang: tr
+ld_authors:
+  - "Mete Han Arıtürk"
 links:
   - type: pdf
     url: /yayin/honneth-taninma-ugruna-mucadele.pdf
@@ -41,4 +35,4 @@ This study examines the theory of recognition and the method of normative recons
 
 *Keywords:* Axel Honneth, Theory of Recognition, Critical Theory, Normative Reconstruction
 
-[Download the Full Text (PDF)](/yayin/honneth-taninma-ugruna-mucadele.pdf)
+[Download PDF](/yayin/honneth-taninma-ugruna-mucadele.pdf)

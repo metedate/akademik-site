@@ -14,15 +14,9 @@ tags:
   - "Article"
 featured: false
 apa: "Arıtürk, M. H. (2024). Alexis de Tocqueville'in Demokrasi ve Eğitim Anlayışı: Eşitlik ve Özgürlük Arasında Bir Denge Arayışı [Alexis de Tocqueville's Understanding of Democracy and Education: Seeking Balance between Equality and Liberty]. <i>Felsefi Düşün: Akademik Felsefe Dergisi</i>, (23), 328–345."
-scholar:
-  - ["citation_title", "Alexis de Tocqueville'in Demokrasi ve Eğitim Anlayışı: Eşitlik ve Özgürlük Arasında Bir Denge Arayışı"]
-  - ["citation_author", "Arıtürk, Mete Han"]
-  - ["citation_publication_date", "2024"]
-  - ["citation_journal_title", "Felsefi Düşün: Akademik Felsefe Dergisi"]
-  - ["citation_issue", "23"]
-  - ["citation_firstpage", "328"]
-  - ["citation_lastpage", "345"]
-  - ["citation_pdf_url", "https://metehanariturk.com/yayin/tocqueville-demokrasi-egitim.pdf"]
+ld_lang: tr
+ld_authors:
+  - "Mete Han Arıtürk"
 links:
   - type: pdf
     url: /yayin/tocqueville-demokrasi-egitim.pdf
@@ -42,6 +36,6 @@ This study analyzes Alexis de Tocqueville's understanding of democracy and educa
 
 *Keywords:* Tocqueville, democracy, education, equality, liberty, individuality
 
-[Download the Full Text (PDF)](/yayin/tocqueville-demokrasi-egitim.pdf)
+[Download PDF](/yayin/tocqueville-demokrasi-egitim.pdf)
 
 Citations: 1

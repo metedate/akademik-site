@@ -25,6 +25,9 @@ scholar:
   - ["citation_firstpage", "28"]
   - ["citation_lastpage", "38"]
   - ["citation_pdf_url", "https://metehanariturk.com/yayin/platon-kadin.pdf"]
+ld_lang: tr
+ld_authors:
+  - "Mete Han Arıtürk"
 links:
   - type: pdf
     url: /yayin/platon-kadin.pdf
@@ -42,6 +45,6 @@ It is safe to propound that the quantity of studies on the amelioration of the p
 
 *Keywords:* Plato, Woman Rights, Republic, Feminism, Misogyny
 
-[Tam Metni PDF Olarak İndir](/yayin/platon-kadin.pdf)
+[PDF Olarak İndir](/yayin/platon-kadin.pdf)
 
 Atıf Sayısı: 43

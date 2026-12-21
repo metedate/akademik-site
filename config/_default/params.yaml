@@ -41,7 +41,8 @@ hugoblox:
       secondary: ""
       neutral: "" # Affects gray utilities (text-gray-*, bg-gray-*)
     # Optional: Mode-specific color overrides
-    colors_light: {}
+    colors_light:
+      primary: "blue"
     colors_dark: {}
     # Optional: Semantic surface color overrides
     surfaces:
@@ -161,7 +162,7 @@ hugoblox:
       enable: true
     # Reading time estimates
     reading_time:
-      enable: true
+      enable: false
     # Academic citations
     citations:
       style: apa # apa | mla | chicago | ieee

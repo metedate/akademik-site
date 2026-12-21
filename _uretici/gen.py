@@ -56,7 +56,14 @@ def pub_page(p, lang):
     pdf = os.path.join(SITE, "static", "yayin", p["slug"] + ".pdf")
     if os.path.exists(pdf):
         links = (links or "links:\n") + f"  - type: pdf\n    url: /yayin/{p['slug']}.pdf\n"
-    scholar_yaml = "scholar:\n" + "".join(f"  - [{q(k)}, {q(v)}]\n" for k, v in scholar(p, os.path.exists(pdf)))
+    # Google Akademik etiketleri yalnız eserin kendi dilindeki sayfada (aynı eser iki kez dizinlenmesin);
+    # çeviri, editörlük ve yalnız özeti basılmış bildiri için hiç verilmez.
+    own = "tr" if (p.get("en_title") or p.get("title_tr")) else "en"
+    scholar_yaml = ""
+    if lang == own and p["cat"] not in ("ceviri", "editorluk") and not p.get("ozet"):
+        scholar_yaml = "scholar:\n" + "".join(f"  - [{q(k)}, {q(v)}]\n" for k, v in scholar(p, os.path.exists(pdf)))
+    scholar_yaml += "ld_lang: " + own + "\nld_authors:\n" + "".join(f"  - {q('Mete Han Arıtürk' if a == ME else a)}\n" for a in p["authors"])
+    if p.get("doi"): scholar_yaml += f"ld_doi: {q(p['doi'])}\n"
     body = []
     oz = OZ.get(p["slug"])
     if oz:
@@ -67,7 +74,7 @@ def pub_page(p, lang):
             if txt:
                 body.append(f"## {h}\n\n{txt}" + (f"\n\n*{kh}:* {kw}" if kw else ""))
     if os.path.exists(pdf):
-        body.append(f"[{'Tam Metni PDF Olarak İndir' if lang == 'tr' else 'Download the Full Text (PDF)'}](/yayin/{p['slug']}.pdf)")
+        body.append(f"[{'PDF Olarak İndir' if lang == 'tr' else 'Download PDF'}](/yayin/{p['slug']}.pdf)")
     if p.get("en_title") and lang == "en":
         body.insert(0, f"*English title:* {p['en_title']}")
     if p.get("ozet"):
@@ -280,6 +287,9 @@ sections:
 ---
 """)
     w(f"content/{lang}/{t['talks_slug']}.md", open(os.path.join(os.path.dirname(__file__), f"talks_{lang}.md"), encoding="utf-8").read())
+    # Etiket ve yayın türü sayfaları yalnız iç süzme için: yayımlanmasın (sayfa nesnesi kalır, filtreler çalışır)
+    for tax in ("tags", "publication_types"):
+        w(f"content/{lang}/{tax}/_index.md", "---\ntitle: ''\nbuild:\n  render: never\ncascade:\n  build:\n    render: never\n---\n")
     # Yazar sayfaları tek kişilik sitede gereksiz: üretilmesin
     w(f"content/{lang}/authors/_index.md", "---\ntitle: ''\nbuild:\n  render: never\n  list: never\ncascade:\n  build:\n    render: never\n    list: never\n---\n")
 print("ok")

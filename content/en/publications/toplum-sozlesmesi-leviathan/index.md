@@ -13,14 +13,9 @@ tags:
   - "Conference Paper"
 featured: false
 apa: "Arıtürk, M. H. (2025). Toplum Sözleşmesi Teorisinin Dünü ve Bugünü: Leviathan'dan Minimal Devlete Meşruiyet Arayışı [The Past and Present of Social Contract Theory: The Search for Legitimacy from Leviathan to the Minimal State]. In <i>Cumhuriyet 15. Uluslararası Sosyal Bilimler Kongresi</i> (p. 269). Academy Global Publishing House."
-scholar:
-  - ["citation_title", "Toplum Sözleşmesi Teorisinin Dünü ve Bugünü: Leviathan'dan Minimal Devlete Meşruiyet Arayışı"]
-  - ["citation_author", "Arıtürk, Mete Han"]
-  - ["citation_publication_date", "2025"]
-  - ["citation_conference_title", "Cumhuriyet 15. Uluslararası Sosyal Bilimler Kongresi"]
-  - ["citation_publisher", "Academy Global Publishing House"]
-  - ["citation_firstpage", "269"]
-  - ["citation_pdf_url", "https://metehanariturk.com/yayin/toplum-sozlesmesi-leviathan.pdf"]
+ld_lang: tr
+ld_authors:
+  - "Mete Han Arıtürk"
 links:
   - type: pdf
     url: /yayin/toplum-sozlesmesi-leviathan.pdf
@@ -34,4 +29,4 @@ Toplum Sözleşmesi teorisinin kökenlerindeki bazı fikirler Antik Çağ'a, öz
 
 *Anahtar Kelimeler:* Toplum Sözleşmesi, Doğa Durumu, Devlet, Meşruiyet
 
-[Download the Full Text (PDF)](/yayin/toplum-sozlesmesi-leviathan.pdf)
+[Download PDF](/yayin/toplum-sozlesmesi-leviathan.pdf)

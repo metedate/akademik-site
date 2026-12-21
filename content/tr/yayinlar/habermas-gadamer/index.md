@@ -25,6 +25,9 @@ scholar:
   - ["citation_firstpage", "74"]
   - ["citation_lastpage", "87"]
   - ["citation_pdf_url", "https://metehanariturk.com/yayin/habermas-gadamer.pdf"]
+ld_lang: tr
+ld_authors:
+  - "Mete Han Arıtürk"
 links:
   - type: pdf
     url: /yayin/habermas-gadamer.pdf
@@ -42,6 +45,6 @@ This study aims to compare the hermeneutical perspectives of Jürgen Habermas an
 
 *Keywords:* Habermas, Gadamer, critical theory, hermeneutics, tradition
 
-[Tam Metni PDF Olarak İndir](/yayin/habermas-gadamer.pdf)
+[PDF Olarak İndir](/yayin/habermas-gadamer.pdf)
 
 Atıf Sayısı: 7
