@@ -79,7 +79,7 @@ sections:
         - The Concept of Recognition in Axel Honneth's Social and Political Philosophy, 2nd National Contemporary Political Philosophy Symposium (2018)
         - Is Human Emancipation Through Technology Possible? (with Kurtul Gülenç), 23rd Days of Frane Petrić, Cres (2014)
 
-        The full list of papers, with PDFs, is on the [Publications](/en/publications/#bildiri) page.
+        The full list of papers, with PDFs, is on the [Academic Work](/en/publications/#bildiri) page.
 
         </details>
         <details class="cv-detay"><summary>Selected Invited Talks</summary>
@@ -93,7 +93,7 @@ sections:
         - Axel Honneth's Theory of Recognition in the Context of Intersubjectivity, 9th Izmir Philosophy Days (2021)
         - The Dichotomy of Security and Freedom in Machiavelli's Political Philosophy, 2nd Aeneas Art and Philosophy Days (2018)
 
-        All talks are listed on the [Talks](/en/talks/) page.
+        All talks are listed on the [Academic Work](/en/publications/#konusmalar) page.
 
         </details>
     design:
