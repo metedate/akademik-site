@@ -25,6 +25,7 @@ links:
     url: "https://www.amazon.com/s?k=9783631781296"
     label: "Amazon"
     icon: hero/shopping-cart
+    contexts: [page]
 ---
 
 **ISBN:** 978-3-631-78129-6

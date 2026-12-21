@@ -34,14 +34,17 @@ links:
     url: "https://www.amazon.com.tr/s?k=9786257906098"
     label: "Amazon"
     icon: hero/shopping-cart
+    contexts: [page]
   - type: site
     url: "https://www.kitapyurdu.com/index.php?route=product/search&filter_name=9786257906098"
     label: "Kitapyurdu"
     icon: hero/shopping-cart
+    contexts: [page]
   - type: site
     url: "https://www.dr.com.tr/search?q=9786257906098"
     label: "D&R"
     icon: hero/shopping-cart
+    contexts: [page]
 ---
 
 **ISBN:** 978-625-7906-09-8

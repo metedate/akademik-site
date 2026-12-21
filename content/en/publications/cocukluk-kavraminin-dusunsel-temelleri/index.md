@@ -25,14 +25,17 @@ links:
     url: "https://www.amazon.com.tr/s?k=9789750641244"
     label: "Amazon"
     icon: hero/shopping-cart
+    contexts: [page]
   - type: site
     url: "https://www.kitapyurdu.com/index.php?route=product/search&filter_name=9789750641244"
     label: "Kitapyurdu"
     icon: hero/shopping-cart
+    contexts: [page]
   - type: site
     url: "https://www.dr.com.tr/search?q=9789750641244"
     label: "D&R"
     icon: hero/shopping-cart
+    contexts: [page]
 ---
 
 *English title:* The Intellectual Foundations of the Concept of Childhood
