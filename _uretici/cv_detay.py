@@ -11,7 +11,7 @@ S = {
     "Doktor Öğretim Üyesi, Dokuz Eylül Üniversitesi, Edebiyat Fakültesi, Felsefe Bölümü (2022–2024)",
     "Araştırma Görevlisi, Dokuz Eylül Üniversitesi, Edebiyat Fakültesi, Felsefe Bölümü (2012–2022)"]),
   ("Yurtdışı Akademik Faaliyetler", [
-    "Davetli Konuşmacı, 35. Uluslararası Hegel Kongresi, International Hegel Society, Tiflis, Gürcistan (2024)",
+    "Bildiri Sunumu, 35. Uluslararası Hegel Kongresi, International Hegel Society, Tiflis, Gürcistan (2024)",
     "Misafir Araştırmacı, Batum Shota Rustaveli Devlet Üniversitesi, Felsefe Bölümü ve Kütüphanesi, Batum, Gürcistan (2021)",
     "Misafir Araştırmacı, Ruhr-Universität Bochum, Forschungszentrum für Klassische Deutsche Philosophie / Hegel-Archiv, Bochum, Almanya (2018)",
     "Misafir Araştırmacı, Universität Stuttgart, Institut für Philosophie, Stuttgart, Almanya (2018)",
@@ -72,7 +72,7 @@ S = {
     "Assistant Professor, Dokuz Eylül University, Faculty of Letters, Department of Philosophy (2022–2024)",
     "Research Assistant, Dokuz Eylül University, Faculty of Letters, Department of Philosophy (2012–2022)"]),
   ("Academic Activities Abroad", [
-    "Invited Speaker, 35th International Hegel Congress, International Hegel Society, Tbilisi, Georgia (2024)",
+    "Paper Presentation, 35th International Hegel Congress, International Hegel Society, Tbilisi, Georgia (2024)",
     "Visiting Scholar, Batumi Shota Rustaveli State University, Department of Philosophy and Library, Batumi, Georgia (2021)",
     "Visiting Scholar, Ruhr-Universität Bochum, Forschungszentrum für Klassische Deutsche Philosophie / Hegel-Archiv, Bochum, Germany (2018)",
     "Visiting Scholar, Universität Stuttgart, Institut für Philosophie, Stuttgart, Germany (2018)",

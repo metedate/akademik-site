@@ -39,7 +39,7 @@ sections:
         </details>
         <details class="cv-detay"><summary>Yurtdışı Akademik Faaliyetler</summary>
 
-        - Davetli Konuşmacı, 35. Uluslararası Hegel Kongresi, International Hegel Society, Tiflis, Gürcistan (2024)
+        - Bildiri Sunumu, 35. Uluslararası Hegel Kongresi, International Hegel Society, Tiflis, Gürcistan (2024)
         - Misafir Araştırmacı, Batum Shota Rustaveli Devlet Üniversitesi, Felsefe Bölümü ve Kütüphanesi, Batum, Gürcistan (2021)
         - Misafir Araştırmacı, Ruhr-Universität Bochum, Forschungszentrum für Klassische Deutsche Philosophie / Hegel-Archiv, Bochum, Almanya (2018)
         - Misafir Araştırmacı, Universität Stuttgart, Institut für Philosophie, Stuttgart, Almanya (2018)

@@ -159,12 +159,17 @@ dialog.not-pencere::backdrop { background: rgba(2,8,23,.65); }
 .etkinlik-afis.etkinlik-yatay { flex-basis: 38rem; }
 .etkinlik-afis img { width: 100%; height: auto; border-radius: .4rem; box-shadow: 0 12px 30px -10px rgba(2,6,23,.45); }
 .etkinlik-afis figcaption { margin-top: .7rem; font-size: .9rem; opacity: .75; }
-.etkinlik-bilgi { flex: 1 1 16rem; min-width: 0; margin: 0; }
+.etkinlik-sag { flex: 1 1 16rem; min-width: 0; }
+.etkinlik-bilgi { margin: 0; }
+.etkinlik-belge { margin: 2rem 0 0; }
+.etkinlik-belge.etkinlik-dikey { max-width: 17rem; }
+.etkinlik-belge img { width: 100%; height: auto; border-radius: .4rem; box-shadow: 0 12px 30px -10px rgba(2,6,23,.45); }
+.etkinlik-belge figcaption { margin-top: .7rem; font-size: .9rem; opacity: .75; }
 .etkinlik-bilgi > div { padding: .9rem 0; border-bottom: 1px solid rgba(148,163,184,.35); }
 .etkinlik-bilgi > div:first-child { padding-top: 0; }
 .etkinlik-bilgi dt { font-size: .85rem; font-weight: 600; opacity: .7; }
 .etkinlik-bilgi dd { margin: .2rem 0 0; font-size: 1.1rem; line-height: 1.55; }
-@media (max-width: 768px) { .etkinlik-govde { flex-direction: column; gap: 1.75rem; } .etkinlik-afis, .etkinlik-afis.etkinlik-yatay, .etkinlik-bilgi { flex: none; width: 100%; } }
+@media (max-width: 768px) { .etkinlik-govde { flex-direction: column; gap: 1.75rem; } .etkinlik-afis, .etkinlik-afis.etkinlik-yatay, .etkinlik-sag { flex: none; width: 100%; } }
 
 /* Etkinlikten Kareler: satırları eşit yükseklikte dolduran fotoğraf galerisi */
 .kareler { margin: 2.5rem 0 3rem; }

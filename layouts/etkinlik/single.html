@@ -19,21 +19,33 @@
           {{ if $.Params.belge }}<figcaption>{{ $ad }}</figcaption>{{ end }}
         </figure>
         {{ end }}
+        <div class="etkinlik-sag">
         <dl class="etkinlik-bilgi">
           <div><dt>{{ if $tr }}Etkinlik{{ else }}Event{{ end }}</dt><dd>{{ .Params.etkinlik }}</dd></div>
           {{ with .Params.konu }}<div><dt>{{ if $tr }}Konu{{ else }}Theme{{ end }}</dt><dd>{{ . }}</dd></div>{{ end }}
           <div><dt>{{ if $tr }}Tarih{{ else }}Date{{ end }}</dt><dd>{{ .Params.tarih }}</dd></div>
           {{ with .Params.yer }}<div><dt>{{ if $tr }}Yer{{ else }}Venue{{ end }}</dt><dd>{{ . }}</dd></div>{{ end }}
         </dl>
+        {{/* Afişi olan etkinliğin belgesi: assets/etkinlik/belge/<sayfa adı>.jpg */}}
+        {{ with resources.Get (printf "etkinlik/belge/%s.jpg" (path.Base .File.Dir)) }}
+        {{ $b := .Resize (printf "%dx webp q88" .Width) }}
+        {{ $ad := cond (in (slice "hegelian-roots-batumi" "hayata-felsefeyle-bakmak") (path.Base $.File.Dir)) (cond $tr "Katılım Sertifikası" "Certificate of Participation") (cond $tr "Teşekkür Belgesi" "Certificate of Appreciation") }}
+        <figure class="etkinlik-belge{{ if gt .Height .Width }} etkinlik-dikey{{ end }}">
+          <a href="{{ $b.RelPermalink }}" target="_blank" rel="noopener"><img src="{{ $b.RelPermalink }}" width="{{ $b.Width }}" height="{{ $b.Height }}" loading="lazy" decoding="async" alt="{{ $ad }}: {{ $.Title }}, {{ $.Params.etkinlik }}"></a>
+          <figcaption>{{ $ad }}</figcaption>
+        </figure>
+        {{ end }}
+        </div>
       </div>
       {{/* Ek afiş ve program: assets/etkinlik/gorsel/<sayfa adı>/<sıra>.jpg */}}
       {{ with resources.Match (printf "etkinlik/gorsel/%s/*.jpg" (path.Base .File.Dir)) }}
+      {{ $egitim := eq (path.Base $.File.Dir) "p4c-ile-dusunen-siniflar" }}
       <section class="kareler etkinlik-gorsel" aria-labelledby="gorsel-baslik" data-pagefind-ignore>
-        <h2 id="gorsel-baslik">{{ if $tr }}Konferans Afişi ve Programı{{ else }}Conference Poster and Programme{{ end }}</h2>
+        <h2 id="gorsel-baslik">{{ if $egitim }}{{ if $tr }}Eğitim Afişi ve Programı{{ else }}Training Poster and Programme{{ end }}{{ else if $tr }}Konferans Afişi ve Programı{{ else }}Conference Poster and Programme{{ end }}</h2>
         <div class="kareler-satir">
           {{ range $i, $g := . }}
           {{ $w := .Resize (printf "%dx webp q88" .Width) }}
-          {{ $ad := cond (eq $i 0) (cond $tr "Panel afişi" "Panel poster") (cond $tr "Konferans programı" "Conference programme") }}
+          {{ $ad := cond (eq $i 0) (cond $tr "Afiş" "Poster") (cond $tr "Program" "Programme") }}
           <a href="{{ $w.RelPermalink }}" target="_blank" rel="noopener" style="--o:{{ printf "%.4f" (div (float .Width) .Height) }};--g:{{ .Width }}px"><img src="{{ $w.RelPermalink }}" width="{{ $w.Width }}" height="{{ $w.Height }}" loading="lazy" decoding="async" alt="{{ $ad }}: {{ $.Params.etkinlik }}"></a>
           {{ end }}
         </div>
