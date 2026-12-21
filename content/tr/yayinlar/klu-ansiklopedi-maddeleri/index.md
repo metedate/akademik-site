@@ -48,6 +48,7 @@ links:
     contexts: [page]
 ---
 
-**ISBN:** 978-625-8393-52-1
+**ISBN:** 978-625-8393-52-1  
+[Millî Kütüphane Kataloğundaki Kaydı](https://kasif.mkutup.gov.tr/SonucDetay.aspx?MakId=3496230&MatTip=1639)
 
 [PDF Olarak İndir](/yayin/klu-ansiklopedi-maddeleri.pdf)

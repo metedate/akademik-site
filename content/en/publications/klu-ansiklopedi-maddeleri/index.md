@@ -41,6 +41,7 @@ links:
     contexts: [page]
 ---
 
-**ISBN:** 978-625-8393-52-1
+**ISBN:** 978-625-8393-52-1  
+[National Library of Türkiye Catalogue Record](https://kasif.mkutup.gov.tr/SonucDetay.aspx?MakId=3496230&MatTip=1639)
 
 [Download PDF](/yayin/klu-ansiklopedi-maddeleri.pdf)

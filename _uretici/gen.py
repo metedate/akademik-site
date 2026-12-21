@@ -96,13 +96,15 @@ ISBN = {"bulut-atlasi": "978-625-427-728-3", "edebiyatin-felsefi-yuzleri": "978-
         "normatif-felsefeden-real-politige": "978-625-7906-09-8", "pogge-rawls": "978-625-8393-54-5",
         "revisiting-kuhn": "978-3-631-78129-6"}
 # Kitabın kütüphane kataloğu kaydı (ISBN satırının altında): slug -> (adres, kaynak adı)
-# slug: (adres, TR katalog adı, EN katalog adı)
+# slug: (adres, TR katalog adı, EN katalog adı); kayıt künyedekinden başka bir baskıya aitse KATALOG_BASKI'ya da yazılır
 MK = lambda no: (f"https://kasif.mkutup.gov.tr/SonucDetay.aspx?MakId={no}&MatTip=1639", "Millî Kütüphane", "National Library of Türkiye")
 KATALOG = {"revisiting-kuhn": ("https://search.worldcat.org/title/1105199867", "WorldCat", "WorldCat"),
            "edebiyatin-felsefi-yuzleri": MK(2841316), "bulut-atlasi": MK(2841316),
            "cocukluk-felsefesi": MK(2150793),
            "hoover-machiavelli-mansfield": MK(2865687),
+           "ibn-haldun-toplum-sozlesmesi": MK(2687188), "klu-ansiklopedi-maddeleri": MK(3496230),
            "ekofeminist-teori": MK(3108752), "iklim-krizindeki-etik-guclukler": MK(3108752)}
+KATALOG_BASKI = {"ibn-haldun-toplum-sozlesmesi": (" (1. Baskı)", " (1st Edition)")}
 # Yalnız yayının kendi sayfasında görünen ek bağlantılar: (TR etiket, EN etiket, adres, simge)
 EK = {"klu-ansiklopedi-maddeleri": [
   ("Aydınlanma", "Aydınlanma (Enlightenment)", "https://www.klufelsefe.com/kelime/aydinlanma/", "hero/book-open"),
@@ -149,7 +151,8 @@ def pub_page(p, lang):
         isbn = f"**ISBN:** {ISBN[p['slug']]}"
         if p["slug"] in KATALOG:
             u, ad_tr, ad_en = KATALOG[p["slug"]]
-            isbn += "  \n" + (f"[{ad_tr} Kataloğundaki Kaydı]({u})" if lang == "tr" else f"[{ad_en} Catalogue Record]({u})")
+            b_tr, b_en = KATALOG_BASKI.get(p["slug"], ("", ""))
+            isbn += "  \n" + (f"[{ad_tr} Kataloğundaki Kaydı{b_tr}]({u})" if lang == "tr" else f"[{ad_en} Catalogue Record{b_en}]({u})")
         body.insert(0, isbn)
     if os.path.exists(pdf):
         body.append(f"[{'PDF Olarak İndir' if lang == 'tr' else 'Download PDF'}](/yayin/{p['slug']}.pdf)")

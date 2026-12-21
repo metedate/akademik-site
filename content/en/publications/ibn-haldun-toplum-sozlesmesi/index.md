@@ -25,6 +25,7 @@ links:
 
 *English title:* Thinking Ibn Khaldun's Political Vision through Social Contract Theory
 
-**ISBN:** 978-625-439-429-4
+**ISBN:** 978-625-439-429-4  
+[National Library of Türkiye Catalogue Record (1st Edition)](https://kasif.mkutup.gov.tr/SonucDetay.aspx?MakId=2687188&MatTip=1639)
 
 [Download PDF](/yayin/ibn-haldun-toplum-sozlesmesi.pdf)
