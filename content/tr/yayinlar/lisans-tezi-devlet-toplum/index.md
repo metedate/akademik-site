@@ -7,7 +7,7 @@ authors:
 date: "2012-06-10"
 publication_types: ["thesis"]
 publication:
-  name: "Lisans bitirme tezi, Ankara Üniversitesi Dil ve Tarih-Coğrafya Fakültesi Felsefe Bölümü (danışman: Doç. Dr. Eyüp Ali Kılıçaslan)"
+  name: "Lisans bitirme tezi, Ankara Üniversitesi Dil ve Tarih-Coğrafya Fakültesi Felsefe Bölümü (Danışman: Doç. Dr. Eyüp Ali Kılıçaslan)"
 tags:
   - "Tez"
 featured: false

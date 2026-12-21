@@ -7,7 +7,7 @@ authors:
 date: "2012-06-10"
 publication_types: ["thesis"]
 publication:
-  name: "BA thesis, Ankara University, Faculty of Languages and History-Geography, Department of Philosophy (advisor: Assoc. Prof. Eyüp Ali Kılıçaslan)"
+  name: "BA thesis, Ankara University, Faculty of Languages and History-Geography, Department of Philosophy (Advisor: Assoc. Prof. Eyüp Ali Kılıçaslan)"
 tags:
   - "Thesis"
 featured: false

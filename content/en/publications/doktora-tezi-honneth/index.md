@@ -7,7 +7,7 @@ authors:
 date: "2022-01-28"
 publication_types: ["thesis"]
 publication:
-  name: "PhD dissertation, Dokuz Eylül University, Graduate School of Social Sciences (advisor: Prof. Dr. Kubilay Aysevener)"
+  name: "PhD dissertation, Dokuz Eylül University, Graduate School of Social Sciences (Advisor: Prof. Dr. Kubilay Aysevener)"
 tags:
   - "Thesis"
 featured: false

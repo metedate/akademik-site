@@ -4,6 +4,13 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from atiflar_veri import W, R
 from atif_en import en as apa_en
 from pubs import PUBS
+from baslik import kunye
+import json
+KAYIT = {}
+def nk(a): return re.sub(r"\W", "", a.lower())[:120]
+for r in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "atif_kayit.json"), encoding="utf-8")):
+    if os.path.exists(os.path.join(sys.argv[1], "static/atif", r["k"] + ".pdf")):
+        KAYIT.setdefault(nk(r["apa"]), []).append(r["k"])
 SITE = sys.argv[1]
 ORDER = "aâbcçdefgğhıiîjklmnoöprsştuüûvwxyzабвгдежзийклмнопрстуфхцчшщъыьэюя"
 def key(s):
@@ -30,10 +37,10 @@ assert set(SLUG) == set(W) and set(SLUG.values()) <= SLUGS
 T = {
  "tr": dict(slug="atiflar", title="Atıflar", lead="Yayınlarıma yapılan atıfları yıllara göre burada topluyorum. Her künyenin altında hangi çalışmama atıf yapıldığı yazıyor. Liste Aralık 2026 itibarıyladır.",
             s=["Toplam Atıf", "h-indeksi", "i10-indeksi", "Atıf Alan Çalışma", "Atıf Yapan Yayın"], peryear="Yıllara Göre Atıflar",
-            cited="Atıf Yapılan Çalışma", n=lambda c: f"{c} atıf"),
+            cited="Atıf Yapılan Çalışma", pdf="Atıf Sayfası (PDF)", n=lambda c: f"{c} atıf"),
  "en": dict(slug="citations", title="Citations", lead="This page lists the works that cite my publications, grouped by year. Under each reference you can see which of my works it cites. The list is current as of December 2026.",
             s=["Total Citations", "h-index", "i10-index", "Cited Works", "Citing Publications"], peryear="Citations by Year",
-            cited="Cites", n=lambda c: f"{c} citation" + ("" if c == 1 else "s")),
+            cited="Cites", pdf="Citing Pages (PDF)", n=lambda c: f"{c} citation" + ("" if c == 1 else "s")),
 }
 CSS = """<style>
 .cit-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(9rem,1fr));gap:1rem;margin:1.5rem 0 2rem}
@@ -63,8 +70,11 @@ for lang, t in T.items():
         for apa in sorted(years[y], key=key):
             base = "/yayinlar/" if lang == "tr" else "/en/publications/"
             ws = "; ".join(f'<a href="{base}{SLUG[x]}/">{html.escape(W[x], quote=False)}</a>' for x in years[y][apa])
-            ref = apa if lang == "tr" else apa_en(apa)
-            out.append(f'<li>{linkify(ref)}<span class="w">{t["cited"]}: <em>{ws}</em></span></li>')
+            ref = kunye(apa)
+            ref = ref if lang == "tr" else apa_en(ref)
+            ks = list(dict.fromkeys(KAYIT.get(nk(apa), [])))
+            pdf = "".join(f' · <a href="/atif/{k}.pdf" target="_blank" rel="noopener">{t["pdf"]}</a>' for k in ks[:1])
+            out.append(f'<li>{linkify(ref)}<span class="w">{t["cited"]}: <em>{ws}</em>{pdf}</span></li>')
         out.append('</ul>')
     p = os.path.join(SITE, f"content/{lang}/{t['slug']}/index.md")
     os.makedirs(os.path.dirname(p), exist_ok=True)

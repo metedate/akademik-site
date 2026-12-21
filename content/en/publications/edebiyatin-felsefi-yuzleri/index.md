@@ -8,7 +8,7 @@ authors:
 date: "2022-01-03"
 publication_types: ["book"]
 publication:
-  name: "Editor (with Emine Cengiz). Nobel Akademik Yayıncılık"
+  name: "Editor. Nobel Akademik Yayıncılık"
 tags:
   - "Edited Volume"
 featured: false
