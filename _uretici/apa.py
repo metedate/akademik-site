@@ -79,3 +79,37 @@ def apa(p, lang):
         return (f"{au} ({yil}). {title} (M. H. Arıtürk, Trans.). In E. Cengiz & C. A. Cengiz (Eds.), "
                 "<i>İklim Krizi Üzerine Felsefi Yaklaşımlar</i> (pp. 275–291). Nobel Bilimsel Eserler.")
     raise ValueError(p["slug"])
+
+def scholar(p, has_pdf):
+    """Google Akademik için citation_* alanları: [(ad, değer), ...]"""
+    title = p.get("title") or p.get("title_tr")
+    out = [("citation_title", title)]
+    for a in p["authors"]:
+        out.append(("citation_author", AD.get(a, a)))
+    out.append(("citation_publication_date", p["date"][:4]))
+    c = p["cat"]
+    if c == "makale":
+        out.append(("citation_journal_title", p["venue"]))
+        if p.get("volume"): out.append(("citation_volume", p["volume"]))
+        if p.get("issue"): out.append(("citation_issue", p["issue"]))
+        pg = p.get("pages", "")
+    elif c == "bolum":
+        out.append(("citation_inbook_title", kitap_bas(p["book"])[0]))
+        out.append(("citation_publisher", p["publisher"]))
+        pg = p.get("pp", "")
+    elif c == "bildiri":
+        out.append(("citation_conference_title", re.sub(r" \((tam metin|full paper)\)$", "", p["venue"])))
+        if p.get("publisher"): out.append(("citation_publisher", p["publisher"]))
+        pg = p.get("pp", "")
+    elif c == "tez":
+        out.append(("citation_dissertation_institution", "Dokuz Eylül Üniversitesi"))
+        pg = ""
+    else:
+        pg = ""
+    if pg and re.fullmatch(r"\d+–\d+", pg):
+        a, b = pg.split("–"); out += [("citation_firstpage", a), ("citation_lastpage", b)]
+    elif pg and pg.isdigit():
+        out.append(("citation_firstpage", pg))
+    if p.get("doi"): out.append(("citation_doi", p["doi"]))
+    if has_pdf: out.append(("citation_pdf_url", f"https://metehanariturk.com/yayin/{p['slug']}.pdf"))
+    return out

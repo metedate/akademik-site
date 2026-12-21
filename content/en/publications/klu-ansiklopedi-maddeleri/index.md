@@ -1,4 +1,5 @@
 ---
+description: "Arıtürk, M. H. (2026). Entries in KLÜ Felsefe Ansiklopedisi: \"Aydınlanma\", \"Berlin, Isaiah\", \"Frankfurt Okulu\". In G. Murteza & E. Yolsal Murteza (Eds.), KLÜ Felsefe Ansiklopedisi (2nd ed., pp. 58–60, 85–86, 238–239). Pinhan Yayıncılık."
 translationKey: yayin-klu-ansiklopedi-maddeleri
 title: "Entries in KLÜ Felsefe Ansiklopedisi: \"Aydınlanma\", \"Berlin, Isaiah\", \"Frankfurt Okulu\""
 authors:
@@ -12,6 +13,12 @@ tags:
   - "Book Chapter"
 featured: false
 apa: "Arıtürk, M. H. (2026). Entries in KLÜ Felsefe Ansiklopedisi: \"Aydınlanma\", \"Berlin, Isaiah\", \"Frankfurt Okulu\". In G. Murteza & E. Yolsal Murteza (Eds.), <i>KLÜ Felsefe Ansiklopedisi</i> (2nd ed., pp. 58–60, 85–86, 238–239). Pinhan Yayıncılık."
+scholar:
+  - ["citation_title", "KLÜ Felsefe Ansiklopedisi maddeleri: \"Aydınlanma\", \"Berlin, Isaiah\", \"Frankfurt Okulu\""]
+  - ["citation_author", "Arıtürk, Mete Han"]
+  - ["citation_publication_date", "2026"]
+  - ["citation_inbook_title", "KLÜ Felsefe Ansiklopedisi"]
+  - ["citation_publisher", "Pinhan Yayıncılık"]
 ---
 
 Citations: 1

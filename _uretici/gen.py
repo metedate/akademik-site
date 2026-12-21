@@ -2,7 +2,7 @@ import os, sys, shutil, json
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from pubs import PUBS, ME
 from ozetler import OZ
-from apa import apa
+from apa import apa, scholar
 SITE = sys.argv[1]
 def w(path, text):
     p = os.path.join(SITE, path); os.makedirs(os.path.dirname(p), exist_ok=True)
@@ -56,6 +56,7 @@ def pub_page(p, lang):
     pdf = os.path.join(SITE, "static", "yayin", p["slug"] + ".pdf")
     if os.path.exists(pdf):
         links = (links or "links:\n") + f"  - type: pdf\n    url: /yayin/{p['slug']}.pdf\n"
+    scholar_yaml = "scholar:\n" + "".join(f"  - [{q(k)}, {q(v)}]\n" for k, v in scholar(p, os.path.exists(pdf)))
     body = []
     oz = OZ.get(p["slug"])
     if oz:
@@ -83,7 +84,7 @@ tags:
   - {q(CAT[lang][p['cat']])}
 featured: {str(bool(p.get('featured'))).lower()}
 apa: {q(apa(p, lang))}
-{links}---
+{scholar_yaml}{links}---
 
 {chr(10).join(x + chr(10) for x in body)}"""
 
@@ -270,6 +271,7 @@ sections:
       date_format: 'January 2006'
       is_education_first: false
   - block: markdown
+    id: diller
     content:
       title: {q(t['langs'])}
       text: |-
@@ -277,5 +279,6 @@ sections:
 ---
 """)
     w(f"content/{lang}/{t['talks_slug']}.md", open(os.path.join(os.path.dirname(__file__), f"talks_{lang}.md"), encoding="utf-8").read())
-    w(f"content/{lang}/authors/_index.md", "---\ntitle: ''\n---\n")
+    # Yazar sayfaları tek kişilik sitede gereksiz: üretilmesin
+    w(f"content/{lang}/authors/_index.md", "---\ntitle: ''\nbuild:\n  render: never\n  list: never\ncascade:\n  build:\n    render: never\n    list: never\n---\n")
 print("ok")

@@ -1,10 +1,14 @@
 ---
+show_date: false
+reading_time: false
+share: false
+description: "Invited talks, panels and seminars by Mete Han Arıtürk."
 translationKey: konusmalar
 title: Talks
 date: 2026-12-20
 ---
 
-## Invited talks
+## Invited Talks
 
 Talk titles are given in the language in which they were delivered.
 

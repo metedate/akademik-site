@@ -5,16 +5,19 @@ section .flex.flex-col.items-center.max-w-prose { align-items: stretch; padding-
 section .max-w-prose h1, section .max-w-prose h2, section .max-w-prose p { text-align: left; }
 .max-w-screen-lg { max-width: 80rem; }
 h1, h2, h3, .font-heading { font-family: "Playfair Display", Georgia, serif; }
-details.cv-detay { border-bottom: 1px solid rgba(255,255,255,.12); padding: .6rem 0; }
+details.cv-detay { border-bottom: 1px solid color-mix(in srgb, currentColor 18%, transparent); padding: .6rem 0; }
 details.cv-detay summary { cursor: pointer; font-weight: 600; font-size: 1.1rem; }
 details.cv-detay ul { margin-top: .6rem; }
 
 /* Atıf kutusu (APA 7) */
 dialog.atif-kutu { max-width: 40rem; width: calc(100% - 2rem); border-radius: .75rem; padding: 1.25rem 1.5rem;
-  background: #10182b; color: #e5e7eb; border: 1px solid rgba(255,255,255,.15); }
+  background: #ffffff; color: #1f2937; border: 1px solid rgba(0,0,0,.15); }
+.dark dialog.atif-kutu { background: #10182b; color: #e5e7eb; border-color: rgba(255,255,255,.15); }
 dialog.atif-kutu::backdrop { background: rgba(0,0,0,.6); }
 .atif-ust { display: flex; justify-content: space-between; align-items: center; margin-bottom: .75rem; }
 .atif-ust h2 { font-size: 1.1rem; font-weight: 600; margin: 0; }
 .atif-kapat { font-size: 1.5rem; line-height: 1; background: none; border: 0; color: inherit; cursor: pointer; }
 .atif-metin { padding-left: 2em; text-indent: -2em; line-height: 1.6; margin: 0 0 1rem; user-select: all; word-break: break-word; }
-.atif-kopyala { padding: .4rem 1rem; border-radius: .5rem; background: #e5e7eb; color: #10182b; font-weight: 600; cursor: pointer; border: 0; }
+.atif-kopyala { padding: .4rem 1rem; border-radius: .5rem; background: #10182b; color: #e5e7eb; font-weight: 600; cursor: pointer; border: 0; }
+
+.dark .atif-kopyala { background: #e5e7eb; color: #10182b; }

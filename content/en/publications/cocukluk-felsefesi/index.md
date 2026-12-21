@@ -1,4 +1,5 @@
 ---
+description: "Arıtürk, M. H. (2015). Çocukluk Felsefesi. In L. Eraslan (Ed.), Farklı Perspektiflerden Çocukluk ve Sosyolojisi (pp. 93–109). Vize Yayıncılık."
 translationKey: yayin-cocukluk-felsefesi
 title: "Çocukluk Felsefesi"
 authors:
@@ -12,6 +13,14 @@ tags:
   - "Book Chapter"
 featured: false
 apa: "Arıtürk, M. H. (2015). Çocukluk Felsefesi. In L. Eraslan (Ed.), <i>Farklı Perspektiflerden Çocukluk ve Sosyolojisi</i> (pp. 93–109). Vize Yayıncılık."
+scholar:
+  - ["citation_title", "Çocukluk Felsefesi"]
+  - ["citation_author", "Arıtürk, Mete Han"]
+  - ["citation_publication_date", "2015"]
+  - ["citation_inbook_title", "Farklı Perspektiflerden Çocukluk ve Sosyolojisi"]
+  - ["citation_publisher", "Vize Yayıncılık"]
+  - ["citation_firstpage", "93"]
+  - ["citation_lastpage", "109"]
 ---
 
 Citations: 13

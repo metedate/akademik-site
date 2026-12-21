@@ -1,4 +1,8 @@
 ---
+show_date: false
+reading_time: false
+share: false
+description: "Full list of works citing Mete Han Arıtürk's publications, arranged by year in APA 7 style."
 translationKey: atiflar
 title: "Citations"
 date: 2026-12-20
@@ -41,7 +45,7 @@ This page lists the works that cite my publications, grouped by year. Under each
 <div class="row"><a href="#y2015">2015</a><div class="bar" style="width:4%"></div><span>1</span></div>
 </div>
 
-## 2026 <small>(17 citations)</small> {#y2026}
+## 2026 (17 citations) {#y2026}
 
 <ul class="cit-list">
 <li>Abalı Akgül, T. Z. (2026). Bir kamu-özel ortaklığı şehir hastanesini tüketim mekânı olarak kavramsallaştırmak. Sağlık ve Sosyal Refah Araştırmaları Dergisi, (2026). <a href="https://doi.org/10.55050/sarad.1981858" target="_blank" rel="noopener">https://doi.org/10.55050/sarad.1981858</a><span class="w">Cites: <em>Eleştirel Bir Hermeneutik Teoriye Doğru: Habermas-Gadamer Tartışmasının Yeniden Değerlendirilmesi</em></span></li>
@@ -63,7 +67,7 @@ This page lists the works that cite my publications, grouped by year. Under each
 <li>Yolsal-Murteza, E. (2026). Jean-Luc Nancy’nin politik ontolojisi ve politik-olan. Temaşa Felsefe Dergisi, (25), 7–20. <a href="https://doi.org/10.55256/temasa.1810100" target="_blank" rel="noopener">https://doi.org/10.55256/temasa.1810100</a><span class="w">Cites: <em>Pogge’nin Rawls’u: Adaletin İzinde</em></span></li>
 </ul>
 
-## 2025 <small>(24 citations)</small> {#y2025}
+## 2025 (24 citations) {#y2025}
 
 <ul class="cit-list">
 <li>Acar, Ö. (2025). Helikopter ebeveynlerin proje çocuk yetiştirmeleri üzerine nitel bir çalışma (Tez No. 985605) [Doktora tezi, Afyon Kocatepe Üniversitesi]. YÖK Ulusal Tez Merkezi.<span class="w">Cites: <em>Çocukluk Felsefesi</em></span></li>
@@ -92,7 +96,7 @@ This page lists the works that cite my publications, grouped by year. Under each
 <li>Yümlü, A. N. (2025). Samed Behrengi’nin eserlerinde ontolojik ve etik sorunlar (Tez No. 939874) [Yüksek lisans tezi, Çukurova Üniversitesi]. YÖK Ulusal Tez Merkezi.<span class="w">Cites: <em>Çocukluk Felsefesi</em></span></li>
 </ul>
 
-## 2024 <small>(12 citations)</small> {#y2024}
+## 2024 (12 citations) {#y2024}
 
 <ul class="cit-list">
 <li>Ağar, Ş. (2024). Başar Başarır öykülerinde tematik kullanımlar [Yüksek lisans tezi, Hatay Mustafa Kemal Üniversitesi]. <a href="https://avesis.mku.edu.tr/yonetilen-tez/c04ada01-d0df-4c21-9f0b-141f8f1551ba/basar-basarir-oykulerinde-tematik-kullanimlar" target="_blank" rel="noopener">https://avesis.mku.edu.tr/yonetilen-tez/c04ada01-d0df-4c21-9f0b-141f8f1551ba/basar-basarir-oykulerinde-tematik-kullanimlar</a><span class="w">Cites: <em>Platon’un Toplum İdeali İçerisinde Kadının Yeri</em></span></li>
@@ -109,7 +113,7 @@ This page lists the works that cite my publications, grouped by year. Under each
 <li>Yüceltmenin baskıcı çözülüşü. (2024, 19 Şubat). Vikipedi içinde. <a href="https://tr.wikipedia.org/w/index.php?oldid=31666890" target="_blank" rel="noopener">https://tr.wikipedia.org/w/index.php?oldid=31666890</a><span class="w">Cites: <em>Teknoloji Çağında Rasyonalite, Deneyim ve Bilgi: Sorunlar &amp; Eleştiriler</em></span></li>
 </ul>
 
-## 2023 <small>(15 citations)</small> {#y2023}
+## 2023 (15 citations) {#y2023}
 
 <ul class="cit-list">
 <li>Akpınar, B., Özeren, E., &amp; Akyıldız, T. Y. (2023). Bilgi çağı eğitim paradigması: Dijital pedagoji. International Topkapi Congress içinde. İKSAD Yayınları.<span class="w">Cites: <em>Teknoloji Çağında Rasyonalite, Deneyim ve Bilgi: Sorunlar &amp; Eleştiriler</em></span></li>
@@ -128,7 +132,7 @@ This page lists the works that cite my publications, grouped by year. Under each
 <li>Töreli, T. (2023). Giriş. T. Töreli (Ed.), ABD merkezli düşünce kuruluşlarının Türkiye projeksiyonları içinde (ss. 1–26). Berikan Yayınevi.<span class="w">Cites: <em>Hoover Enstitüsünü Niccolò Machiavelli ve Harvey Mansfield Üzerinden Okumak</em></span></li>
 </ul>
 
-## 2022 <small>(19 citations)</small> {#y2022}
+## 2022 (19 citations) {#y2022}
 
 <ul class="cit-list">
 <li>Aktan, L. (2022). Kadın dayanışmasının trans-yaşlı kadınlar üzerinden fenomenolojik bir incelemesi: Ankara örneği [Yüksek lisans tezi, Ankara Yıldırım Beyazıt Üniversitesi]. <a href="https://avesis.aybu.edu.tr/advisingtheses/showdocument/5e92d12b-0a69-4423-b0eb-022469f28804" target="_blank" rel="noopener">https://avesis.aybu.edu.tr/advisingtheses/showdocument/5e92d12b-0a69-4423-b0eb-022469f28804</a><span class="w">Cites: <em>Platon’un Toplum İdeali İçerisinde Kadının Yeri</em></span></li>
@@ -150,7 +154,7 @@ This page lists the works that cite my publications, grouped by year. Under each
 <li>Uygun, B. (2022). Charles Taylor ve Axel Honneth’te özneler-arası tanınma tartışmaları [Doktora tezi, Mimar Sinan Güzel Sanatlar Üniversitesi]. <a href="https://acikerisim.msgsu.edu.tr/xmlui/handle/20.500.14124/5521" target="_blank" rel="noopener">https://acikerisim.msgsu.edu.tr/xmlui/handle/20.500.14124/5521</a><span class="w">Cites: <em>Eleştirel Teori’de Normatif ve Metodolojik Arayışlar: Axel Honneth ve Tanınma Tartışmaları; Teknoloji Çağında Rasyonalite, Deneyim ve Bilgi: Sorunlar &amp; Eleştiriler</em></span></li>
 </ul>
 
-## 2021 <small>(13 citations)</small> {#y2021}
+## 2021 (13 citations) {#y2021}
 
 <ul class="cit-list">
 <li>Akdağ, Y. (2021). Teknolojist teori(ler) toplumsal gerçekliğin neresinde? Teknolojistlerle tartışma-1. Teori ve Eylem, (53), 80–98.<span class="w">Cites: <em>Teknoloji Çağında Rasyonalite, Deneyim ve Bilgi: Sorunlar &amp; Eleştiriler</em></span></li>
@@ -168,7 +172,7 @@ This page lists the works that cite my publications, grouped by year. Under each
 <li>Ünver, E. (2021). Makyavelist eğilimler ve örgütsel vatandaşlık davranışı ilişkisi üzerinde örgüt kültürünün ılımlaştırıcı etkisi: Bir telekomünikasyon şirketinde uygulama [Yüksek lisans tezi, Kütahya Dumlupınar Üniversitesi]. SOBİAD.<span class="w">Cites: <em>Siyaset, Erdem ve Özgürlük İlişkisi Bağlamında Niccolò Machiavelli</em></span></li>
 </ul>
 
-## 2020 <small>(18 citations)</small> {#y2020}
+## 2020 (18 citations) {#y2020}
 
 <ul class="cit-list">
 <li>Atabek, Ü. (2020). Tarihten geleceğe iletişim teknolojileri. Siyasal Kitabevi.<span class="w">Cites: <em>Teknoloji Çağında Rasyonalite, Deneyim ve Bilgi: Sorunlar &amp; Eleştiriler</em></span></li>
@@ -191,7 +195,7 @@ This page lists the works that cite my publications, grouped by year. Under each
 <li>Yılmaz, M. (2020). OECD ülkelerinde kadınların sosyo-ekonomik statüsünün Entropi-ARAS bütünleşik yöntemiyle incelenmesi (Tez No. 629254) [Yüksek lisans tezi, Bilecik Şeyh Edebali Üniversitesi]. YÖK Ulusal Tez Merkezi.<span class="w">Cites: <em>Platon’un Toplum İdeali İçerisinde Kadının Yeri</em></span></li>
 </ul>
 
-## 2019 <small>(15 citations)</small> {#y2019}
+## 2019 (15 citations) {#y2019}
 
 <ul class="cit-list">
 <li>Ataie, S. (2019). Modern siyaset felsefesinde askerî yapı [Yüksek lisans tezi, Necmettin Erbakan Üniversitesi]. <a href="https://acikerisim.erbakan.edu.tr/bitstreams/cb0e660c-df34-43fe-820f-eccd7a7316fb/download" target="_blank" rel="noopener">https://acikerisim.erbakan.edu.tr/bitstreams/cb0e660c-df34-43fe-820f-eccd7a7316fb/download</a><span class="w">Cites: <em>Siyaset, Erdem ve Özgürlük İlişkisi Bağlamında Niccolò Machiavelli</em></span></li>
@@ -211,7 +215,7 @@ This page lists the works that cite my publications, grouped by year. Under each
 <li>Otluoğlu Kısa, E. (2019). Gece kuşağı reklamlarının ekonomi-politiği ve gece kuşağı reklamlarında “ev kadını” rolünün yeniden üretimi (Tez No. 566627) [Yüksek lisans tezi, Marmara Üniversitesi]. YÖK Ulusal Tez Merkezi.<span class="w">Cites: <em>Platon’un Toplum İdeali İçerisinde Kadının Yeri</em></span></li>
 </ul>
 
-## 2018 <small>(6 citations)</small> {#y2018}
+## 2018 (6 citations) {#y2018}
 
 <ul class="cit-list">
 <li>Celep, A. (2018). Niccolò Machiavelli bağlamında siyaset ve ahlâk ilişkisinin incelenmesi (Tez No. 514798) [Yüksek lisans tezi, Hitit Üniversitesi]. YÖK Ulusal Tez Merkezi.<span class="w">Cites: <em>Siyaset, Erdem ve Özgürlük İlişkisi Bağlamında Niccolò Machiavelli</em></span></li>
@@ -222,14 +226,14 @@ This page lists the works that cite my publications, grouped by year. Under each
 <li>Vakıf, B. (2018). Günümüz Türkiye’sinde toplumsal değişme üzerinden yeni çocukluk ve yeni ebeveynlik biçimleri (Tez No. 552672) [Yüksek lisans tezi, Kütahya Dumlupınar Üniversitesi]. YÖK Ulusal Tez Merkezi.<span class="w">Cites: <em>Çocukluk Felsefesi</em></span></li>
 </ul>
 
-## 2017 <small>(2 citations)</small> {#y2017}
+## 2017 (2 citations) {#y2017}
 
 <ul class="cit-list">
 <li>Ünlü, B. (2017). Misogynistic tendencies of the heroes in Yusuf Atılgan’s novels. In W. Sayers (Ed.), Contemporary issues in social sciences and humanities. AGP Research.<span class="w">Cites: <em>Platon’un Toplum İdeali İçerisinde Kadının Yeri</em></span></li>
 <li>Üstündağ, İ. (2017). Toplumsal cinsiyet eşitliğinin ortaöğretim düzeyinde sosyolojik öğretimi [Yüksek lisans tezi, Gazi Üniversitesi].<span class="w">Cites: <em>Platon’un Toplum İdeali İçerisinde Kadının Yeri</em></span></li>
 </ul>
 
-## 2015 <small>(1 citation)</small> {#y2015}
+## 2015 (1 citation) {#y2015}
 
 <ul class="cit-list">
 <li>Özçınar, Ş. (2015). Herbert Marcuse’nin eleştirel toplum kuramında özgürlük ve devrimci başkaldırı. III. Uluslararası Felsefe Kongresi: Gelenek, demokrasi ve felsefe kongre bildiri kitabı içinde. Uludağ Üniversitesi.<span class="w">Cites: <em>Teknoloji Çağında Rasyonalite, Deneyim ve Bilgi: Sorunlar &amp; Eleştiriler</em></span></li>

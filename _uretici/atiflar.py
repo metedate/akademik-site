@@ -48,7 +48,7 @@ for lang, t in T.items():
         out.append(f'<div class="row"><a href="#y{y}">{y}</a><div class="bar" style="width:{counts[y]/mx*100:.0f}%"></div><span>{counts[y]}</span></div>')
     out.append('</div>')
     for y in sorted(years, reverse=True):
-        out.append(f'\n## {y} <small>({t["n"](counts[y])})</small> {{#y{y}}}\n')
+        out.append(f'\n## {y} ({t["n"](counts[y])}) {{#y{y}}}\n')
         out.append('<ul class="cit-list">')
         for apa in sorted(years[y], key=key):
             ws = "; ".join(html.escape(x, quote=False) for x in years[y][apa])

@@ -1,4 +1,5 @@
 ---
+description: "Arıtürk, M. H. (2015). Siyaset, Erdem ve Özgürlük İlişkisi Bağlamında Niccolò Machiavelli [Master's thesis, Dokuz Eylül University]."
 translationKey: yayin-yuksek-lisans-tezi-machiavelli
 title: "Siyaset, Erdem ve Özgürlük İlişkisi Bağlamında Niccolò Machiavelli"
 authors:
@@ -11,6 +12,11 @@ tags:
   - "Thesis"
 featured: false
 apa: "Arıtürk, M. H. (2015). <i>Siyaset, Erdem ve Özgürlük İlişkisi Bağlamında Niccolò Machiavelli</i> [Master's thesis, Dokuz Eylül University]."
+scholar:
+  - ["citation_title", "Siyaset, Erdem ve Özgürlük İlişkisi Bağlamında Niccolò Machiavelli"]
+  - ["citation_author", "Arıtürk, Mete Han"]
+  - ["citation_publication_date", "2015"]
+  - ["citation_dissertation_institution", "Dokuz Eylül Üniversitesi"]
 ---
 
 English title: *Niccolò Machiavelli in the Context of Politics, Virtue and Liberty*

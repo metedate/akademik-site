@@ -3,7 +3,7 @@ title: Talks
 date: 2026-12-20
 ---
 
-## Invited talks
+## Invited Talks
 
 Talk titles are given in the language in which they were delivered.
 

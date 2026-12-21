@@ -27,22 +27,26 @@ interests:
 education:
   - degree: Doktora, Felsefe
     institution: Dokuz Eylül Üniversitesi
+    year: "2015–2022"
     start: 2015-09-01
     end: 2022-01-28
     summary: |
       Tez: *Eleştirel Teori'de Normatif ve Metodolojik Arayışlar: Axel Honneth ve Tanınma Tartışmaları*. Danışman: Prof. Dr. Kubilay Aysevener.
   - degree: Yüksek Lisans, Felsefe
     institution: Dokuz Eylül Üniversitesi
+    year: "2012–2015"
     start: 2012-09-01
     end: 2015-07-10
     summary: |
       Tez: *Siyaset, Erdem ve Özgürlük İlişkisi Bağlamında Niccolò Machiavelli*. Danışman: Doç. Dr. Kurtul Gülenç.
   - degree: Lisans, Felsefe
     institution: Ankara Üniversitesi, Dil ve Tarih-Coğrafya Fakültesi
+    year: "2008–2012"
     start: 2008-09-01
     end: 2012-06-10
   - degree: Lisans Eğitimi (Ayrıldı)
     institution: Orta Doğu Teknik Üniversitesi
+    year: "2005–2008"
     start: 2005-09-01
     end: 2008-07-15
 
