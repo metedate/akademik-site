@@ -2,21 +2,21 @@
 import os, sys
 SITE = sys.argv[1]
 D = [  # kod, TR ad, EN ad, düzey, T+U, AKTS
- ("FEL207", "Varlık Felsefesi", "Philosophy of Being", "Lisans, 2. sınıf, zorunlu", "Undergraduate, 2nd year, compulsory", "3+0", 5),
+ ("FEL207", "Varlık Felsefesi", "Philosophy of Being", "Lisans, 2. Sınıf, Zorunlu", "Undergraduate, 2nd Year, Compulsory", "3+0", 5),
  ("SD207", "Metin Okuma ve Anlama I", "Text Reading and Comprehension I", "Lisans, Seçmeli", "Undergraduate, Elective", "3+0", 4),
  ("FEL307", "Felsefe Semineri I", "Philosophy Seminar I", "Lisans, Zorunlu", "Undergraduate, Compulsory", "3+0", 5),
  ("FEL321", "Felsefede Ütopyalar ve Distopyalar", "Utopias and Dystopias in Philosophy", "Lisans, Seçmeli", "Undergraduate, Elective", "3+0", 5),
- ("FEL403", "Bitirme Projesi I", "Graduation Project I", "Lisans, 4. sınıf, zorunlu", "Undergraduate, 4th year, compulsory", "0+2", 6),
+ ("FEL403", "Bitirme Projesi I", "Graduation Project I", "Lisans, 4. Sınıf, Zorunlu", "Undergraduate, 4th Year, Compulsory", "0+2", 6),
  ("FEL423", "Teknoloji ve Felsefe", "Technology and Philosophy", "Lisans, Seçmeli", "Undergraduate, Elective", "3+0", 6),
- ("FEL-709", "Bilimsel Araştırma Yöntemleri ve Yayın Etiği", "Scientific Research Methods and Publication Ethics", "Yüksek Lisans, Zorunlu", "MA, Compulsory", "3+0", 5),
+ ("FEL709", "Bilimsel Araştırma Yöntemleri ve Yayın Etiği", "Scientific Research Methods and Publication Ethics", "Yüksek Lisans, Zorunlu", "MA, Compulsory", "3+0", 5),
 ]
 T = {
  "tr": ("dersler", "Dersler", "2026–2027 güz döneminde Afyon Kocatepe Üniversitesi Felsefe Bölümü'nde verdiğim dersler aşağıda. Ders notlarını aşağıdaki bölümden, okul e-posta adresinizle alabilirsiniz.",
         ["Kod", "Ders", "Düzey", "T+U", "AKTS"], "Görüşme Saatleri", ["Çarşamba 12.00–13.00", "Perşembe 12.00–13.00"],
-        "Görüşme için bu saatlerde odama gelebilir ya da mariturk@aku.edu.tr adresine yazabilirsiniz."),
+        "Görüşme için bu saatlerde 209 numaralı odama gelebilir ya da mariturk@aku.edu.tr adresine yazabilirsiniz."),
  "en": ("courses", "Courses", "These are the courses I teach in the Department of Philosophy at Afyon Kocatepe University in the 2026–2027 fall semester. Students can get the lecture notes below with their university e-mail address.",
         ["Code", "Course", "Level", "T+P", "ECTS"], "Office Hours", ["Wednesday 12:00–13:00", "Thursday 12:00–13:00"],
-        "You can visit my office at these times or write to mariturk@aku.edu.tr."),
+        "You can visit my office (Room 209) at these times or write to mariturk@aku.edu.tr."),
 }
 
 NOTLAR = {

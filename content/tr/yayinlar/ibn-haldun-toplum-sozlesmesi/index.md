@@ -1,5 +1,5 @@
 ---
-description: "Arıtürk, M. H. (2023). İbn Haldun'un Politik Vizyonunu Toplum Sözleşmesi Kuramıyla Düşünmek. C. A. Cengiz & T. T. Gözütok (Ed.), İbn Haldun'un Düşünce Dünyası Üzerine İncelemeler içinde (güncellenmiş 2. bs., ss. 249–259). Nobel Akademik Yayıncılık."
+description: "Arıtürk, M. H. (2023). İbn Haldun'un Politik Vizyonunu Toplum Sözleşmesi Kuramıyla Düşünmek. C. A. Cengiz & T. T. Gözütok (Ed.), İbn Haldun'un Düşünce…"
 translationKey: yayin-ibn-haldun-toplum-sozlesmesi
 title: "İbn Haldun'un Politik Vizyonunu Toplum Sözleşmesi Kuramıyla Düşünmek"
 authors:
@@ -21,6 +21,12 @@ scholar:
   - ["citation_publisher", "Nobel Akademik Yayıncılık"]
   - ["citation_firstpage", "249"]
   - ["citation_lastpage", "259"]
+  - ["citation_pdf_url", "https://metehanariturk.com/yayin/ibn-haldun-toplum-sozlesmesi.pdf"]
+links:
+  - type: pdf
+    url: /yayin/ibn-haldun-toplum-sozlesmesi.pdf
 ---
+
+[Tam Metni PDF Olarak İndir](/yayin/ibn-haldun-toplum-sozlesmesi.pdf)
 
 Atıf Sayısı: 1

@@ -1,5 +1,5 @@
 ---
-description: "Büyüktuncay, M., & Arıtürk, M. H. (2024). Bilimsel Çoğulculuğun Politik Yansımaları: Feyerabend'in Bilim Anlayışında Araştırmanın Demokratikleşmesi. Kilikya Felsefe Dergisi, (2), 215–240."
+description: "II. Dünya Savaşı sonrası Avusturya'sında ampirizm ve bilimsel yöntem üzerine yazmaya başlayan Feyerabend, önceleri mantıksal pozitivizmle uyum gösterse de…"
 translationKey: yayin-feyerabend-demokratiklesme
 title: "Bilimsel Çoğulculuğun Politik Yansımaları: Feyerabend'in Bilim Anlayışında Araştırmanın Demokratikleşmesi"
 authors:
@@ -24,5 +24,22 @@ scholar:
   - ["citation_issue", "2"]
   - ["citation_firstpage", "215"]
   - ["citation_lastpage", "240"]
+  - ["citation_pdf_url", "https://metehanariturk.com/yayin/feyerabend-demokratiklesme.pdf"]
+links:
+  - type: pdf
+    url: /yayin/feyerabend-demokratiklesme.pdf
 ---
 
+## Özet
+
+II. Dünya Savaşı sonrası Avusturya'sında ampirizm ve bilimsel yöntem üzerine yazmaya başlayan Feyerabend, önceleri mantıksal pozitivizmle uyum gösterse de daha sonra bu görüşleri eleştirmiş ve Batı biliminin metodolojik standartlarını sorgulamıştır. Batı biliminin iddia ettiği evrenselliğin ideolojik olduğunu ve bilimin birçok şekilde var olabildiğini savunmuştur. Feyerabend'in metodolojik anarşizmi, bilimin sıkı evrensel standartlarla değil, tesadüfler, sıçramalar ve öngörülemeyen olaylarla ilerlediğini öne sürmektedir. Ona göre, bilginin gelişimi için bilimsel yöntemlere çoğulcu bir yaklaşım esastır ve her kültürün kendi bilimsel uygulamasını belirlemesine izin verilmelidir. Bilimsel araştırma çerçevesi farklı tarihsel ve kültürel koşullara göre değişir; bu da mutlak kurallara bağlamsal olanların eklenmesini gerektirir. Feyerabend, buna ek olarak bilimin askeri, ekonomik ve siyasi güçlerin egemenliği altında kalmasını eleştirir. Bu çalışma, Feyerabend’in evrensel karakterli bilimsel teorilerin oluşumu aşamasında tarihsel değer ve bağlamsal girdilerin de etkili unsurlar olduğuna dair görüşlerinin dayanaklarını çözümleme amacı taşımaktadır. Bunun ardından makale, filozofun pek çoklarınca düşünüldüğü gibi bir bilim düşmanı mı yoksa bilimselciliğin önemli bir rasyonel eleştirmeni mi olduğu meselesini ilgili tartışmalar ışığında aydınlatmaya çalışacaktır.
+
+*Anahtar Kelimeler:* Paul Feyerabend, bilim düşmanı, metodolojik anarşizm, bilimsel çoğulculuk, bağlamsal kurallar, eşölçülemezlik
+
+## Abstract
+
+Beginning his career in Austria after World War II with his writings on empiricism and scientific method, Feyerabend had initially written compatibly with logical positivism; but he later criticized these views and questioned the methodological standards of Western science. He argued that the claimed universality of Western science was ideological and that science could exist in many ways. Feyerabend's methodological anarchism suggests that science progresses not through strict universal standards but through contingencies, leaps, and unforeseen events. He believes that pluralism of scientific methods is essential for the development of knowledge, and each culture should be allowed to determine its own scientific practice. According to Feyerabend, the framework of scientific research varies according to different historical and cultural conditions, necessitating the addition of contextual rules to absolute ones. He further criticizes the dominance of military, economic and political powers on science. This paper attempts to analyze the foundations of Feyerabend's views on the influence of historical values and contextual inputs in the formation of universal scientific theories. Subsequently, the article will seek to deal with the question as to whether the philosopher is an enemy of science or a significant rational critic of scientism, on the background of the relevant debates.
+
+*Keywords:* Paul Feyerabend, enemy of science, methodological anarchism, scientific pluralism, contextual rules, incommensurability
+
+[Tam Metni PDF Olarak İndir](/yayin/feyerabend-demokratiklesme.pdf)

@@ -12,20 +12,20 @@ These are the courses I teach in the Department of Philosophy at Afyon Kocatepe 
 
 | Code | Course | Level | T+P | ECTS |
 |---|---|---|---|---|
-| FEL207 | Philosophy of Being | Undergraduate, 2nd year, compulsory | 3+0 | 5 |
+| FEL207 | Philosophy of Being | Undergraduate, 2nd Year, Compulsory | 3+0 | 5 |
 | SD207 | Text Reading and Comprehension I | Undergraduate, Elective | 3+0 | 4 |
 | FEL307 | Philosophy Seminar I | Undergraduate, Compulsory | 3+0 | 5 |
 | FEL321 | Utopias and Dystopias in Philosophy | Undergraduate, Elective | 3+0 | 5 |
-| FEL403 | Graduation Project I | Undergraduate, 4th year, compulsory | 0+2 | 6 |
+| FEL403 | Graduation Project I | Undergraduate, 4th Year, Compulsory | 0+2 | 6 |
 | FEL423 | Technology and Philosophy | Undergraduate, Elective | 3+0 | 6 |
-| FEL-709 | Scientific Research Methods and Publication Ethics | MA, Compulsory | 3+0 | 5 |
+| FEL709 | Scientific Research Methods and Publication Ethics | MA, Compulsory | 3+0 | 5 |
 
 ## Office Hours
 
 - Wednesday 12:00–13:00
 - Thursday 12:00–13:00
 
-You can visit my office at these times or write to mariturk@aku.edu.tr.
+You can visit my office (Room 209) at these times or write to mariturk@aku.edu.tr.
 
 ## Lecture Notes
 

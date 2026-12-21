@@ -2,7 +2,7 @@
 import re
 from pubs import ME
 
-AD = {ME: "Arıtürk, Mete Han", "Ahmet Göçen": "Göçen, Ahmet", "Mohammad Alhanahnah": "Alhanahnah, Mohammad",
+AD = {ME: "Arıtürk, Mete Han", "Ahmet Göçen": "Göçen, Ahmet", "Mohannad Alhanahnah": "Alhanahnah, Mohannad",
   "Mehmet Büyüktuncay": "Büyüktuncay, Mehmet", "Kurtul Gülenç": "Gülenç, Kurtul", "Emine Cengiz": "Cengiz, Emine",
   "Sara Stanley": "Stanley, Sara", "Matheus de Vilhena Moraes": "Moraes, Matheus de Vilhena", "Ceren Boyacı": "Boyacı, Ceren"}
 
@@ -33,8 +33,11 @@ def apa(p, lang):
     au = yazarlar(p["authors"])
     title = p.get("title") or p.get("title_" + lang)
     c = p["cat"]
+    # APA 7: İngilizce künyede Türkçe başlığın ardından köşeli ayraç içinde İngilizce karşılığı
+    ek = f" [{p['en_title']}]" if (not tr and p.get("en_title")) else ""
+    t_ = f"{title}{ek}." if ek else nokta(title)
     if c == "makale":
-        s = f"{au} ({yil}). {nokta(title)} <i>{p['venue']}</i>"
+        s = f"{au} ({yil}). {t_} <i>{p['venue']}</i>"
         if p.get("volume"): s += f", <i>{p['volume']}</i>"
         issue = p.get("issue_" + lang, p.get("issue", ""))
         if issue: s += f"({issue})" if p.get("volume") else f", ({issue})"
@@ -48,35 +51,37 @@ def apa(p, lang):
         ic = f"{bas}, {pg}" if bas else pg
         ed = "Ed." if tr or p.get("single_ed") else "Eds."
         if tr:
-            return f"{au} ({yil}). {nokta(title)} {p['eds']} ({ed}), <i>{kitap}</i> içinde ({ic}). {p['publisher']}." + doi(p)
-        return f"{au} ({yil}). {nokta(title)} In {p['eds']} ({ed}), <i>{kitap}</i> ({ic}). {p['publisher']}." + doi(p)
+            return f"{au} ({yil}). {t_} {p['eds']} ({ed}), <i>{kitap}</i> içinde ({ic}). {p['publisher']}." + doi(p)
+        return f"{au} ({yil}). {t_} In {p['eds']} ({ed}), <i>{kitap}</i> ({ic}). {p['publisher']}." + doi(p)
     if c == "bildiri":
+        if p.get("ozet"):  # yalnız özeti basılmış bildiri
+            t_ = f"{title} [{'Özet' if tr else 'Abstract'}]."
         venue = re.sub(r" \((tam metin|full paper)\)$", "", p["venue"])
         tek = "–" not in p["pp"]
         pg = ("s. " if tek else "ss. ") if tr else ("p. " if tek else "pp. ")
         pub = f" {p['publisher']}." if p.get("publisher") else ""
         if tr:
-            return f"{au} ({yil}). {nokta(title)} <i>{venue}</i> içinde ({pg}{p['pp']}).{pub}" + doi(p)
-        return f"{au} ({yil}). {nokta(title)} In <i>{venue}</i> ({pg}{p['pp']}).{pub}" + doi(p)
+            return f"{au} ({yil}). {t_} <i>{venue}</i> içinde ({pg}{p['pp']}).{pub}" + doi(p)
+        return f"{au} ({yil}). {t_} In <i>{venue}</i> ({pg}{p['pp']}).{pub}" + doi(p)
     if c == "tez":
         doktora = "doktora" in p["slug"]
         tur = ("Doktora tezi" if doktora else "Yüksek lisans tezi") if tr else ("Doctoral dissertation" if doktora else "Master's thesis")
         uni = "Dokuz Eylül Üniversitesi" if tr else "Dokuz Eylül University"
-        return f"{au} ({yil}). <i>{title}</i> [{tur}, {uni}]."
+        return f"{au} ({yil}). <i>{title}</i>{ek} [{tur}, {uni}]."
     if c == "editorluk":
         ed = "Ed." if tr else "Eds."
-        return f"{au} ({ed}). ({yil}). <i>{title}</i>. Nobel Akademik Yayıncılık."
+        return f"{au} ({ed}). ({yil}). <i>{title}</i>{ek}. Nobel Akademik Yayıncılık."
     if p["slug"] == "neden-dusunmeliyiz":
         if tr:
             return (f"{au} ({yil}). <i>{title}</i> (N. P. Boyacı, K. Gülenç & M. H. Arıtürk, Çev.). "
                     "Dinozor Çocuk. (Özgün eser 2012)")
-        return (f"{au} ({yil}). <i>{title}</i> (N. P. Boyacı, K. Gülenç, & M. H. Arıtürk, Trans.). "
+        return (f"{au} ({yil}). <i>{title}</i>{ek} (N. P. Boyacı, K. Gülenç, & M. H. Arıtürk, Trans.). "
                 "Dinozor Çocuk. (Original work published 2012)")
     if p["slug"] == "iklim-krizindeki-etik-guclukler":
         if tr:
             return (f"{au} ({yil}). {title} (M. H. Arıtürk, Çev.). E. Cengiz & C. A. Cengiz (Ed.), "
                     "<i>İklim Krizi Üzerine Felsefi Yaklaşımlar</i> içinde (ss. 275–291). Nobel Bilimsel Eserler.")
-        return (f"{au} ({yil}). {title} (M. H. Arıtürk, Trans.). In E. Cengiz & C. A. Cengiz (Eds.), "
+        return (f"{au} ({yil}). {title}{ek} (M. H. Arıtürk, Trans.). In E. Cengiz & C. A. Cengiz (Eds.), "
                 "<i>İklim Krizi Üzerine Felsefi Yaklaşımlar</i> (pp. 275–291). Nobel Bilimsel Eserler.")
     raise ValueError(p["slug"])
 

@@ -1,5 +1,5 @@
 ---
-description: "Arıtürk, M. H. (2022). Bulut Atlası'nda Bengi Dönüş ve Güç İstenci: Yinelenen Yaşamlar, Yinelenen Zamanlar. In E. Cengiz & M. H. Arıtürk (Eds.), Edebiyatın Felsefi Yüzleri (pp. 191–209). Nobel Akademik Yayıncılık."
+description: "Arıtürk, M. H. (2022). Bulut Atlası'nda Bengi Dönüş ve Güç İstenci: Yinelenen Yaşamlar, Yinelenen Zamanlar [Eternal Recurrence and Will to Power in Cloud…"
 translationKey: yayin-bulut-atlasi
 title: "Bulut Atlası'nda Bengi Dönüş ve Güç İstenci: Yinelenen Yaşamlar, Yinelenen Zamanlar"
 authors:
@@ -12,7 +12,7 @@ publication:
 tags:
   - "Book Chapter"
 featured: false
-apa: "Arıtürk, M. H. (2022). Bulut Atlası'nda Bengi Dönüş ve Güç İstenci: Yinelenen Yaşamlar, Yinelenen Zamanlar. In E. Cengiz & M. H. Arıtürk (Eds.), <i>Edebiyatın Felsefi Yüzleri</i> (pp. 191–209). Nobel Akademik Yayıncılık."
+apa: "Arıtürk, M. H. (2022). Bulut Atlası'nda Bengi Dönüş ve Güç İstenci: Yinelenen Yaşamlar, Yinelenen Zamanlar [Eternal Recurrence and Will to Power in Cloud Atlas: Recurring Lives, Recurring Times]. In E. Cengiz & M. H. Arıtürk (Eds.), <i>Edebiyatın Felsefi Yüzleri</i> (pp. 191–209). Nobel Akademik Yayıncılık."
 scholar:
   - ["citation_title", "Bulut Atlası'nda Bengi Dönüş ve Güç İstenci: Yinelenen Yaşamlar, Yinelenen Zamanlar"]
   - ["citation_author", "Arıtürk, Mete Han"]
@@ -21,6 +21,14 @@ scholar:
   - ["citation_publisher", "Nobel Akademik Yayıncılık"]
   - ["citation_firstpage", "191"]
   - ["citation_lastpage", "209"]
+  - ["citation_pdf_url", "https://metehanariturk.com/yayin/bulut-atlasi.pdf"]
+links:
+  - type: pdf
+    url: /yayin/bulut-atlasi.pdf
 ---
+
+*English title:* Eternal Recurrence and Will to Power in Cloud Atlas: Recurring Lives, Recurring Times
+
+[Download the Full Text (PDF)](/yayin/bulut-atlasi.pdf)
 
 Citations: 1

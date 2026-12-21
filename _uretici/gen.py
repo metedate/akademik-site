@@ -68,8 +68,10 @@ def pub_page(p, lang):
                 body.append(f"## {h}\n\n{txt}" + (f"\n\n*{kh}:* {kw}" if kw else ""))
     if os.path.exists(pdf):
         body.append(f"[{'Tam Metni PDF Olarak İndir' if lang == 'tr' else 'Download the Full Text (PDF)'}](/yayin/{p['slug']}.pdf)")
-    if p.get("alt_en") and lang == "en":
-        body.append(f"English title: *{p['alt_en']}*")
+    if p.get("en_title") and lang == "en":
+        body.insert(0, f"*English title:* {p['en_title']}")
+    if p.get("ozet"):
+        body.insert(0, "Bu çalışmanın yalnız özeti yayımlanmıştır (kongre özet kitabı)." if lang == "tr" else "Only the abstract of this paper was published (conference book of abstracts).")
     if p.get("cites"):
         body.append(f"Atıf Sayısı: {p['cites']}" if lang == "tr" else f"Citations: {p['cites']}")
     return f"""---
@@ -88,7 +90,7 @@ apa: {q(apa(p, lang))}
 
 {chr(10).join(x + chr(10) for x in body)}"""
 
-AUTH_FULL = {ME: "Arıtürk, Mete Han", "Ahmet Göçen": "Göçen, Ahmet", "Mohammad Alhanahnah": "Alhanahnah, Mohammad",
+AUTH_FULL = {ME: "Arıtürk, Mete Han", "Ahmet Göçen": "Göçen, Ahmet", "Mohannad Alhanahnah": "Alhanahnah, Mohannad",
   "Mehmet Büyüktuncay": "Büyüktuncay, Mehmet", "Kurtul Gülenç": "Gülenç, Kurtul", "Emine Cengiz": "Cengiz, Emine",
   "Sara Stanley": "Stanley, Sara", "Matheus de Vilhena Moraes": "Moraes, Matheus de Vilhena", "Ceren Boyacı": "Boyacı, Ceren"}
 def bib(p):
@@ -120,9 +122,7 @@ def bib(p):
 T = {
  "tr": dict(
    home_research_title="Çalışmalarım",
-   research="""Toplum ve siyaset felsefesi üzerine çalışıyorum. Doktora tezimden bu yana en çok Axel Honneth'in tanınma kuramıyla ve eleştirel teorinin Hegel'e uzanan kökleriyle uğraşıyorum. Machiavelli, Hobbes ve Rousseau üzerine yazdıklarım modern siyaset düşüncesinin meşruiyet ve özgürlük sorunlarına bağlanır. Teknoloji felsefesi ve çocukluk felsefesi de 2014'ten beri yazdığım iki alan.
-
-Dokuz Eylül Üniversitesi Felsefe Bölümü'nde on iki yıl (2012–2024) araştırma görevlisi ve doktor öğretim üyesi olarak çalıştım. 2024'ten beri Afyon Kocatepe Üniversitesi Felsefe Bölümü'ndeyim.""",
+   research="""Toplum ve siyaset felsefesi üzerine çalışıyorum. Doktora tezimden bu yana en çok Axel Honneth'in tanınma kuramıyla ve eleştirel teorinin Hegel'e uzanan kökleriyle uğraşıyorum. Machiavelli, Hobbes ve Rousseau üzerine yazdıklarım modern siyaset düşüncesinin meşruiyet ve özgürlük sorunlarına bağlanır. Teknoloji felsefesi ve çocukluk felsefesi de 2014'ten beri yazdığım iki alan.""",
    stats_title="Atıflar", stats_text="Sayılar Aralık 2026 itibarıyladır.",
    s1="Toplam Atıf", s2="h-indeksi", s3="i10-indeksi", s4="Atıf Alan Yayın",
    featured="Öne Çıkan Yayınlar", recent="Son Yayınlar", all_pubs="Tüm Yayınlar",
@@ -135,15 +135,13 @@ Dokuz Eylül Üniversitesi Felsefe Bölümü'nde on iki yıl (2012–2024) araş
  ),
  "en": dict(
    home_research_title="Research",
-   research="""I work on social and political philosophy. Since my doctoral dissertation, most of my work has dealt with Axel Honneth's theory of recognition and with the Hegelian roots of critical theory. My writing on Machiavelli, Hobbes and Rousseau takes up the problems of legitimacy and freedom in modern political thought. Philosophy of technology and philosophy of childhood are two further fields I have been writing in since 2014.
-
-I spent twelve years (2012–2024) at the Department of Philosophy of Dokuz Eylül University, first as a research assistant and then as an assistant professor. I have been at Afyon Kocatepe University since 2024.""",
+   research="""I work on social and political philosophy. Since my doctoral dissertation, most of my work has dealt with Axel Honneth's theory of recognition and with the Hegelian roots of critical theory. My writing on Machiavelli, Hobbes and Rousseau takes up the problems of legitimacy and freedom in modern political thought. Philosophy of technology and philosophy of childhood are two further fields I have been writing in since 2014.""",
    stats_title="Citations", stats_text="Figures as of December 2026.",
    s1="Total Citations", s2="h-index", s3="i10-index", s4="Cited Works",
    featured="Selected Publications", recent="Recent Publications", all_pubs="All Publications",
    contact="Contact", visit="Address", connect="Profiles",
-   addr=["Department of Philosophy", "Faculty of Science and Letters", "Afyon Kocatepe University", "Ahmet Necdet Sezer Campus, Gazlıgöl Yolu", "03200 Afyonkarahisar, Türkiye"],
-   pubs_title="Publications", sec=dict(makale="Journal Articles", bolum="Book Chapters and Encyclopedia Entries", editorluk="Edited Volume", ceviri="Translations", bildiri="Conference papers", tez="Theses"),
+   addr=["Department of Philosophy", "Faculty of Science and Letters", "Afyon Kocatepe University", "Education Building 2", "Ahmet Necdet Sezer Campus, Gazlıgöl Yolu", "03200 Afyonkarahisar, Türkiye"],
+   pubs_title="Publications", sec=dict(makale="Journal Articles", bolum="Book Chapters and Encyclopedia Entries", editorluk="Edited Volume", ceviri="Translations", bildiri="Conference Papers", tez="Theses"),
    cv_title="CV", awards="Awards", langs="Languages", lang_lines="**English:** YDS 96.25 (2022)<br>**German:** Academic Reading Proficiency (Six Semesters of Language Study)<br>**Latin:** Basic (Two Semesters of Language Study)", talks_title="Talks",
    menu=[("Home", "/", 10), ("Publications", "publications/", 20), ("Talks", "talks/", 30), ("CV", "cv/", 40), ("Contact", "contact/", 50)],
    pubs_slug="publications", cv_slug="cv", talks_slug="talks",
@@ -225,6 +223,9 @@ sections:
       filters:
         folders:
           - {t['pubs_slug']}
+        tags:
+          - {q(CAT[lang]['makale'])}
+          - {q(CAT[lang]['bolum'])}
       archive:
         enable: true
         text: {q(t['all_pubs'])}

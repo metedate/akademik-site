@@ -28,15 +28,25 @@ for rel, d in D.items():
     p = os.path.join(C, rel)
     if os.path.exists(p): koy(p, d)
     else: print("yok:", rel)
-# Yayın sayfaları: açıklama = düz APA künyesi
+# Yayın sayfaları: açıklama = özetin başı (o dilde varsa), yoksa kısaltılmış düz APA künyesi
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from ozetler import OZ
+def kisalt(t, n=158):
+    t = " ".join(t.split())
+    if len(t) <= n: return t
+    cut = t[:n].rsplit(" ", 1)[0].rstrip(",;:")
+    return cut + "…"
 for lang, sec in (("tr", "yayinlar"), ("en", "publications")):
     base = os.path.join(C, lang, sec)
     for d in os.listdir(base):
         p = os.path.join(base, d, "index.md")
         if not os.path.exists(p): continue
         s = open(p, encoding="utf-8").read()
+        oz = OZ.get(d, {}).get(lang)
+        if oz:
+            koy(p, kisalt(oz.split("\n\n")[0])); continue
         m = re.search(r'^apa: (".*")$', s, flags=re.M)
-        if m: koy(p, re.sub(r"<[^>]+>", "", json.loads(m.group(1))))
+        if m: koy(p, kisalt(re.sub(r"<[^>]+>", "", json.loads(m.group(1)))))
 print("ok")
 # Bilgi sayfalarında tarih, okuma süresi ve paylaş düğmeleri olmasın
 for rel in ("tr/iletisim/index.md", "en/contact/index.md", "tr/dersler/index.md", "en/courses/index.md",

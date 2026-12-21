@@ -34,3 +34,6 @@
 - {id: cookie_learn, translation: Learn More}
 - {id: poweredby_button, translation: Build Yours →}
 - {id: scroll_to_content, translation: Scroll to Content}
+- {id: about_me, translation: About}
+- {id: interests, translation: Research Interests}
+- {id: education, translation: Education}

@@ -13,6 +13,7 @@ date: 2026-12-20
 Department of Philosophy  
 Faculty of Science and Letters  
 Afyon Kocatepe University  
+Education Building 2, Room 209  
 Ahmet Necdet Sezer Campus, Gazlıgöl Yolu  
 03200 Afyonkarahisar, Türkiye
 
@@ -25,7 +26,7 @@ Ahmet Necdet Sezer Campus, Gazlıgöl Yolu
 - Wednesday 12:00–13:00
 - Thursday 12:00–13:00
 
-You are welcome to visit my office at these times. For another time, please write to me by e-mail first.
+You are welcome to visit my office (Room 209) at these times. For another time, please write to me by e-mail first.
 
 ## Map
 
@@ -41,4 +42,4 @@ You are welcome to visit my office at these times. For another time, please writ
 - [Academia.edu](https://afyonkocatepe.academia.edu/metehanariturk)
 - [Web of Science (ResearcherID R-9282-2018)](https://www.webofscience.com/wos/author/record/R-9282-2018)
 - [Scopus (57194588795)](https://www.scopus.com/authid/detail.uri?authorId=57194588795)
-- [YÖK Academic](https://akademik.yok.gov.tr/AkademikArama/AkademisyenGorevOgrenimBilgileri?islem=direct&authorId=290DCA069405659D)
+- [YÖK Academic](https://akademik.yok.gov.tr/academician-details?authorGuidId=290DCA069405659D)

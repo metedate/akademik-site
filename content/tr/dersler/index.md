@@ -12,20 +12,20 @@ date: 2026-12-20
 
 | Kod | Ders | Düzey | T+U | AKTS |
 |---|---|---|---|---|
-| FEL207 | Varlık Felsefesi | Lisans, 2. sınıf, zorunlu | 3+0 | 5 |
+| FEL207 | Varlık Felsefesi | Lisans, 2. Sınıf, Zorunlu | 3+0 | 5 |
 | SD207 | Metin Okuma ve Anlama I | Lisans, Seçmeli | 3+0 | 4 |
 | FEL307 | Felsefe Semineri I | Lisans, Zorunlu | 3+0 | 5 |
 | FEL321 | Felsefede Ütopyalar ve Distopyalar | Lisans, Seçmeli | 3+0 | 5 |
-| FEL403 | Bitirme Projesi I | Lisans, 4. sınıf, zorunlu | 0+2 | 6 |
+| FEL403 | Bitirme Projesi I | Lisans, 4. Sınıf, Zorunlu | 0+2 | 6 |
 | FEL423 | Teknoloji ve Felsefe | Lisans, Seçmeli | 3+0 | 6 |
-| FEL-709 | Bilimsel Araştırma Yöntemleri ve Yayın Etiği | Yüksek Lisans, Zorunlu | 3+0 | 5 |
+| FEL709 | Bilimsel Araştırma Yöntemleri ve Yayın Etiği | Yüksek Lisans, Zorunlu | 3+0 | 5 |
 
 ## Görüşme Saatleri
 
 - Çarşamba 12.00–13.00
 - Perşembe 12.00–13.00
 
-Görüşme için bu saatlerde odama gelebilir ya da mariturk@aku.edu.tr adresine yazabilirsiniz.
+Görüşme için bu saatlerde 209 numaralı odama gelebilir ya da mariturk@aku.edu.tr adresine yazabilirsiniz.
 
 ## Ders Notları
 

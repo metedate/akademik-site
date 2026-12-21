@@ -1,5 +1,5 @@
 ---
-description: "Arıtürk, M. H. (2020). Çocukluk Kavramının Düşünsel Temelleri. In L. Eraslan (Ed.), Çocukluk Sosyolojisi (pp. 80–101). Anadolu Üniversitesi Yayınları."
+description: "Arıtürk, M. H. (2020). Çocukluk Kavramının Düşünsel Temelleri [The Intellectual Foundations of the Concept of Childhood]. In L. Eraslan (Ed.), Çocukluk…"
 translationKey: yayin-cocukluk-kavraminin-dusunsel-temelleri
 title: "Çocukluk Kavramının Düşünsel Temelleri"
 authors:
@@ -12,7 +12,7 @@ publication:
 tags:
   - "Book Chapter"
 featured: false
-apa: "Arıtürk, M. H. (2020). Çocukluk Kavramının Düşünsel Temelleri. In L. Eraslan (Ed.), <i>Çocukluk Sosyolojisi</i> (pp. 80–101). Anadolu Üniversitesi Yayınları."
+apa: "Arıtürk, M. H. (2020). Çocukluk Kavramının Düşünsel Temelleri [The Intellectual Foundations of the Concept of Childhood]. In L. Eraslan (Ed.), <i>Çocukluk Sosyolojisi</i> (pp. 80–101). Anadolu Üniversitesi Yayınları."
 scholar:
   - ["citation_title", "Çocukluk Kavramının Düşünsel Temelleri"]
   - ["citation_author", "Arıtürk, Mete Han"]
@@ -26,6 +26,8 @@ links:
   - type: pdf
     url: /yayin/cocukluk-kavraminin-dusunsel-temelleri.pdf
 ---
+
+*English title:* The Intellectual Foundations of the Concept of Childhood
 
 [Download the Full Text (PDF)](/yayin/cocukluk-kavraminin-dusunsel-temelleri.pdf)
 

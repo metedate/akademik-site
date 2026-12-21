@@ -1,5 +1,5 @@
 ---
-description: "Arıtürk, M. H. (2020). Normatif Felsefeden Real-Politiğe: Machiavelli. K. Gülenç & K. Mutluer (Ed.), Patikalar ve Yollar: Felsefe Araştırmaları I içinde (ss. 31–57). Sentez Yayıncılık."
+description: "Arıtürk, M. H. (2020). Normatif Felsefeden Real-Politiğe: Machiavelli. K. Gülenç & K. Mutluer (Ed.), Patikalar ve Yollar: Felsefe Araştırmaları I içinde (ss.…"
 translationKey: yayin-normatif-felsefeden-real-politige
 title: "Normatif Felsefeden Real-Politiğe: Machiavelli"
 authors:
@@ -21,5 +21,10 @@ scholar:
   - ["citation_publisher", "Sentez Yayıncılık"]
   - ["citation_firstpage", "31"]
   - ["citation_lastpage", "57"]
+  - ["citation_pdf_url", "https://metehanariturk.com/yayin/normatif-felsefeden-real-politige.pdf"]
+links:
+  - type: pdf
+    url: /yayin/normatif-felsefeden-real-politige.pdf
 ---
 
+[Tam Metni PDF Olarak İndir](/yayin/normatif-felsefeden-real-politige.pdf)

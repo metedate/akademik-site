@@ -19,10 +19,10 @@ links:
     url: https://philpeople.org/profiles/mete-han-ariturk
 
 interests:
-  - Toplum ve siyaset felsefesi
-  - Eleştirel teori ve tanınma
-  - Teknoloji felsefesi
-  - Çocukluk felsefesi
+  - Toplum ve Siyaset Felsefesi
+  - Eleştirel Teori ve Tanınma
+  - Teknoloji Felsefesi
+  - Çocukluk Felsefesi
 
 education:
   - degree: Doktora, Felsefe
@@ -74,10 +74,10 @@ experience:
 languages:
   - name: Türkçe
     level: 5
-    label: Ana dil
+    label: Ana Dil
   - name: İngilizce
     level: 5
-    label: İleri düzey
+    label: İleri Düzey
 
 awards:
   - title: Uluslararası Bilimsel Yayınları Teşvik (UBYT) Ödülü

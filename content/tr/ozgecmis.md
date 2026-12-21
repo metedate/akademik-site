@@ -26,6 +26,9 @@ sections:
       text: |-
 
         ## Ayrıntılı Özgeçmiş
+
+        [Özgeçmişi PDF Olarak İndir](/cv/Mete_Han_Ariturk_Ozgecmis.pdf)
+
         <details class="cv-detay"><summary>Akademik Görevler</summary>
 
         - Doçent, Afyon Kocatepe Üniversitesi, Fen-Edebiyat Fakültesi, Felsefe Bölümü (2026–)
@@ -76,8 +79,10 @@ sections:
         - Axel Honneth'in Toplum ve Politika Felsefesinde Tanınma Kavramı, 2. Ulusal Çağdaş Siyaset Felsefesi Sempozyumu (2018)
         - Is Human Emancipation Through Technology Possible? (Kurtul Gülenç ile), 23rd Days of Frane Petrić, Cres (2014)
 
+        Bildirilerin tam listesi ve metinleri [Yayınlar](/yayinlar/#bildiri) sayfasındadır.
+
         </details>
-        <details class="cv-detay"><summary>Davetli Konuşmalar</summary>
+        <details class="cv-detay"><summary>Seçilmiş Davetli Konuşmalar</summary>
 
         - Mutlak Ötekiden Trajik Öncüye: Honneth'in Hobbes Okumasında Conatus ve Tanınma Diyalektiği, Politik Felsefe Günleri 6: Çağımız ve Thomas Hobbes, MSGSÜ ve İstanbul Üniversitesi (2026)
         - The Normative Reconstruction of Freedom: Honneth's Dialogue with Hegel on the Ethical State, 35th International Hegel Congress, Tiflis (2024)
@@ -88,9 +93,9 @@ sections:
         - Öznelerarasılık Bağlamında Axel Honneth'in Tanınma Kuramı, 9. İzmir Felsefe Günleri (2021)
         - Machiavelli'nin Politika Felsefesinde Güvenlik ve Özgürlük Dikotomisi, 2. Aeneas Sanat ve Felsefe Günleri (2018)
 
-        </details>
+        Bütün konuşmalar [Konuşmalar](/konusmalar/) sayfasındadır.
 
-        [Özgeçmişi PDF Olarak İndir](/cv/Mete_Han_Ariturk_Ozgecmis.pdf)
+        </details>
     design:
       columns: '1'
 ---
