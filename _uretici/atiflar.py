@@ -82,10 +82,10 @@ assert set(SLUG) == set(W) and set(SLUG.values()) <= SLUGS
 T = {
  "tr": dict(slug="atiflar", title="Atıflar", lead="Yayınlarıma yapılan atıfları yıllara göre burada topluyorum. Her künyenin altında hangi çalışmama atıf yapıldığı yazıyor. Liste Aralık 2026 itibarıyladır.",
             s=["Toplam Atıf", "h-indeksi", "i10-indeksi", "Atıf Alan Çalışma", "Atıf Yapan Yayın"], peryear="Yıllara Göre Atıflar",
-            cited="Atıf Yapılan Çalışma", pdf="Atıf Sayfası (PDF)", src="Kaynak", dist="Atıf Yapan Yayınların Dağılımı", bylang="Dile Göre", bynit="Niteliğe Göre", bywork="En Çok Atıf Alan Çalışmalar", rest="Diğer {} Çalışma", n=lambda c: f"{c} atıf"),
+            cited="Atıf Yapılan Çalışma", pdf="Atıf Sayfası (PDF)", src="Kaynak", dist="Atıf Yapan Yayınların Dağılımı", bylang="Dile Göre", bytype="Türe Göre", bynit="Niteliğe Göre", bywork="En Çok Atıf Alan Çalışmalar", rest="Diğer {} Çalışma", n=lambda c: f"{c} atıf"),
  "en": dict(slug="citations", title="Citations", lead="This page lists the works that cite my publications, grouped by year. Under each reference you can see which of my works it cites. The list is current as of December 2026.",
             s=["Total Citations", "h-index", "i10-index", "Cited Works", "Citing Publications"], peryear="Citations by Year",
-            cited="Cites", pdf="Citing Pages (PDF)", src="Source", dist="Citing Publications at a Glance", bylang="By Language", bynit="By Index and Type", bywork="Most Cited Works", rest="{} Other Works", n=lambda c: f"{c} citation" + ("" if c == 1 else "s")),
+            cited="Cites", pdf="Citing Pages (PDF)", src="Source", dist="Citing Publications at a Glance", bylang="By Language", bytype="By Type", bynit="By Index and Type", bywork="Most Cited Works", rest="{} Other Works", n=lambda c: f"{c} citation" + ("" if c == 1 else "s")),
 }
 CSS = """<style>
 .cit-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(9rem,1fr));gap:1rem;margin:1.5rem 0 2rem}
@@ -129,7 +129,7 @@ for lang, t in T.items():
     base = "/yayinlar/" if lang == "tr" else "/en/publications/"
     top = [(x, n) for x, n in WC if n >= 4]; rest = [n for x, n in WC if n < 4]
     wn = [f'<a href="{base}{SLUG[x]}/" title="{html.escape(W[x])}">{html.escape(kisa(W[x]), quote=False)}</a>' for x, _ in top] + [t["rest"].format(len(rest))]
-    out.append('<div class="cit-pies">' + pasta(t["bylang"], LANGS[lang], DIL) + pasta(t["bynit"], NITS[lang], NIT, PAL8)
+    out.append('<div class="cit-pies">' + pasta(t["bylang"], LANGS[lang], DIL) + pasta(t["bytype"], TYPES[lang], TUR)
                + pasta(t["bywork"], wn, [n for _, n in top] + [sum(rest)]) + '</div>')
     for y in sorted(years, reverse=True):
         out.append(f'\n## {y} ({t["n"](counts[y])}) {{#y{y}}}\n')
