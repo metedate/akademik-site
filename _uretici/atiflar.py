@@ -27,8 +27,6 @@ LANGS = {"tr": ["Türkçe", "İngilizce", "Portekizce", "Endonezce", "Rusça"],
          "en": ["Turkish", "English", "Portuguese", "Indonesian", "Russian"]}
 TYPES = {"tr": ["Makale", "Yüksek Lisans Tezi", "Doktora Tezi", "Kitap ve Kitap Bölümü", "Bildiri ve Diğer", "Web Sitesi"],
          "en": ["Articles", "Master's Theses", "PhD Theses", "Books and Chapters", "Papers and Other", "Websites"]}
-# Türü kaynakta yazmayan SOBİAD tez kayıtları: şimdilik yüksek lisans sayılır
-TEZ_BELIRSIZ = ("Bardakçı, R. N. (2025)", "Gargalık, E. (2025)")
 NITS = {"tr": ["SSCI / AHCI", "ESCI", "Scopus", "TR Dizin", "Doktora Tezi", "Yüksek Lisans Tezi", "Kitap ve Kitap Bölümü", "Diğer"],
         "en": ["SSCI / AHCI", "ESCI", "Scopus", "TR Dizin", "PhD Theses", "Master's Theses", "Books and Chapters", "Other"]}
 def kisa(t):
