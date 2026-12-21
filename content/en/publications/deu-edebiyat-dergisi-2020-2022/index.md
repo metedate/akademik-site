@@ -4,7 +4,7 @@ translationKey: yayin-deu-edebiyat-dergisi-2020-2022
 title: "Dokuz Eylül University Journal of Humanities (Vols. 7–9, 2020–2022)"
 authors:
   - "me"
-date: "2022-12-31"
+date: "2022-01-01"
 publication_types: ["periodical"]
 publication:
   name: "Assistant editor. Dokuz Eylül University Publications"

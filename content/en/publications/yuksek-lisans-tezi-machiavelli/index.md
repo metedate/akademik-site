@@ -7,7 +7,7 @@ authors:
 date: "2015-07-10"
 publication_types: ["thesis"]
 publication:
-  name: "MA thesis, Dokuz Eylül University, Graduate School of Social Sciences (advisor: Assoc. Prof. Kurtul Gülenç)"
+  name: "MA thesis, Dokuz Eylül University, Graduate School of Social Sciences (Advisor: Assoc. Prof. Kurtul Gülenç)"
 tags:
   - "Thesis"
 featured: false

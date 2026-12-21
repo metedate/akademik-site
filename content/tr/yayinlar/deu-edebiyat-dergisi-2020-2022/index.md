@@ -4,7 +4,7 @@ translationKey: yayin-deu-edebiyat-dergisi-2020-2022
 title: "Dokuz Eylül Üniversitesi Edebiyat Fakültesi Dergisi (Cilt 7–9, 2020–2022)"
 authors:
   - "me"
-date: "2022-12-31"
+date: "2022-01-01"
 publication_types: ["periodical"]
 publication:
   name: "Yardımcı editör. Dokuz Eylül Üniversitesi Yayınları"
