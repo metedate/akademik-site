@@ -6,9 +6,11 @@ from atif_en import en as apa_en
 from pubs import PUBS
 from baslik import kunye
 import json
-KAYIT = {}
+KAYIT, SRC = {}, {}
 def nk(a): return re.sub(r"\W", "", a.lower())[:120]
 for r in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "atif_kayit.json"), encoding="utf-8")):
+    if r.get("src"):
+        SRC.setdefault(nk(r["apa"]), r["src"])
     if os.path.exists(os.path.join(sys.argv[1], "static/atif", r["k"] + ".pdf")):
         KAYIT.setdefault(nk(r["apa"]), []).append(r["k"])
 SITE = sys.argv[1]
@@ -19,12 +21,46 @@ def key(s):
 def linkify(t):
     t = html.escape(t, quote=False)
     return re.sub(r'(https?://[^\s<]+?)(?=[.,]?(?:\s|$))', lambda m: f'<a href="{m.group(1)}" target="_blank" rel="noopener">{m.group(1)}</a>', t)
+LANGS = {"tr": ["Türkçe", "İngilizce", "Portekizce", "Endonezce", "Rusça"],
+         "en": ["Turkish", "English", "Portuguese", "Indonesian", "Russian"]}
+TYPES = {"tr": ["Makale", "Tez", "Kitap ve Kitap Bölümü", "Bildiri ve Diğer", "Web Sitesi"],
+         "en": ["Articles", "Theses", "Books and Chapters", "Papers and Other", "Websites"]}
+def dil(a):
+    if re.search(r"[А-Яа-я]", a): return 4
+    if re.search(r"Racionalidades|Papel do Design", a, re.I): return 2
+    if re.search(r"Budaya konsumerisme", a, re.I): return 3
+    m = re.match(r"^.*?\(\d{4}[^)]*\)\. (.*?)(?:[.?] [A-ZÇĞİÖŞÜ]|\[| \(Tez)", a)
+    ti = m.group(1) if m else a
+    if re.search(r"[çğıöşüÇĞİÖŞÜâî]", ti) or re.search(r"\b(ve|bir|üzerine|bağlamında)\b", ti, re.I): return 0
+    if re.search(r"\b(the|of|and|in|on|for|a)\b", ti, re.I): return 1
+    return 0
+def tur(a):
+    if re.search(r"Vikipedi|filmhafizasi|tesadernegi", a, re.I): return 4
+    if re.search(r"tezi,|thesis|\[Tez,|mestrado|dissertation", a, re.I): return 1
+    if re.search(r"Kongre|Congress|Sempozyum|bildiri|Vikipedi|Conference", a, re.I): return 3
+    if re.search(r" içinde|\(Eds?\.\)|\(Ed\.\)", a): return 2
+    if re.search(r", \(?\d+\)?(\(\d+\))?, (e?\d|\d+–)", a) or re.search(r", \(\d+\), ", a): return 0
+    if re.search(r"Dergisi|Journal|Review", a): return 0
+    return 2
 # yıl -> {apa: [eser]}
 years = {}
 for y, w, apa in R:
     years.setdefault(y, {}).setdefault(apa, []).append(w)
 total = len(R); pubs = sum(len(v) for v in years.values()); works = len({w for _, w, _ in R})
 counts = {y: sum(len(v) for v in d.values()) for y, d in years.items()}
+APAS = [a for d in years.values() for a in d]
+DIL = [0] * 5; TUR = [0] * 5
+for a in APAS:
+    DIL[dil(a)] += 1; TUR[tur(a)] += 1
+PAL = ["#60a5fa", "#f59e0b", "#34d399", "#f472b6", "#a78bfa"]
+def pasta(baslik, adlar, sayilar):
+    tot = sum(sayilar); acc = 0; seg = []
+    for i, n in enumerate(sayilar):
+        if not n: continue
+        seg.append(f"{PAL[i]} {acc/tot*360:.1f}deg {(acc+n)/tot*360:.1f}deg"); acc += n
+    leg = "".join(f'<li><i style="background:{PAL[i]}"></i>{adlar[i]} <b>{n}</b> <span>(%{n/tot*100:.0f})</span></li>' for i, n in enumerate(sayilar) if n)
+    return f'<figure class="cit-pie"><div class="d" style="background:conic-gradient({", ".join(seg)})"><span>{tot}</span></div><figcaption><strong>{baslik}</strong><ul>{leg}</ul></figcaption></figure>'
+
 STATS = dict(h=7, i10=5)
 # atıf alan eser -> yayın sayfası
 SLUG = dict(ayd="klu-ansiklopedi-maddeleri", mef="marcuse-mefisto", cf="cocukluk-felsefesi", hab="habermas-gadamer",
@@ -37,10 +73,10 @@ assert set(SLUG) == set(W) and set(SLUG.values()) <= SLUGS
 T = {
  "tr": dict(slug="atiflar", title="Atıflar", lead="Yayınlarıma yapılan atıfları yıllara göre burada topluyorum. Her künyenin altında hangi çalışmama atıf yapıldığı yazıyor. Liste Aralık 2026 itibarıyladır.",
             s=["Toplam Atıf", "h-indeksi", "i10-indeksi", "Atıf Alan Çalışma", "Atıf Yapan Yayın"], peryear="Yıllara Göre Atıflar",
-            cited="Atıf Yapılan Çalışma", pdf="Atıf Sayfası (PDF)", n=lambda c: f"{c} atıf"),
+            cited="Atıf Yapılan Çalışma", pdf="Atıf Sayfası (PDF)", src="Kaynak", dist="Atıf Yapan Yayınların Dağılımı", bylang="Dile Göre", bytype="Türe Göre", n=lambda c: f"{c} atıf"),
  "en": dict(slug="citations", title="Citations", lead="This page lists the works that cite my publications, grouped by year. Under each reference you can see which of my works it cites. The list is current as of December 2026.",
             s=["Total Citations", "h-index", "i10-index", "Cited Works", "Citing Publications"], peryear="Citations by Year",
-            cited="Cites", pdf="Citing Pages (PDF)", n=lambda c: f"{c} citation" + ("" if c == 1 else "s")),
+            cited="Cites", pdf="Citing Pages (PDF)", src="Source", dist="Citing Publications at a Glance", bylang="By Language", bytype="By Type", n=lambda c: f"{c} citation" + ("" if c == 1 else "s")),
 }
 CSS = """<style>
 .cit-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(9rem,1fr));gap:1rem;margin:1.5rem 0 2rem}
@@ -51,6 +87,17 @@ CSS = """<style>
 .cit-bars .bar{height:.8rem;border-radius:.4rem;background:var(--color-primary-500,#3b82f6)}
 .cit-list{list-style:none;padding-left:0}
 .cit-list li{margin:0 0 1.1rem;padding-left:1.5rem;text-indent:-1.5rem;overflow-wrap:anywhere}
+.cit-pies{display:flex;flex-wrap:wrap;gap:2rem 3rem;margin:1rem 0 2.5rem}
+.cit-pie{display:flex;gap:1.25rem;align-items:center;margin:0}
+.cit-pie .d{width:8.5rem;height:8.5rem;border-radius:50%;display:grid;place-items:center;flex:none;-webkit-mask:radial-gradient(circle,transparent 52%,#000 53%);mask:radial-gradient(circle,transparent 52%,#000 53%)}
+.cit-pie .d span{display:none}
+.cit-pie ul{list-style:none;padding:0;margin:.4rem 0 0;font-size:.92em}
+.cit-pie li{margin:.15rem 0;display:flex;align-items:center;gap:.45rem}
+.cit-pie li i{width:.75rem;height:.75rem;border-radius:.2rem;display:inline-block}
+.cit-pie li span{opacity:.6}
+.cit-list .lnk{white-space:nowrap}
+.cit-list .lnk svg{display:inline-block!important;width:.95em!important;height:.95em!important;vertical-align:-.12em;margin:0 .25em 0 0!important}
+.cit-list .ln{display:block;text-indent:0;font-size:.9em;margin-top:.15rem}
 .cit-list .w{display:block;text-indent:0;font-size:.9em;opacity:.75;margin-top:.2rem}
 </style>"""
 for lang, t in T.items():
@@ -64,6 +111,9 @@ for lang, t in T.items():
     for y in sorted(counts, reverse=True):
         out.append(f'<div class="row"><a href="#y{y}">{y}</a><div class="bar" style="width:{counts[y]/mx*100:.0f}%"></div><span>{counts[y]}</span></div>')
     out.append('</div>')
+    out.append(f'\n## {t["dist"]}\n')
+    names = LANGS[lang]; tn = TYPES[lang]
+    out.append('<div class="cit-pies">' + pasta(t["bylang"], names, DIL) + pasta(t["bytype"], tn, TUR) + '</div>')
     for y in sorted(years, reverse=True):
         out.append(f'\n## {y} ({t["n"](counts[y])}) {{#y{y}}}\n')
         out.append('<ul class="cit-list">')
@@ -73,7 +123,12 @@ for lang, t in T.items():
             ref = kunye(apa)
             ref = ref if lang == "tr" else apa_en(ref)
             ks = list(dict.fromkeys(KAYIT.get(nk(apa), [])))
-            pdf = "".join(f' · <a href="/atif/{k}.pdf" target="_blank" rel="noopener">{t["pdf"]}</a>' for k in ks[:1])
+            u = SRC.get(nk(apa))
+            ZN = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>'
+            kay = f'<a class="lnk" href="{html.escape(u)}" target="_blank" rel="noopener">{ZN}{t["src"]}</a>' if u else ""
+            pdfs = [f'<a href="/atif/{k}.pdf" target="_blank" rel="noopener">{t["pdf"]}</a>' for k in ks[:1]]
+            parts = ([kay] if kay else []) + pdfs
+            pdf = ('</span><span class="ln">' + " · ".join(parts)) if parts else ""
             out.append(f'<li>{linkify(ref)}<span class="w">{t["cited"]}: <em>{ws}</em>{pdf}</span></li>')
         out.append('</ul>')
     p = os.path.join(SITE, f"content/{lang}/{t['slug']}/index.md")
