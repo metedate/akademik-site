@@ -1,103 +1,117 @@
 # Dersler sayfası (TR/EN). Kullanım: python3 -I _uretici/dersler.py SITE_DIR
-import os, sys
+# Her ders bir kart; "Notları Al" düğmesi yalnız o dersin notunu açar (okul e-postasına gelen kodla).
+# Not bağlantıları depoda değil, Cloudflare'deki NOTLAR değişkeninde durur: {"FEL207": "https://...", ...}
+import os, sys, json, html
 SITE = sys.argv[1]
-D = [  # kod, TR ad, EN ad, düzey, T+U, AKTS
- ("FEL207", "Varlık Felsefesi", "Philosophy of Being", "Lisans, 2. Sınıf, Zorunlu", "Undergraduate, 2nd Year, Compulsory", "3+0", 5),
- ("SD207", "Metin Okuma ve Anlama I", "Text Reading and Comprehension I", "Lisans, Seçmeli", "Undergraduate, Elective", "3+0", 4),
- ("FEL307", "Felsefe Semineri I", "Philosophy Seminar I", "Lisans, Zorunlu", "Undergraduate, Compulsory", "3+0", 5),
- ("FEL321", "Felsefede Ütopyalar ve Distopyalar", "Utopias and Dystopias in Philosophy", "Lisans, Seçmeli", "Undergraduate, Elective", "3+0", 5),
- ("FEL403", "Bitirme Projesi I", "Graduation Project I", "Lisans, 4. Sınıf, Zorunlu", "Undergraduate, 4th Year, Compulsory", "0+2", 6),
- ("FEL423", "Teknoloji ve Felsefe", "Technology and Philosophy", "Lisans, Seçmeli", "Undergraduate, Elective", "3+0", 6),
- ("FEL709", "Bilimsel Araştırma Yöntemleri ve Yayın Etiği", "Scientific Research Methods and Publication Ethics", "Yüksek Lisans, Zorunlu", "MA, Compulsory", "3+0", 5),
+D = [  # kod, TR ad, EN ad, TR düzey, EN düzey, T+U, AKTS
+ ("FEL207", "Varlık Felsefesi", "Philosophy of Being", "Lisans · 2. Sınıf · Zorunlu", "Undergraduate · 2nd Year · Compulsory", "3+0", 5),
+ ("SD207", "Metin Okuma ve Anlama I", "Text Reading and Comprehension I", "Lisans · Seçmeli", "Undergraduate · Elective", "3+0", 4),
+ ("FEL307", "Felsefe Semineri I", "Philosophy Seminar I", "Lisans · Zorunlu", "Undergraduate · Compulsory", "3+0", 5),
+ ("FEL321", "Felsefede Ütopyalar ve Distopyalar", "Utopias and Dystopias in Philosophy", "Lisans · Seçmeli", "Undergraduate · Elective", "3+0", 5),
+ ("FEL403", "Bitirme Projesi I", "Graduation Project I", "Lisans · 4. Sınıf · Zorunlu", "Undergraduate · 4th Year · Compulsory", "0+2", 6),
+ ("FEL423", "Teknoloji ve Felsefe", "Technology and Philosophy", "Lisans · Seçmeli", "Undergraduate · Elective", "3+0", 6),
+ ("FEL709", "Bilimsel Araştırma Yöntemleri ve Yayın Etiği", "Scientific Research Methods and Publication Ethics", "Yüksek Lisans · Zorunlu", "MA · Compulsory", "3+0", 5),
 ]
 T = {
- "tr": ("dersler", "Dersler", "2026–2027 güz döneminde Afyon Kocatepe Üniversitesi Felsefe Bölümü'nde verdiğim dersler aşağıda. Ders notlarını aşağıdaki bölümden, okul e-posta adresinizle alabilirsiniz.",
-        ["Kod", "Ders", "Düzey", "T+U", "AKTS"], "Görüşme Saatleri", ["Çarşamba 12.00–13.00", "Perşembe 12.00–13.00"],
-        "Görüşme için bu saatlerde 209 numaralı odama gelebilir ya da mariturk@aku.edu.tr adresine yazabilirsiniz."),
- "en": ("courses", "Courses", "These are the courses I teach in the Department of Philosophy at Afyon Kocatepe University in the 2026–2027 fall semester. Students can get the lecture notes below with their university e-mail address.",
-        ["Code", "Course", "Level", "T+P", "ECTS"], "Office Hours", ["Wednesday 12:00–13:00", "Thursday 12:00–13:00"],
-        "You can visit my office (Room 209) at these times or write to mariturk@aku.edu.tr."),
+ "tr": dict(slug="dersler", title="Dersler", akts="AKTS",
+   lead="2026–2027 güz döneminde Afyon Kocatepe Üniversitesi Felsefe Bölümü'nde verdiğim dersler aşağıda. Her dersin notunu, kartındaki düğmeden okul e-posta adresinizle alabilirsiniz.",
+   h_ders="Bu Dönemki Dersler", h_not="Ders Notları Nasıl Alınır?", al="Notları Al",
+   nasil="Notlar yalnız AKÜ öğrencilerine açık. Dersin kartındaki **Notları Al** düğmesine basın, okul e-posta adresinizi (ad.soyad@usr.aku.edu.tr) yazın ve adresinize gelen 6 haneli kodu girin. Yalnız o dersin notları açılır. Kod 10 dakika geçerlidir; bu süre içinde başka bir dersin notunu yeniden kod istemeden açabilirsiniz.",
+   hesap="Okul e-posta adresiniz yoksa [usrpostakayit.aku.edu.tr](https://usrpostakayit.aku.edu.tr/) adresinden alabilirsiniz. e-Devlet ile giriş yapıp formu doldurduğunuzda sistem ad.soyad@usr.aku.edu.tr biçiminde bir hesap açar; aynı adı taşıyan başka biri varsa adresin sonuna 1, 2 gibi bir sayı eklenir. Bu hesabı yalnız öğrenciliği süren öğrenciler alabilir.",
+   m=dict(eposta="Okul E-posta Adresiniz", kodgonder="Kod Gönder", kod="Doğrulama Kodu", dogrula="Notları Aç", kapat="Kapat",
+     ust="Notlar yalnız AKÜ öğrencilerine açık", alt="Okul e-posta adresinizi yazın, gelen 6 haneli kodla bu dersin notlarını açın.",
+     gonderildi="Kod gönderildi. Birkaç dakika içinde gelmezse spam (gereksiz) klasörüne bakın.",
+     alan="Yalnız @usr.aku.edu.tr uzantılı öğrenci adresleri kabul ediliyor.", yanlis="Kod yanlış ya da süresi dolmuş. Yeni kod isteyebilirsiniz.",
+     kapali="Not bölümü şu an hazırlanıyor.", hata="Bir sorun çıktı, biraz sonra yeniden deneyin.", bos="Bu dersin notu henüz eklenmedi.",
+     yedek="Kod hiç gelmezse mariturk@aku.edu.tr adresine okul e-postanızdan yazabilirsiniz.", dil="tr")),
+ "en": dict(slug="courses", title="Courses", akts="ECTS",
+   lead="These are the courses I teach in the Department of Philosophy at Afyon Kocatepe University in the 2026–2027 fall semester. Students can get the notes for each course from the button on its card, using their university e-mail address.",
+   h_ders="Courses This Semester", h_not="How to Get the Lecture Notes", al="Get Notes",
+   nasil="The notes are open to AKÜ students only. Press **Get Notes** on the course card, enter your university e-mail address (name.surname@usr.aku.edu.tr) and then the 6-digit code sent to it. Only the notes for that course are opened. The code is valid for 10 minutes; within that time you can open the notes for another course without requesting a new code.",
+   hesap="If you do not have a university e-mail address yet, you can get one at [usrpostakayit.aku.edu.tr](https://usrpostakayit.aku.edu.tr/). Sign in with e-Devlet and fill in the form, and the system creates an address in the form name.surname@usr.aku.edu.tr; if someone with the same name already has one, a number such as 1 or 2 is added. Only currently enrolled students can get this account.",
+   m=dict(eposta="University E-mail Address", kodgonder="Send Code", kod="Verification Code", dogrula="Open Notes", kapat="Close",
+     ust="The notes are open to AKÜ students only", alt="Enter your university e-mail address and open this course's notes with the 6-digit code sent to it.",
+     gonderildi="The code has been sent. If it does not arrive within a few minutes, check your spam folder.",
+     alan="Only student addresses ending in @usr.aku.edu.tr are accepted.", yanlis="The code is wrong or has expired. You can request a new one.",
+     kapali="The notes section is being prepared.", hata="Something went wrong. Please try again shortly.", bos="No notes have been added for this course yet.",
+     yedek="If the code never arrives, write to mariturk@aku.edu.tr from your university e-mail.", dil="en")),
 }
+KILIT = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>'
 
-NOTLAR = {
- "tr": dict(baslik="Ders Notları", aciklama="Notlar yalnız AKÜ öğrencilerine açık. Okul e-posta adresinizi (`ad.soyad@usr.aku.edu.tr`) yazın, adresinize gelen 6 haneli kodu girin.",
-   eposta="Okul E-posta Adresiniz", kodgonder="Kod Gönder", kod="Doğrulama Kodu", dogrula="Notları Aç",
-   gonderildi="Kod gönderildi. Birkaç dakika içinde gelmezse spam (gereksiz) klasörüne bakın.",
-   alan="Yalnız @usr.aku.edu.tr uzantılı öğrenci adresleri kabul ediliyor.", yanlis="Kod yanlış ya da süresi dolmuş. Yeni kod isteyebilirsiniz.",
-   kapali="Not bölümü şu an hazırlanıyor.", hata="Bir sorun çıktı, biraz sonra yeniden deneyin.", bos="Henüz not eklenmedi.",
-   yedek="Kod hiç gelmezse mariturk@aku.edu.tr adresine okul e-postanızdan yazabilirsiniz.",
-   hesap="Okul e-posta adresiniz yoksa [usrpostakayit.aku.edu.tr](https://usrpostakayit.aku.edu.tr/) adresinden alabilirsiniz. e-Devlet ile giriş yapıp formu doldurduğunuzda sistem `ad.soyad@usr.aku.edu.tr` biçiminde bir hesap açar; aynı adı taşıyan başka biri varsa adresin sonuna 1, 2 gibi bir sayı eklenir. Bu hesabı yalnız öğrenciliği süren öğrenciler alabilir.", dil="tr"),
- "en": dict(baslik="Lecture Notes", aciklama="The notes are open to AKÜ students only. Enter your university e-mail address (`name.surname@usr.aku.edu.tr`) and then the 6-digit code sent to it.",
-   eposta="University E-mail Address", kodgonder="Send Code", kod="Verification Code", dogrula="Open Notes",
-   gonderildi="The code has been sent. If it does not arrive within a few minutes, check your spam folder.",
-   alan="Only student addresses ending in @usr.aku.edu.tr are accepted.", yanlis="The code is wrong or has expired. You can request a new one.",
-   kapali="The notes section is being prepared.", hata="Something went wrong. Please try again shortly.", bos="No notes have been added yet.",
-   yedek="If the code never arrives, write to mariturk@aku.edu.tr from your university e-mail.",
-   hesap="If you do not have a university e-mail address yet, you can get one at [usrpostakayit.aku.edu.tr](https://usrpostakayit.aku.edu.tr/). Sign in with e-Devlet and fill in the form, and the system creates an address in the form name.surname@usr.aku.edu.tr; if someone with the same name already has one, a number such as 1 or 2 is added. Only currently enrolled students can get this account.", dil="en"),
-}
-def notlar_html(n):
+def kartlar(lang, t):
+    out = ['<div class="ders-grid">']
+    for k, tr, en, lt, le, tu, a in D:
+        ad = tr if lang == "tr" else en
+        out.append(f'<div class="ders-kart"><span class="ders-kod">{k}</span><p class="ders-ad">{html.escape(ad)}</p>'
+                   f'<p class="ders-alt">{lt if lang == "tr" else le}</p><p class="ders-alt ders-akts">{tu} · {a} {t["akts"]}</p>'
+                   f'<button type="button" class="ders-not" data-kod="{k}" data-ad="{html.escape(ad)}">{KILIT}<span>{t["al"]}</span></button></div>')
+    out.append('</div>')
+    return "\n".join(out)
+
+def pencere(m):
+    M = {k: m[k] for k in ("gonderildi", "alan", "yanlis", "kapali", "hata", "bos", "dogrula")}
     return f"""
-## {n['baslik']}
-
-{n['aciklama']}
-
-{n['hesap']}
-
-<div id="notlar" class="not-kutu" style="max-width:32rem">
-<form id="f1" style="display:flex;gap:.5rem;flex-wrap:wrap">
-<input id="ep" type="email" required autocomplete="email" placeholder="ad.soyad@usr.aku.edu.tr" aria-label="{n['eposta']}" style="flex:1;min-width:14rem;padding:.5rem;border-radius:6px;border:1px solid #555;background:transparent;color:inherit">
-<button type="submit" style="padding:.5rem 1rem;border-radius:6px;background:#2563eb;color:#fff">{n['kodgonder']}</button>
+<dialog id="not-pencere" class="not-pencere">
+<div class="np-ust"><p class="np-baslik" id="np-ad"></p><button type="button" class="np-kapat" aria-label="{m['kapat']}">&times;</button></div>
+<p class="np-bilgi"><strong>{m['ust']}</strong><br>{m['alt']}</p>
+<form id="f1" class="np-satir">
+<input id="ep" type="email" required autocomplete="email" placeholder="ad.soyad@usr.aku.edu.tr" aria-label="{m['eposta']}">
+<button type="submit">{m['kodgonder']}</button>
 </form>
-<form id="f2" style="display:none;gap:.5rem;flex-wrap:wrap;margin-top:.75rem">
-<input id="kd" inputmode="numeric" autocomplete="one-time-code" maxlength="6" placeholder="123456" aria-label="{n['kod']}" style="width:9rem;padding:.5rem;border-radius:6px;border:1px solid #555;background:transparent;color:inherit;letter-spacing:.2em">
-<button type="submit" style="padding:.5rem 1rem;border-radius:6px;background:#2563eb;color:#fff">{n['dogrula']}</button>
+<form id="f2" class="np-satir" style="display:none">
+<input id="kd" inputmode="numeric" autocomplete="one-time-code" maxlength="6" placeholder="123456" aria-label="{m['kod']}" style="max-width:9rem;letter-spacing:.2em">
+<button type="submit">{m['dogrula']}</button>
 </form>
-<p id="ms" role="status" style="margin-top:.75rem"></p>
-<ul id="ls"></ul>
-<p style="font-size:.9em;opacity:.8">{n['yedek']}</p>
-</div>
+<p id="ms" role="status" class="np-mesaj"></p>
+<ul id="ls" class="np-liste"></ul>
+<p class="np-yedek">{m['yedek']}</p>
+</dialog>
 <script>
 (function(){{
-var M={json.dumps({k:n[k] for k in ('gonderildi','alan','yanlis','kapali','hata','bos')}, ensure_ascii=False)};
-var f1=document.getElementById('f1'),f2=document.getElementById('f2'),ep=document.getElementById('ep'),kd=document.getElementById('kd'),ms=document.getElementById('ms'),ls=document.getElementById('ls');
+var M={json.dumps(M, ensure_ascii=False)},DIL="{m['dil']}";
+var dl=document.getElementById('not-pencere'),f1=document.getElementById('f1'),f2=document.getElementById('f2'),ep=document.getElementById('ep'),kd=document.getElementById('kd'),ms=document.getElementById('ms'),ls=document.getElementById('ls'),ad=document.getElementById('np-ad'),ders=null;
 function hata(h){{ms.textContent=M[h==='alan'?'alan':h==='kod'?'yanlis':h==='kapali'?'kapali':'hata'];}}
+function sakla(e,k){{try{{sessionStorage.setItem('notkod',JSON.stringify({{e:e,k:k,t:Date.now()}}));}}catch(x){{}}}}
+function oku(){{try{{var s=JSON.parse(sessionStorage.getItem('notkod')||'null');if(s&&Date.now()-s.t<9*60*1000)return s;}}catch(x){{}}return null;}}
+function goster(d){{ms.textContent='';ls.innerHTML='';if(!d.notlar.length){{ms.textContent=M.bos;}}
+ d.notlar.forEach(function(x){{var li=document.createElement('li'),a=document.createElement('a');a.href=x.url;a.textContent=x.ad||M.dogrula;a.target='_blank';a.rel='noopener';li.appendChild(a);ls.appendChild(li);}});
+ f1.style.display='none';f2.style.display='none';}}
+function dogrula(e,k,b){{return fetch('/api/dogrula',{{method:'POST',headers:{{'content-type':'application/json'}},body:JSON.stringify({{eposta:e,kod:k,ders:ders}})}})
+ .then(function(r){{return r.json();}}).then(function(d){{if(!d.tamam){{if(b)hata(d.hata);return false;}}sakla(e,k);goster(d);return true;}});}}
+function ac(kod,isim){{ders=kod;ad.textContent=kod+' · '+isim;ms.textContent='';ls.innerHTML='';f1.style.display='flex';f2.style.display='none';kd.value='';
+ dl.showModal();var s=oku();if(s){{ep.value=s.e;dogrula(s.e,s.k,false).then(function(ok){{if(!ok)ep.focus();}}).catch(function(){{}});}}else ep.focus();}}
+document.querySelectorAll('.ders-not').forEach(function(b){{b.addEventListener('click',function(){{ac(b.dataset.kod,b.dataset.ad);}});}});
+dl.querySelector('.np-kapat').addEventListener('click',function(){{dl.close();}});
+dl.addEventListener('click',function(e){{if(e.target===dl)dl.close();}});
 f1.addEventListener('submit',function(e){{e.preventDefault();var v=ep.value.trim().toLowerCase();
  if(!/@usr\\.aku\\.edu\\.tr$/.test(v)){{hata('alan');return;}}
- var b1=f1.querySelector('button');if(b1.disabled)return;b1.disabled=true;
- ms.textContent='…';
- fetch('/api/kod',{{method:'POST',headers:{{'content-type':'application/json'}},body:JSON.stringify({{eposta:v,dil:'{n['dil']}'}})}})
+ var b1=f1.querySelector('button');if(b1.disabled)return;b1.disabled=true;ms.textContent='…';
+ fetch('/api/kod',{{method:'POST',headers:{{'content-type':'application/json'}},body:JSON.stringify({{eposta:v,dil:DIL}})}})
  .then(function(r){{return r.json();}}).then(function(d){{if(d.tamam){{ms.textContent=M.gonderildi;f2.style.display='flex';kd.focus();}}else hata(d.hata);}}).catch(function(){{hata();}}).then(function(){{b1.disabled=false;}});}});
-f2.addEventListener('submit',function(e){{e.preventDefault();
- var b2=f2.querySelector('button');if(b2.disabled)return;b2.disabled=true;
- fetch('/api/dogrula',{{method:'POST',headers:{{'content-type':'application/json'}},body:JSON.stringify({{eposta:ep.value.trim().toLowerCase(),kod:kd.value.trim()}})}})
- .then(function(r){{return r.json();}}).then(function(d){{if(!d.tamam){{hata(d.hata);return;}}
-  ms.textContent='';ls.innerHTML='';if(!d.notlar.length){{ms.textContent=M.bos;}}
-  d.notlar.forEach(function(x){{var li=document.createElement('li'),a=document.createElement('a');a.href=x.url;a.textContent=x.ders;a.target='_blank';a.rel='noopener';li.appendChild(a);ls.appendChild(li);}});
-  f1.style.display='none';f2.style.display='none';}}).catch(function(){{hata();}}).then(function(){{b2.disabled=false;}});}});
+f2.addEventListener('submit',function(e){{e.preventDefault();var b2=f2.querySelector('button');if(b2.disabled)return;b2.disabled=true;
+ dogrula(ep.value.trim().toLowerCase(),kd.value.trim(),true).catch(function(){{hata();}}).then(function(){{b2.disabled=false;}});}});
 }})();
 </script>
 """
 
-import json
-for lang, (slug, title, lead, cols, oh, hours, ohtext) in T.items():
-    rows = "\n".join(f"| {k} | {(tr if lang=='tr' else en)} | {(lt if lang=='tr' else le)} | {tu} | {a} |" for k, tr, en, lt, le, tu, a in D)
+for lang, t in T.items():
     md = f"""---
-title: "{title}"
+title: "{t['title']}"
 date: 2026-12-20
 ---
 
-{lead}
+{t['lead']}
 
-| {' | '.join(cols)} |
-|---|---|---|---|---|
-{rows}
+## {t['h_ders']}
 
-## {oh}
+{kartlar(lang, t)}
 
-{chr(10).join('- ' + h for h in hours)}
+## {t['h_not']}
 
-{ohtext}
-""" + notlar_html(NOTLAR[lang])
-    p = os.path.join(SITE, f"content/{lang}/{slug}/index.md"); os.makedirs(os.path.dirname(p), exist_ok=True)
+{t['nasil']}
+
+{t['hesap']}
+""" + pencere(t["m"])
+    p = os.path.join(SITE, f"content/{lang}/{t['slug']}/index.md"); os.makedirs(os.path.dirname(p), exist_ok=True)
     open(p, "w", encoding="utf-8").write(md)
 print("ok")
