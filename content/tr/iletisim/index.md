@@ -3,7 +3,6 @@ show_date: false
 reading_time: false
 share: false
 description: "Mete Han Arıtürk ile iletişim: kurum adresi, e-posta, görüşme saatleri ve akademik profiller."
-translationKey: iletisim
 title: "İletişim"
 date: 2026-12-20
 profiller:
@@ -83,9 +82,9 @@ Bu saatlerde 209 numaralı odama gelebilirsiniz. Başka bir saat için önceden 
 
 ## Harita
 
-<iframe title="Harita" src="https://www.openstreetmap.org/export/embed.html?bbox=30.528445%2C38.8057352%2C30.540445000000002%2C38.813735199999996&layer=mapnik&marker=38.8097352%2C30.534445" style="width:100%;height:360px;border:0;border-radius:8px" loading="lazy"></iframe>
+<iframe title="Harita" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3108.9918798975505!2d30.531870075929312!3d38.80973935187044!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14cf17c539a6fd37%3A0x8f4bb325c1501606!2sAfyon%20Kocatepe%20%C3%9Cniversitesi%20Fen%20Edebiyat%20Fak%C3%BCltesi!5e0!3m2!1str!2str!4v1797876344690!5m2!1str!2str" style="width:100%;height:380px;border:0;border-radius:8px" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
 
-[Haritayı Büyük Aç](https://www.openstreetmap.org/?mlat=38.8097352&mlon=30.534445#map=17/38.8097352/30.534445)
+[Google Haritalar'da Aç](https://maps.google.com/?cid=10325543545415407110)
 
 ## Akademik Profiller
 
