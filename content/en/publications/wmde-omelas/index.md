@@ -35,6 +35,9 @@ ld_doi: "10.1007/s43681-026-01356-0"
 links:
   - type: doi
     url: https://doi.org/10.1007/s43681-026-01356-0
+  - type: site
+    url: https://link.springer.com/article/10.1007/s43681-026-01356-0
+    label: "Journal Page"
   - type: pdf
     url: /yayin/wmde-omelas.pdf
 ---
