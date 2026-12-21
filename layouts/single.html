@@ -72,7 +72,7 @@
       <div class="mt-4 mb-16">
       <div class="text-gray-500 dark:text-gray-300 text-sm flex items-center flex-wrap gap-y-2">
         {{- if $display_date | and (.Params.show_date | default true) -}}
-        <span class="mr-1">{{- if $is_pub -}}{{- (time $display_date).Year -}}{{- else -}}{{- (time $display_date) | time.Format (site.Params.hugoblox.locale.date_format | default ":date_long") -}}{{- end -}}</span>
+        <span class="mr-1">{{- if $is_pub -}}{{- with .Params.publication -}}{{- with .volume -}}{{ if eq $.Lang "tr" }}Cilt{{ else }}Vol.{{ end }} {{ . }}<span class="mx-1">·</span>{{- end -}}{{- with .issue -}}{{ if eq $.Lang "tr" }}Sayı{{ else }}No.{{ end }} {{ . }}<span class="mx-1">·</span>{{- end -}}{{- end -}}{{- (time $display_date).Year -}}{{- else -}}{{- (time $display_date) | time.Format (site.Params.hugoblox.locale.date_format | default ":date_long") -}}{{- end -}}</span>
         {{- if .Params.authors }}<span class="mx-1">·</span>{{ end -}}
         {{- end -}}
 
