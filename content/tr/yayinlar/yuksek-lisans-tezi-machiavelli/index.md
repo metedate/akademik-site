@@ -7,7 +7,7 @@ authors:
 date: "2015-07-10"
 publication_types: ["thesis"]
 publication:
-  name: "Yüksek lisans tezi, Dokuz Eylül Üniversitesi Sosyal Bilimler Enstitüsü (Danışman: Doç. Dr. Kurtul Gülenç)"
+  name: "Yüksek Lisans Tezi, Dokuz Eylül Üniversitesi Sosyal Bilimler Enstitüsü (Danışman: Doç. Dr. Kurtul Gülenç)"
 tags:
   - "Tez"
 featured: false

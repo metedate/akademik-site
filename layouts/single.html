@@ -155,7 +155,8 @@
         {{ $k := .Resize "360x webp q82" }}
         <figure class="pub-hero-kapak">
           <img src="{{ $k.RelPermalink }}" width="{{ $k.Width }}" height="{{ $k.Height }}" alt="{{ with $.Params.publication.name }}{{ . }}{{ end }}" loading="eager">
-          {{ with $.Params.publication.name }}<figcaption>{{ . }}</figcaption>{{ end }}
+          {{ $tez := dict "doktora-tezi-honneth" (cond (eq $.Lang "tr") "Doktora Tezi" "PhD Dissertation") "yuksek-lisans-tezi-machiavelli" (cond (eq $.Lang "tr") "Yüksek Lisans Tezi" "MA Thesis") "lisans-tezi-devlet-toplum" (cond (eq $.Lang "tr") "Bitirme Tezi" "BA Thesis") }}
+          {{ with index $tez $slug }}<figcaption>{{ . }}</figcaption>{{ else }}{{ with $.Params.publication.name }}<figcaption>{{ . }}</figcaption>{{ end }}{{ end }}
         </figure>
         {{ end }}
       </div>{{ end }}
