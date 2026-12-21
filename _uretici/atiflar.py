@@ -30,8 +30,8 @@ TYPES = {"tr": ["Makale", "Tez", "Kitap ve Kitap Bölümü", "Bildiri ve Diğer"
 NITS = {"tr": ["SSCI / AHCI", "ESCI", "Scopus", "TR Dizin", "Doktora Tezi", "Yüksek Lisans Tezi", "Kitap ve Kitap Bölümü", "Diğer"],
         "en": ["SSCI / AHCI", "ESCI", "Scopus", "TR Dizin", "PhD Theses", "Master's Theses", "Books and Chapters", "Other"]}
 def kisa(t):
-    k = t.split()
-    return " ".join(k[:3]).rstrip(",:;") + ("…" if len(k) > 3 else "")
+    # Her başlığa boşluk dahil 16 karakter; uzunsa kesilip "…" eklenir
+    return t if len(t) <= 16 else t[:16].rstrip(" ,:;") + "…"
 def dil(a):
     if re.search(r"[А-Яа-я]", a): return 4
     if re.search(r"Racionalidades|Papel do Design", a, re.I): return 2
