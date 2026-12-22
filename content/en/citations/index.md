@@ -10,8 +10,8 @@ date: 2026-12-20
 ---
 
 <style>
-.cit-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem;margin:1.5rem 0 2rem}
-@media (max-width:40rem){.cit-stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.cit-stats{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:1rem;margin:1.5rem 0 2rem}
+@media (max-width:52rem){.cit-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.cit-stats div:last-child{grid-column:1/-1}}
 .cit-stats div{border:1px solid rgba(148,163,184,.3);border-radius:.75rem;padding:1rem}
 .cit-stats b{display:block;font-size:2rem;line-height:1.1}
 .cit-bars{margin:0 0 2.5rem}
@@ -22,7 +22,7 @@ date: 2026-12-20
 .cit-list li{margin:0 0 1.1rem;padding-left:1.5rem;text-indent:-1.5rem;overflow-wrap:anywhere}
 .cit-pies{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2rem 1.75rem;margin:1rem 0 2.5rem;align-items:start}
 @media (max-width:52rem){.cit-pies{grid-template-columns:minmax(0,1fr)}}
-.cit-pie{display:flex;flex-direction:column;gap:1rem;align-items:flex-start;margin:0}
+.cit-pie{display:flex;flex-direction:column;gap:1rem;align-items:center;margin:0}
 .cit-pie li{white-space:nowrap}
 .cit-pie{min-width:0}.cit-pie figcaption,.cit-pie ul{max-width:100%;min-width:0}.cit-pie li{max-width:100%}
 .cit-pie li a{text-decoration:none;color:inherit;font-weight:inherit;overflow:hidden;text-overflow:ellipsis;min-width:0}
@@ -30,6 +30,7 @@ date: 2026-12-20
 .cit-pie li a:hover{text-decoration:underline}
 .cit-pie .d{width:8.5rem;height:8.5rem;border-radius:50%;display:grid;place-items:center;flex:none;-webkit-mask:radial-gradient(circle,transparent 52%,#000 53%);mask:radial-gradient(circle,transparent 52%,#000 53%)}
 .cit-pie .d span{display:none}
+.cit-pie figcaption strong{display:block;text-align:center}
 .cit-pie ul{list-style:none;padding:0;margin:.4rem 0 0;font-size:.92em}
 .cit-pie li{margin:0;min-height:1.75rem;display:flex;align-items:center;gap:.45rem}
 .cit-pie li i{width:.75rem;height:.75rem;border-radius:.2rem;display:inline-block}
@@ -44,6 +45,7 @@ date: 2026-12-20
 <div><b>7</b>h-index</div>
 <div><b>5</b>i10-index</div>
 <div><b>19</b>Cited Works</div>
+<div><b>138</b>Citing Publications</div>
 </div>
 
 ## Citations by Year
