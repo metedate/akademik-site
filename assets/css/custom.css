@@ -310,7 +310,8 @@ html:not(.dark) .text-secondary-600 { color: var(--color-secondary-700); }
 @media (max-width: 640px) { .etk-kartlar { grid-template-columns: minmax(0, 1fr); } }
 @media (prefers-reduced-motion: reduce) { .etk-kartlar a { transition: none; } .etk-kartlar a:hover { transform: none; } }
 /* Konu sayfaları (layouts/konu/single.html) ve ana sayfadaki bağlantısı */
-.konu-bag svg { display: inline-block; width: 1rem; height: 1rem; vertical-align: -.12em; margin-left: .15rem; }
+.konu-bag svg { flex: none; width: 1.25rem; height: 1.25rem; color: var(--color-primary-600); }
+.dark .konu-bag svg { color: var(--color-primary-400); }
 .konu-bag:hover, .konu-bag:focus-visible { text-decoration: underline; text-underline-offset: 3px; }
 .konu-bant { display: flex; gap: 2.5rem; align-items: center; justify-content: space-between; margin: 1rem 0 0; padding: 2.75rem 3rem; border-radius: 1.25rem; color: #f1f5f9; position: relative; overflow: hidden;
   background: radial-gradient(120% 140% at 0% 0%, #1e3a6e 0%, #13264a 45%, #0b1730 100%); box-shadow: 0 20px 50px -20px rgba(2,6,23,.6); }

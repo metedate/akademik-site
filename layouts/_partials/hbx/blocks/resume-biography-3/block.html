@@ -522,9 +522,9 @@
             {{ $interest := strings.TrimSpace (printf "%v" .) }}
             {{ if $interest }}
             {{/* Yerel: konu sayfası olan çalışma alanı o sayfaya bağlanır (_uretici/konu.py) */}}
-            {{ $konu := "" }}{{ range $block.content.konu_baglari }}{{ if eq .ad $interest }}{{ $konu = .url }}{{ end }}{{ end }}
+            {{ $konu := "" }}{{ $simge := "" }}{{ range $block.content.konu_baglari }}{{ if eq .ad $interest }}{{ $konu = .url }}{{ $simge = .simge }}{{ end }}{{ end }}
             {{ if $konu }}
-            <a href="{{ $konu }}" class="konu-bag inline-block bg-primary-50 dark:bg-gray-800 text-primary-800 dark:text-primary-200 text-base font-medium px-4 py-2 rounded-full border border-primary-200/50 dark:border-primary-800/50">{{ $interest | markdownify }} <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h12m-5-5 5 5-5 5"/></svg></a>
+            <a href="{{ $konu }}" class="konu-bag inline-flex items-center gap-2 bg-primary-50 dark:bg-gray-800 text-primary-800 dark:text-primary-200 text-base font-medium px-4 py-2 rounded-full border border-primary-200/50 dark:border-primary-800/50">{{ with $simge }}{{ partial "functions/get_icon" (dict "name" . "attributes" "aria-hidden='true'") }}{{ end }}<span>{{ $interest | markdownify }}</span></a>
             {{ else }}
             <span class="inline-block bg-primary-50 dark:bg-gray-800 text-primary-800 dark:text-primary-200 text-base font-medium px-4 py-2 rounded-full border border-primary-200/50 dark:border-primary-800/50
                            hover:bg-primary-100 
