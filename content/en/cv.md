@@ -51,7 +51,7 @@ sections:
 
         - Vice Dean and Member of the Faculty Executive Board, Faculty of Letters, Dokuz Eylül University (2022–2023)
         - Bologna Coordinator (2017–2022) and Erasmus Coordinator (2012–2017), Department of Philosophy, Dokuz Eylül University
-        - Editorial Board Member and Assistant Editor, *Journal of the Faculty of Letters*, Dokuz Eylül University
+        - Editorial Board Member and Assistant Editor, *Dokuz Eylül University Journal of Humanities*
         - Organising Committee Member, 1st International Social Sciences Congress, Dokuz Eylül University (2022)
         - Editorial Board Member, *Journal of Applied Philosophy of Education* (JOAPOE)
 
@@ -60,7 +60,7 @@ sections:
 
         - Ceren Boyacı, *An Inquiry into Parenting Styles and Children's Identity Development in the Context of Digitalisation*, MA, Afyon Kocatepe University, Sociology (2026)
         - Betül Zehra Akkoç, *Cognitive Development and Language in the Philosophy of Childhood: An Analysis through Matthews and Piaget*, MA, Afyon Kocatepe University, Philosophy (In Progress)
-        - Yücel Emre Er, *Dialectical Human and Dialectical Nature in Merleau-Ponty's Philosophy: The Human–Nature Relation*, MA, Afyon Kocatepe University, Philosophy (2027)
+        - Yücel Emre Er, *Dialectical Human and Dialectical Nature in Merleau-Ponty's Philosophy: The Human–Nature Relation*, MA, Afyon Kocatepe University, Philosophy (In Progress)
 
         </details>
         <details class="cv-detay"><summary>Teaching</summary>
@@ -75,9 +75,9 @@ sections:
         - Rethinking Scientific Revolutions in the Shadow of Political Revolutions, Efes International Scientific Research and Innovation Congress-III (2025)
         - Axel Honneth, Critical Theory and the Struggle for Recognition, 7th Bilsel International Sümela Scientific Research Congress (2025)
         - Eros, Thanatos, and the State: The Inevitable Tragedy of Political Life, 16th International "Başkent" Congress (2025)
-        - Reassessing Machiavelli: Politics, Morality and Virtue in The Prince and the Discourses, 2nd International Rabat Scientific Research and Innovation Congress (2025)
-        - The Social Contract Theory Then and Now: The Search for Legitimacy from Leviathan to the Minimal State, Cumhuriyet 15th International Social Sciences Congress (2025)
-        - Capitalism's Deepening of Forced Migration in the Context of Critical Theory and Social Inequalities (with Ceren Boyacı), USBK'25 (2025)
+        - Re-evaluating Machiavelli: Politics, Morality, and Virtue in the Axis of The Prince and The Discourses, 2nd International Rabat Scientific Research and Innovation Congress (2025)
+        - The Past and Present of Social Contract Theory: The Search for Legitimacy from Leviathan to the Minimal State, Cumhuriyet 15th International Social Sciences Congress (2025)
+        - Critical Theory and Social Inequalities: The Deepening of Forced Migration by Capitalism (with Ceren Boyacı), 3rd International Congress of Social Sciences (2025)
         - The Political and Aesthetic Dimensions of Freedom in Jean-Jacques Rousseau, 11th Contemporary Political Philosophy Symposium (2025)
         - The Normative Reconstruction of Freedom: Honneth's Dialogue with Hegel on the Ethical State, 35th International Hegel Congress, Tbilisi (2024)
         - Machine Ethics and Utilitarianism: Social and Philosophical Implications of Artificial Intelligence, Latin American International Congress on Social Sciences and Humanities V (2023)

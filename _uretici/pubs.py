@@ -134,7 +134,7 @@ PUBS = [
       venue="11. Çağdaş Siyaset Felsefesi Sempozyumu", pp="23", publisher="Mantık Derneği Yayınları"),
  dict(slug="normative-reconstruction-freedom", cat="bildiri", date="2024-10-02", authors=[ME],
       title="The Normative Reconstruction of Freedom: Honneth's Dialogue with Hegel on the Ethical State",
-      venue="35th International Hegel Congress of the International Hegel Society, Tiflis", pp="86"),
+      venue="35th International Hegel Congress of the International Hegel Society, Tbilisi", pp="86"),
  dict(slug="machine-ethics-utilitarianism", cat="bildiri", date="2023-09-01", authors=[ME],
       title="Machine Ethics and Utilitarianism: Social and Philosophical Implications of Artificial Intelligence",
       venue="Latin American International Congress on Social Sciences and Humanities-V", pp="103", publisher="IKSAD"),
@@ -156,6 +156,7 @@ PUBS = [
       venue_en="MA Thesis, Dokuz Eylül University, Graduate School of Social Sciences (Advisor: Assoc. Prof. Kurtul Gülenç)",
       en_title="Niccolò Machiavelli in the Context of Politics, Virtue and Liberty", cites=8),
  # Lisans bitirme tezi: yalnız künye, metin sitede yok
+ # Lisans tezi sitede kalır (22.12.2026 kararı); kaldırılmaz.
  dict(slug="lisans-tezi-devlet-toplum", cat="tez", lisans=True, date="2012-06-10", authors=[ME],
       title="Machiavelli, Locke, Hobbes ve Rousseau'nun Devlet ve Toplum Anlayışları Üzerine Karşılaştırmalı Bir İnceleme",
       venue_tr="Lisans Bitirme Tezi, Ankara Üniversitesi Dil ve Tarih-Coğrafya Fakültesi Felsefe Bölümü (Danışman: Doç. Dr. Eyüp Ali Kılıçaslan)",

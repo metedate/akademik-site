@@ -29,7 +29,7 @@ date: 2026-12-20
 .cit-pie ul{list-style:none;padding:0;margin:.4rem 0 0;font-size:.92em}
 .cit-pie li{margin:.15rem 0;display:flex;align-items:center;gap:.45rem}
 .cit-pie li i{width:.75rem;height:.75rem;border-radius:.2rem;display:inline-block}
-.cit-pie li span{opacity:.6}
+.cit-pie li span{opacity:1}
 .cit-list .lnk{white-space:nowrap}
 .cit-list .lnk svg{display:inline-block!important;width:.95em!important;height:.95em!important;vertical-align:-.12em;margin:0 .25em 0 0!important}
 .cit-list .ln{display:block;text-indent:0;font-size:.9em;margin-top:.15rem}

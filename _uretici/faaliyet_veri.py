@@ -1,5 +1,5 @@
 # Akademik Faaliyetler sayfasının yayın dışı bölümleri.
-# Kaynak: Drive ana klasörleri 07 - Hakemlikler, 08 - Tamamlanan Tezler, 09 - Görevler, Ödüller ve Yurtdışı
+# Kaynak: Drive ana klasörleri 07 - Hakemlikler, 08 - Tamamlanan Tezler, 09 - Görevler, Ödüller ve Yurt Dışı
 # (yalnız ana klasördeki belgeler; "Diğer" alt klasörleri kullanılmadı). Hakemlik yapılan makalelerin adları gizlilik gereği yok.
 
 # (dergi TR, dergi EN, yıllar, değerlendirme sayısı ya da None, başlıca dizinler)
@@ -30,12 +30,12 @@ HAKEM = [
 YONETILEN = {
  "tr": [
   "Ceren Boyacı, *Dijitalleşme Ekseninde Ebeveynlik Stilleri ve Çocuğun Kimlik Gelişimi Üzerine Bir İnceleme*. Yüksek lisans tezi, Afyon Kocatepe Üniversitesi Sosyal Bilimler Enstitüsü, Sosyoloji (2026).",
-  "Yücel Emre Er, *Merleau-Ponty'nin Felsefesinde Diyalektik İnsan ve Diyalektik Doğa: İnsan-Doğa İlişkisi*. Yüksek lisans tezi, Afyon Kocatepe Üniversitesi Sosyal Bilimler Enstitüsü, Felsefe (2027).",
+  "Yücel Emre Er, *Merleau-Ponty'nin Felsefesinde Diyalektik İnsan ve Diyalektik Doğa: İnsan-Doğa İlişkisi*. Yüksek lisans tezi, Afyon Kocatepe Üniversitesi Sosyal Bilimler Enstitüsü, Felsefe (sürüyor).",
   "Betül Zehra Akkoç, *Çocukluk Felsefesi Çerçevesinde Bilişsel Gelişim ve Dil İlişkisi: Matthews ve Piaget'nin Perspektifleriyle Bir Analiz*. Yüksek lisans tezi, Afyon Kocatepe Üniversitesi Sosyal Bilimler Enstitüsü, Felsefe (sürüyor).",
  ],
  "en": [
   "Ceren Boyacı, *Dijitalleşme Ekseninde Ebeveynlik Stilleri ve Çocuğun Kimlik Gelişimi Üzerine Bir İnceleme* [An Inquiry into Parenting Styles and Children's Identity Development in the Context of Digitalisation]. MA thesis, Afyon Kocatepe University, Institute of Social Sciences, Sociology (2026).",
-  "Yücel Emre Er, *Merleau-Ponty'nin Felsefesinde Diyalektik İnsan ve Diyalektik Doğa: İnsan-Doğa İlişkisi* [Dialectical Human and Dialectical Nature in Merleau-Ponty's Philosophy: The Human–Nature Relation]. MA thesis, Afyon Kocatepe University, Institute of Social Sciences, Philosophy (2027).",
+  "Yücel Emre Er, *Merleau-Ponty'nin Felsefesinde Diyalektik İnsan ve Diyalektik Doğa: İnsan-Doğa İlişkisi* [Dialectical Human and Dialectical Nature in Merleau-Ponty's Philosophy: The Human–Nature Relation]. MA thesis, Afyon Kocatepe University, Institute of Social Sciences, Philosophy (in progress).",
   "Betül Zehra Akkoç, *Çocukluk Felsefesi Çerçevesinde Bilişsel Gelişim ve Dil İlişkisi: Matthews ve Piaget'nin Perspektifleriyle Bir Analiz* [Cognitive Development and Language in the Philosophy of Childhood: An Analysis through Matthews and Piaget]. MA thesis, Afyon Kocatepe University, Institute of Social Sciences, Philosophy (in progress).",
  ],
 }

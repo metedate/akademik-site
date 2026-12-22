@@ -1,5 +1,6 @@
 {{- define "main" -}}
 <main id="icerik">
+{{ if not .IsHome }}<header class="sayfa-baslik"><h1 class="text-4xl font-bold tracking-tight text-slate-900 dark:text-slate-100">{{ .Title }}</h1></header>{{ end }}
 {{ partial "landing_page.html" . }}
 </main>
 {{- end -}}

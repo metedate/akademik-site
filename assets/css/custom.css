@@ -82,7 +82,7 @@ footer .powered-by { display: none !important; }
 .ders-kod { align-self: flex-start; font-size: .75rem; font-weight: 700; letter-spacing: .04em; padding: .2rem .55rem; border-radius: .4rem; background: rgba(96,165,250,.15); color: #2563eb; }
 .dark .ders-kod { color: #60a5fa; }
 .ders-ad { font-family: "Playfair Display", Georgia, serif; font-size: 1.15rem; font-weight: 700; line-height: 1.25; }
-.ders-alt { opacity: .7; font-size: .9rem; }
+.ders-alt { opacity: .85; font-size: .9rem; }
 .ders-akts { margin-top: auto !important; }
 .ders-not { margin-top: .6rem; align-self: flex-start; display: inline-flex; gap: .4rem; align-items: center; padding: .45rem .9rem; border-radius: .6rem; background: #c2410c; color: #fff; font-weight: 600; font-size: .9rem; cursor: pointer; }
 .ders-not:hover { background: #ea580c; }
@@ -125,7 +125,7 @@ dialog.not-pencere::backdrop { background: rgba(2,8,23,.65); }
 .ders-sayfa-not p { margin: 0 !important; font-size: .9rem; text-align: left !important; opacity: .9; }
 .ders-sayfa-not .ders-not { margin-top: .2rem; }
 .ders-ikikod { font-size: .92rem; opacity: .8; }
-.ders-form { font-size: .85rem; opacity: .65; }
+.ders-form { font-size: .85rem; opacity: .85; }
 .kilavuz-pdf { display: inline-flex; align-items: center; gap: .5rem; padding: .55rem 1.05rem; border-radius: .6rem; background: #c2410c; color: #fff !important; font-weight: 600; text-decoration: none !important; }
 .kilavuz-pdf:hover { background: #ea580c; }
 .kilavuz-ornek { margin: 1rem 0; padding: .8rem 1.1rem; border: 1px solid rgba(148,163,184,.3); border-radius: .8rem; }
@@ -134,18 +134,18 @@ dialog.not-pencere::backdrop { background: rgba(2,8,23,.65); }
 /* Ana sayfa ilk alan: alttaki boşluk üsttekine eşit */
 .resume-biography .md\:col-span-8 > :last-child { margin-bottom: 0 !important; }
 /* Ana sayfa: Son Yayınlar başlığı ortada */
-#yayinlar > .max-w-prose { max-width: none !important; width: 100%; align-items: center !important; }
-#yayinlar > .max-w-prose > .text-3xl { text-align: center; width: 100%; }
+:is(#yayinlar,#publications) > .max-w-prose { max-width: none !important; width: 100%; align-items: center !important; }
+:is(#yayinlar,#publications) > .max-w-prose > .text-3xl { text-align: center; width: 100%; }
 /* Dersler: önceki dönemler */
 .gecmis-ders { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .5rem 2.5rem; margin: 1rem 0 1.5rem; }
 @media (max-width: 760px) { .gecmis-ders { grid-template-columns: minmax(0, 1fr); } }
 .prose .gd-yil h3 { margin: 1rem 0 .4rem; font-size: 1.1rem; }
-.gd-kurum { font-weight: 400; font-size: .95rem; opacity: .75; }
-.prose .gd-duzey { margin: .5rem 0 .2rem; font-size: .78rem; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; opacity: .7; text-align: left; }
+.gd-kurum { font-weight: 400; font-size: .95rem; opacity: .85; }
+.prose .gd-duzey { margin: .5rem 0 .2rem; font-size: .78rem; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; opacity: .85; text-align: left; }
 .prose .gd-liste { list-style: none; padding-left: 0; margin: 0; }
 .prose .gd-liste li { padding-left: 0; margin: .25rem 0; text-align: left; }
 .gd-liste .ders-kod { display: inline-block; margin-right: .35rem; font-size: .7rem; padding: .1rem .45rem; }
-.gd-prg { font-size: .85em; opacity: .7; }
+.gd-prg { font-size: .85em; opacity: .85; }
 /* İletişim: e-posta adresi görsel olarak (metin değil) */
 .eposta-kutu { display: inline-flex; align-items: center; vertical-align: middle; padding: .2em .6em; margin: 0 .1em; border: 1px solid rgba(148,163,184,.45); border-radius: .55rem; background: rgba(96,165,250,.08); line-height: 1; white-space: nowrap; }
 .eposta-svg { height: 1em; width: auto; display: block; }
@@ -220,3 +220,9 @@ html { scroll-behavior: smooth; }
   .acilir.acik .acilir-ok svg { transform: rotate(180deg); }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .acilir-kutu, .acilir-ok svg { transition: none !important; } }
+/* Akademik Faaliyetler ve Özgeçmiş: sayfa başlığı (h1) */
+.sayfa-baslik { max-width: 80rem; margin: 0 auto; padding: 2.5rem 1.5rem 1rem; }
+.sayfa-baslik h1 { margin: 0; font-size: clamp(2.1rem, 1.4rem + 2.2vw, 2.85rem); line-height: 1.15; }
+.sayfa-baslik-orta { text-align: center; }
+/* Özgeçmiş: kurum adları açık modda yeterince koyu (kontrast 4,5) */
+html:not(.dark) .text-secondary-600 { color: var(--color-secondary-700); }

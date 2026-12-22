@@ -16,4 +16,4 @@ main:
   - {name: "Hakemlikler", parent: akademik, url: "yayinlar/#hakemlik", weight: 8}
   - {name: "Yönetilen Tezler", parent: akademik, url: "yayinlar/#yonetilen", weight: 9}
   - {name: "Görevler", parent: akademik, url: "yayinlar/#gorev", weight: 10}
-  - {name: "Yurtdışı Akademik Faaliyetler", parent: akademik, url: "yayinlar/#yurtdisi", weight: 11}
+  - {name: "Yurt Dışı Akademik Faaliyetler", parent: akademik, url: "yayinlar/#yurtdisi", weight: 11}
