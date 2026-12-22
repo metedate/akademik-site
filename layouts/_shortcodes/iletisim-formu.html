@@ -5,6 +5,7 @@
   <label>{{ if $en }}Subject{{ else }}Konu{{ end }}<input name="konu" required maxlength="150"></label>
   <label>{{ if $en }}Message{{ else }}Mesaj{{ end }}<textarea name="mesaj" rows="6" required maxlength="5000"></textarea></label>
   <label class="mf-gizli" aria-hidden="true">Web<input name="web" tabindex="-1" autocomplete="off"></label>
+  <p class="mf-kvkk">{{ if $en }}Your details are used only to reply to you. <a href="/en/privacy/">Privacy Notice</a>{{ else }}Bilgileriniz yalnız size yanıt vermek için kullanılır. <a href="/kvkk/">KVKK Aydınlatma Metni</a>{{ end }}</p>
   <button type="submit">{{ if $en }}Send{{ else }}Gönder{{ end }}</button>
   <p class="mf-durum" role="status"></p>
 </form>
@@ -17,6 +18,7 @@
 .mesaj-form button:disabled{opacity:.6;cursor:wait}
 .mf-gizli{position:absolute!important;left:-9999px;width:1px;height:1px;overflow:hidden}
 .mf-durum{margin:0;font-size:.9rem}
+.mf-kvkk{margin:0!important;font-size:.85rem;text-align:left!important}
 </style>
 <script>
 (function(){

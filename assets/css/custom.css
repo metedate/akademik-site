@@ -100,7 +100,9 @@ dialog.not-pencere::backdrop { background: rgba(2,8,23,.65); }
 .np-mesaj { margin: .8rem 0 0; font-size: .92rem; }
 .np-liste { margin: .6rem 0 0; padding-left: 1.1rem; }
 .np-liste a { color: #fdba74; font-weight: 600; }
-.np-yedek { opacity: .6; font-size: .82rem; margin: .9rem 0 0; }
+.np-yedek { opacity: .8; font-size: .82rem; margin: .9rem 0 0; }
+.np-kvkk { margin-top: .4rem; }
+.np-kvkk a { text-decoration: underline; color: inherit; }
 /* Yazılar iki yana yaslı */
 @media (min-width: 640px) { .prose p, .prose li, .bio-text, #research .prose { text-align: justify; hyphens: auto; -webkit-hyphens: auto; } }
 .prose td p, .prose .ders-kart p, .prose .cit-pie li, .prose .np-liste li { text-align: left; }

@@ -1,7 +1,7 @@
 # İletişim sayfası (TR/EN). Kullanım: python3 -I _uretici/iletisim.py SITE_DIR
 import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import eposta
+import eposta, kvkk
 SITE = sys.argv[1]
 LAT, LON = 38.8097352, 30.534445
 # Google Haritalar: Mete'nin verdiği resmî gömme kodu (Afyon Kocatepe Üniversitesi Fen Edebiyat Fakültesi kaydı)
@@ -43,6 +43,7 @@ for lang, t in T.items():
     md = f"""---
 title: "{t['title']}"
 date: 2026-12-20
+backlinks: false
 {profs}---
 
 ## {t['addr_t']}
@@ -72,4 +73,5 @@ date: 2026-12-20
     md = md.replace("  "+chr(10).join(t['addr']), "  \n".join(t['addr']))
     p = os.path.join(SITE, f"content/{lang}/{t['slug']}/index.md"); os.makedirs(os.path.dirname(p), exist_ok=True)
     open(p, "w").write(md)
+kvkk.yaz(SITE)
 print("ok")

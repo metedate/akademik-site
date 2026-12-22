@@ -17,3 +17,7 @@ main:
   - {name: "Yönetilen Tezler", parent: akademik, url: "yayinlar/#yonetilen", weight: 9}
   - {name: "Görevler", parent: akademik, url: "yayinlar/#gorev", weight: 10}
   - {name: "Yurt Dışı Akademik Faaliyetler", parent: akademik, url: "yayinlar/#yurtdisi", weight: 11}
+
+# Alt bilgi
+footer:
+  - {name: KVKK Aydınlatma Metni, url: kvkk/, weight: 10}

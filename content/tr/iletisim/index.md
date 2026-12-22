@@ -6,6 +6,7 @@ description: "Mete Han Arıtürk ile iletişim: kurum adresi, e-posta, görüşm
 translationKey: iletisim
 title: "İletişim"
 date: 2026-12-20
+backlinks: false
 profiller:
   - ad: "Kişisel Web Sitesi"
     icon: custom/mha
