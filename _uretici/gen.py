@@ -301,15 +301,17 @@ def liste(items):
     return "\n".join("- " + i for i in items)
 def konusmalar(lang, not_):
     css = "<style>#konusmalar ul{list-style:none!important;padding-left:0!important}#konusmalar li{padding-left:0!important}#konusmalar li::marker{content:none}</style>"
-    return css + "\n\n" + ((not_ + "\n\n") if not_ else "") + "\n".join(etkinlik.liste(lang))
-def md_block(id_, title, text):
+    diger = "### Diğer Konuşmalar ve Etkinlikler" if lang == "tr" else "### Other Talks and Events"
+    return css + "\n\n" + ((not_ + "\n\n") if not_ else "") + diger + "\n\n" + "\n".join(etkinlik.liste(lang))
+def md_block(id_, title, text, kartlar=None):
+    kart = f"      kartlar: {json.dumps(kartlar, ensure_ascii=False)}\n" if kartlar else ""
     ind = "".join("        " + l + "\n" if l else "\n" for l in text.splitlines())
     return f"""  - block: markdown
     id: {id_}
     content:
       title: {q(title)}
       text: |-
-{ind}    design:
+{ind}{kart}    design:
       columns: '2'
 """
 
@@ -411,7 +413,7 @@ sections:
     for c in cats:
         blocks += yayin_blok(c)
         if c == "bildiri":
-            blocks += md_block("konusmalar", t["ek"]["konusma"], konusmalar(lang, t["ek"]["konusma_not"]))
+            blocks += md_block("konusmalar", t["ek"]["konusma"], konusmalar(lang, t["ek"]["konusma_not"]), etkinlik.kartlar(lang))
     E = t["ek"]
     hk = [f"*{tr if lang == 'tr' else en}*" + (f" ({ek})" if (ek := "; ".join(x for x in (yil, (E["hakem_n"].format(n) if n != 1 or lang == "tr" else "1 review") if n else "", dz) if x)) else "")
           for tr, en, yil, n, dz in HAKEM]
