@@ -1,6 +1,6 @@
 {
 "en/_index.md": [
-"a84bb9d5c2f1be8b",
+"8ebda1fcb3a3c989",
 "2026-12-22"
 ],
 "en/citations/index.md": [
@@ -315,8 +315,12 @@
 "cd6f1c05229d01c0",
 "2026-12-22"
 ],
+"en/topics/honneth-recognition/index.md": [
+"402359b8437c645c",
+"2026-12-22"
+],
 "tr/_index.md": [
-"a2d870b920464799",
+"adb90ad61f110867",
 "2026-12-22"
 ],
 "tr/atiflar/index.md": [
@@ -437,6 +441,10 @@
 ],
 "tr/iletisim/index.md": [
 "3ba6fa2735059076",
+"2026-12-22"
+],
+"tr/konular/honneth-taninma/index.md": [
+"7008937914795d17",
 "2026-12-22"
 ],
 "tr/kvkk/index.md": [

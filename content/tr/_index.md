@@ -16,6 +16,7 @@ sections:
         education: ''
         interests: "Çalışma Alanları"
       education: false  # eğitim, sayfanın sonundaki kendi bölümünde
+      konu_baglari: [{"ad": "Eleştirel Teori ve Tanınma Kuramı", "url": "/konular/honneth-taninma/"}]
     design:
       background:
         gradient_mesh:

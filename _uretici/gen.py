@@ -1,7 +1,7 @@
 import os, sys, shutil, json
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from pubs import PUBS, ME
-import etkinlik, haber
+import etkinlik, haber, konu
 from ozetler import OZ
 from apa import apa, scholar, own, pdf_url, AD, kitap_bas
 SITE = sys.argv[1]
@@ -346,6 +346,7 @@ sections:
         education: ''
         interests: {q(t['alan'])}
       education: false  # eğitim, sayfanın sonundaki kendi bölümünde
+      konu_baglari: {json.dumps(konu.baglar(lang), ensure_ascii=False)}
     design:
       background:
         gradient_mesh:
@@ -435,6 +436,7 @@ sections:
     for p in PUBS:
         w(f"content/{lang}/{t['pubs_slug']}/{p['slug']}/index.md", pub_page(p, lang))
     etkinlik.sayfalar(SITE, lang)
+    konu.sayfalar(SITE, lang)
     # Özgeçmiş
     w(f"content/{lang}/{t['cv_slug']}.md", f"""---
 title: {q(t['cv_title'])}
