@@ -1,6 +1,7 @@
 ---
+lastmod: 2026-12-22
 title: "Çocuk ve Toplum: Çocuk, Politika ve Hukuk"
-description: "Mete Han Arıtürk, Çocuk ve Toplum: Çocuk, Politika ve Hukuk. Çocukluğun 100 Yılı Çalıştayı, TÜBİTAK 1001 projesi, Sakarya Üniversitesi (çevrimiçi), 3–4…"
+description: "Çocukluğun 100 Yılı Çalıştayı, ders kitaplarındaki çocuk ve çocukluk imgelerinin yüz yıl içinde nasıl değiştiğini inceleyen TÜBİTAK 1001 projesinin (SOBAG…"
 translationKey: etkinlik-cocuk-ve-toplum
 type: etkinlik
 date: 2026-12-04
@@ -12,4 +13,7 @@ tarih: "3–4 Aralık 2026"
 konu: ""
 yer: ""
 belge: true
+ozgun: ""
 ---
+
+Çocukluğun 100 Yılı Çalıştayı, ders kitaplarındaki çocuk ve çocukluk imgelerinin yüz yıl içinde nasıl değiştiğini inceleyen TÜBİTAK 1001 projesinin (SOBAG 224K949) etkinliğiydi. Sakarya Üniversitesi'nin düzenlediği çevrimiçi çalıştay iki gün sürdü. “Çocuk ve Toplum” teması altındaki “Çocuk, Politika ve Hukuk” oturumu, çocuğun siyaset ve hukuk içindeki yerini tartışmaya açtı.

@@ -27,7 +27,7 @@ ORNEK = """<details class="kilavuz-ornek"><summary>{baslik}</summary>
 
 1. Tek yazarlı kitap: TURHAN, Kasım. (2003), *Kelam ve Felsefe Açısından İnsan Fiilleri*, 2. Baskı, İstanbul: Marmara Üniversitesi İlahiyat Fakültesi Yayınları. — {mi}: (Turhan, 2003: 40-51)
 2. İki yazarlı kitap: SEN, Amartya and FOSTER, James. (1997), *On Economic Inequality*, Oxford: Clarendon Press. — {mi}: (Sen ve Foster, 1997: 40)
-3. İkiden çok yazarlı kitap: PETERSON, Michael, WİLLİAM, Hasker, BRUCE, Reichenbach ve DAVID, Basinger. (2009), *Akıl ve İnanç*, Çev. Rahim Acar, 2. Baskı, İstanbul: Küre Yayınları. — {mi}: (Peterson vd., 2009: 89)
+3. İkiden çok yazarlı kitap: PETERSON, Michael, HASKER, William, REICHENBACH, Bruce ve BASINGER, David. (2009), *Akıl ve İnanç*, Çev. Rahim Acar, 2. Baskı, İstanbul: Küre Yayınları. — {mi}: (Peterson vd., 2009: 89)
 4. Derleme kitap: İNALCIK, Halil. (2000), "Tarihsel Bağlamda Sivil Toplum ve Tarikatlar", Ed. E. Fuat Keyman ve A. Yaşar Sarıbay, *Global Yerel Eksende Türkiye*, İstanbul: Alfa Yayınları, ss. 593-616. — {mi}: (İnalcık, 2000: 594)
 
 **Makale**
@@ -41,7 +41,7 @@ ORNEK = """<details class="kilavuz-ornek"><summary>{baslik}</summary>
 2. Çeviri eser: LEWIS, Bernard. (1991), *Modern Türkiye'nin Doğuşu*, Çev. Metin Kıratlı, Ankara: Türk Tarih Kurumu Yayınları. — {mi}: (Lewis, 1991: 120)
 3. Tez: KARAKAŞ, Mehmet. (1997), *Ziya Gökalp ve Yusuf Akçura'nın Türkçülük Görüşlerinin Karşılaştırılması*, İstanbul Üniversitesi Sosyal Bilimler Enstitüsü, Yayınlanmamış Doktora Tezi, İstanbul. — {mi}: (Karakaş, 1997: 145)
 4. Yazarı belli olmayan resmî yayın ve raporlar: TÜSİAD. (1994), *Türkiye'de ve Dünyada Yükseköğretim, Bilim ve Teknoloji*, İstanbul: TÜSİAD Yayınları. — {mi}: (TÜSİAD, 1994: 81)
-5. İnternet kaynağı: YILDIRIM, Engin. "İktidar, Üniversite ve Aydınlar", *Bilgi: Sosyal Bilimler Dergisi*, Cilt 1, Sayı 2, Yıl 2000, ss. 1-11, http://www.bilgi.8k.com/2000/yildirim.pdf (29.05.2007). — {mi}: (Yıldırım, 2000: 2)
+5. İnternet kaynağı: YILDIRIM, Engin. "İktidar, Üniversite ve Aydınlar", *Bilgi: Sosyal Bilimler Dergisi*, Cilt 1, Sayı 2, Yıl 2000, ss. 1-11, https://dergipark.org.tr/tr/pub/bilgisosyal/article/311447 (22.12.2026). — {mi}: (Yıldırım, 2000: 2)
 6. Başka bir eserdeki alıntıyı aktarma: PLANT, Raymond (1973), *Hegel*, Taylor and Francis. — {mi}: (akt. iç. Hegel, 1855)
 
 </details>"""
@@ -142,6 +142,22 @@ The thesis has two or three chapters and follows this order:
            "**Two copies**, one for the supervisor and one for the department, are handed to the supervisor."])),
 }
 
+ORNEK_EN = [("**Kitap**", "**Books**"), ("**Makale**", "**Articles**"), ("**Diğer**", "**Other Sources**"),
+ ("1. Tek yazarlı kitap:", "1. Book with one author:"), ("2. İki yazarlı kitap:", "2. Book with two authors:"),
+ ("3. İkiden çok yazarlı kitap:", "3. Book with more than two authors:"), ("4. Derleme kitap:", "4. Chapter in an edited book:"),
+ ("1. Tek yazarlı makale:", "1. Article with one author:"), ("2. Çok yazarlı makale:", "2. Article with more than one author:"),
+ ("1. Aynı yazarın aynı yıl yayımlanmış eserleri a, b, c diye ayrılır:", "1. Works by the same author from the same year are marked a, b, c:"),
+ ("2. Çeviri eser:", "2. Translated work:"), ("3. Tez:", "3. Thesis:"),
+ ("4. Yazarı belli olmayan resmî yayın ve raporlar:", "4. Official publications and reports without a named author:"),
+ ("5. İnternet kaynağı:", "5. Online source:"), ("6. Başka bir eserdeki alıntıyı aktarma:", "6. Quotation taken from another work:")]
+def ornek(tr):
+    s = ORNEK
+    if not tr:
+        for a, b in ORNEK_EN:
+            assert s.count(a) == 1, a
+            s = s.replace(a, b)
+    return s.format(baslik="Kılavuzdaki Kaynak Gösterme Örnekleri" if tr else "Citation Examples from the Guide (Turkish Sources)",
+                    mi="Metin içinde" if tr else "In text")
 def kilavuz(kod, lang):
     k = KILAVUZ[kod]; g = k[lang]; tr = lang == "tr"
     b = [f"## {g['baslik']}", "", g["giris"], "",
@@ -149,8 +165,7 @@ def kilavuz(kod, lang):
          g["ozel"], "", "### " + ("Sayfa Düzeni" if tr else "Page Layout"), "",
          (BICIM_TR if tr else BICIM_EN).format(sol=g["sol"], icindekiler=g["icindekiler"]), "",
          "### " + ("Atıf ve Kaynakça" if tr else "Citations and Bibliography"), "", ATIF_TR if tr else ATIF_EN, "",
-         ORNEK.format(baslik="Kılavuzdaki Kaynak Gösterme Örnekleri" if tr else "Citation Examples from the Guide (in Turkish)",
-                      mi="Metin içinde" if tr else "In text"), "",
+         ornek(tr), "",
          "### " + ("Değerlendirme" if tr else "Assessment"), "",
          "| " + ("Ölçüt" if tr else "Criterion") + " | " + ("Puan" if tr else "Points") + " |", "|---|---:|"]
     b += [f"| {a} | {p} |" for a, p in g["puan"]]
@@ -195,4 +210,4 @@ def yaz(SITE, lang, t, D, kodyaz, KILIT, pencere):
         open(p, "w", encoding="utf-8").write("\n".join(fm + govde) + pencere(t["m"]))
     # bölüm sayfasının kendisi oluşturulmasın; alt sayfalar listelerde görünmesin
     p = os.path.join(SITE, f"content/{lang}/{l['sec']}/_index.md")
-    open(p, "w", encoding="utf-8").write("---\ntitle: \"-\"\nbuild:\n  render: never\n  list: never\ncascade:\n  build:\n    list: never\n---\n")
+    open(p, "w", encoding="utf-8").write(f"---\ntitle: {json.dumps('Dersler' if lang == 'tr' else 'Courses')}\nkirinti: {l['geri_u']}\nbuild:\n  render: never\n  list: never\ncascade:\n  build:\n    list: local\n---\n")

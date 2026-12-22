@@ -1,5 +1,5 @@
 # Kalıcı kurallar
 
-- Üretilen her belge (PDF, Word, sunum çıktısı) **A4** olur (210 × 297 mm). ABD "letter" boyutu asla kullanılmaz; pandoc ve LibreOffice varsayılan olarak letter verebilir, çıktıyı `pdfinfo` ile denetle. Yayınevlerinin ve dergilerin özgün PDF'lerine dokunulmaz.
+- Üretilen her belge (PDF, Word, sunum çıktısı) **A4** olur (210 × 297 mm). ABD "letter" boyutu asla kullanılmaz; pandoc ve LibreOffice varsayılan olarak letter verebilir, çıktıyı `pdfinfo` ile denetle. Yayınevlerinin ve dergilerin özgün PDF'lerinde görünen içerik ve sayfa boyutu değiştirilmez. Yalnız gizli yazar ve başlık bilgisi düzeltilebilir, dosya boyutu küçültülebilir, taranmış sayfalara aranabilir metin eklenebilir (Google Akademik için her PDF 5 MB'ın altında kalır).
 - Amartya Sen bildirisi hiçbir yere konmaz.
 - 2012 lisans tezinin bilgileri (künye, danışman, özet) sitede durur; içeriği (tez metni, PDF) konmaz. Kaydın kaldırılması yeniden sorulmaz.

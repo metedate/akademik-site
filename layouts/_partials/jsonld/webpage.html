@@ -39,7 +39,7 @@
   {{- $webpage = merge $webpage (dict "description" $description) -}}
 {{- end -}}
 
-{{- if not $page.Date.IsZero }}
+{{- if and (not $page.Date.IsZero) (not $page.Params.ld) }}{{/* Yerel: yayınlarda yalnız yıl bilinir, akademik-meta.html yazar */}}
   {{- $webpage = merge $webpage (dict "datePublished" ($page.Date.Format "2006-01-02T15:04:05Z07:00")) -}}
 {{- end -}}
 

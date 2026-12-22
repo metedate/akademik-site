@@ -1,5 +1,6 @@
 ---
-description: "Arıtürk, M. H. (2018). Axel Honneth'in Toplum ve Politika Felsefesinde Tanınma Kavramı [The Concept of Recognition in Axel Honneth's Social and Political…"
+lastmod: 2026-12-22
+description: "Debates on recognition continue today, as in the past, and have become more important, especially in politics. The theory of recognition has become a subject…"
 translationKey: yayin-honneth-taninma-kavrami-2018
 title: "Axel Honneth'in Toplum ve Politika Felsefesinde Tanınma Kavramı"
 authors:
@@ -12,18 +13,27 @@ publication:
 tags:
   - "Conference Paper"
 featured: false
-apa: "Arıtürk, M. H. (2018). Axel Honneth'in Toplum ve Politika Felsefesinde Tanınma Kavramı [The Concept of Recognition in Axel Honneth's Social and Political Philosophy]. In <i>2. Ulusal Çağdaş Siyaset Felsefesi Sempozyumu, MSGSÜ</i> (pp. 17–18). Toplum ve Siyaset Felsefesi Derneği."
-ld_lang: tr
-ld_authors:
-  - "Mete Han Arıtürk"
+apa: "Arıtürk, M. H. (2018). Axel Honneth'in toplum ve politika felsefesinde tanınma kavramı [The concept of recognition in Axel Honneth's social and political philosophy]. In <i>2. Ulusal Çağdaş Siyaset Felsefesi Sempozyumu, MSGSÜ</i> (pp. 17–18). Toplum ve Siyaset Felsefesi Derneği."
+ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"Axel Honneth'in Toplum ve Politika Felsefesinde Tanınma Kavramı\", \"headline\": \"Axel Honneth'in Toplum ve Politika Felsefesinde Tanınma Kavramı\", \"datePublished\": \"2018\", \"inLanguage\": \"tr\", \"alternateName\": \"The Concept of Recognition in Axel Honneth's Social and Political Philosophy\", \"pagination\": \"17–18\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460913\", \"author\": [{\"@type\": \"Person\", \"name\": \"Mete Han Arıtürk\"}], \"isPartOf\": {\"@type\": \"Book\", \"name\": \"2. Ulusal Çağdaş Siyaset Felsefesi Sempozyumu, MSGSÜ\", \"publisher\": {\"@type\": \"Organization\", \"name\": \"Toplum ve Siyaset Felsefesi Derneği\"}}}"
+en_title: "The Concept of Recognition in Axel Honneth's Social and Political Philosophy"
+seo:
+  title: "The Concept of Recognition in Axel Honneth's Social and Political Philosophy | {brand}"
 links:
   - type: doi
     url: https://doi.org/10.5281/zenodo.25460913
   - type: pdf
-    url: /yayin/honneth-taninma-kavrami-2018.pdf
+    url: /yayinlar/honneth-taninma-kavrami-2018/honneth-taninma-kavrami-2018.pdf
 ---
 
-*English title:* The Concept of Recognition in Axel Honneth's Social and Political Philosophy
+## Abstract
+
+Debates on recognition continue today, as in the past, and have become more important, especially in politics. The theory of recognition has become a subject of study for many social sciences, psychology and sociology above all, as well as for political philosophy, and has thereby gained a multidisciplinary character. Many theories of recognition claim that the formation of a person’s identity depends radically on the responses of other individuals and of society. Misrecognition in particular destroys the possibility that individuals and communities will have a healthy relation to themselves and to others. We can think of this harm in the abstract, in an individual and intersubjective context, or in concrete social and political contexts such as racism and colonialism. Individuals and even communities that are misrecognized come to see themselves and their actions as worthless and face structural problems in their life in society. Charles Taylor, one of the leading figures in the theory of recognition, therefore describes recognition as a vital human need (Taylor 1992, 26).
+
+The theory of recognition explains the pattern of the struggle that different groups in a society carry on for recognition at least as much as for the distribution of resources, and perhaps more. The interests of these groups range from disability to sexual orientation. They are in search of a new kind of politics, also called the "politics of difference" or "identity politics", and of a new kind of political identity. From this point of view, the struggles of people with disabilities, Black people, women and even workers, which have so far gone under different names and have usually been described as separate from one another, can be examined together as one "struggle for recognition".
+
+The main subject of the paper is the theory of recognition, which starts from Hegel and can be said to have taken its present form with Axel Honneth, and its relation to another concept that is important for Honneth, that of struggle. Referring to the contract tradition and to Niccolò Machiavelli before it, Honneth argues that modern social philosophy took shape around a struggle for self-preservation (Honneth 2015, 24). To understand the theory of recognition, one therefore has to see how the struggle for self-preservation, on which modern political philosophy was founded, turned into the struggle for recognition, one of the key concepts of contemporary political philosophy. The paper explains Honneth’s concepts of recognition and struggle through their relation to these modern political thinkers.
+
+*Keywords:* Recognition, Struggle, Self-Preservation, Intersubjectivity, Multiculturalism
 
 ## Özet
 
@@ -35,4 +45,4 @@ Tüm bunların ışığında çalışmada ele alınacak temel konu, Hegel’den 
 
 *Anahtar Kelimeler:* Tanınma, Mücadele, Kendini Koruma, Özneler-arasılık, Çokkültürlülük
 
-[Download PDF](/yayin/honneth-taninma-kavrami-2018.pdf)
+[Download PDF](/yayinlar/honneth-taninma-kavrami-2018/honneth-taninma-kavrami-2018.pdf)

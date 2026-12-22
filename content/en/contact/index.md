@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-12-22
 show_date: false
 reading_time: false
 share: false
@@ -46,7 +47,7 @@ profiller:
     url: https://akademik.yok.gov.tr/academician-details?authorGuidId=290DCA069405659D
   - ad: "AKÜ Academic Profile"
     icon: hero/academic-cap
-    alt: "Afyon Kocatepe Üniversitesi"
+    alt: "Afyon Kocatepe University"
     url: https://bys.aku.edu.tr/cv.php?cvGonder=90d3688f3fd76f8ce3abce6dc54666f22939d8de
   - ad: "DergiPark"
     icon: hero/book-open

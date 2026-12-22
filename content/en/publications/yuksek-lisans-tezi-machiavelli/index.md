@@ -1,5 +1,6 @@
 ---
-description: "The relationship between politics and virtue has always played a central role in the political theory. And whenever this topic is taken as a subject of…"
+lastmod: 2026-12-22
+description: "The relationship between politics and virtue has always played a central role in political theory, and whenever this topic is taken up, Machiavelli is among…"
 translationKey: yayin-yuksek-lisans-tezi-machiavelli
 title: "Siyaset, Erdem ve Özgürlük İlişkisi Bağlamında Niccolò Machiavelli"
 authors:
@@ -11,18 +12,23 @@ publication:
 tags:
   - "Thesis"
 featured: false
-apa: "Arıtürk, M. H. (2015). <i>Siyaset, Erdem ve Özgürlük İlişkisi Bağlamında Niccolò Machiavelli</i> [Niccolò Machiavelli in the Context of Politics, Virtue and Liberty] [Master's thesis, Dokuz Eylül University]."
-ld_lang: tr
-ld_authors:
-  - "Mete Han Arıtürk"
+apa: "Arıtürk, M. H. (2015). <i>Siyaset, erdem ve özgürlük ilişkisi bağlamında Niccolò Machiavelli</i> [Niccolò Machiavelli in the context of politics, virtue and liberty] [Master's thesis, Dokuz Eylül University]."
+ld: "{\"@context\": \"https://schema.org\", \"@type\": \"Thesis\", \"name\": \"Siyaset, Erdem ve Özgürlük İlişkisi Bağlamında Niccolò Machiavelli\", \"headline\": \"Siyaset, Erdem ve Özgürlük İlişkisi Bağlamında Niccolò Machiavelli\", \"datePublished\": \"2015\", \"inLanguage\": \"tr\", \"alternateName\": \"Niccolò Machiavelli in the Context of Politics, Virtue and Liberty\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460897\", \"author\": [{\"@type\": \"Person\", \"name\": \"Mete Han Arıtürk\"}], \"inSupportOf\": \"MA\", \"sourceOrganization\": {\"@type\": \"CollegeOrUniversity\", \"name\": \"Dokuz Eylül University\"}}"
+en_title: "Niccolò Machiavelli in the Context of Politics, Virtue and Liberty"
+seo:
+  title: "Niccolò Machiavelli in the Context of Politics, Virtue and Liberty | {brand}"
 links:
   - type: doi
     url: https://doi.org/10.5281/zenodo.25460897
   - type: pdf
-    url: /yayin/yuksek-lisans-tezi-machiavelli.pdf
+    url: /yayinlar/yuksek-lisans-tezi-machiavelli/yuksek-lisans-tezi-machiavelli.pdf
 ---
 
-*English title:* Niccolò Machiavelli in the Context of Politics, Virtue and Liberty
+## Abstract
+
+The relationship between politics and virtue has always played a central role in political theory, and whenever this topic is taken up, Machiavelli is among the first names that come to mind. The five hundred years and more that have passed since his death have not reduced the number of discussions about him. On the contrary, the debates have grown and become more varied. Machiavelli’s works appear easy to understand on a first reading. But the multitude of different readings, and the debates that have emerged from them, show how sophisticated his philosophical approach actually is. This aspect of the thinker also brings many problems with it. Two fundamental questions about Machiavelli remain unsolved. The first is whether there is a link between ethics and politics and, if there is, what role Machiavelli played in the weakening or severing of this link. The second is whether Machiavelli adopted completely disconnected and unrelated philosophical approaches in The Prince and the Discourses. This study seeks answers to these two questions by examining Machiavelli’s political philosophy with regard to the relationship between politics, virtue and freedom.
+
+*Keywords:* Politics, Liberty, Virtue, Fortune, Necessity, Common Good, Law, Modern Politics, History, The Reason of State, Machiavellism
 
 ## Özet
 
@@ -30,10 +36,4 @@ Siyaset ve erdem arasındaki ilişki, siyaset teorisine yönelik araştırmalard
 
 *Anahtar Kelimeler:* Siyaset, Özgürlük, Erdem, Talih, Zorunluluk, Ortak İyi, Yasa, Modern Siyaset, Tarih, Devlet Aklı, Makyavelizm
 
-## Abstract
-
-The relationship between politics and virtue has always played a central role in the political theory. And whenever this topic is taken as a subject of investigation Machiavelli always has an permanent place in the one of the first names coming to mind. In this context, the past five hundred years after his death has not decreased the number of discussions about Machiavelli, in contrast the time has led to the diversification and growth of the debates on him. Machiavelli’s works appear to be easily comprehended when someone reads them for the first time. But the multitude of different readings and the emerging debates as a result of these readings present us the proof of how sophisticated Machiavelli’s philosophical approach actually is. Albeit, this aspect of the thinker also brings along a lot of problems with it. In this context two unsolved fundamental questions on Machiavelli can be identified. The first one is whether there is a link between ethics and politics and if there is, what is the role of Machiavelli on the weakening or detaching of this link. Another question of great importance is whether Machiavelli is adopted completely disconnected and unrelated philosophical approaches in the Prince and the Discourses or not. In this context, in this study, answers will be searched for these two fundamental questions regarding relationship between politics, virtue and freedom by examining the Machiavelli’s political philosophy.
-
-*Keywords:* Politics, Liberty, Virtue, Fortune, Necessity, Common Good, Law, Modern Politics, History, The Reason of State, Machiavellism
-
-[Download PDF](/yayin/yuksek-lisans-tezi-machiavelli.pdf)
+[Download PDF](/yayinlar/yuksek-lisans-tezi-machiavelli/yuksek-lisans-tezi-machiavelli.pdf)

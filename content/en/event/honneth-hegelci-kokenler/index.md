@@ -1,6 +1,7 @@
 ---
-title: "Axel Honneth'in Tanınma Teorisi ve Hegelci Kökenleri"
-description: "Mete Han Arıtürk, Axel Honneth'in Tanınma Teorisi ve Hegelci Kökenleri. Online seminar, Department of Philosophy, Dokuz Eylül University, 10 June 2021."
+lastmod: 2026-12-22
+title: "Axel Honneth's Theory of Recognition and Its Hegelian Origins"
+description: "Did Hegel give up the idea of recognition and intersubjectivity after the Phenomenology of Spirit? Habermas and the early Honneth answer yes and want to…"
 translationKey: etkinlik-honneth-hegelci-kokenler
 type: etkinlik
 date: 2021-06-10
@@ -12,4 +13,7 @@ tarih: "10 June 2021"
 konu: ""
 yer: ""
 belge: false
+ozgun: "Axel Honneth'in Tanınma Teorisi ve Hegelci Kökenleri"
 ---
+
+Did Hegel give up the idea of recognition and intersubjectivity after the Phenomenology of Spirit? Habermas and the early Honneth answer yes and want to return to the possibility that Hegel left behind in his Jena writings of 1801–1806. Evangelia Sembou defends Hegel against this criticism in an article of 2003. This online seminar, moderated by Hakan Çörekçioğlu, followed both sides of the debate and explained how Honneth later changed his judgement when he turned to the Philosophy of Right.

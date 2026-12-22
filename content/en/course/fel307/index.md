@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-12-22
 title: "Philosophy Seminar I"
 description: "FEL307 Philosophy Seminar I: the Department of Philosophy writing guide, assessment criteria and lecture notes."
 translationKey: ders-fel307
@@ -46,28 +47,28 @@ Seminar I and Seminar II papers in the Department of Philosophy follow the writi
 
 All references are given in the text with the **APA citation system** (author, year: page). Footnotes may be used to explain a concept or give an example. Every work cited is listed at the end under **Bibliography**, in alphabetical order of the author's surname; only works actually used are listed.
 
-<details class="kilavuz-ornek"><summary>Citation Examples from the Guide (in Turkish)</summary>
+<details class="kilavuz-ornek"><summary>Citation Examples from the Guide (Turkish Sources)</summary>
 
-**Kitap**
+**Books**
 
-1. Tek yazarlı kitap: TURHAN, Kasım. (2003), *Kelam ve Felsefe Açısından İnsan Fiilleri*, 2. Baskı, İstanbul: Marmara Üniversitesi İlahiyat Fakültesi Yayınları. — In text: (Turhan, 2003: 40-51)
-2. İki yazarlı kitap: SEN, Amartya and FOSTER, James. (1997), *On Economic Inequality*, Oxford: Clarendon Press. — In text: (Sen ve Foster, 1997: 40)
-3. İkiden çok yazarlı kitap: PETERSON, Michael, WİLLİAM, Hasker, BRUCE, Reichenbach ve DAVID, Basinger. (2009), *Akıl ve İnanç*, Çev. Rahim Acar, 2. Baskı, İstanbul: Küre Yayınları. — In text: (Peterson vd., 2009: 89)
-4. Derleme kitap: İNALCIK, Halil. (2000), "Tarihsel Bağlamda Sivil Toplum ve Tarikatlar", Ed. E. Fuat Keyman ve A. Yaşar Sarıbay, *Global Yerel Eksende Türkiye*, İstanbul: Alfa Yayınları, ss. 593-616. — In text: (İnalcık, 2000: 594)
+1. Book with one author: TURHAN, Kasım. (2003), *Kelam ve Felsefe Açısından İnsan Fiilleri*, 2. Baskı, İstanbul: Marmara Üniversitesi İlahiyat Fakültesi Yayınları. — In text: (Turhan, 2003: 40-51)
+2. Book with two authors: SEN, Amartya and FOSTER, James. (1997), *On Economic Inequality*, Oxford: Clarendon Press. — In text: (Sen ve Foster, 1997: 40)
+3. Book with more than two authors: PETERSON, Michael, HASKER, William, REICHENBACH, Bruce ve BASINGER, David. (2009), *Akıl ve İnanç*, Çev. Rahim Acar, 2. Baskı, İstanbul: Küre Yayınları. — In text: (Peterson vd., 2009: 89)
+4. Chapter in an edited book: İNALCIK, Halil. (2000), "Tarihsel Bağlamda Sivil Toplum ve Tarikatlar", Ed. E. Fuat Keyman ve A. Yaşar Sarıbay, *Global Yerel Eksende Türkiye*, İstanbul: Alfa Yayınları, ss. 593-616. — In text: (İnalcık, 2000: 594)
 
-**Makale**
+**Articles**
 
-1. Tek yazarlı makale: KAYA, Mustafa. (2014) "Leibniz'de Kötülük Problemi ve Mümkün Dünyaların En İyisi Teodisesi", *Doğu Batı Düşünce Dergisi*, Sayı 70, ss. 53-78. — In text: (Kaya, 2014: 53-54)
-2. Çok yazarlı makale: KETENCİ, Taşkıner ve TOPUZ, Metin. (2013), "Aristoteles ve Augustinus'un İnsan Anlayışları Üzerine", *Kaygı Felsefe Dergisi*, Sayı 20, ss. 1-18. — In text: (Ketenci ve Topuz, 2013: 5)
+1. Article with one author: KAYA, Mustafa. (2014) "Leibniz'de Kötülük Problemi ve Mümkün Dünyaların En İyisi Teodisesi", *Doğu Batı Düşünce Dergisi*, Sayı 70, ss. 53-78. — In text: (Kaya, 2014: 53-54)
+2. Article with more than one author: KETENCİ, Taşkıner ve TOPUZ, Metin. (2013), "Aristoteles ve Augustinus'un İnsan Anlayışları Üzerine", *Kaygı Felsefe Dergisi*, Sayı 20, ss. 1-18. — In text: (Ketenci ve Topuz, 2013: 5)
 
-**Diğer**
+**Other Sources**
 
-1. Aynı yazarın aynı yıl yayımlanmış eserleri a, b, c diye ayrılır: ROUSSEAU, J-Jacques. (2018a), *İnsanlar Arasındaki Eşitsizliğin Kaynağı*, Çev. R. Nuri İleri, İstanbul: Say Yayınları. — In text: (Rousseau, 2018a: 59) · ROUSSEAU, J-Jacques. (2018b), *Toplum Sözleşmesi*, Çev. Vedat Günyol, İstanbul: Türkiye İş Bankası Kültür Yayınları. — In text: (Rousseau, 2018b: 19)
-2. Çeviri eser: LEWIS, Bernard. (1991), *Modern Türkiye'nin Doğuşu*, Çev. Metin Kıratlı, Ankara: Türk Tarih Kurumu Yayınları. — In text: (Lewis, 1991: 120)
-3. Tez: KARAKAŞ, Mehmet. (1997), *Ziya Gökalp ve Yusuf Akçura'nın Türkçülük Görüşlerinin Karşılaştırılması*, İstanbul Üniversitesi Sosyal Bilimler Enstitüsü, Yayınlanmamış Doktora Tezi, İstanbul. — In text: (Karakaş, 1997: 145)
-4. Yazarı belli olmayan resmî yayın ve raporlar: TÜSİAD. (1994), *Türkiye'de ve Dünyada Yükseköğretim, Bilim ve Teknoloji*, İstanbul: TÜSİAD Yayınları. — In text: (TÜSİAD, 1994: 81)
-5. İnternet kaynağı: YILDIRIM, Engin. "İktidar, Üniversite ve Aydınlar", *Bilgi: Sosyal Bilimler Dergisi*, Cilt 1, Sayı 2, Yıl 2000, ss. 1-11, http://www.bilgi.8k.com/2000/yildirim.pdf (29.05.2007). — In text: (Yıldırım, 2000: 2)
-6. Başka bir eserdeki alıntıyı aktarma: PLANT, Raymond (1973), *Hegel*, Taylor and Francis. — In text: (akt. iç. Hegel, 1855)
+1. Works by the same author from the same year are marked a, b, c: ROUSSEAU, J-Jacques. (2018a), *İnsanlar Arasındaki Eşitsizliğin Kaynağı*, Çev. R. Nuri İleri, İstanbul: Say Yayınları. — In text: (Rousseau, 2018a: 59) · ROUSSEAU, J-Jacques. (2018b), *Toplum Sözleşmesi*, Çev. Vedat Günyol, İstanbul: Türkiye İş Bankası Kültür Yayınları. — In text: (Rousseau, 2018b: 19)
+2. Translated work: LEWIS, Bernard. (1991), *Modern Türkiye'nin Doğuşu*, Çev. Metin Kıratlı, Ankara: Türk Tarih Kurumu Yayınları. — In text: (Lewis, 1991: 120)
+3. Thesis: KARAKAŞ, Mehmet. (1997), *Ziya Gökalp ve Yusuf Akçura'nın Türkçülük Görüşlerinin Karşılaştırılması*, İstanbul Üniversitesi Sosyal Bilimler Enstitüsü, Yayınlanmamış Doktora Tezi, İstanbul. — In text: (Karakaş, 1997: 145)
+4. Official publications and reports without a named author: TÜSİAD. (1994), *Türkiye'de ve Dünyada Yükseköğretim, Bilim ve Teknoloji*, İstanbul: TÜSİAD Yayınları. — In text: (TÜSİAD, 1994: 81)
+5. Online source: YILDIRIM, Engin. "İktidar, Üniversite ve Aydınlar", *Bilgi: Sosyal Bilimler Dergisi*, Cilt 1, Sayı 2, Yıl 2000, ss. 1-11, https://dergipark.org.tr/tr/pub/bilgisosyal/article/311447 (22.12.2026). — In text: (Yıldırım, 2000: 2)
+6. Quotation taken from another work: PLANT, Raymond (1973), *Hegel*, Taylor and Francis. — In text: (akt. iç. Hegel, 1855)
 
 </details>
 
@@ -86,7 +87,7 @@ All references are given in the text with the **APA citation system** (author, y
 <div class="np-ust"><p class="np-baslik" id="np-ad"></p><button type="button" class="np-kapat" aria-label="Close">&times;</button></div>
 <p class="np-bilgi"><strong>The notes are open to AKÜ students only</strong><br>Enter your university e-mail address and open this course's notes with the 6-digit code sent to it.</p>
 <form id="f1" class="np-satir">
-<input id="ep" type="email" required autocomplete="email" placeholder="ad.soyad@usr.aku.edu.tr" aria-label="University E-mail Address">
+<input id="ep" type="email" required autocomplete="email" placeholder="name.surname&#64;usr.aku.edu.tr" aria-label="University E-mail Address">
 <button type="submit">Send Code</button>
 </form>
 <form id="f2" class="np-satir" style="display:none">

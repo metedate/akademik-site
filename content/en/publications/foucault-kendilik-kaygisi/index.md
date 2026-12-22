@@ -1,5 +1,6 @@
 ---
-description: "This study aims to analyze Michel Foucault's investigation into the intricate relationship between subjectivity, truth, and the practice of 'care of the…"
+lastmod: 2026-12-22
+description: "This study aims to analyze Michel Foucault’s investigation into the intricate relationship between subjectivity, truth, and the practice of ‘care of the…"
 translationKey: yayin-foucault-kendilik-kaygisi
 title: "Öznenin Yorumbilgisi Işığında Foucault'da Özne, Hakikat ve Kendilik Kaygısı: \"Kendini Tanı\"dan \"Kendinle İlgilen\"e"
 authors:
@@ -14,11 +15,11 @@ publication:
 tags:
   - "Article"
 featured: false
-apa: "Arıtürk, M. H. (2025). Öznenin Yorumbilgisi Işığında Foucault'da Özne, Hakikat ve Kendilik Kaygısı: \"Kendini Tanı\"dan \"Kendinle İlgilen\"e [In Light of the Hermeneutics of the Subject: Subject, Truth, and Care of the Self in Foucault – From 'Know Thyself' to 'Care for Thyself']. <i>Karadeniz Araştırmaları</i>, <i>22</i>(87), 947–962. https://doi.org/10.56694/karadearas.1678947"
-ld_lang: tr
-ld_authors:
-  - "Mete Han Arıtürk"
-ld_doi: "10.56694/karadearas.1678947"
+apa: "Arıtürk, M. H. (2025). Öznenin Yorumbilgisi ışığında Foucault'da özne, hakikat ve kendilik kaygısı: \"Kendini tanı\"dan \"kendinle ilgilen\"e [In light of the Hermeneutics of the Subject: Subject, truth, and care of the self in Foucault – from 'know thyself' to 'care for thyself']. <i>Karadeniz Araştırmaları</i>, <i>22</i>(87), 947–962. https://doi.org/10.56694/karadearas.1678947"
+ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"Öznenin Yorumbilgisi Işığında Foucault'da Özne, Hakikat ve Kendilik Kaygısı: \\\"Kendini Tanı\\\"dan \\\"Kendinle İlgilen\\\"e\", \"headline\": \"Öznenin Yorumbilgisi Işığında Foucault'da Özne, Hakikat ve Kendilik Kaygısı: \\\"Kendini Tanı\\\"dan \\\"Kendinle İlgilen\\\"e\", \"datePublished\": \"2025\", \"inLanguage\": \"tr\", \"alternateName\": \"In Light of the Hermeneutics of the Subject: Subject, Truth, and Care of the Self in Foucault – From 'Know Thyself' to 'Care for Thyself'\", \"pagination\": \"947–962\", \"sameAs\": \"https://doi.org/10.56694/karadearas.1678947\", \"author\": [{\"@type\": \"Person\", \"name\": \"Mete Han Arıtürk\"}], \"isPartOf\": {\"@type\": \"PublicationIssue\", \"issueNumber\": \"87\", \"isPartOf\": {\"@type\": \"PublicationVolume\", \"volumeNumber\": \"22\", \"isPartOf\": {\"@type\": \"Periodical\", \"name\": \"Karadeniz Araştırmaları\"}}}}"
+en_title: "In Light of the Hermeneutics of the Subject: Subject, Truth, and Care of the Self in Foucault – From 'Know Thyself' to 'Care for Thyself'"
+seo:
+  title: "In Light of the Hermeneutics of the Subject: Subject, Truth, and Care of the Self in Foucault – From 'Know Thyself' to 'Care for Thyself' | {brand}"
 links:
   - type: doi
     url: https://doi.org/10.56694/karadearas.1678947
@@ -26,23 +27,21 @@ links:
     url: https://dergipark.org.tr/en/pub/karadearas/article/1678947
     label: "Journal Page"
   - type: pdf
-    url: /yayin/foucault-kendilik-kaygisi.pdf
+    url: /yayinlar/foucault-kendilik-kaygisi/foucault-kendilik-kaygisi.pdf
 ---
-
-*English title:* In Light of the Hermeneutics of the Subject: Subject, Truth, and Care of the Self in Foucault – From 'Know Thyself' to 'Care for Thyself'
 
 **Indexed in:** TR Dizin, MLA International Bibliography, CEEOL
 
-## Özet
-
-Bu çalışma, Michel Foucault'nun, temel olarak Öznenin Yorumbilgisi derslerinden hareketle, öznellik, hakikat ve 'kendilik kaygısı' (epimeleia heautou) pratiği arasındaki karmaşık ilişkiye dair soruşturmasını analiz etmeyi amaçlamaktadır. Çalışmanın kapsamı, Foucault'nun epimeleia heautou'nun geleneksel olarak vurgulanan 'kendini tanı' (gnôthi seauton) ilkesine karşı tarihsel ve felsefi önceliğine dair argümanını içermektedir. Foucault'nun Sokratik felsefeyi, özellikle Platon'un Alkibiades diyaloğunu bu pratiğin örneği olarak yorumlaması incelenmekte ve etik oluşum için kullanılan ilişkili 'kendilik teknolojileri' (askēsis) ele alınmaktadır. Analiz, kavramın Greko-Romen ve erken Hıristiyan düşüncesindeki evrimini takip etmekte ve bilişsel bilgi erişimini önceliklendirip kendilik kaygısının dönüştürücü yönünü marjinalleştiren 'Kartezyen an'ın neden olduğu önemli kopuşu vurgulamaktadır. Çalışma, Foucault'nun epimeleia heautou'yu hakikatle özsel olarak bağlantılı, tarihsel olarak göz ardı edilmiş kritik bir etik kendilikyaratımı biçimi olarak yeniden değerlendirdiği sonucuna varmaktadır. Ayrıca, bu antik tekniklerin, normalleştirici iktidara karşı çağdaş özgürlük ve direniş pratikleri için geçerli perspektifler sunduğu öne sürülmektedir.
-
-*Anahtar Kelimeler:* Foucault, Kendilik Kaygısı, Öznellik, Kendilik Teknolojileri, Hakikat
-
 ## Abstract
 
-This study aims to analyze Michel Foucault's investigation into the intricate relationship between subjectivity, truth, and the practice of 'care of the self' (epimeleia heautou), primarily drawing from The Hermeneutics of the Subject. The scope encompasses Foucault's argument for the historical and philosophical primacy of epimeleia heautou over the traditionally emphasized 'know thyself' (gnôthi seauton). It examines Foucault's interpretation of Socratic philosophy, particularly Plato's Alcibiades, as exemplifying this practice, and explores the associated 'technologies of the self' (askēsis) used for ethical formation. The analysis traces the concept's evolution through Greco-Roman and early Christian thought, highlighting the significant rupture caused by the 'Cartesian moment,' which prioritized cognitive knowledge access and marginalized the transformative aspect of self-care. The study concludes that Foucault revalorizes epimeleia heautou as a crucial, historically overlooked mode of ethical self-creation intrinsically linked to truth. Furthermore, it suggests these ancient techniques offer relevant perspectives for contemporary practices of freedom and resistance against normalizing power.
+This study aims to analyze Michel Foucault’s investigation into the intricate relationship between subjectivity, truth, and the practice of ‘care of the self’ (epimeleia heautou), primarily drawing from The Hermeneutics of the Subject. The scope encompasses Foucault’s argument for the historical and philosophical primacy of epimeleia heautou over the traditionally emphasized ‘know thyself’ (gnôthi seauton). It examines Foucault’s interpretation of Socratic philosophy, particularly Plato’s Alcibiades, as exemplifying this practice, and explores the associated ‘technologies of the self’ (askēsis) used for ethical formation. The analysis traces the concept’s evolution through Greco-Roman and early Christian thought, highlighting the significant rupture caused by the ‘Cartesian moment,’ which prioritized cognitive knowledge access and marginalized the transformative aspect of self-care. The study concludes that Foucault revalorizes epimeleia heautou as a crucial, historically overlooked mode of ethical self-creation intrinsically linked to truth. Furthermore, it suggests these ancient techniques offer relevant perspectives for contemporary practices of freedom and resistance against normalizing power.
 
 *Keywords:* Foucault, Care of the Self, Subjectivity, Technologies of the Self, Truth
 
-[Download PDF](/yayin/foucault-kendilik-kaygisi.pdf)
+## Özet
+
+Bu çalışma, Michel Foucault’nun, temel olarak Öznenin Yorumbilgisi derslerinden hareketle, öznellik, hakikat ve ‘kendilik kaygısı’ (epimeleia heautou) pratiği arasındaki karmaşık ilişkiye dair soruşturmasını analiz etmeyi amaçlamaktadır. Çalışmanın kapsamı, Foucault’nun epimeleia heautou’nun geleneksel olarak vurgulanan ‘kendini tanı’ (gnôthi seauton) ilkesine karşı tarihsel ve felsefi önceliğine dair argümanını içermektedir. Foucault’nun Sokratik felsefeyi, özellikle Platon’un Alkibiades diyaloğunu bu pratiğin örneği olarak yorumlaması incelenmekte ve etik oluşum için kullanılan ilişkili ‘kendilik teknolojileri’ (askēsis) ele alınmaktadır. Analiz, kavramın Greko-Romen ve erken Hıristiyan düşüncesindeki evrimini takip etmekte ve bilişsel bilgi erişimini önceliklendirip kendilik kaygısının dönüştürücü yönünü marjinalleştiren ‘Kartezyen an’ın neden olduğu önemli kopuşu vurgulamaktadır. Çalışma, Foucault’nun epimeleia heautou’yu hakikatle özsel olarak bağlantılı, tarihsel olarak göz ardı edilmiş kritik bir etik kendilik-yaratımı biçimi olarak yeniden değerlendirdiği sonucuna varmaktadır. Ayrıca, bu antik tekniklerin, normalleştirici iktidara karşı çağdaş özgürlük ve direniş pratikleri için geçerli perspektifler sunduğu öne sürülmektedir.
+
+*Anahtar Kelimeler:* Foucault, Kendilik Kaygısı, Öznellik, Kendilik Teknolojileri, Hakikat
+
+[Download PDF](/yayinlar/foucault-kendilik-kaygisi/foucault-kendilik-kaygisi.pdf)

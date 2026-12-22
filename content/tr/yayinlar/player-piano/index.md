@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-12-22
 description: "Bu makale, modern endüstri toplumlarında yaşantı sahalarını birbirinden keskince ayırarak nihayetinde insan unsurunu tamamen oyun dışına iten aşırı…"
 translationKey: yayin-player-piano
 title: "Technological a priori and Communicative Action in Kurt Vonnegut's Player Piano"
@@ -14,12 +15,8 @@ publication:
 tags:
   - "Makale"
 featured: false
-apa: "Arıtürk, M. H., & Büyüktuncay, M. (2024). Technological a priori and Communicative Action in Kurt Vonnegut's Player Piano. <i>Selçuk Üniversitesi Edebiyat Fakültesi Dergisi</i>, (51), 65–84. https://doi.org/10.21497/sefad.1343482"
-ld_lang: en
-ld_authors:
-  - "Mete Han Arıtürk"
-  - "Mehmet Büyüktuncay"
-ld_doi: "10.21497/sefad.1343482"
+apa: "Arıtürk, M. H., & Büyüktuncay, M. (2024). Technological a priori and communicative action in Kurt Vonnegut's Player Piano. <i>Selçuk Üniversitesi Edebiyat Fakültesi Dergisi</i>, (51), 65–84. https://doi.org/10.21497/sefad.1343482"
+ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"Technological a priori and Communicative Action in Kurt Vonnegut's Player Piano\", \"headline\": \"Technological a priori and Communicative Action in Kurt Vonnegut's Player Piano\", \"datePublished\": \"2024\", \"inLanguage\": \"en\", \"pagination\": \"65–84\", \"sameAs\": \"https://doi.org/10.21497/sefad.1343482\", \"author\": [{\"@type\": \"Person\", \"name\": \"Mete Han Arıtürk\"}, {\"@type\": \"Person\", \"name\": \"Mehmet Büyüktuncay\"}], \"isPartOf\": {\"@type\": \"PublicationIssue\", \"issueNumber\": \"51\", \"isPartOf\": {\"@type\": \"Periodical\", \"name\": \"Selçuk Üniversitesi Edebiyat Fakültesi Dergisi\"}}}"
 links:
   - type: doi
     url: https://doi.org/10.21497/sefad.1343482
@@ -27,16 +24,10 @@ links:
     url: https://dergipark.org.tr/tr/pub/sefad/issue/85274/1343482
     label: "Dergi Sayfası"
   - type: pdf
-    url: /yayin/player-piano.pdf
+    url: /en/publications/player-piano/player-piano.pdf
 ---
 
 **Endeksler:** ESCI, TR Dizin
-
-## Abstract
-
-This article examines the state of extreme mechanization in modern industrial societies, which leads to a strict separation of the various spheres of life and ultimately to the exclusion of the human element. The philosophers of the Frankfurt School, Herbert Marcuse and Jürgen Habermas in particular, have rigorously analyzed the inherently ideological function of technology in late capitalist societies. In Player Piano, Kurt Vonnegut’s critical depiction of the extremely technologized and automated social world in a near future America slightly predates and even heralds the above-mentioned critical theorists’ analyses of the ideological nature of technology under corporate capitalism. This study scrutinizes how the technocratic state in Vonnegut’s novel utilizes technology to pacify and disempower the masses, challenging the notion that technology is merely a value-free accumulation of know-how. The devalued human subject and dehumanized society depicted in Vonnegut's anti-utopian narrative are discussed with reference to Marcuse’s notion of 'one-dimensional society' and Habermas’s theory of 'communicative action' to provide the critical framework for the analysis of the impoverishing and colonizing effects of technological rationality on the lifeworld.
-
-*Keywords:* Technological rationality, colonization of the lifeworld, purposive-rational action, communicative action, Vonnegut
 
 ## Özet
 
@@ -44,4 +35,10 @@ Bu makale, modern endüstri toplumlarında yaşantı sahalarını birbirinden ke
 
 *Anahtar Kelimeler:* Teknolojik rasyonalite, yaşam-dünyasının sömürgeleştirilmesi, amaçsal-rasyonel eylem, iletişimsel eylem, Vonnegut
 
-[PDF Olarak İndir](/yayin/player-piano.pdf)
+## Abstract
+
+This article examines the state of extreme mechanization in modern industrial societies, which leads to a strict separation of the various spheres of life and ultimately to the exclusion of the human element. The philosophers of the Frankfurt School, Herbert Marcuse and Jürgen Habermas in particular, have rigorously analyzed the inherently ideological function of technology in late capitalist societies. In Player Piano, Kurt Vonnegut’s critical depiction of the extremely technologized and automated social world in a near future America slightly predates and even heralds the above-mentioned critical theorists’ analyses of the ideological nature of technology under corporate capitalism. This study scrutinizes how the technocratic state in Vonnegut’s novel utilizes technology to pacify and disempower the masses, challenging the notion that technology is merely a value-free accumulation of know-how. The devalued human subject and dehumanized society depicted in Vonnegut’s anti-utopian narrative are discussed with reference to Marcuse’s notion of ‘one-dimensional society’ and Habermas’s theory of ‘communicative action’ to provide the critical framework for the analysis of the impoverishing and colonizing effects of technological rationality on the lifeworld.
+
+*Keywords:* Technological rationality, colonization of the lifeworld, purposive-rational action, communicative action, Vonnegut
+
+[PDF Olarak İndir](/en/publications/player-piano/player-piano.pdf)

@@ -1,5 +1,6 @@
 ---
-description: "It is safe to propound that the quantity of studies on the amelioration of the present conditions of women from antiquity through to modern times is quite…"
+lastmod: 2026-12-22
+description: "It can safely be said that the number of studies on the improvement of the conditions of women from antiquity to modern times is quite insufficient. In this…"
 translationKey: yayin-platon-kadin
 title: "Platon'un Toplum İdeali İçerisinde Kadının Yeri"
 authors:
@@ -14,20 +15,25 @@ publication:
 tags:
   - "Article"
 featured: false
-apa: "Arıtürk, M. H. (2017). Platon'un Toplum İdeali İçerisinde Kadının Yeri [The Place of the Woman in Plato's Ideal Society]. <i>Posseible: Düşünme Dergisi</i>, <i>5</i>(10), 28–38."
-ld_lang: tr
-ld_authors:
-  - "Mete Han Arıtürk"
+apa: "Arıtürk, M. H. (2017). Platon'un toplum ideali içerisinde kadının yeri [The place of the woman in Plato's ideal society]. <i>Posseible: Düşünme Dergisi</i>, <i>5</i>(10), 28–38."
+ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"Platon'un Toplum İdeali İçerisinde Kadının Yeri\", \"headline\": \"Platon'un Toplum İdeali İçerisinde Kadının Yeri\", \"datePublished\": \"2017\", \"inLanguage\": \"tr\", \"alternateName\": \"The Place of the Woman in Plato's Ideal Society\", \"pagination\": \"28–38\", \"sameAs\": \"https://doi.org/10.5281/zenodo.7419891\", \"author\": [{\"@type\": \"Person\", \"name\": \"Mete Han Arıtürk\"}], \"isPartOf\": {\"@type\": \"PublicationIssue\", \"issueNumber\": \"10\", \"isPartOf\": {\"@type\": \"PublicationVolume\", \"volumeNumber\": \"5\", \"isPartOf\": {\"@type\": \"Periodical\", \"name\": \"Posseible: Düşünme Dergisi\"}}}}"
+en_title: "The Place of the Woman in Plato's Ideal Society"
+seo:
+  title: "The Place of the Woman in Plato's Ideal Society | {brand}"
 links:
   - type: doi
     url: https://doi.org/10.5281/zenodo.7419891
   - type: pdf
-    url: /yayin/platon-kadin.pdf
+    url: /yayinlar/platon-kadin/platon-kadin.pdf
 ---
 
-*English title:* The Place of the Woman in Plato's Ideal Society
-
 **Indexed in:** The Philosopher's Index
+
+## Abstract
+
+It can safely be said that the number of studies on the improvement of the conditions of women from antiquity to modern times is quite insufficient. In this context, Plato’s Republic, one of the founding texts of political philosophy, offers quite radical and innovative ideas about the role and position of women in society, both for its own period and for the two millennia that followed. Based particularly on the Republic and on his other works, this study reconsiders how certain scholars have regarded Plato both as a misogynist and as a defender of women’s rights, that is, both as a woman hater and as a proto-feminist.
+
+*Keywords:* Plato, Women’s Rights, Republic, Feminism, Misogyny
 
 ## Özet
 
@@ -35,10 +41,4 @@ Antikçağ’dan modern dönemlere değin kadınların mevcut durumlarının iyi
 
 *Anahtar Kelimeler:* Platon, Kadın Hakları, Devlet, Feminizm, Mizojini
 
-## Abstract
-
-It is safe to propound that the quantity of studies on the amelioration of the present conditions of women from antiquity through to modern times is quite insufficient. In this context, it seems that the Republic by Plato, which is one of the founding texts of political philosophy, has provided quite radical and innovative ideas about the role and position of women in society, considering it into account both for its production period and next two millenniums. This study, based particularly upon his Republic and other works, aims to re-consider how Plato is regarded both as a misogynist and a women's rightist, or both as a woman hater and a proto-feminist by certain scholars.
-
-*Keywords:* Plato, Woman Rights, Republic, Feminism, Misogyny
-
-[Download PDF](/yayin/platon-kadin.pdf)
+[Download PDF](/yayinlar/platon-kadin/platon-kadin.pdf)

@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-12-22
 title: "Utopias and Dystopias in Philosophy"
 description: "FEL321 (SD307) Utopias and Dystopias in Philosophy: syllabus, readings and lecture notes for the course taught by Mete Han Arıtürk at Afyon Kocatepe University."
 translationKey: ders-fel321
@@ -81,7 +82,7 @@ Students who complete the course successfully:
 <div class="np-ust"><p class="np-baslik" id="np-ad"></p><button type="button" class="np-kapat" aria-label="Close">&times;</button></div>
 <p class="np-bilgi"><strong>The notes are open to AKÜ students only</strong><br>Enter your university e-mail address and open this course's notes with the 6-digit code sent to it.</p>
 <form id="f1" class="np-satir">
-<input id="ep" type="email" required autocomplete="email" placeholder="ad.soyad@usr.aku.edu.tr" aria-label="University E-mail Address">
+<input id="ep" type="email" required autocomplete="email" placeholder="name.surname&#64;usr.aku.edu.tr" aria-label="University E-mail Address">
 <button type="submit">Send Code</button>
 </form>
 <form id="f2" class="np-satir" style="display:none">

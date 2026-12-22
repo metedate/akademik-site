@@ -12,7 +12,7 @@ def en(s):
         eds = m.group(1)
         many = "&" in eds or ", " in eds
         return f"In {eds} ({'Eds.' if many else 'Ed.'}), "
-    s = re.sub(EDS + r" \(Ed\.\), ", ed, s)
+    s = re.sub(EDS + r" \(Ed\.\), ", ed, s).replace(" In In ", " In ")
     if " içinde" in s and " In " not in s:
         # editörsüz: "Başlık. Kitap içinde." -> "Başlık. In Kitap."
         m = re.match(r"^(.*?\(\d{4}[^)]*\)\. (?:.*?[.?!] )?)(.*? içinde)", s)

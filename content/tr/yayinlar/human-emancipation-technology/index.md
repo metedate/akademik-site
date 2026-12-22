@@ -1,5 +1,6 @@
 ---
-description: "Gülenç, K., & Arıtürk, M. H. (2016). Is Human Emancipation through Technology Possible? Synthesis Philosophica, 31(1), 83–103.…"
+lastmod: 2026-12-22
+description: "Mary Kaldor ve Sabine Selchow, 2013’te Journal of Civil Society’de yayımlanan “The ‘Bubbling Up’ of Subterranean Politics in Europe” adlı makalelerinde…"
 translationKey: yayin-human-emancipation-technology
 title: "Is Human Emancipation through Technology Possible?"
 authors:
@@ -15,12 +16,8 @@ publication:
 tags:
   - "Makale"
 featured: true
-apa: "Gülenç, K., & Arıtürk, M. H. (2016). Is Human Emancipation through Technology Possible? <i>Synthesis Philosophica</i>, <i>31</i>(1), 83–103. https://doi.org/10.21464/sp31106"
-ld_lang: en
-ld_authors:
-  - "Kurtul Gülenç"
-  - "Mete Han Arıtürk"
-ld_doi: "10.21464/sp31106"
+apa: "Gülenç, K., & Arıtürk, M. H. (2016). Is human emancipation through technology possible? <i>Synthesis Philosophica</i>, <i>31</i>(1), 83–103. https://doi.org/10.21464/sp31106"
+ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"Is Human Emancipation through Technology Possible?\", \"headline\": \"Is Human Emancipation through Technology Possible?\", \"datePublished\": \"2016\", \"inLanguage\": \"en\", \"pagination\": \"83–103\", \"sameAs\": \"https://doi.org/10.21464/sp31106\", \"author\": [{\"@type\": \"Person\", \"name\": \"Kurtul Gülenç\"}, {\"@type\": \"Person\", \"name\": \"Mete Han Arıtürk\"}], \"isPartOf\": {\"@type\": \"PublicationIssue\", \"issueNumber\": \"1\", \"isPartOf\": {\"@type\": \"PublicationVolume\", \"volumeNumber\": \"31\", \"isPartOf\": {\"@type\": \"Periodical\", \"name\": \"Synthesis Philosophica\"}}}}"
 links:
   - type: doi
     url: https://doi.org/10.21464/sp31106
@@ -28,10 +25,16 @@ links:
     url: https://hrcak.srce.hr/179895
     label: "Dergi Sayfası"
   - type: pdf
-    url: /yayin/human-emancipation-technology.pdf
+    url: /en/publications/human-emancipation-technology/human-emancipation-technology.pdf
 ---
 
 **Endeksler:** AHCI, Scopus, ERIH PLUS, The Philosopher's Index
+
+## Özet
+
+Mary Kaldor ve Sabine Selchow, 2013’te Journal of Civil Society’de yayımlanan “The ‘Bubbling Up’ of Subterranean Politics in Europe” adlı makalelerinde 2010’dan sonra Almanya, İspanya, İtalya ve İngiltere gibi Avrupa ülkelerinde ortaya çıkan ayaklanmaların kendine özgü niteliklerini göstermeye çalışır. Yazarlara göre bu özgürleşimci hareketlerin gövdesini oluşturan örgütlenme biçimi temel mantığını internet dünyasından alır. İnternetin bu kullanımı, teknolojiye ilişkin olumsuz felsefi yorumların yeniden değerlendirilmesini gerektirir. Yirminci yüzyıl felsefesinde teknolojinin olumsuz yanları üzerinde duran en etkili filozoflar Martin Heidegger ve Herbert Marcuse’dir. Heidegger bilimsel aklın ve teknolojinin Batı kültürü üzerindeki yıkıcı etkilerini, geleneksel Batı metafiziğinin fenomenolojik-ontolojik düzeydeki eleştirisi üzerinden anlatır. Batı Marksizmi geleneğinden gelen Marcuse ise teknoloji eleştirisini araçsal rasyonalite kavramı ile ileri endüstri toplumu ve kapitalizm eleştirisi içinde kurar. Çıkış noktaları ve eleştirilerinin amaçları farklı olsa da ikisinin de teknolojiye karşı olumsuz ve neredeyse bütünüyle karamsar bir tutum taşıdığı söylenebilir. Makale iki eleştiriyi benzerlikleri ve farklarıyla karşılaştırır, ardından teknolojinin olumlu bir rolünün mümkün olup olmadığını sorar. Güncel ayaklanmalar ile internet arasındaki ilişki, teknolojinin olumsuz kullanımlarına karşı bir seçenek sunabileceğini düşündürür.
+
+*Anahtar Kelimeler:* teknoloji, rasyonalite, özgürlük, çerçeveleme, eleştiri, başkaldırı hareketleri, internet, politika
 
 ## Abstract
 
@@ -39,4 +42,4 @@ In the paper “The ‘Bubbling Up’ of Subterranean Politics in Europe”, whi
 
 *Keywords:* technology, rationality, freedom, enframing, criticism, revolt movements, Internet, politics
 
-[PDF Olarak İndir](/yayin/human-emancipation-technology.pdf)
+[PDF Olarak İndir](/en/publications/human-emancipation-technology/human-emancipation-technology.pdf)

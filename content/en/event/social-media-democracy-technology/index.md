@@ -1,6 +1,7 @@
 ---
+lastmod: 2026-12-22
 title: "Social Media in the Context of the Relationship between Democracy and Technology"
-description: "Mete Han Arıtürk, Social Media in the Context of the Relationship between Democracy and Technology. Yale Global Justice Program Annual Conference: Justice…"
+description: "Is technology compatible with freedom? According to Heidegger, enframing, which makes human beings the masters of the earth, belongs to the essence of modern…"
 translationKey: etkinlik-social-media-democracy-technology
 type: etkinlik
 date: 2022-11-12
@@ -12,4 +13,9 @@ tarih: "12 November 2022"
 konu: "Panel: Political Use and Abuse of Social Media"
 yer: ""
 belge: false
+ozgun: ""
 ---
+
+Is technology compatible with freedom? According to Heidegger, enframing, which makes human beings the masters of the earth, belongs to the essence of modern technology, and no group of people can control it. Marcuse thinks that technological rationality has created a one-dimensional society. In these two analyses there is hardly any room for emancipation through technology.
+
+The talk argued against this pessimism on the basis of Andrew Feenberg's concept of democratic rationalization and of the movements that organize through social media. Troll accounts and censorship are real problems. Yet the internet has turned its users from spectators into participants, and technology is a social construction that can change according to how and for what purpose it is used. It can therefore also be used in a democratic and emancipatory way.

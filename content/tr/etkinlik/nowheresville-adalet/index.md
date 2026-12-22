@@ -1,6 +1,7 @@
 ---
+lastmod: 2026-12-22
 title: "Joel Feinberg'in Nowheresville'i Üzerinden Bir Adalet Tartışması"
-description: "Mete Han Arıtürk, Joel Feinberg'in Nowheresville'i Üzerinden Bir Adalet Tartışması. Karşıyaka 3. Yaş Üniversitesi, 11 Mart 2022."
+description: "Joel Feinberg bir düşünce deneyi önerir. İnsanların iyiliksever olduğu, görevlerini de yerine getirdiği ama hiç kimsenin hak sahibi olmadığı bir yer hayal…"
 translationKey: etkinlik-nowheresville-adalet
 type: etkinlik
 date: 2022-03-11
@@ -12,4 +13,7 @@ tarih: "11 Mart 2022"
 konu: ""
 yer: "Karşıyaka, İzmir"
 belge: false
+ozgun: ""
 ---
+
+Joel Feinberg bir düşünce deneyi önerir. İnsanların iyiliksever olduğu, görevlerini de yerine getirdiği ama hiç kimsenin hak sahibi olmadığı bir yer hayal edelim. Feinberg'in Nowheresville dediği bu yerde eksik olan nedir? Karşıyaka 3. Yaş Üniversitesi'ndeki konuşma adalet tartışmasını bu soru üzerinden kurdu. Hakların olmadığı bir dünyada insan kendisine borçlu olunanı talep edemez, yalnız başkalarının iyiliğini bekleyebilir.

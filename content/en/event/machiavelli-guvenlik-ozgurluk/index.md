@@ -1,6 +1,7 @@
 ---
-title: "Machiavelli'nin Politika Felsefesinde Güvenlik ve Özgürlük Dikotomisi"
-description: "Mete Han Arıtürk, Machiavelli'nin Politika Felsefesinde Güvenlik ve Özgürlük Dikotomisi. 2nd Aeneas Art and Philosophy Days, 20 May 2018."
+lastmod: 2026-12-22
+title: "The Dichotomy of Security and Freedom in Machiavelli's Political Philosophy"
+description: "Machiavelli distinguishes two ways of living. In a principality people live in security (vivere sicuro), in a republic they live in freedom (vivere libero)…"
 translationKey: etkinlik-machiavelli-guvenlik-ozgurluk
 type: etkinlik
 date: 2018-05-20
@@ -12,4 +13,7 @@ tarih: "20 May 2018"
 konu: ""
 yer: "Aeneas Butik Otel, Altınoluk"
 belge: false
+ozgun: "Machiavelli'nin Politika Felsefesinde Güvenlik ve Özgürlük Dikotomisi"
 ---
+
+Machiavelli distinguishes two ways of living. In a principality people live in security (vivere sicuro), in a republic they live in freedom (vivere libero). The talk explained this distinction together with the concepts of virtù, fortuna and necessità and with the link between good laws and good arms. It argued against Leo Strauss and Harvey Mansfield, who read Machiavelli as a thinker who defends authority in the name of security. The Prince and the Discourses have different subjects, but their ideas do not contradict each other, and Machiavelli's own preference is for the free life.

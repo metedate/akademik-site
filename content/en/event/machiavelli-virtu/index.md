@@ -1,6 +1,7 @@
 ---
-title: "Machiavelli'de Virtù Kavramı"
-description: "Mete Han Arıtürk, Machiavelli'de Virtù Kavramı. MA seminars, Dokuz Eylül University, 3 April 2014."
+lastmod: 2026-12-22
+title: "The Concept of Virtù in Machiavelli"
+description: "It is difficult to translate Machiavelli's word virtù by a single term. Virtù comes from the Latin vir (man), and in his texts it means moral virtue…"
 translationKey: etkinlik-machiavelli-virtu
 type: etkinlik
 date: 2014-04-03
@@ -12,4 +13,7 @@ tarih: "3 April 2014"
 konu: ""
 yer: "Department Seminar Room, Tınaztepe Campus"
 belge: false
+ozgun: "Machiavelli'de Virtù Kavramı"
 ---
+
+It is difficult to translate Machiavelli's word virtù by a single term. Virtù comes from the Latin vir (man), and in his texts it means moral virtue, political ability, usefulness and strength. This seminar for MA students examined the four senses together with the concepts of fortuna (fortune) and necessità (necessity). A ruler who has virtù is prepared for changes of fortune and knows when necessity requires a different way of acting.

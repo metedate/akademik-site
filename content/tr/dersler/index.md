@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-12-22
 show_date: false
 reading_time: false
 share: false
@@ -24,9 +25,9 @@ date: 2026-12-20
 
 ## Ders Notları Nasıl Alınır?
 
-Notlar yalnız AKÜ öğrencilerine açık. Dersin kartındaki **Notları Al** düğmesine basın, okul e-posta adresinizi (ad.soyad@usr.aku.edu.tr) yazın ve adresinize gelen 6 haneli kodu girin. Yalnız o dersin notları açılır. Kod 10 dakika geçerlidir; bu süre içinde başka bir dersin notunu yeniden kod istemeden açabilirsiniz.
+Notlar yalnız AKÜ öğrencilerine açık. Dersin kartındaki **Notları Al** düğmesine basın, okul e-posta adresinizi (ad.soyad<span>@</span>usr.aku.edu.tr) yazın ve adresinize gelen 6 haneli kodu girin. Yalnız o dersin notları açılır. Kod 10 dakika geçerlidir; bu süre içinde başka bir dersin notunu yeniden kod istemeden açabilirsiniz.
 
-Okul e-posta adresiniz yoksa [usrpostakayit.aku.edu.tr](https://usrpostakayit.aku.edu.tr/) adresinden alabilirsiniz. e-Devlet ile giriş yapıp formu doldurduğunuzda sistem ad.soyad@usr.aku.edu.tr biçiminde bir hesap açar; aynı adı taşıyan başka biri varsa adresin sonuna 1, 2 gibi bir sayı eklenir. Bu hesabı yalnız öğrenciliği süren öğrenciler alabilir.
+Okul e-posta adresiniz yoksa [usrpostakayit.aku.edu.tr](https://usrpostakayit.aku.edu.tr/) adresinden alabilirsiniz. e-Devlet ile giriş yapıp formu doldurduğunuzda sistem ad.soyad<span>@</span>usr.aku.edu.tr biçiminde bir hesap açar; aynı adı taşıyan başka biri varsa adresin sonuna 1, 2 gibi bir sayı eklenir. Bu hesabı yalnız öğrenciliği süren öğrenciler alabilir.
 
 ## Önceki Dönemlerde Verilen Dersler
 
@@ -50,7 +51,7 @@ Okul e-posta adresiniz yoksa [usrpostakayit.aku.edu.tr](https://usrpostakayit.ak
 </ul>
 <p class="gd-duzey">Yüksek Lisans</p><ul class="gd-liste">
 <li><span class="ders-kod">FEL709</span> Bilimsel Araştırma Yöntemleri ve Yayın Etiği</li>
-<li><span class="ders-kod">SOS709</span> Bilimsel Araştırma ve Yöntemleri ve Yayın Etiği <span class="gd-prg">(Sosyoloji)</span></li>
+<li><span class="ders-kod">SOS709</span> Bilimsel Araştırma Yöntemleri ve Yayın Etiği <span class="gd-prg">(Sosyoloji)</span></li>
 </ul>
 </section>
 <section class="gd-yil"><h3>2024–2025 <span class="gd-kurum">· Afyon Kocatepe Üniversitesi</span></h3>
@@ -61,7 +62,7 @@ Okul e-posta adresiniz yoksa [usrpostakayit.aku.edu.tr](https://usrpostakayit.ak
 <li><span class="ders-kod">MBG209</span> Eğitim Antropolojisi <span class="gd-prg">(Eğitim Fakültesi)</span></li>
 </ul>
 <p class="gd-duzey">Yüksek Lisans</p><ul class="gd-liste">
-<li><span class="ders-kod">SOS709</span> Bilimsel Araştırma ve Yöntemleri ve Yayın Etiği <span class="gd-prg">(Sosyoloji)</span></li>
+<li><span class="ders-kod">SOS709</span> Bilimsel Araştırma Yöntemleri ve Yayın Etiği <span class="gd-prg">(Sosyoloji)</span></li>
 </ul>
 <p class="gd-duzey">Doktora</p><ul class="gd-liste">
 <li><span class="ders-kod">SOS817</span> Sosyal Bilimlerde Araştırma Yöntemleri ve Yayın Etiği <span class="gd-prg">(Sosyoloji)</span></li>
@@ -72,7 +73,7 @@ Okul e-posta adresiniz yoksa [usrpostakayit.aku.edu.tr](https://usrpostakayit.ak
 <li><span class="ders-kod">FEL102</span> İlkçağ Felsefe Tarihi II</li>
 </ul>
 <p class="gd-duzey">Yüksek Lisans</p><ul class="gd-liste">
-<li><span class="ders-kod">SOS709</span> Bilimsel Araştırma ve Yöntemleri ve Yayın Etiği <span class="gd-prg">(Sosyoloji)</span></li>
+<li><span class="ders-kod">SOS709</span> Bilimsel Araştırma Yöntemleri ve Yayın Etiği <span class="gd-prg">(Sosyoloji)</span></li>
 </ul>
 </section>
 <section class="gd-yil"><h3>2023–2024 Güz <span class="gd-kurum">· Dokuz Eylül Üniversitesi</span></h3>
@@ -113,7 +114,7 @@ Bunlara ek olarak her yıl yüksek lisans ve doktora programlarında Uzmanlık A
 <div class="np-ust"><p class="np-baslik" id="np-ad"></p><button type="button" class="np-kapat" aria-label="Kapat">&times;</button></div>
 <p class="np-bilgi"><strong>Notlar yalnız AKÜ öğrencilerine açık</strong><br>Okul e-posta adresinizi yazın, gelen 6 haneli kodla bu dersin notlarını açın.</p>
 <form id="f1" class="np-satir">
-<input id="ep" type="email" required autocomplete="email" placeholder="ad.soyad@usr.aku.edu.tr" aria-label="Okul E-posta Adresiniz">
+<input id="ep" type="email" required autocomplete="email" placeholder="ad.soyad&#64;usr.aku.edu.tr" aria-label="Okul E-posta Adresiniz">
 <button type="submit">Kod Gönder</button>
 </form>
 <form id="f2" class="np-satir" style="display:none">

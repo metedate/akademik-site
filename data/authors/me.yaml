@@ -8,22 +8,13 @@ name:
 postnominals: []
 role: Associate Professor of Philosophy
 bio: |
-  Assoc. Prof. Mete Han Arıtürk began his undergraduate studies in the Department of Economics at Middle East Technical University and completed them after transferring to the Department of Philosophy, Faculty of Languages and History-Geography, Ankara University. He received his MA (2015) and PhD (2022) in philosophy from Dokuz Eylül University, where he worked for twelve years (2012–2024) as a research assistant and assistant professor. His doctoral dissertation examined Axel Honneth's theory of recognition in the context of critical theory. He has carried out research as a visiting scholar at the Hegel-Archiv of Ruhr-Universität Bochum, the University of Stuttgart, KU Leuven and Batumi Shota Rustaveli State University. His research focuses on social and political philosophy, critical theory, philosophy of technology and philosophy of childhood. He currently works in the Department of Philosophy, Faculty of Science and Letters, Afyon Kocatepe University.
+  Assoc. Prof. Mete Han Arıtürk began his undergraduate studies in the Department of Economics at Middle East Technical University and completed them after transferring to the Department of Philosophy, Faculty of Languages and History-Geography, Ankara University. He received his MA (2015) and PhD (2022) in philosophy from Dokuz Eylül University, where he worked for twelve years (2012–2024) as a research assistant and assistant professor. His doctoral dissertation examined Axel Honneth's theory of recognition in the context of critical theory. He has been a visiting scholar at the Hegel-Archiv of Ruhr-Universität Bochum, the University of Stuttgart and Batumi Shota Rustaveli State University, and an invited participant at a conference at KU Leuven. His research focuses on social and political philosophy, critical theory, philosophy of technology and philosophy of childhood. In 2026 he gave preschool teachers a training seminar in philosophy for children (P4C). He currently works in the Department of Philosophy, Faculty of Science and Letters, Afyon Kocatepe University.
 
 affiliations:
   - name: Afyon Kocatepe University
     url: https://www.aku.edu.tr/
 
 links:
-  - icon: custom/mha
-    url: /en/
-    label: metehanariturk.com
-  - icon: brands/instagram
-    url: https://www.instagram.com/metehanariturk/
-    label: Instagram
-  - icon: brands/linkedin
-    url: https://www.linkedin.com/in/metehanariturk/
-    label: LinkedIn
   - icon: academicons/orcid
     url: https://orcid.org/0000-0003-3773-9610
     label: ORCID
@@ -33,12 +24,24 @@ links:
   - icon: academicons/researchgate
     url: https://www.researchgate.net/profile/Mete-Han-Ariturk
     label: ResearchGate
-  - icon: academicons/academia
-    url: https://afyonkocatepe.academia.edu/metehanariturk
-    label: Academia
   - icon: academicons/philpapers
     url: https://philpeople.org/profiles/mete-han-ariturk
     label: PhilPapers
+  - icon: hero/academic-cap
+    url: https://bys.aku.edu.tr/cv.php?cvGonder=90d3688f3fd76f8ce3abce6dc54666f22939d8de
+    label: AKÜ Academic Profile
+  - icon: custom/mha
+    url: /en/
+    label: metehanariturk.com
+  - icon: brands/instagram
+    url: https://www.instagram.com/metehanariturk/
+    label: Instagram
+  - icon: brands/linkedin
+    url: https://www.linkedin.com/in/metehanariturk/
+    label: LinkedIn
+  - icon: academicons/academia
+    url: https://afyonkocatepe.academia.edu/metehanariturk
+    label: Academia
   - icon: academicons/researcherid
     url: https://www.webofscience.com/wos/author/record/R-9282-2018
     label: Web of Science
@@ -48,9 +51,6 @@ links:
   - icon: hero/building-library
     url: https://akademik.yok.gov.tr/academician-details?authorGuidId=290DCA069405659D
     label: YÖK Akademik
-  - icon: hero/academic-cap
-    url: https://bys.aku.edu.tr/cv.php?cvGonder=90d3688f3fd76f8ce3abce6dc54666f22939d8de
-    label: AKÜ Academic Profile
   - icon: hero/book-open
     url: https://dergipark.org.tr/tr/pub/@metehanariturk
     label: DergiPark
@@ -60,6 +60,12 @@ links:
   - icon: academicons/open-data
     url: https://openalex.org/authors/A5077084680
     label: OpenAlex
+
+interests:
+  - Social and Political Philosophy
+  - Critical Theory and Recognition
+  - Philosophy of Technology and AI Ethics
+  - Philosophy of Childhood and P4C
 
 education:
   - degree: PhD in Philosophy

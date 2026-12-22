@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-12-22
 title: "Felsefe Semineri I"
 description: "FEL307 Felsefe Semineri I: Felsefe Bölümü yazım kılavuzu, değerlendirme ölçütleri ve ders notları."
 translationKey: ders-fel307
@@ -52,7 +53,7 @@ Bütün atıflar metin içinde, **APA alıntı sistemiyle** (yazar, yıl: sayfa)
 
 1. Tek yazarlı kitap: TURHAN, Kasım. (2003), *Kelam ve Felsefe Açısından İnsan Fiilleri*, 2. Baskı, İstanbul: Marmara Üniversitesi İlahiyat Fakültesi Yayınları. — Metin içinde: (Turhan, 2003: 40-51)
 2. İki yazarlı kitap: SEN, Amartya and FOSTER, James. (1997), *On Economic Inequality*, Oxford: Clarendon Press. — Metin içinde: (Sen ve Foster, 1997: 40)
-3. İkiden çok yazarlı kitap: PETERSON, Michael, WİLLİAM, Hasker, BRUCE, Reichenbach ve DAVID, Basinger. (2009), *Akıl ve İnanç*, Çev. Rahim Acar, 2. Baskı, İstanbul: Küre Yayınları. — Metin içinde: (Peterson vd., 2009: 89)
+3. İkiden çok yazarlı kitap: PETERSON, Michael, HASKER, William, REICHENBACH, Bruce ve BASINGER, David. (2009), *Akıl ve İnanç*, Çev. Rahim Acar, 2. Baskı, İstanbul: Küre Yayınları. — Metin içinde: (Peterson vd., 2009: 89)
 4. Derleme kitap: İNALCIK, Halil. (2000), "Tarihsel Bağlamda Sivil Toplum ve Tarikatlar", Ed. E. Fuat Keyman ve A. Yaşar Sarıbay, *Global Yerel Eksende Türkiye*, İstanbul: Alfa Yayınları, ss. 593-616. — Metin içinde: (İnalcık, 2000: 594)
 
 **Makale**
@@ -66,7 +67,7 @@ Bütün atıflar metin içinde, **APA alıntı sistemiyle** (yazar, yıl: sayfa)
 2. Çeviri eser: LEWIS, Bernard. (1991), *Modern Türkiye'nin Doğuşu*, Çev. Metin Kıratlı, Ankara: Türk Tarih Kurumu Yayınları. — Metin içinde: (Lewis, 1991: 120)
 3. Tez: KARAKAŞ, Mehmet. (1997), *Ziya Gökalp ve Yusuf Akçura'nın Türkçülük Görüşlerinin Karşılaştırılması*, İstanbul Üniversitesi Sosyal Bilimler Enstitüsü, Yayınlanmamış Doktora Tezi, İstanbul. — Metin içinde: (Karakaş, 1997: 145)
 4. Yazarı belli olmayan resmî yayın ve raporlar: TÜSİAD. (1994), *Türkiye'de ve Dünyada Yükseköğretim, Bilim ve Teknoloji*, İstanbul: TÜSİAD Yayınları. — Metin içinde: (TÜSİAD, 1994: 81)
-5. İnternet kaynağı: YILDIRIM, Engin. "İktidar, Üniversite ve Aydınlar", *Bilgi: Sosyal Bilimler Dergisi*, Cilt 1, Sayı 2, Yıl 2000, ss. 1-11, http://www.bilgi.8k.com/2000/yildirim.pdf (29.05.2007). — Metin içinde: (Yıldırım, 2000: 2)
+5. İnternet kaynağı: YILDIRIM, Engin. "İktidar, Üniversite ve Aydınlar", *Bilgi: Sosyal Bilimler Dergisi*, Cilt 1, Sayı 2, Yıl 2000, ss. 1-11, https://dergipark.org.tr/tr/pub/bilgisosyal/article/311447 (22.12.2026). — Metin içinde: (Yıldırım, 2000: 2)
 6. Başka bir eserdeki alıntıyı aktarma: PLANT, Raymond (1973), *Hegel*, Taylor and Francis. — Metin içinde: (akt. iç. Hegel, 1855)
 
 </details>
@@ -86,7 +87,7 @@ Bütün atıflar metin içinde, **APA alıntı sistemiyle** (yazar, yıl: sayfa)
 <div class="np-ust"><p class="np-baslik" id="np-ad"></p><button type="button" class="np-kapat" aria-label="Kapat">&times;</button></div>
 <p class="np-bilgi"><strong>Notlar yalnız AKÜ öğrencilerine açık</strong><br>Okul e-posta adresinizi yazın, gelen 6 haneli kodla bu dersin notlarını açın.</p>
 <form id="f1" class="np-satir">
-<input id="ep" type="email" required autocomplete="email" placeholder="ad.soyad@usr.aku.edu.tr" aria-label="Okul E-posta Adresiniz">
+<input id="ep" type="email" required autocomplete="email" placeholder="ad.soyad&#64;usr.aku.edu.tr" aria-label="Okul E-posta Adresiniz">
 <button type="submit">Kod Gönder</button>
 </form>
 <form id="f2" class="np-satir" style="display:none">

@@ -15,7 +15,7 @@ S = {
     "Misafir Araştırmacı, Batum Shota Rustaveli Devlet Üniversitesi, Felsefe Bölümü ve Kütüphanesi, Batum, Gürcistan (2021)",
     "Misafir Araştırmacı, Ruhr-Universität Bochum, Forschungszentrum für Klassische Deutsche Philosophie / Hegel-Archiv, Bochum, Almanya (2018)",
     "Misafir Araştırmacı, Universität Stuttgart, Institut für Philosophie, Stuttgart, Almanya (2018)",
-    "Misafir Araştırmacı, KU Leuven, Belçika (2015)",
+    "Davetli Katılımcı, Immunity and Modernity: Picturing Threat and Protection Konferansı, KU Leuven, Belçika (2015)",
     "Bildiri Sunumu, 23rd Days of Frane Petrić, The Man-Made World Symposium, Cres, Hırvatistan (2014)"]),
   ("İdari Görevler ve Editörlük", [
     "Dekan Yardımcısı ve Fakülte Yönetim Kurulu Üyesi, Dokuz Eylül Üniversitesi Edebiyat Fakültesi (2022–2023)",
@@ -76,7 +76,7 @@ S = {
     "Visiting Scholar, Batumi Shota Rustaveli State University, Department of Philosophy and Library, Batumi, Georgia (2021)",
     "Visiting Scholar, Ruhr-Universität Bochum, Forschungszentrum für Klassische Deutsche Philosophie / Hegel-Archiv, Bochum, Germany (2018)",
     "Visiting Scholar, Universität Stuttgart, Institut für Philosophie, Stuttgart, Germany (2018)",
-    "Visiting Scholar, KU Leuven, Belgium (2015)",
+    "Invited Participant, Immunity and Modernity: Picturing Threat and Protection Conference, KU Leuven, Belgium (2015)",
     "Paper Presentation, 23rd Days of Frane Petrić, The Man-Made World Symposium, Cres, Croatia (2014)"]),
   ("Administrative and Editorial Roles", [
     "Vice Dean and Member of the Faculty Executive Board, Faculty of Letters, Dokuz Eylül University (2022–2023)",
@@ -91,7 +91,7 @@ S = {
   ("Teaching", [
     "Undergraduate: Philosophy of Being; Utopias and Dystopias in Philosophy; Technology and Philosophy; Political Philosophy; History of Ancient Philosophy I–II; Text Reading and Comprehension I–II; Philosophical Texts II; Philosophy Seminar I–II; Graduation Project I–II",
     "Teacher Education: Philosophy of Education; Anthropology of Education; Special Teaching Methods; Teaching Practice",
-    "Graduate: Scientific Research Methods and Publication Ethics; Specialisation Course; Seminar; Research Methods and Publication Ethics in Social Sciences (PhD)"]),
+    "Graduate: Scientific Research Methods and Publication Ethics; Supervised Research (Uzmanlık Alan Dersi); Seminar; Research Methods and Publication Ethics in Social Sciences (PhD)"]),
   ("Conference Papers", [
     "Rethinking Scientific Revolutions in the Shadow of Political Revolutions, Efes International Scientific Research and Innovation Congress-III (2025)",
     "Axel Honneth, Critical Theory and the Struggle for Recognition, 7th Bilsel International Sümela Scientific Research Congress (2025)",
@@ -105,26 +105,26 @@ S = {
     "The Concept of Recognition in Axel Honneth's Social and Political Philosophy, 2nd National Contemporary Political Philosophy Symposium (2018)",
     "Is Human Emancipation Through Technology Possible? (with Kurtul Gülenç), 23rd Days of Frane Petrić, Cres (2014)"]),
   ("Talks, Seminars and Workshops", [
-    "Çocuk ve Toplum: Çocuk, Politika ve Hukuk, Workshop on 100 Years of Childhood, Sakarya University (2026) — Workshop",
-    "P4C ile Düşünen Sınıflar, In-Service Training Seminar for Preschool Teachers, Afyonkarahisar Provincial Directorate of National Education (2026) — Seminar",
-    "Mutlak Ötekiden Trajik Öncüye: Honneth'in Hobbes Okumasında Conatus ve Tanınma Diyalektiği, Political Philosophy Days 6: Our Age and Thomas Hobbes, MSGSÜ and Istanbul University (2026) — Talk",
-    "Yapay Zekâ, Etik ve Felsefeye Düşen Görev, 14th Medical Informatics Congress, Izmir University of Economics (2023) — Panel",
-    "Toplum Sözleşmesi Kuramının Dünü ve Bugünü, Faculty of Science and Letters, Afyon Kocatepe University (2023) — Lecture",
-    "Felsefede Yeni Yaklaşımlar, Career Office, Dokuz Eylül University (2023) — Talk",
+    "Child and Society: The Child, Politics and Law, Workshop on 100 Years of Childhood, Sakarya University (2026) — Workshop",
+    "Thinking Classrooms with P4C, In-Service Training Seminar for Preschool Teachers, Afyonkarahisar Provincial Directorate of National Education (2026) — Seminar",
+    "From Absolute Other to Tragic Precursor: The Dialectic of Conatus and Recognition in Honneth's Reading of Hobbes, Political Philosophy Days 6: Our Age and Thomas Hobbes, MSGSÜ and Istanbul University (2026) — Talk",
+    "Artificial Intelligence, Ethics and the Task of Philosophy, 14th Medical Informatics Congress, Izmir University of Economics (2023) — Panel",
+    "Social Contract Theory: Past and Present, Faculty of Science and Letters, Afyon Kocatepe University (2023) — Lecture",
+    "New Approaches in Philosophy, Career Office, Dokuz Eylül University (2023) — Talk",
     "Social Media in the Context of the Relationship between Democracy and Technology, Yale Global Justice Program Annual Conference \"Justice and Technology\" (online) (2022) — Talk",
-    "Toplumsal Patolojiler ve Sayılmama Deneyimleri Işığında Tanınma, 10th Izmir Philosophy Days (2022) — Talk",
-    "Teknoloji Felsefesi: Temel Problemler ve Tartışmalar, Conatus Academy (2022) — Seminar",
-    "Antikçağdan Günümüze Politika Felsefesi, Aegean University of the Third Age (2022) — Talk",
-    "Joel Feinberg'in Nowheresville'i Üzerinden Bir Adalet Tartışması, Karşıyaka University of the Third Age (2022) — Talk",
+    "Recognition in the Light of Social Pathologies and Experiences of Disregard, 10th Izmir Philosophy Days (2022) — Talk",
+    "Philosophy of Technology: Basic Problems and Debates, Conatus Academy (2022) — Seminar",
+    "Political Philosophy from Antiquity to the Present, Aegean University of the Third Age (2022) — Talk",
+    "A Discussion of Justice through Joel Feinberg's Nowheresville, Karşıyaka University of the Third Age (2022) — Talk",
     "Hegelian Roots of Axel Honneth's Theory of Recognition, Problems of Modern Philosophy, Batumi Shota Rustaveli State University (online) (2021) — Talk",
-    "Öznelerarasılık Bağlamında Axel Honneth'in Tanınma Kuramı, 9th Izmir Philosophy Days (2021) — Talk",
-    "Axel Honneth'in Tanınma Teorisi ve Hegelci Kökenleri, Department of Philosophy, Dokuz Eylül University (online) (2021) — Seminar",
-    "Hayata Felsefeyle Bakmak, TED Izmir College (2019) — Talk",
-    "Machiavelli'nin Politika Felsefesinde Güvenlik ve Özgürlük Dikotomisi, 2nd Aeneas Art and Philosophy Days (2018) — Talk",
-    "İnsan Hakları Bildirgesi'nin Felsefi Temelleri, Tevfik Fikret Schools (2018) — Workshop",
-    "Meslek Etiği, State Hydraulic Works, 2nd Regional Directorate (2016) — Talk",
-    "Bir Masalla Düşünmek: Omelas'ı Bırakıp Gidenler, 82nd Language Festival (2014) — Talk",
-    "Machiavelli'de Virtù Kavramı, MA Seminars, Dokuz Eylül University (2014) — Seminar"]),
+    "Axel Honneth's Theory of Recognition in the Context of Intersubjectivity, 9th Izmir Philosophy Days (2021) — Talk",
+    "Axel Honneth's Theory of Recognition and Its Hegelian Origins, Department of Philosophy, Dokuz Eylül University (online) (2021) — Seminar",
+    "Looking at Life with Philosophy, TED Izmir College (2019) — Talk",
+    "The Dichotomy of Security and Freedom in Machiavelli's Political Philosophy, 2nd Aeneas Art and Philosophy Days (2018) — Talk",
+    "The Philosophical Foundations of the Universal Declaration of Human Rights, Tevfik Fikret Schools (2018) — Workshop",
+    "Professional Ethics, State Hydraulic Works, 2nd Regional Directorate (2016) — Talk",
+    "Thinking with a Tale: The Ones Who Walk Away from Omelas, 82nd Turkish Language Day (2014) — Talk",
+    "The Concept of Virtù in Machiavelli, MA Seminars, Dokuz Eylül University (2014) — Seminar"]),
  ]),
 }
 # Yalnız PDF'e giren bölümler: eğitim (sayfada zaman çizelgesi olarak zaten var; kaynağı data/authors/me.yaml) ve
@@ -161,7 +161,7 @@ for lang, s in S.items():
     EK = {"Bildiriler": "Bildirilerin tam listesi ve PDF'leri [Akademik Faaliyetler](/yayinlar/#bildiri) sayfasındadır.",
           "Conference Papers": "The full list of papers, with PDFs, is on the [Academic Work](/en/publications/#bildiri) page.",
           "Konuşmalar, Seminerler ve Atölyeler": "Ayrıntılar [Akademik Faaliyetler](/yayinlar/#konusmalar) sayfasındadır.",
-          "Talks, Seminars and Workshops": "Talk titles are given in the language in which they were delivered. Details are on the [Academic Work](/en/publications/#konusmalar) page."}
+          "Talks, Seminars and Workshops": "Details are on the [Academic Work](/en/publications/#konusmalar) page."}
     for h, items in s["bolumler"]:
         ek = f"\n\n{EK[h]}" if h in EK else ""
         parts.append(f"<details class=\"cv-detay\"><summary>{html.escape(h)}</summary>\n\n" + "\n".join("- " + i for i in items) + ek + "\n\n</details>\n")

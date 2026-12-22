@@ -6,7 +6,7 @@ PUBS = [
  # --- Makaleler
  dict(slug="wmde-omelas", cat="makale", date="2026-01-02", authors=["Ahmet Göçen", ME, "Mohannad Alhanahnah"],
       title="Human-Weighted Ethical Pluralism in AI Decision Support: Introducing the Weighted Meta-Decision Engine (WMDE) through the Omelas Dilemma",
-      venue="AI and Ethics", volume="6", pages_tr="Makale 513", pages_en="Article 513", doi="10.1007/s43681-026-01356-0", featured=True),
+      venue="AI and Ethics", volume="6", issue="5", pages_tr="Makale 513", pages_en="Article 513", doi="10.1007/s43681-026-01356-0", featured=True),
  dict(slug="bauer-marx-emancipation", cat="makale", date="2025-01-01", authors=[ME],
       title="From Bauer's Critique to Marx's Vision: Redefining Emancipation in \"On the Jewish Question\"",
       venue="Beytulhikme An International Journal of Philosophy", volume="15", issue="3", pages="1155–1174", doi="10.29228/beytulhikme.82307", featured=True),
@@ -85,7 +85,7 @@ PUBS = [
       book="Philosophical Problems in the Contemporary World", eds="D. Arlı Çil & N. P. Boyacı", pp="11–23", publisher="Peter Lang"),
  dict(slug="cocukluk-felsefesi", en_title='Philosophy of Childhood', cat="bolum", date="2015-01-01", authors=[ME],
       title="Çocukluk Felsefesi",
-      book="Farklı Perspektiflerden Çocukluk ve Sosyolojisi", eds="L. Eraslan", single_ed=True, pp="93–109", publisher="Vize Yayıncılık", cites=13),
+      book="Farklı Perspektiflerden Çocukluk ve Sosyolojisi", eds="L. Eraslan", single_ed=True, pp="93–109", publisher="Vize Yayıncılık", cites=13, featured=True),
  # --- Editörlük
  dict(slug="edebiyatin-felsefi-yuzleri", en_title='The Philosophical Faces of Literature', cat="editorluk", date="2022-01-03", authors=["Emine Cengiz", ME], goster=[ME],
       title="Edebiyatın Felsefi Yüzleri", venue_tr="Editör (E. Cengiz ile birlikte). Nobel Akademik Yayıncılık",

@@ -1,6 +1,7 @@
 ---
+lastmod: 2026-12-22
 title: "Felsefede Yeni Yaklaşımlar"
-description: "Mete Han Arıtürk, Felsefede Yeni Yaklaşımlar. Dokuz Eylül Üniversitesi Kariyer Koordinatörlüğü, 25 Ocak 2023."
+description: "Dokuz Eylül Üniversitesi Kariyer Planlama ve Mezunlarla İlişkiler Koordinatörlüğü'nün çevrimiçi buluşmasında öğrenciler ve mezunlarla günümüz felsefesindeki…"
 translationKey: etkinlik-felsefede-yeni-yaklasimlar
 type: etkinlik
 date: 2023-01-25
@@ -12,4 +13,7 @@ tarih: "25 Ocak 2023"
 konu: ""
 yer: "Çevrimiçi"
 belge: false
+ozgun: ""
 ---
+
+Dokuz Eylül Üniversitesi Kariyer Planlama ve Mezunlarla İlişkiler Koordinatörlüğü'nün çevrimiçi buluşmasında öğrenciler ve mezunlarla günümüz felsefesindeki yeni yaklaşımlar konuşuldu.

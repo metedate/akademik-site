@@ -1,6 +1,7 @@
 ---
+lastmod: 2026-12-22
 title: "Hegelian Roots of Axel Honneth's Theory of Recognition"
-description: "Mete Han Arıtürk, Hegelian Roots of Axel Honneth's Theory of Recognition. Problems of Modern Philosophy, Batumi Shota Rustaveli State University (çevrimiçi)…"
+description: "Axel Honneth tanınma kuramını Hegel'in Jena dönemindeki yazılarına dayandırır. Konuşma bu kökleri ve Honneth'in Hegel'i metafizikten arındırarak güncelleme…"
 translationKey: etkinlik-hegelian-roots-batumi
 type: etkinlik
 date: 2021-11-26
@@ -12,4 +13,7 @@ tarih: "26 Kasım 2021"
 konu: ""
 yer: ""
 belge: false
+ozgun: ""
 ---
+
+Axel Honneth tanınma kuramını Hegel'in Jena dönemindeki yazılarına dayandırır. Konuşma bu kökleri ve Honneth'in Hegel'i metafizikten arındırarak güncelleme çabasını ele aldı. Tartıştığı soru, tanınma ve öznelerarasılık düşüncesinin Hegel'in olgunluk döneminde de sürüp sürmediğiydi. Batum Şota Rustaveli Devlet Üniversitesi'nin düzenlediği toplantıda İngilizce sunulan konuşmanın konusu, aynı yıl MSGSÜ Sosyal Bilimler Dergisi'nde makale olarak yayımlandı.

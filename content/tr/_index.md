@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-12-22
 description: "Doç. Dr. Mete Han Arıtürk, Afyon Kocatepe Üniversitesi Felsefe Bölümü. Toplum ve siyaset felsefesi, eleştirel teori, teknoloji ve çocukluk felsefesi."
 title: ''
 summary: ''
@@ -13,7 +14,8 @@ sections:
       headings:
         about: ''
         education: ''
-        interests: ''
+        interests: "Çalışma Alanları"
+      education: false  # eğitim, sayfanın sonundaki kendi bölümünde
     design:
       background:
         gradient_mesh:
@@ -24,23 +26,33 @@ sections:
         size: medium
         shape: circle
   - block: collection
-    id: yayinlar
+    id: secilmis
     content:
-      title: "Son Yayınlar"
-      count: 8
+      title: "Seçilmiş Çalışmalar"
+      count: 5
       filters:
         folders:
           - yayinlar
-        tags:
-          - "Makale"
-          - "Kitap Bölümü"
+        featured_only: true
       archive:
         enable: true
         text: "Tüm Yayınlar"
         link: yayinlar/
     design:
       view: citation
-  - block: stats
+  - block: markdown
+    id: gelismeler
+    content:
+      title: "Son Gelişmeler"
+      text: |-
+        - **Aralık 2026** [Çocuk ve Toplum: Çocuk, Politika ve Hukuk](/etkinlik/cocuk-ve-toplum/), Çocukluğun 100 Yılı Çalıştayı, TÜBİTAK 1001 projesi, Sakarya Üniversitesi (çevrimiçi).
+        - **Kasım 2026** [P4C ile Düşünen Sınıflar](/etkinlik/p4c-ile-dusunen-siniflar/), Okul öncesi öğretmenlerine hizmet içi eğitim semineri, Afyonkarahisar İl Millî Eğitim Müdürlüğü.
+        - **Eylül 2026** [Human-Weighted Ethical Pluralism in AI Decision Support](/yayinlar/wmde-omelas/) başlıklı makale *AI and Ethics* dergisinde yayımlandı.
+        - **Nisan 2026** [Mutlak Ötekiden Trajik Öncüye: Honneth'in Hobbes Okumasında Conatus ve Tanınma Diyalektiği](/etkinlik/mutlak-otekiden-trajik-oncuye/), Politik Felsefe Günleri 6: Çağımız ve Thomas Hobbes, MSGSÜ ve İstanbul Üniversitesi Felsefe Bölümleri, İstanbul.
+        - **Ocak 2026** Afyon Kocatepe Üniversitesi Felsefe Bölümü'nde doçent kadrosuna atandı.
+    design:
+      columns: '2'
+  - block: atif-ozeti
     id: citations
     content:
       title: "Atıflar"
@@ -56,8 +68,11 @@ sections:
           description: "i10-indeksi"
           icon: hero/chart-bar-square
         - statistic: "19"
-          description: "Atıf Alan Yayın"
+          description: "Atıf Alan Çalışma"
           icon: hero/document-text
-    design:
-      layout: compact
+      link: atiflar/
+  - block: egitim
+    id: egitim
+    content:
+      username: me
 ---

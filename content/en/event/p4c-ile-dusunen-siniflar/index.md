@@ -1,6 +1,7 @@
 ---
-title: "P4C ile Düşünen Sınıflar"
-description: "Mete Han Arıtürk, P4C ile Düşünen Sınıflar. In-service training seminar for preschool teachers, Afyonkarahisar Provincial Directorate of National Education…"
+lastmod: 2026-12-22
+title: "Thinking Classrooms with P4C"
+description: "How does a philosophy session begin, run and end in a preschool classroom? This five-day in-service training for preschool teachers in Afyonkarahisar gave a…"
 translationKey: etkinlik-p4c-ile-dusunen-siniflar
 type: etkinlik
 date: 2026-11-27
@@ -12,4 +13,9 @@ tarih: "23–27 November 2026"
 konu: ""
 yer: ""
 belge: false
+ozgun: "P4C ile Düşünen Sınıflar"
 ---
+
+How does a philosophy session begin, run and end in a preschool classroom? This five-day in-service training for preschool teachers in Afyonkarahisar gave a practical answer. The seminar followed the seven elements with which Sara Stanley builds a session (stimulus, thinking time, conceptual analysis, questions, dialogue, closure and evaluation). It also drew on the lesson plans of Gaut and Gaut and on what Haynes and Murris write about the attitude of the facilitator.
+
+The sample session was built on the fable of the ant and the grasshopper. Such a session lasts about twenty-five minutes with children aged five and six, and the seminar also discussed the difference between the teacher's ready-made question and the questions that children ask themselves.

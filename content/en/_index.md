@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-12-22
 description: "Assoc. Prof. Mete Han Arıtürk, Department of Philosophy, Afyon Kocatepe University. Social and political philosophy, critical theory, technology, childhood."
 title: ''
 summary: ''
@@ -13,7 +14,8 @@ sections:
       headings:
         about: ''
         education: ''
-        interests: ''
+        interests: "Research Areas"
+      education: false  # eğitim, sayfanın sonundaki kendi bölümünde
     design:
       background:
         gradient_mesh:
@@ -24,23 +26,33 @@ sections:
         size: medium
         shape: circle
   - block: collection
-    id: publications
+    id: secilmis
     content:
-      title: "Recent Publications"
-      count: 8
+      title: "Selected Works"
+      count: 5
       filters:
         folders:
           - publications
-        tags:
-          - "Article"
-          - "Book Chapter"
+        featured_only: true
       archive:
         enable: true
         text: "All Publications"
         link: publications/
     design:
       view: citation
-  - block: stats
+  - block: markdown
+    id: gelismeler
+    content:
+      title: "Recent News"
+      text: |-
+        - **December 2026** [Child and Society: The Child, Politics and Law](/en/event/cocuk-ve-toplum/), Workshop on 100 Years of Childhood, TÜBİTAK 1001 project, Sakarya University (online).
+        - **November 2026** [Thinking Classrooms with P4C](/en/event/p4c-ile-dusunen-siniflar/), In-service training seminar for preschool teachers, Afyonkarahisar Provincial Directorate of National Education.
+        - **September 2026** [Human-Weighted Ethical Pluralism in AI Decision Support](/en/publications/wmde-omelas/) was published in *AI and Ethics*.
+        - **April 2026** [From Absolute Other to Tragic Precursor: The Dialectic of Conatus and Recognition in Honneth's Reading of Hobbes](/en/event/mutlak-otekiden-trajik-oncuye/), Political Philosophy Days 6: Our Age and Thomas Hobbes, Departments of Philosophy of MSGSÜ and Istanbul University, Istanbul.
+        - **January 2026** Appointed Associate Professor in the Department of Philosophy, Afyon Kocatepe University.
+    design:
+      columns: '2'
+  - block: atif-ozeti
     id: citations
     content:
       title: "Citations"
@@ -58,6 +70,9 @@ sections:
         - statistic: "19"
           description: "Cited Works"
           icon: hero/document-text
-    design:
-      layout: compact
+      link: citations/
+  - block: egitim
+    id: egitim
+    content:
+      username: me
 ---

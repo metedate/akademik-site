@@ -1,6 +1,7 @@
 ---
+lastmod: 2026-12-22
 title: "Social Media in the Context of the Relationship between Democracy and Technology"
-description: "Mete Han Arıtürk, Social Media in the Context of the Relationship between Democracy and Technology. Yale Global Justice Program Annual Conference: Justice…"
+description: "Teknoloji özgürlükle bağdaşır mı? Heidegger'e göre insanı yeryüzünün efendisi sayan çerçeveleme (Gestell) modern teknolojinin özündedir ve onu hiçbir insan…"
 translationKey: etkinlik-social-media-democracy-technology
 type: etkinlik
 date: 2022-11-12
@@ -12,4 +13,9 @@ tarih: "12 Kasım 2022"
 konu: "Panel: Political Use and Abuse of Social Media"
 yer: ""
 belge: false
+ozgun: ""
 ---
+
+Teknoloji özgürlükle bağdaşır mı? Heidegger'e göre insanı yeryüzünün efendisi sayan çerçeveleme (Gestell) modern teknolojinin özündedir ve onu hiçbir insan topluluğu denetleyemez. Marcuse ise teknolojik rasyonalitenin tek boyutlu bir toplum yarattığını düşünür. Bu iki çözümlemede teknoloji yoluyla özgürleşmeye pek yer kalmaz.
+
+Konuşma, Andrew Feenberg'in demokratik rasyonalizasyon kavramından ve sosyal medya üzerinden örgütlenen hareketlerden yola çıkarak bu karamsarlığa karşı çıktı. Trol hesaplar ve sansür gerçek sorunlardır. Buna karşın internet, kullanıcıları seyirci olmaktan çıkarmıştır ve teknoloji kullanım biçimine ve amacına göre değişebilen toplumsal bir yapıdır. Bu nedenle demokratik ve özgürleştirici bir biçimde de kullanılabilir.

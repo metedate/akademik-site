@@ -1,6 +1,7 @@
 # APA 7 künye üretici (sitede "Atıf" düğmesi bunu gösterir ve kopyalar)
 import re
 from pubs import ME
+from cumle import cumle
 
 AD = {ME: "Arıtürk, Mete Han", "Ahmet Göçen": "Göçen, Ahmet", "Mohannad Alhanahnah": "Alhanahnah, Mohannad",
   "Mehmet Büyüktuncay": "Büyüktuncay, Mehmet", "Kurtul Gülenç": "Gülenç, Kurtul", "Emine Cengiz": "Cengiz, Emine",
@@ -27,14 +28,27 @@ def kitap_bas(book):
     m = re.match(r"^(.*?) \((.*)\)$", book)
     return (m.group(1), m.group(2)) if m else (book, "")
 
-def apa(p, lang):
+def own(p):
+    """Eserin kendi dili: tr ya da en."""
+    return "tr" if (p.get("en_title") or p.get("title_tr")) else "en"
+
+def pdf_url(p):
+    """Yayın PDF'i, eserin kendi dilindeki sayfayla aynı klasörde durur (Google Akademik'in koşulu)."""
+    return ("/yayinlar/" if own(p) == "tr" else "/en/publications/") + f"{p['slug']}/{p['slug']}.pdf"
+
+def apa(p, lang, duzen=False):
+    """duzen=True: makale, bölüm, kitap ve tez başlıkları APA 7'deki gibi cümle düzeninde (Atıf penceresi)."""
     tr = lang == "tr"
     yil = p["date"][:4]
     au = yazarlar(p["authors"])
     title = p.get("title") or p.get("title_" + lang)
+    otr = own(p) == "tr"
+    C = (lambda s, t: cumle(s, t)) if duzen else (lambda s, t: s)
+    if p.get("dergi"): return ""  # dergi görevi: künye düğmesi yok
+    title = C(title, otr)
     c = p["cat"]
     # APA 7: İngilizce künyede Türkçe başlığın ardından köşeli ayraç içinde İngilizce karşılığı
-    ek = f" [{p['en_title']}]" if (not tr and p.get("en_title")) else ""
+    ek = f" [{C(p['en_title'], False)}]" if (not tr and p.get("en_title")) else ""
     t_ = f"{title}{ek}." if ek else nokta(title)
     if c == "makale":
         s = f"{au} ({yil}). {t_} <i>{p['venue']}</i>"
@@ -46,6 +60,7 @@ def apa(p, lang):
         return s + "." + doi(p)
     if c == "bolum":
         kitap, bas = kitap_bas(p["book"])
+        kitap = C(kitap, otr)
         if not tr and p.get("book_en"): bas = kitap_bas(p["book_en"])[1]
         pg = p.get("pages_" + lang) or (("ss. " if tr else "pp. ") + p["pp"])
         ic = f"{bas}, {pg}" if bas else pg
@@ -72,8 +87,6 @@ def apa(p, lang):
         tur = ("Doktora tezi" if doktora else "Yüksek lisans tezi") if tr else ("Doctoral dissertation" if doktora else "Master's thesis")
         uni = "Dokuz Eylül Üniversitesi" if tr else "Dokuz Eylül University"
         return f"{au} ({yil}). <i>{title}</i>{ek} [{tur}, {uni}]."
-    if p.get("dergi"):  # dergi görevi: künye düğmesi yok
-        return ""
     if c == "editorluk":
         ed = "Ed." if tr else "Eds."
         return f"{au} ({ed}). ({yil}). <i>{title}</i>{ek}. Nobel Akademik Yayıncılık."
@@ -86,9 +99,9 @@ def apa(p, lang):
     if p["slug"] == "iklim-krizindeki-etik-guclukler":
         if tr:
             return (f"{au} ({yil}). {title} (M. H. Arıtürk, Çev.). E. Cengiz & C. A. Cengiz (Ed.), "
-                    "<i>İklim Krizi Üzerine Felsefi Yaklaşımlar</i> içinde (ss. 275–291). Nobel Bilimsel Eserler.")
+                    f"<i>{C('İklim Krizi Üzerine Felsefi Yaklaşımlar', True)}</i> içinde (ss. 275–291). Nobel Bilimsel Eserler.")
         return (f"{au} ({yil}). {title}{ek} (M. H. Arıtürk, Trans.). In E. Cengiz & C. A. Cengiz (Eds.), "
-                "<i>İklim Krizi Üzerine Felsefi Yaklaşımlar</i> (pp. 275–291). Nobel Bilimsel Eserler.")
+                f"<i>{C('İklim Krizi Üzerine Felsefi Yaklaşımlar', True)}</i> (pp. 275–291). Nobel Bilimsel Eserler.")
     raise ValueError(p["slug"])
 
 def scholar(p, has_pdf):
@@ -122,5 +135,5 @@ def scholar(p, has_pdf):
     elif pg and pg.isdigit():
         out.append(("citation_firstpage", pg))
     if p.get("doi"): out.append(("citation_doi", p["doi"]))
-    if has_pdf: out.append(("citation_pdf_url", f"https://metehanariturk.com/yayin/{p['slug']}.pdf"))
+    if has_pdf: out.append(("citation_pdf_url", "https://metehanariturk.com" + pdf_url(p)))
     return out

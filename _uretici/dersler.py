@@ -18,9 +18,9 @@ T = {
  "tr": dict(slug="dersler", title="Dersler", akts="AKTS",
    lead="2026–2027 güz döneminde Afyon Kocatepe Üniversitesi Felsefe Bölümü'nde verdiğim dersler aşağıda. Dersin adına tıklayarak izlencesine, haftalık konularına ve kaynaklarına ulaşabilirsiniz. Her dersin notunu, kartındaki düğmeden okul e-posta adresinizle alabilirsiniz.",
    h_ders="Bu Dönemki Dersler", h_not="Ders Notları Nasıl Alınır?", al="Notları Al", ayr="Dersin Ayrıntıları",
-   nasil="Notlar yalnız AKÜ öğrencilerine açık. Dersin kartındaki **Notları Al** düğmesine basın, okul e-posta adresinizi (ad.soyad@usr.aku.edu.tr) yazın ve adresinize gelen 6 haneli kodu girin. Yalnız o dersin notları açılır. Kod 10 dakika geçerlidir; bu süre içinde başka bir dersin notunu yeniden kod istemeden açabilirsiniz.",
-   hesap="Okul e-posta adresiniz yoksa [usrpostakayit.aku.edu.tr](https://usrpostakayit.aku.edu.tr/) adresinden alabilirsiniz. e-Devlet ile giriş yapıp formu doldurduğunuzda sistem ad.soyad@usr.aku.edu.tr biçiminde bir hesap açar; aynı adı taşıyan başka biri varsa adresin sonuna 1, 2 gibi bir sayı eklenir. Bu hesabı yalnız öğrenciliği süren öğrenciler alabilir.",
-   m=dict(eposta="Okul E-posta Adresiniz", kodgonder="Kod Gönder", kod="Doğrulama Kodu", dogrula="Notları Aç", kapat="Kapat",
+   nasil="Notlar yalnız AKÜ öğrencilerine açık. Dersin kartındaki **Notları Al** düğmesine basın, okul e-posta adresinizi (ad.soyad<span>@</span>usr.aku.edu.tr) yazın ve adresinize gelen 6 haneli kodu girin. Yalnız o dersin notları açılır. Kod 10 dakika geçerlidir; bu süre içinde başka bir dersin notunu yeniden kod istemeden açabilirsiniz.",
+   hesap="Okul e-posta adresiniz yoksa [usrpostakayit.aku.edu.tr](https://usrpostakayit.aku.edu.tr/) adresinden alabilirsiniz. e-Devlet ile giriş yapıp formu doldurduğunuzda sistem ad.soyad<span>@</span>usr.aku.edu.tr biçiminde bir hesap açar; aynı adı taşıyan başka biri varsa adresin sonuna 1, 2 gibi bir sayı eklenir. Bu hesabı yalnız öğrenciliği süren öğrenciler alabilir.",
+   m=dict(ornek="ad.soyad&#64;usr.aku.edu.tr", eposta="Okul E-posta Adresiniz", kodgonder="Kod Gönder", kod="Doğrulama Kodu", dogrula="Notları Aç", kapat="Kapat",
      ust="Notlar yalnız AKÜ öğrencilerine açık", alt="Okul e-posta adresinizi yazın, gelen 6 haneli kodla bu dersin notlarını açın.",
      gonderildi="Kod gönderildi. Birkaç dakika içinde gelmezse spam (gereksiz) klasörüne bakın.",
      alan="Yalnız @usr.aku.edu.tr uzantılı öğrenci adresleri kabul ediliyor.", yanlis="Kod yanlış ya da süresi dolmuş. Yeni kod isteyebilirsiniz.",
@@ -29,9 +29,9 @@ T = {
  "en": dict(slug="courses", title="Courses", akts="ECTS",
    lead="These are the courses I teach in the Department of Philosophy at Afyon Kocatepe University in the 2026–2027 fall semester. Click a course title to see its syllabus, weekly topics and readings. Students can get the notes for each course from the button on its card, using their university e-mail address.",
    h_ders="Courses This Semester", h_not="How to Get the Lecture Notes", al="Get Notes", ayr="Course Details",
-   nasil="The notes are open to AKÜ students only. Press **Get Notes** on the course card, enter your university e-mail address (name.surname@usr.aku.edu.tr) and then the 6-digit code sent to it. Only the notes for that course are opened. The code is valid for 10 minutes; within that time you can open the notes for another course without requesting a new code.",
-   hesap="If you do not have a university e-mail address yet, you can get one at [usrpostakayit.aku.edu.tr](https://usrpostakayit.aku.edu.tr/). Sign in with e-Devlet and fill in the form, and the system creates an address in the form name.surname@usr.aku.edu.tr; if someone with the same name already has one, a number such as 1 or 2 is added. Only currently enrolled students can get this account.",
-   m=dict(eposta="University E-mail Address", kodgonder="Send Code", kod="Verification Code", dogrula="Open Notes", kapat="Close",
+   nasil="The notes are open to AKÜ students only. Click the **Get Notes** button on the course card, enter your university e-mail address (name.surname<span>@</span>usr.aku.edu.tr) and type in the 6-digit code you receive. The code opens the notes for that course. It is valid for 10 minutes, and during that time you can open the notes for your other courses without requesting a new one.",
+   hesap="If you do not have a university e-mail address yet, you can get one at [usrpostakayit.aku.edu.tr](https://usrpostakayit.aku.edu.tr/). Sign in with e-Devlet and fill in the form, and the system creates an address in the form name.surname<span>@</span>usr.aku.edu.tr. If someone with the same name already has one, a number such as 1 or 2 is added. Only currently enrolled students can get this account.",
+   m=dict(ornek="name.surname&#64;usr.aku.edu.tr", eposta="University E-mail Address", kodgonder="Send Code", kod="Verification Code", dogrula="Open Notes", kapat="Close",
      ust="The notes are open to AKÜ students only", alt="Enter your university e-mail address and open this course's notes with the 6-digit code sent to it.",
      gonderildi="The code has been sent. If it does not arrive within a few minutes, check your spam folder.",
      alan="Only student addresses ending in @usr.aku.edu.tr are accepted.", yanlis="The code is wrong or has expired. You can request a new one.",
@@ -59,7 +59,7 @@ def pencere(m):
 <div class="np-ust"><p class="np-baslik" id="np-ad"></p><button type="button" class="np-kapat" aria-label="{m['kapat']}">&times;</button></div>
 <p class="np-bilgi"><strong>{m['ust']}</strong><br>{m['alt']}</p>
 <form id="f1" class="np-satir">
-<input id="ep" type="email" required autocomplete="email" placeholder="ad.soyad@usr.aku.edu.tr" aria-label="{m['eposta']}">
+<input id="ep" type="email" required autocomplete="email" placeholder="{m['ornek']}" aria-label="{m['eposta']}">
 <button type="submit">{m['kodgonder']}</button>
 </form>
 <form id="f2" class="np-satir" style="display:none">

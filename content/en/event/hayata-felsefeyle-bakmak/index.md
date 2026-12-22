@@ -1,6 +1,7 @@
 ---
-title: "Hayata Felsefeyle Bakmak"
-description: "Mete Han Arıtürk, Hayata Felsefeyle Bakmak. TED Izmir College, 15 November 2019."
+lastmod: 2026-12-22
+title: "Looking at Life with Philosophy"
+description: "This talk for the students of TED Izmir College on World Philosophy Day began with a philosopher from the region of Izmir, Anaxagoras of Klazomenai. Before…"
 translationKey: etkinlik-hayata-felsefeyle-bakmak
 type: etkinlik
 date: 2019-11-15
@@ -12,4 +13,7 @@ tarih: "15 November 2019"
 konu: "World Philosophy Day Event"
 yer: "Conference Hall"
 belge: false
+ozgun: "Hayata Felsefeyle Bakmak"
 ---
+
+This talk for the students of TED Izmir College on World Philosophy Day began with a philosopher from the region of Izmir, Anaxagoras of Klazomenai. Before saying what philosophy is, it asked what philosophy is not. It went on to the relation between theory and practice and to Pythagoras, who called himself a lover of wisdom (philosophos) and not a wise man, and it ended with the words of Socrates on the unexamined life.

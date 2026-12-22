@@ -1,6 +1,7 @@
 ---
+lastmod: 2026-12-22
 title: "Hayata Felsefeyle Bakmak"
-description: "Mete Han Arıtürk, Hayata Felsefeyle Bakmak. TED İzmir Koleji, 15 Kasım 2019."
+description: "Dünya Felsefe Günü'nde TED İzmir Koleji öğrencileriyle yapılan bu konuşma İzmirli bir filozofla, Klazomenaili Anaksagoras'la başladı. Felsefenin ne olduğuna…"
 translationKey: etkinlik-hayata-felsefeyle-bakmak
 type: etkinlik
 date: 2019-11-15
@@ -12,4 +13,7 @@ tarih: "15 Kasım 2019"
 konu: "Dünya Felsefe Günü Etkinliği"
 yer: "Konferans Salonu"
 belge: false
+ozgun: ""
 ---
+
+Dünya Felsefe Günü'nde TED İzmir Koleji öğrencileriyle yapılan bu konuşma İzmirli bir filozofla, Klazomenaili Anaksagoras'la başladı. Felsefenin ne olduğuna geçmeden önce ne olmadığını sordu. Teori ile pratiğin ilişkisi ve kendisine bilge değil bilgelik sever (philosophos) diyen Pythagoras üzerinden ilerledi, Sokrates'in sorgulanmamış yaşam üzerine sözüyle bitti.

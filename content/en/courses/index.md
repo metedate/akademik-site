@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-12-22
 show_date: false
 reading_time: false
 share: false
@@ -24,13 +25,13 @@ These are the courses I teach in the Department of Philosophy at Afyon Kocatepe 
 
 ## How to Get the Lecture Notes
 
-The notes are open to AKÜ students only. Press **Get Notes** on the course card, enter your university e-mail address (name.surname@usr.aku.edu.tr) and then the 6-digit code sent to it. Only the notes for that course are opened. The code is valid for 10 minutes; within that time you can open the notes for another course without requesting a new code.
+The notes are open to AKÜ students only. Click the **Get Notes** button on the course card, enter your university e-mail address (name.surname<span>@</span>usr.aku.edu.tr) and type in the 6-digit code you receive. The code opens the notes for that course. It is valid for 10 minutes, and during that time you can open the notes for your other courses without requesting a new one.
 
-If you do not have a university e-mail address yet, you can get one at [usrpostakayit.aku.edu.tr](https://usrpostakayit.aku.edu.tr/). Sign in with e-Devlet and fill in the form, and the system creates an address in the form name.surname@usr.aku.edu.tr; if someone with the same name already has one, a number such as 1 or 2 is added. Only currently enrolled students can get this account.
+If you do not have a university e-mail address yet, you can get one at [usrpostakayit.aku.edu.tr](https://usrpostakayit.aku.edu.tr/). Sign in with e-Devlet and fill in the form, and the system creates an address in the form name.surname<span>@</span>usr.aku.edu.tr. If someone with the same name already has one, a number such as 1 or 2 is added. Only currently enrolled students can get this account.
 
 ## Courses Taught in Previous Semesters
 
-Courses I have taught at Dokuz Eylül University and Afyon Kocatepe University since 2022, by year. Programmes other than philosophy are given in brackets.
+Courses I have taught at Dokuz Eylül University and Afyon Kocatepe University since 2022, by year. Programmes other than philosophy are given in parentheses.
 
 <div class="gecmis-ders">
 <section class="gd-yil"><h3>2025–2026 <span class="gd-kurum">· Afyon Kocatepe University</span></h3>
@@ -107,13 +108,13 @@ Courses I have taught at Dokuz Eylül University and Afyon Kocatepe University s
 </section>
 </div>
 
-In addition, every year I have taught the Specialisation Course, Seminar and Thesis courses in the MA and PhD programmes.
+Every year I also teach supervised research, seminar and thesis courses in the MA and PhD programmes.
 
 <dialog id="not-pencere" class="not-pencere">
 <div class="np-ust"><p class="np-baslik" id="np-ad"></p><button type="button" class="np-kapat" aria-label="Close">&times;</button></div>
 <p class="np-bilgi"><strong>The notes are open to AKÜ students only</strong><br>Enter your university e-mail address and open this course's notes with the 6-digit code sent to it.</p>
 <form id="f1" class="np-satir">
-<input id="ep" type="email" required autocomplete="email" placeholder="ad.soyad@usr.aku.edu.tr" aria-label="University E-mail Address">
+<input id="ep" type="email" required autocomplete="email" placeholder="name.surname&#64;usr.aku.edu.tr" aria-label="University E-mail Address">
 <button type="submit">Send Code</button>
 </form>
 <form id="f2" class="np-satir" style="display:none">

@@ -1,5 +1,6 @@
 ---
-description: "Dokuz Eylül University Journal of Humanities (Vols. 7–9, 2020–2022). Assistant editor. Dokuz Eylül University Publications"
+lastmod: 2026-12-22
+description: "The Dokuz Eylül University Journal of Humanities is the peer-reviewed journal of the Faculty of Letters and appears twice a year. It publishes articles from…"
 translationKey: yayin-deu-edebiyat-dergisi-2020-2022
 title: "Dokuz Eylül University Journal of Humanities (Vols. 7–9, 2020–2022)"
 authors:
@@ -12,12 +13,18 @@ tags:
   - "Edited Volume"
 featured: false
 apa: ""
-ld_lang: tr
-ld_authors:
-  - "Mete Han Arıtürk"
+ld: "{\"@context\": \"https://schema.org\", \"@type\": \"Periodical\", \"name\": \"Dokuz Eylül University Journal of Humanities (Vols. 7–9, 2020–2022)\", \"datePublished\": \"2022\", \"inLanguage\": \"tr\", \"editor\": [{\"@type\": \"Person\", \"name\": \"Mete Han Arıtürk\"}]}"
 links:
   - type: pdf
-    url: /yayin/deu-edebiyat-dergisi-2020-2022.pdf
+    url: /yayinlar/deu-edebiyat-dergisi-2020-2022/deu-edebiyat-dergisi-2020-2022.pdf
 ---
 
-[Download PDF](/yayin/deu-edebiyat-dergisi-2020-2022.pdf)
+## Overview
+
+The Dokuz Eylül University Journal of Humanities is the peer-reviewed journal of the Faculty of Letters and appears twice a year. It publishes articles from different fields of the humanities. Mete Han Arıtürk was assistant editor for volumes 7, 8 and 9, which came out between 2020 and 2022. In these years the journal was published only in electronic form (e-ISSN 2147-4419), followed ethical principles in line with the COPE guidelines and was indexed in the MLA International Bibliography.
+
+## Tanıtım
+
+Dokuz Eylül Üniversitesi Edebiyat Fakültesi Dergisi, fakültenin yılda iki sayı çıkan hakemli dergisidir. İnsan bilimlerinin farklı alanlarından makaleler yayımlar. Mete Han Arıtürk, derginin 2020 ile 2022 arasında çıkan 7., 8. ve 9. ciltlerinde yardımcı editörlük yaptı. Bu dönemde yalnız elektronik olarak yayımlanan dergi (e-ISSN 2147-4419) COPE yönergesine uygun etik ilkeler izliyor ve MLA International Bibliography’de dizinleniyordu.
+
+[Download PDF](/yayinlar/deu-edebiyat-dergisi-2020-2022/deu-edebiyat-dergisi-2020-2022.pdf)
