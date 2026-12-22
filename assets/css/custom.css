@@ -432,3 +432,7 @@ dialog.arama::backdrop { background: rgba(2,6,23,.6); }
 /* Özgeçmiş: başlığın altındaki PDF bağlantısı */
 .cv-pdf { margin: -.35rem 0 1.25rem !important; }
 .cv-pdf a { margin-left: 0 !important; padding-left: 0 !important; text-decoration: none !important; }
+
+/* Bütün sayfalar aynı çerçevede: 80rem, iki yanda 1.5rem (ana sayfa ve Akademik Faaliyetler ile aynı) */
+main#icerik.max-w-6xl { max-width: 80rem; padding-left: 1.5rem; padding-right: 1.5rem; }
+#section-resume-experience > .max-w-4xl { max-width: 80rem; padding-left: 1.5rem; padding-right: 1.5rem; }
