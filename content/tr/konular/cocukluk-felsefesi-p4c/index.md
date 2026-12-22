@@ -8,7 +8,7 @@ date: 2026-12-22
 show_date: false
 reading_time: false
 share: false
-tanitim: "Küçük çocuklarla felsefe yapılabilir mi? Çocukluk kavramı ve çocuklarla felsefe üzerine yayınlar, atölyeler ve öğretmen eğitimi."
+tanitim: "Küçük çocuklarla felsefe yapılabilir mi? Bu sayfada çocukluk kavramı ve çocuklarla felsefe üzerine yayınlarımı, atölyelerimi ve verdiğim öğretmen eğitimini bulabilirsiniz."
 pdf: {"ad": "Ders Kitabı Bölümü (PDF)", "url": "/yayinlar/cocukluk-kavraminin-dusunsel-temelleri/cocukluk-kavraminin-dusunsel-temelleri.pdf"}
 sayi: {"yayin": 3, "konusma": 5}
 giris_baslik: "Kısaca Çocukluk Felsefesi"
@@ -18,7 +18,7 @@ ilgili: []
 konular: [{"ad": "Machiavelli ve Siyaset Felsefesi", "url": "/konular/machiavelli-siyaset-felsefesi/"}, {"ad": "Axel Honneth ve Tanınma", "url": "/konular/honneth-taninma/"}, {"ad": "Teknoloji Felsefesi ve Yapay Zekâ Etiği", "url": "/konular/teknoloji-yapay-zeka/"}]
 adim_baslik: "Bir Felsefe Oturumunun Yedi Öğesi"
 adimlar: ["Uyarıcı", "Düşünme Zamanı", "Kavramsal Analiz", "Sorular", "Diyalog", "Kapanış", "Değerlendirme"]
-adim_not: "Sara Stanley'nin oturum düzeni. Afyonkarahisar'daki öğretmen eğitimi bu sırayı izledi."
+adim_not: "Bu sıra Sara Stanley'nin oturum düzenidir. Afyonkarahisar'daki öğretmen eğitimi de bu sırayı izledi."
 konusma_baslik: "Eğitim, Atölye ve Konuşmalar"
 konusma_sayi: "Etkinlik"
 diger_baslik: "Diğer Etkinlikler"

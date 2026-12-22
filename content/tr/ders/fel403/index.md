@@ -36,8 +36,8 @@ Tez iki ya da üç bölümden oluşur ve şu sırayı izler:
 
 ### Sayfa Düzeni
 
-- Yazı tipi **Times New Roman**, **12 punto**, satır aralığı **1,5**.
-- Paragraf başı **1,25 cm** içeriden; paragraflar arasında **önce 6 nk, sonra 6 nk**; metin **iki yana yaslı**.
+- Metin **Times New Roman** yazı tipiyle, **12 punto** ve **1,5** satır aralığıyla yazılır.
+- Paragraflar **1,25 cm** içeriden başlar, aralarında **önce 6 nk ve sonra 6 nk** boşluk bırakılır, metin **iki yana yaslanır**.
 - Kenar boşlukları: **üst 3 cm, alt 3 cm, sol 3,5 cm, sağ 2 cm**.
 - Üç satırı ya da 40 kelimeyi aşan doğrudan alıntılar **11 punto**, **tek satır aralığıyla**, sağdan ve soldan **1 cm** daraltılmış paragraf olarak yazılır.
 - İçindekiler ve öteki listeler Word gibi yazılımlarla otomatik hazırlanır, elle yazılmaz.
@@ -108,7 +108,7 @@ Bütün atıflar metin içinde, **APA alıntı sistemiyle** (yazar, yıl: sayfa)
 </dialog>
 <script>
 (function(){
-var M={"gonderildi": "Kod gönderildi. Birkaç dakika içinde gelmezse spam (gereksiz) klasörüne bakın.", "alan": "Yalnız @usr.aku.edu.tr uzantılı öğrenci adresleri kabul ediliyor.", "yanlis": "Kod yanlış ya da süresi dolmuş. Yeni kod isteyebilirsiniz.", "kapali": "Not bölümü şu an hazırlanıyor.", "hata": "Bir sorun çıktı, biraz sonra yeniden deneyin.", "bos": "Bu dersin notu henüz eklenmedi.", "dogrula": "Notları Aç"},DIL="tr";
+var M={"gonderildi": "Kod gönderildi. Birkaç dakika içinde gelmezse spam (gereksiz) klasörüne bakın.", "alan": "Yalnız @usr.aku.edu.tr uzantılı öğrenci adresleri kabul ediliyor.", "yanlis": "Girdiğiniz kod yanlış ya da kodun süresi doldu. Yeni bir kod isteyebilirsiniz.", "kapali": "Not bölümü hazırlanmaktadır.", "hata": "Bir sorun oluştu. Lütfen biraz sonra yeniden deneyin.", "bos": "Bu dersin notu henüz eklenmedi.", "dogrula": "Notları Aç"},DIL="tr";
 var dl=document.getElementById('not-pencere'),f1=document.getElementById('f1'),f2=document.getElementById('f2'),ep=document.getElementById('ep'),kd=document.getElementById('kd'),ms=document.getElementById('ms'),ls=document.getElementById('ls'),ad=document.getElementById('np-ad'),ders=null;
 function hata(h){ms.textContent=M[h==='alan'?'alan':h==='kod'?'yanlis':h==='kapali'?'kapali':'hata'];}
 function sakla(e,k){try{sessionStorage.setItem('notkod',JSON.stringify({e:e,k:k,t:Date.now()}));}catch(x){}}

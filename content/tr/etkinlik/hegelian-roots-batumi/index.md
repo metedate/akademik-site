@@ -17,4 +17,4 @@ belge: false
 ozgun: ""
 ---
 
-Axel Honneth tanınma kuramını Hegel'in Jena dönemindeki yazılarına dayandırır. Konuşma bu kökleri ve Honneth'in Hegel'i metafizikten arındırarak güncelleme çabasını ele aldı. Tartıştığı soru, tanınma ve öznelerarasılık düşüncesinin Hegel'in olgunluk döneminde de sürüp sürmediğiydi. Batum Şota Rustaveli Devlet Üniversitesi'nin düzenlediği toplantıda İngilizce sunulan konuşmanın konusu, aynı yıl MSGSÜ Sosyal Bilimler Dergisi'nde makale olarak yayımlandı.
+Axel Honneth tanınma kuramını Hegel'in Jena dönemindeki yazılarına dayandırır. Konuşma bu kökleri ve Honneth'in Hegel'i metafizikten arındırarak güncelleme çabasını ele aldı. Tartıştığı soru, tanınma ve öznelerarasılık düşüncesinin Hegel'in olgunluk döneminde de sürüp sürmediğiydi. Batum Shota Rustaveli Devlet Üniversitesi'nin düzenlediği toplantıda İngilizce sunulan konuşmanın konusu, aynı yıl MSGSÜ Sosyal Bilimler Dergisi'nde makale olarak yayımlandı.

@@ -18,11 +18,11 @@ share: false
 
 ## Dersin Amacı
 
-Teknolojinin ontolojik, epistemolojik, etik ve politik boyutlarını klasik ve çağdaş felsefi gelenekler üzerinden incelemek; teknik nesneler, insan-teknoloji ilişkisi, yapay zeka ve toplumsal dönüşüm arasındaki yapısal bağları sorunsallaştırmaktır.
+Bu dersin amacı, teknolojinin ontolojik, epistemolojik, etik ve politik boyutlarını klasik ve çağdaş felsefi gelenekler üzerinden incelemek; teknik nesneler, insan-teknoloji ilişkisi, yapay zekâ ve toplumsal dönüşüm arasındaki yapısal bağları sorunsallaştırmaktır.
 
 ## Dersin İçeriği
 
-Bu ders; teknolojinin tanımı ve felsefe tarihi içindeki yerini, teknik nesnelerin ontolojisini (Simondon, Kapp), antik techne kavramından modern sanayi toplumuna geçişi ele alır. Heidegger’in "Çerçeveleme" (Gestell) kavramı ile postfenomenolojik insan-teknoloji ilişkilerini (Ihde, Verbeek), Jacques Ellul’ün teknolojik determinizm ve otonomi tezlerini inceler. Langdon Winner’ın nesnelerin siyaseti yaklaşımı, Frankfurt Okulu'nun teknik rasyonalite eleştirisi, analitik mühendislik felsefesi, Bernard Stiegler ile bellek/dijitalleşme, yapay zeka etiği ve transhumanizm/posthumanizm tartışmalarını 14 haftalık bir bütünlük içinde kapsar.
+Bu ders; teknolojinin tanımı ve felsefe tarihi içindeki yerini, teknik nesnelerin ontolojisini (Simondon, Kapp), antik techne kavramından modern sanayi toplumuna geçişi ele alır. Heidegger’in "Çerçeveleme" (Gestell) kavramı ile postfenomenolojik insan-teknoloji ilişkilerini (Ihde, Verbeek), Jacques Ellul’ün teknolojik determinizm ve otonomi tezlerini inceler. Langdon Winner’ın nesnelerin siyaseti yaklaşımı, Frankfurt Okulu'nun teknik rasyonalite eleştirisi, analitik mühendislik felsefesi, Bernard Stiegler ile bellek/dijitalleşme, yapay zekâ etiği ve transhumanizm/posthumanizm tartışmalarını 14 haftalık bir bütünlük içinde kapsar.
 
 ## Öğrenme Çıktıları
 
@@ -31,7 +31,7 @@ Bu dersi başarıyla tamamlayan öğrenci:
 1. Teknolojinin ontolojik, epistemolojik, etik ve politik boyutlarını kuramsal gelenekler bağlamında eleştirel bir gözle analiz edebilme.
 2. Klasik teknoloji felsefesi akımları (Heidegger, Ellul) ile çağdaş ampirik dönüş ve postfenomenolojik yaklaşımlar arasındaki metodolojik ve kavramsal farkları ayırt edebilme.
 3. Teknik nesnelerin (artifacts) varlık statüsünü, insan evrimi, dışsallaşma ve teknik aracılık (technological mediation) kavramları üzerinden değerlendirebilme.
-4. Yapay zeka, otomasyon, biyoteknoloji ve dijitalleşmenin insan belleği, fail (agency) ve toplumsal yapılar üzerindeki felsefi sonuçlarını sorunsallaştırabilme.
+4. Yapay zekâ, otomasyon, biyoteknoloji ve dijitalleşmenin insan belleği, fail (agency) ve toplumsal yapılar üzerindeki felsefi sonuçlarını sorunsallaştırabilme.
 5. Mühendislik etiği, teknolojik determinizm ve demokratik teknoloji kuramlarını kullanarak çağdaş teknolojik riskler ve politik krizler üzerine argüman üretebilme.
 
 ## Haftalık Konular
@@ -49,7 +49,7 @@ Bu dersi başarıyla tamamlayan öğrenci:
 | 9 | Max Horkheimer, Theodor Adorno ve Herbert Marcuse’de "teknik rasyonalite" eleştirisi. Jürgen Habermas’ın "İdeoloji Olarak Bilim ve Teknik" tezi ve Andrew Feenberg. |
 | 10 | Teknik bilgi, teknik işlevler, yapay nesnelerin tasarımı, risk, sorumluluk ve analitik teknoloji felsefesinin temel problemleri. |
 | 11 | Bernard Stiegler ekseninde teknolojinin insan belleği, dışsal hafıza araçları ve dikkat ekolojisi üzerindeki etkileri. Dijitalleşmenin epistemolojik kırılmaları. |
-| 12 | Yapay zeka felsefesi: Makineler düşünebilir mi? Bilinç, fail ve sorumluluk sorunları. Algoritmik önyargı ve gözetim kapitalizmi. |
+| 12 | Yapay zekâ felsefesi: Makineler düşünebilir mi? Bilinç, fail ve sorumluluk sorunları. Algoritmik önyargı ve gözetim kapitalizmi. |
 | 13 | Genetik mühendisliği, insanı iyileştirme tartışmaları. Donna Haraway’in Cyborg Manifestosu ve transhumanizm ile eleştirel posthumanizm arasındaki gerilimler. |
 | 14 | İklim krizi, antroposen ve ekolojik teknoloji felsefesi. Sürdürülebilirlik ile teknolojinin ilişkisi. Dönem boyunca işlenen akımların sentezi. |
 | 15 | Genel Değerlendirme |
@@ -90,7 +90,7 @@ Bu dersi başarıyla tamamlayan öğrenci:
 </dialog>
 <script>
 (function(){
-var M={"gonderildi": "Kod gönderildi. Birkaç dakika içinde gelmezse spam (gereksiz) klasörüne bakın.", "alan": "Yalnız @usr.aku.edu.tr uzantılı öğrenci adresleri kabul ediliyor.", "yanlis": "Kod yanlış ya da süresi dolmuş. Yeni kod isteyebilirsiniz.", "kapali": "Not bölümü şu an hazırlanıyor.", "hata": "Bir sorun çıktı, biraz sonra yeniden deneyin.", "bos": "Bu dersin notu henüz eklenmedi.", "dogrula": "Notları Aç"},DIL="tr";
+var M={"gonderildi": "Kod gönderildi. Birkaç dakika içinde gelmezse spam (gereksiz) klasörüne bakın.", "alan": "Yalnız @usr.aku.edu.tr uzantılı öğrenci adresleri kabul ediliyor.", "yanlis": "Girdiğiniz kod yanlış ya da kodun süresi doldu. Yeni bir kod isteyebilirsiniz.", "kapali": "Not bölümü hazırlanmaktadır.", "hata": "Bir sorun oluştu. Lütfen biraz sonra yeniden deneyin.", "bos": "Bu dersin notu henüz eklenmedi.", "dogrula": "Notları Aç"},DIL="tr";
 var dl=document.getElementById('not-pencere'),f1=document.getElementById('f1'),f2=document.getElementById('f2'),ep=document.getElementById('ep'),kd=document.getElementById('kd'),ms=document.getElementById('ms'),ls=document.getElementById('ls'),ad=document.getElementById('np-ad'),ders=null;
 function hata(h){ms.textContent=M[h==='alan'?'alan':h==='kod'?'yanlis':h==='kapali'?'kapali':'hata'];}
 function sakla(e,k){try{sessionStorage.setItem('notkod',JSON.stringify({e:e,k:k,t:Date.now()}));}catch(x){}}
