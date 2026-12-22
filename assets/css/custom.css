@@ -494,3 +494,5 @@ main#icerik.max-w-6xl { max-width: 67rem; padding-left: 1.5rem; padding-right: 1
 .serit-kucukler button:hover { opacity: 1; }
 .serit-kucukler button:focus-visible { outline: 3px solid #60a5fa; outline-offset: -3px; }
 .serit-kucukler img { display: block; width: 100%; height: auto; margin: 0; }
+/* Ana sayfa biyografisi: paragraflar arasında boşluk yok */
+.bio-text p { margin-top: 0 !important; margin-bottom: 0 !important; }
