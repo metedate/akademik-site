@@ -127,6 +127,32 @@ S = {
     "Machiavelli'de Virtù Kavramı, MA Seminars, Dokuz Eylül University (2014) — Seminar"]),
  ]),
 }
+# Yalnız PDF'e giren bölümler: eğitim (sayfada zaman çizelgesi olarak zaten var; kaynağı data/authors/me.yaml) ve
+# yayınlar (pubs.py'den APA 7 künyesiyle; yeni yayın kendiliğinden girer). Bildiriler ayrı bölümde.
+EGITIM = {
+ "tr": ("Eğitim", [
+    "Doktora, Felsefe, Dokuz Eylül Üniversitesi (2015–2022). Tez: *Eleştirel Teori'de Normatif ve Metodolojik Arayışlar: Axel Honneth ve Tanınma Tartışmaları*. Danışman: Prof. Dr. Kubilay Aysevener",
+    "Yüksek Lisans, Felsefe, Dokuz Eylül Üniversitesi (2012–2015). Tez: *Siyaset, Erdem ve Özgürlük İlişkisi Bağlamında Niccolò Machiavelli*. Danışman: Doç. Dr. Kurtul Gülenç",
+    "Lisans, Felsefe, Ankara Üniversitesi (2008–2012). Bitirme tezi: *Machiavelli, Locke, Hobbes ve Rousseau'nun Devlet ve Toplum Anlayışları Üzerine Karşılaştırmalı Bir İnceleme*. Danışman: Doç. Dr. Eyüp Ali Kılıçaslan",
+    "Lisans, Çocuk Gelişimi, İstanbul Üniversitesi (2018–2022)",
+    "Lisans, Ekonomi, Orta Doğu Teknik Üniversitesi (2005–2008, Tamamlanmadı)"]),
+ "en": ("Education", [
+    "PhD in Philosophy, Dokuz Eylül University (2015–2022). Dissertation: *Normative and Methodological Quest in the Critical Theory: Axel Honneth and the Debates on Recognition*. Advisor: Prof. Dr. Kubilay Aysevener",
+    "MA in Philosophy, Dokuz Eylül University (2012–2015). Thesis: *Niccolò Machiavelli in the Context of Politics, Virtue and Liberty*. Advisor: Assoc. Prof. Kurtul Gülenç",
+    "BA in Philosophy, Ankara University (2008–2012). BA thesis: *A Comparative Study of the Conceptions of State and Society in Machiavelli, Locke, Hobbes and Rousseau*. Advisor: Assoc. Prof. Eyüp Ali Kılıçaslan",
+    "BA, Child Development, Istanbul University (2018–2022)",
+    "BA, Economics, Middle East Technical University (2005–2008, Not Completed)"]),
+}
+YAYIN = {"tr": [("makale", "Makaleler"), ("bolum", "Kitap Bölümleri ve Ansiklopedi Maddeleri"), ("editorluk", "Kitap Editörlüğü"), ("ceviri", "Çeviriler")],
+         "en": [("makale", "Journal Articles"), ("bolum", "Book Chapters and Encyclopedia Entries"), ("editorluk", "Edited Books"), ("ceviri", "Translations")]}
+def yayinlar(lang):
+    sys.dont_write_bytecode = True; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import re; from pubs import PUBS; from apa import apa
+    out = []
+    for cat, ad in YAYIN[lang]:
+        ps = sorted((p for p in PUBS if p["cat"] == cat and not p.get("dergi")), key=lambda p: p["date"], reverse=True)
+        out.append((ad, [re.sub(r"(https://\S+)$", r"<\1>", re.sub(r"</?i>", "*", apa(p, lang))) for p in ps]))
+    return out
 TR_FILE = {"tr": "content/tr/ozgecmis.md", "en": "content/en/cv.md"}
 for lang, s in S.items():
     # 1) Sayfaya açılır bölümler
@@ -153,7 +179,7 @@ for lang, s in S.items():
     name = "Mete Han Arıtürk"
     doc = [f"# {name}", "Doç. Dr., Felsefe Bölümü, Afyon Kocatepe Üniversitesi" if lang == "tr" else "Associate Professor of Philosophy, Afyon Kocatepe University",
            "", f"![]({os.path.join(os.path.dirname(os.path.abspath(__file__)), 'eposta.png')}){{width=1.461in height=0.140in}} · metehanariturk.com · ORCID 0000-0003-3773-9610", ""]  # e-posta resim olarak (botlar okumasın)
-    for h, items in s["bolumler"]:
+    for h, items in s["bolumler"][:1] + [EGITIM[lang]] + yayinlar(lang) + s["bolumler"][1:]:
         doc.append(f"## {h}"); doc += ["- " + i for i in items]; doc.append("")
     out = os.path.join(SITE, "static", "cv"); os.makedirs(out, exist_ok=True)
     with tempfile.TemporaryDirectory() as d:
@@ -168,6 +194,10 @@ for lang, s in S.items():
                 b = zi.read(it.filename)
                 if it.filename == "word/document.xml":
                     b = b.replace(b"<wp:inline>", b'<wp:inline distT="0" distB="0" distL="0" distR="0">')
+                    # kâğıt A4, kenarlar 2,2 cm (varsayılan ABD letter)
+                    import re
+                    b, n = re.subn(rb"<w:sectPr\s*/>|<w:sectPr\b[^>]*>.*?</w:sectPr>", b'<w:sectPr><w:pgSz w:w="11906" w:h="16838"/><w:pgMar w:top="1247" w:right="1247" w:bottom="1247" w:left="1247" w:header="709" w:footer="709" w:gutter="0"/></w:sectPr>', b, flags=re.S)
+                    assert n == 1, "sectPr bulunamadı"
                 zo.writestr(it, b)
         shutil.move(tmp, docx)
         subprocess.run(["soffice", "--headless", "--convert-to", "pdf", "--outdir", d, docx], check=True, capture_output=True)
