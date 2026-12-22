@@ -1,26 +1,25 @@
-{{/* "Etkinlikten Kareler" fotoğraf galerisi: assets/etkinlik/kareler/<sayfa adı>/<satır>-<sıra>.jpg; fotoğraf yoksa çıktı yok */}}
+{{/* "Etkinlikten Kareler": büyük fotoğraf, altta küçük görseller. assets/etkinlik/kareler/<sayfa adı>/<satır>-<sıra>.jpg; fotoğraf yoksa çıktı yok */}}
 {{ $tr := eq .Lang "tr" }}
 {{ $foto := resources.Match (printf "etkinlik/kareler/%s/*.jpg" (path.Base .File.Dir)) }}
 {{ with $foto }}
 {{ $baslik := cond $tr "Etkinlikten Kareler" "Moments from the Event" }}
+{{ $ad := cond $tr "fotoğraf" "photo" }}
 {{ $n := len . }}
-<section class="kareler" aria-labelledby="kareler-baslik" data-pagefind-ignore>
+<section class="kareler serit" aria-labelledby="kareler-baslik" data-pagefind-ignore>
   <h2 id="kareler-baslik">{{ $baslik }}</h2>
-  {{ $i := 0 }}
-  {{ range $satir := slice "1" "2" "3" "4" }}
-  {{ $s := where $foto "Name" "like" (printf `/%s-\d+\.jpg$` $satir) }}
-  {{ with $s }}
-  <div class="kareler-satir{{ if eq (len .) 1 }} kareler-tek{{ end }}">
-    {{ range . }}
-    {{ $i = add $i 1 }}
-    {{ $o := div (float .Width) .Height }}
-    {{ $b := .Resize (printf "%dx webp q84" .Width) }}
-    {{ $k := .Resize (printf "%dx webp q82" (math.Min .Width (cond (gt $o 2) 1600 1000) | int)) }}
-    <a href="{{ $b.RelPermalink }}" style="--o:{{ printf "%.4f" $o }};--g:{{ .Width }}px" aria-label="{{ $baslik }} {{ $i }}/{{ $n }}"><img src="{{ $k.RelPermalink }}" width="{{ $k.Width }}" height="{{ $k.Height }}" loading="lazy" decoding="async" alt="{{ $.Title }}, {{ if $tr }}fotoğraf{{ else }}photo{{ end }} {{ $i }}"></a>
-    {{ end }}
+  <div class="serit-sahne">
+    {{ $ilk := index . 0 }}{{ $o := $ilk.Resize (printf "%dx webp q84" (math.Min $ilk.Width 1400 | int)) }}
+    <a class="serit-buyuk" href="{{ $o.RelPermalink }}" aria-label="{{ cond $tr "Fotoğrafı büyüt" "Enlarge photo" }}"><img src="{{ $o.RelPermalink }}" alt="{{ $.Title }}, {{ $ad }} 1"></a>
+    {{ if gt $n 1 }}<button type="button" class="kapak-ok kapak-geri serit-geri" aria-label="{{ cond $tr "Önceki fotoğraf" "Previous photo" }}">‹</button>
+    <button type="button" class="kapak-ok kapak-ileri serit-ileri" aria-label="{{ cond $tr "Sonraki fotoğraf" "Next photo" }}">›</button>{{ end }}
   </div>
-  {{ end }}
-  {{ end }}
+  {{ if gt $n 1 }}<div class="serit-kucukler">
+    {{ range $i, $f := . }}
+    {{ $b := $f.Resize (printf "%dx webp q84" (math.Min $f.Width 1400 | int)) }}
+    {{ $k := $f.Fill "200x150 webp q75" }}
+    <button type="button" data-buyuk="{{ $b.RelPermalink }}" aria-label="{{ $baslik }} {{ add $i 1 }}/{{ $n }}"{{ if not $i }} aria-current="true"{{ end }}><img src="{{ $k.RelPermalink }}" width="200" height="150" loading="lazy" decoding="async" alt=""></button>
+    {{ end }}
+  </div>{{ end }}
   <dialog class="kareler-buyuk" aria-label="{{ $baslik }}">
     <img alt="">
     <button type="button" class="kb-kapat" aria-label="{{ if $tr }}Kapat{{ else }}Close{{ end }}">×</button>
@@ -31,17 +30,29 @@
 </section>
 <script>
 (function () {
-  var s = document.querySelector('.kareler:not(.etkinlik-gorsel)'), d = s.querySelector('dialog'), a = [].slice.call(s.querySelectorAll('.kareler-satir a')), g = d.querySelector('img'), say = d.querySelector('.kb-say'), i = 0, x0 = null;
-  if (!d.showModal) return;
-  function git(n) { i = (n + a.length) % a.length; g.src = a[i].href; g.alt = a[i].querySelector('img').alt; if (say) say.textContent = (i + 1) + ' / ' + a.length; }
-  a.forEach(function (e, n) { e.addEventListener('click', function (o) { if (o.ctrlKey || o.metaKey || o.shiftKey) return; o.preventDefault(); git(n); d.showModal(); }); });
+  var s = document.querySelector('.serit'), d = s.querySelector('dialog'), buyuk = s.querySelector('.serit-buyuk'), img = buyuk.querySelector('img'),
+      k = [].slice.call(s.querySelectorAll('.serit-kucukler button')), g = d.querySelector('img'), say = d.querySelector('.kb-say'),
+      serit = s.querySelector('.serit-kucukler'), ad = img.alt.replace(/ 1$/, ''), i = 0, x0 = null;
+  function git(n) {
+    if (!k.length) return;
+    k[i].removeAttribute('aria-current'); i = (n + k.length) % k.length; k[i].setAttribute('aria-current', 'true');
+    img.src = buyuk.href = k[i].dataset.buyuk; img.alt = ad + ' ' + (i + 1);
+    serit.scrollTo({ left: k[i].offsetLeft - (serit.clientWidth - k[i].offsetWidth) / 2, behavior: 'smooth' });
+    if (d.open) goster();
+  }
+  function goster() { g.src = buyuk.href; g.alt = img.alt; if (say) say.textContent = (i + 1) + ' / ' + k.length; }
+  k.forEach(function (e, n) { e.addEventListener('click', function () { git(n); }); });
+  s.querySelectorAll('.serit-geri, .serit-ileri').forEach(function (b) { b.addEventListener('click', function () { git(i + (b.classList.contains('serit-ileri') ? 1 : -1)); }); });
+  buyuk.addEventListener('click', function (o) { if (!d.showModal || o.ctrlKey || o.metaKey || o.shiftKey) return; o.preventDefault(); d.showModal(); goster(); });
   d.addEventListener('click', function (o) {
     var c = o.target.className;
     if (c === 'kb-geri') git(i - 1); else if (c === 'kb-ileri') git(i + 1); else if (o.target !== g) d.close();
   });
   d.addEventListener('keydown', function (o) { if (o.key === 'ArrowLeft') git(i - 1); if (o.key === 'ArrowRight') git(i + 1); });
-  d.addEventListener('touchstart', function (o) { x0 = o.touches[0].clientX; }, { passive: true });
-  d.addEventListener('touchend', function (o) { if (x0 === null) return; var f = o.changedTouches[0].clientX - x0; x0 = null; if (Math.abs(f) > 50) git(i + (f < 0 ? 1 : -1)); });
+  [buyuk, d].forEach(function (el) {
+    el.addEventListener('touchstart', function (o) { x0 = o.touches[0].clientX; }, { passive: true });
+    el.addEventListener('touchend', function (o) { if (x0 === null) return; var f = o.changedTouches[0].clientX - x0; x0 = null; if (Math.abs(f) > 50) { o.preventDefault(); git(i + (f < 0 ? 1 : -1)); } });
+  });
 })();
 </script>
 {{ end }}
