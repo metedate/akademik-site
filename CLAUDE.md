@@ -4,3 +4,4 @@
 - Amartya Sen bildirisi hiçbir yere konmaz.
 - 2012 lisans tezinin bilgileri (künye, danışman, özet) sitede durur; içeriği (tez metni, PDF) konmaz. Kaydın kaldırılması yeniden sorulmaz.
 - Model önerisi iki yönlüdür. Büyük yapısal değişiklik, yeni bir sistem (ör. ders notları), üretici betiklerde kapsamlı iş ya da iki denemede çözülmeyen hata gelirse başlamadan önce Opus’a geçmeyi öner. Güçlü model açıkken iş basitse (görünüm, sıralama, simge, metin düzeltme) Sonnet’in yeteceğini söyle. Uygun model açıksa bir şey söyleme.
+- Biyografi yalnız `_uretici/biyografi.md` dosyasındaki Türkçe ve İngilizce metindir; sitede, akademik profillerde ve istenen her yerde sözcüğü değiştirilmeden bu kullanılır. Metin değişirse `data/tr/authors/me.yaml` ve `data/authors/me.yaml` da güncellenir.
