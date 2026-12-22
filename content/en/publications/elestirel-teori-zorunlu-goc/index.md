@@ -6,7 +6,7 @@ title: "Eleştirel Teori ve Sosyal Eşitsizlikler: Zorunlu Göçün Kapitalizm T
 authors:
   - "me"
   - "Ceren Boyacı"
-date: "2025-06-01"
+date: "2026-01-15"
 publication_types: ["paper-conference"]
 publication:
   name: "3rd International Congress of Social Sciences (full paper)"
@@ -14,8 +14,8 @@ publication:
 tags:
   - "Conference Paper"
 featured: false
-apa: "Arıtürk, M. H., & Boyacı, C. (2025). Eleştirel teori ve sosyal eşitsizlikler: Zorunlu göçün kapitalizm tarafından derinleştirilmesi [Critical theory and social inequalities: The deepening of forced migration by capitalism]. In <i>3. Uluslararası Sosyal Bilimler Kongresi</i> (pp. 95–103). Istanbul University Press. https://doi.org/10.26650/PB/SSc21.2026.004.010"
-ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"Eleştirel Teori ve Sosyal Eşitsizlikler: Zorunlu Göçün Kapitalizm Tarafından Derinleştirilmesi\", \"headline\": \"Eleştirel Teori ve Sosyal Eşitsizlikler: Zorunlu Göçün Kapitalizm Tarafından Derinleştirilmesi\", \"datePublished\": \"2025\", \"inLanguage\": \"tr\", \"alternateName\": \"Critical Theory and Social Inequalities: The Deepening of Forced Migration by Capitalism\", \"pagination\": \"95–103\", \"sameAs\": \"https://doi.org/10.26650/PB/SSc21.2026.004.010\", \"author\": [{\"@type\": \"Person\", \"name\": \"Mete Han Arıtürk\"}, {\"@type\": \"Person\", \"name\": \"Ceren Boyacı\"}], \"isPartOf\": {\"@type\": \"Book\", \"name\": \"3rd International Congress of Social Sciences (full paper)\", \"publisher\": {\"@type\": \"Organization\", \"name\": \"Istanbul University Press\"}}}"
+apa: "Arıtürk, M. H., & Boyacı, C. (2026). Eleştirel teori ve sosyal eşitsizlikler: Zorunlu göçün kapitalizm tarafından derinleştirilmesi [Critical theory and social inequalities: The deepening of forced migration by capitalism]. In <i>3. Uluslararası Sosyal Bilimler Kongresi</i> (pp. 95–103). Istanbul University Press. https://doi.org/10.26650/PB/SSc21.2026.004.010"
+ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"Eleştirel Teori ve Sosyal Eşitsizlikler: Zorunlu Göçün Kapitalizm Tarafından Derinleştirilmesi\", \"headline\": \"Eleştirel Teori ve Sosyal Eşitsizlikler: Zorunlu Göçün Kapitalizm Tarafından Derinleştirilmesi\", \"datePublished\": \"2026\", \"inLanguage\": \"tr\", \"alternateName\": \"Critical Theory and Social Inequalities: The Deepening of Forced Migration by Capitalism\", \"pagination\": \"95–103\", \"sameAs\": \"https://doi.org/10.26650/PB/SSc21.2026.004.010\", \"author\": [{\"@type\": \"Person\", \"name\": \"Mete Han Arıtürk\"}, {\"@type\": \"Person\", \"name\": \"Ceren Boyacı\"}], \"isPartOf\": {\"@type\": \"Book\", \"name\": \"3rd International Congress of Social Sciences (full paper)\", \"publisher\": {\"@type\": \"Organization\", \"name\": \"Istanbul University Press\"}}}"
 en_title: "Critical Theory and Social Inequalities: The Deepening of Forced Migration by Capitalism"
 seo:
   title: "Critical Theory and Social Inequalities: The Deepening of Forced Migration by Capitalism | {brand}"
