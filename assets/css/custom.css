@@ -412,3 +412,6 @@ dialog.arama::backdrop { background: rgba(2,6,23,.6); }
 .dark .arama-daha { background: #e5e7eb; color: #10182b; }
 @media (max-width: 640px) { dialog.arama { width: 100%; max-height: 100dvh; margin: 0 auto auto; border: 0; border-radius: 0 0 1rem 1rem; } .arama-ust input { font-size: 1.05rem; } }
 @media print { .arama-dugme { display: none; } }
+
+/* Ana sayfanın alt ışığı: kutu değil geçişli arka plan, böylece yavaş telefonda sayfa yüklenirken yer değiştirmez */
+#section-resume-biography-3 > .absolute > .bottom-0 { inset: 0; width: auto; height: auto; border-radius: 0; filter: none; background: radial-gradient(circle 16.5rem at calc(75% - 12rem) calc(100% - 12rem), color-mix(in srgb, var(--color-secondary-500) 20%, transparent) 35%, color-mix(in srgb, var(--color-secondary-500) 10%, transparent) 70%, transparent 100%); }

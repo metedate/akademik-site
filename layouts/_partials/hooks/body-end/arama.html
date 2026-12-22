@@ -2,6 +2,7 @@
 {{- $tr := eq .Site.Language.Lang "tr" -}}
 <dialog id="arama" class="arama" aria-label="{{ if $tr }}Sitede Ara{{ else }}Search This Site{{ end }}" data-pagefind-ignore
   data-sonuc="{{ if $tr }}sonuç{{ else }}results{{ end }}" data-tek="{{ if $tr }}sonuç{{ else }}result{{ end }}"
+  data-ariyor="{{ if $tr }}Aranıyor…{{ else }}Searching…{{ end }}"
   data-yok="{{ if $tr }}Sonuç bulunamadı. Daha kısa ya da başka bir sözcük deneyin.{{ else }}No results found. Try a shorter or a different word.{{ end }}"
   data-hata="{{ if $tr }}Arama şu anda açılamıyor. Sayfayı yenileyip yeniden deneyin.{{ else }}Search is not available right now. Reload the page and try again.{{ end }}"
   data-turler='{{ if $tr }}{"yayinlar":"Yayın","etkinlik":"Etkinlik","dersler":"Ders","konular":"Konu","":"Sayfa"}{{ else }}{"publications":"Publication","event":"Event","courses":"Course","topics":"Topic","":"Page"}{{ end }}'>

@@ -58,6 +58,7 @@
   async function ara() {
     var no = ++sira, q = giris.value.trim(), t = q.length > 1 ? terimler(q) : [], acik = kisayol(t);
     if (!t.length) { sonuclar = []; liste.replaceChildren(); daha.hidden = true; durum.textContent = ""; return; }
+    var ariyor = setTimeout(function () { if (no === sira) durum.textContent = kutu.dataset.ariyor; }, 200);
     try {
       var m = await yukle(), hepsi = new Map();
       for (var c of await Promise.all(bicimler(q).map(function (b) { return m.search(b); })))
@@ -74,10 +75,11 @@
       liste.replaceChildren(); goster(); kutu.querySelector(".arama-govde").scrollTop = 0;
       durum.textContent = sonuclar.length ? sonuclar.length + " " + (sonuclar.length === 1 ? kutu.dataset.tek : kutu.dataset.sonuc) : acik.length ? "" : kutu.dataset.yok;
     } catch (e) { if (no === sira) { liste.replaceChildren(); daha.hidden = true; durum.textContent = kutu.dataset.hata; } }
+    finally { clearTimeout(ariyor); }
   }
   function ac() { if (kutu.open) return; kutu.showModal(); giris.focus(); giris.select(); if (!giris.value) kisayol([]); yukle().catch(function () {}); }
 
-  document.querySelectorAll("[data-arama]").forEach(function (b) { b.addEventListener("click", ac); });
+  document.querySelectorAll("[data-arama]").forEach(function (b) { b.addEventListener("click", ac); ["pointerenter", "touchstart", "focus"].forEach(function (o) { b.addEventListener(o, function () { yukle().catch(function () {}); }, { once: true, passive: true }); }); });
   document.addEventListener("keydown", function (e) { if ((e.ctrlKey || e.metaKey) && !e.shiftKey && !e.altKey && e.key.toLowerCase() === "k") { e.preventDefault(); kutu.open ? kutu.close() : ac(); } });
   giris.addEventListener("input", function () { clearTimeout(bekle); bekle = setTimeout(ara, 160); });
   bul(".arama-kapat").addEventListener("click", function () { kutu.close(); });
