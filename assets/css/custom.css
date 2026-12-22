@@ -261,7 +261,7 @@ html:not(.dark) .text-secondary-600 { color: var(--color-secondary-700); }
 .egitim { max-width: 48rem; margin: 0 auto; padding: 2rem 1.5rem 3rem; }
 .egitim h2 { text-align: center; margin-bottom: 1.75rem; }
 .egitim ul { list-style: none; margin: 0; padding: 0; }
-.egitim li { display: grid; grid-template-columns: 6.5rem 4.5rem minmax(0, 1fr); gap: 1.5rem; align-items: center; padding: .9rem 0; border-bottom: 1px solid rgba(148,163,184,.3); }
+.egitim li { display: grid; grid-template-columns: max-content 3.25rem minmax(0, 1fr); gap: 2.25rem; align-items: center; padding: .9rem 0; border-bottom: 1px solid rgba(148,163,184,.3); }
 .egitim li:last-child { border-bottom: 0; }
 .egitim-yil { font-variant-numeric: tabular-nums; opacity: .8; }
 .egitim-ad { display: flex; flex-direction: column; gap: .15rem; }
