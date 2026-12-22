@@ -16,7 +16,7 @@ sections:
         education: ''
         interests: "Research Areas"
       education: false  # eğitim, sayfanın sonundaki kendi bölümünde
-      konu_baglari: [{"ad": "Social and Political Philosophy", "url": "/en/topics/machiavelli-political-philosophy/"}, {"ad": "Critical Theory and Recognition", "url": "/en/topics/honneth-recognition/"}, {"ad": "Philosophy of Technology and AI Ethics", "url": "/en/topics/technology-ai-ethics/"}, {"ad": "Philosophy of Childhood and P4C", "url": "/en/topics/philosophy-of-childhood-p4c/"}]
+      konu_baglari: [{"ad": "Social and Political Philosophy", "url": "/en/topics/machiavelli-political-philosophy/", "simge": "building-library"}, {"ad": "Critical Theory and Recognition", "url": "/en/topics/honneth-recognition/", "simge": "users"}, {"ad": "Philosophy of Technology and AI Ethics", "url": "/en/topics/technology-ai-ethics/", "simge": "cpu-chip"}, {"ad": "Philosophy of Childhood and P4C", "url": "/en/topics/philosophy-of-childhood-p4c/", "simge": "puzzle-piece"}]
     design:
       background:
         gradient_mesh:

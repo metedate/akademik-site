@@ -52,9 +52,12 @@ KONU = [dict(
 )]
 KONU = [MACHIAVELLI] + KONU + [TEKNOLOJI, P4C]  # ana sayfadaki çalışma alanlarıyla aynı sıra
 
+# Çalışma alanlarının simgeleri (Heroicons)
+SIMGE = dict(machiavelli="building-library", honneth="users", teknoloji="cpu-chip", p4c="puzzle-piece")
+
 def baglar(lang):
     """Ana sayfadaki çalışma alanlarından konu sayfalarına bağlantılar."""
-    return [dict(ad=k["ilgi"][lang], url=SEC[lang][1] + k["ad"][lang] + "/") for k in KONU]
+    return [dict(ad=k["ilgi"][lang], url=SEC[lang][1] + k["ad"][lang] + "/", simge=SIMGE[k["anahtar"]]) for k in KONU]
 
 def sayfalar(site, lang):
     sec, on, ust, ust_url = SEC[lang]; kok = os.path.join(site, "content", lang, sec); j = lambda s: json.dumps(s, ensure_ascii=False)
