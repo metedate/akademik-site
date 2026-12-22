@@ -1,0 +1,5 @@
+{{- /* Oklu görsel geçişi: düğmeler ve (sayfaya bir kez bağlanan) betik. Girdi: dil "tr"/"en" */ -}}
+{{- $tr := eq . "tr" -}}
+<button type="button" class="kapak-ok kapak-geri" data-yon="-1" aria-label="{{ cond $tr "Önceki görsel" "Previous image" }}">‹</button>
+<button type="button" class="kapak-ok kapak-ileri" data-yon="1" aria-label="{{ cond $tr "Sonraki görsel" "Next image" }}">›</button>
+<script>if(!window.slaytHazir){window.slaytHazir=1;document.addEventListener('click',function(e){var b=e.target.closest('.kapak-ok');if(!b)return;var f=b.closest('[data-slayt]'),g=f.querySelectorAll('[data-ad]'),n=0;g.forEach(function(x,i){if(!x.hidden)n=i});g[n].hidden=true;n=(n+Number(b.dataset.yon)+g.length)%g.length;g[n].hidden=false;var a=f.querySelector('.kapak-ad');if(a)a.textContent=g[n].dataset.ad;});}</script>

@@ -4,4 +4,7 @@
 {{ if in .kirp "x" }}{{ $f = $f.Crop .kirp }}{{ end }}
 {{ $yon := cond (or (not .kirp) (in .kirp "x")) "Center" .kirp }}
 {{ $k := "" }}{{ if .kapak }}{{ $k = $f.Fit "500x500 webp q85" }}{{ else }}{{ $k = $f.Fill (printf "760x456 %s webp q80" $yon) }}{{ end }}
-<li><a href="{{ .url }}"><img {{ if .kapak }}class="etk-kapak" {{ end }}src="{{ $k.RelPermalink }}" width="{{ $k.Width }}" height="{{ $k.Height }}" alt="" loading="lazy" decoding="async"><span class="etk-metin"><span class="etk-tarih">{{ .tarih }}</span><strong>{{ .baslik }}</strong><span>{{ .etkinlik }}</span></span></a></li>
+{{ $g := slice }}
+{{ if .kapak }}{{ $slug := path.Base (strings.TrimSuffix "/" .url) }}{{ $g = partial "gorseller.html" (dict "slug" $slug "lang" .dil "belge" .belge) }}{{ end }}
+{{ if gt (len $g) 1 }}<li class="etk-slaytli" data-slayt><a href="{{ .url }}"><span class="etk-slayt">{{ range $n, $x := $g }}{{ $im := $x.r.Fit "500x500 webp q85" }}<img class="etk-kapak" src="{{ $im.RelPermalink }}" width="{{ $im.Width }}" height="{{ $im.Height }}" alt="" data-ad="{{ $x.ad }}" loading="lazy" decoding="async"{{ if $n }} hidden{{ end }}>{{ end }}</span><span class="etk-metin"><span class="etk-tarih">{{ .tarih }}</span><strong>{{ .baslik }}</strong><span>{{ .etkinlik }}</span></span></a><span class="etk-oklar">{{ partial "slayt-oklar.html" .dil }}</span></li>
+{{ else }}<li><a href="{{ .url }}"><img {{ if .kapak }}class="etk-kapak" {{ end }}src="{{ $k.RelPermalink }}" width="{{ $k.Width }}" height="{{ $k.Height }}" alt="" loading="lazy" decoding="async"><span class="etk-metin"><span class="etk-tarih">{{ .tarih }}</span><strong>{{ .baslik }}</strong><span>{{ .etkinlik }}</span></span></a></li>{{ end }}

@@ -9,7 +9,7 @@ L = {"tr": dict(makale="Makale", konusma="Konuşma", bildiri="Bildiri", on="/yay
 
 def yayinlar(lang, cat):
     liste = sorted((p for p in PUBS if p["cat"] == cat and os.path.exists(os.path.join(KAPAK, p["slug"] + ".jpg"))), key=lambda p: p["date"], reverse=True)[:2]
-    return [dict(foto=f"kapak/{p['slug']}.jpg", kirp="", kapak=True, baslik=p.get("title_" + lang, p.get("title")),
+    return [dict(foto=f"kapak/{p['slug']}.jpg", kirp="", kapak=True, dil=lang, belge=cat == "bildiri", baslik=p.get("title_" + lang, p.get("title")),
                  etkinlik=p.get("venue_en", p["venue"]) if lang == "en" else p["venue"],
                  tarih=f"{L[lang][cat]} · {p['date'][:4]}", url=L[lang]["on"] + p["slug"] + "/") for p in liste]
 
