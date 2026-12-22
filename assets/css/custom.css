@@ -472,3 +472,10 @@ main#icerik.max-w-6xl { max-width: 67rem; padding-left: 1.5rem; padding-right: 1
 .kapak-ad { margin: .4rem 0 0; text-align: center; font-size: .85rem; font-weight: 600; opacity: .85; }
 .pub-hero-kapak:has(.kapak-slayt) { width: 14rem; flex: none; }
 @media (max-width: 768px) { .pub-hero-kapak:has(.kapak-slayt) { width: 100%; text-align: center; } }
+.etk-slaytli { position: relative; }
+.etk-slayt { display: block; }
+.etk-slayt img[hidden] { display: none !important; }
+.etk-oklar { position: absolute; top: 0; left: 0; right: 0; height: 12.5rem; pointer-events: none; }
+.etk-oklar .kapak-ok { pointer-events: auto; }
+.etk-oklar .kapak-geri { left: .5rem; }
+.etk-oklar .kapak-ileri { right: .5rem; }

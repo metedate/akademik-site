@@ -153,20 +153,16 @@
         {{ $slug := path.Base .File.Dir }}
         {{ with resources.Get (printf "kapak/%s.jpg" $slug) }}
         {{ $k := .Resize "360x webp q82" }}
-        <figure class="pub-hero-kapak">
-          {{/* Yerel: assets/afis/<slug>.jpg varsa önce kongre afişi, okla katılım belgesi */}}
-          {{ $afis := resources.Get (printf "afis/%s.jpg" $slug) }}
-          {{ if $afis }}
-          {{ $tr := eq $.Lang "tr" }}
-          {{ $a := $afis.Resize "360x webp q82" }}
+        {{ $belge := in $.Params.publication_types "paper-conference" }}
+        {{ $g := partial "gorseller.html" (dict "slug" $slug "lang" $.Lang "belge" $belge) }}
+        <figure class="pub-hero-kapak"{{ if gt (len $g) 1 }} data-slayt{{ end }}>
+          {{ if gt (len $g) 1 }}
           <div class="kapak-slayt">
-            <img src="{{ $a.RelPermalink }}" width="{{ $a.Width }}" height="{{ $a.Height }}" alt="{{ cond $tr "Kongre afişi" "Conference poster" }}" data-ad="{{ cond $tr "Afiş" "Poster" }}" loading="eager">
-            <img src="{{ $k.RelPermalink }}" width="{{ $k.Width }}" height="{{ $k.Height }}" alt="{{ cond $tr "Katılım belgesi" "Certificate of participation" }}" data-ad="{{ cond $tr "Katılım Belgesi" "Certificate" }}" loading="lazy" hidden>
-            <button type="button" class="kapak-ok kapak-geri" data-yon="-1" aria-label="{{ cond $tr "Önceki görsel" "Previous image" }}">‹</button>
-            <button type="button" class="kapak-ok kapak-ileri" data-yon="1" aria-label="{{ cond $tr "Sonraki görsel" "Next image" }}">›</button>
+            {{ range $n, $x := $g }}{{ $im := $x.r.Resize "360x webp q82" }}
+            <img src="{{ $im.RelPermalink }}" width="{{ $im.Width }}" height="{{ $im.Height }}" alt="{{ $x.ad }}" data-ad="{{ $x.ad }}"{{ if $n }} loading="lazy" hidden{{ else }} loading="eager"{{ end }}>{{ end }}
+            {{ partial "slayt-oklar.html" $.Lang }}
           </div>
-          <p class="kapak-ad" aria-live="polite">{{ cond $tr "Afiş" "Poster" }}</p>
-          <script>(function(){var f=document.currentScript.parentElement,g=f.querySelectorAll('.kapak-slayt img'),ad=f.querySelector('.kapak-ad'),n=0;f.querySelectorAll('.kapak-ok').forEach(function(b){b.addEventListener('click',function(){g[n].hidden=true;n=(n+Number(b.dataset.yon)+g.length)%g.length;g[n].hidden=false;ad.textContent=g[n].dataset.ad;});});})();</script>
+          <p class="kapak-ad" aria-live="polite">{{ (index $g 0).ad }}</p>
           {{ else }}
           <img src="{{ $k.RelPermalink }}" width="{{ $k.Width }}" height="{{ $k.Height }}" alt="{{ with $.Params.publication.name }}{{ . }}{{ end }}" loading="eager">
           {{ end }}
