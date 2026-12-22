@@ -349,3 +349,4 @@ html:not(.dark) .text-secondary-600 { color: var(--color-secondary-700); }
 .etk-kartlar .konu-diger a:hover { transform: none; box-shadow: none; }
 @media (max-width: 1023px) { .konu-uclu, .konu-basla { grid-template-columns: minmax(0, 1fr); } }
 @media (max-width: 768px) { .konu-bant { flex-direction: column; align-items: flex-start; padding: 2rem 1.5rem; } .konu-bant h1 { font-size: 2.1rem; } .konu-sayi { border: 0; padding: 0; } .konu-sorular { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 480px) { .konu-dugme { flex-direction: column; align-items: flex-start; } }
