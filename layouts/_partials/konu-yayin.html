@@ -1,0 +1,10 @@
+{{/* Konu sayfasındaki yayın satırları: ad, yıl ve yer yayının kendi sayfasından gelir */}}
+{{ $tr := eq .sayfa.Lang "tr" }}
+{{ $sec := cond $tr "/yayinlar/" "/publications/" }}
+{{ $tur := dict "article-journal" (cond $tr "Makale" "Article") "paper-conference" (cond $tr "Bildiri" "Conference paper") "chapter" (cond $tr "Kitap bölümü" "Book chapter") "book" (cond $tr "Kitap" "Book") }}
+{{ $y := slice }}{{ range .liste }}{{ with site.GetPage (printf "%s%s" $sec .) }}{{ $y = $y | append . }}{{ else }}{{ errorf "Konu sayfası: %s yayını bulunamadı" . }}{{ end }}{{ end }}
+{{ range sort $y "Date" "desc" }}
+{{ $pub := .Params.publication }}{{ $t := index $tur (index .Params.publication_types 0) }}
+<li><b>{{ .Date.Year }}</b><span><a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ with .Params.en_title }} <span class="ingilizce-ad">[{{ . }}]</span>{{ end }}
+  <small>{{ with $t }}{{ . }}, {{ end }}{{ $pub.name }}{{ with $pub.volume }}, {{ . }}{{ with $pub.issue }}({{ . }}){{ end }}{{ end }}</small></span></li>
+{{ end }}

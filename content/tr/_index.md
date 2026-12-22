@@ -16,7 +16,7 @@ sections:
         education: ''
         interests: "Çalışma Alanları"
       education: false  # eğitim, sayfanın sonundaki kendi bölümünde
-      konu_baglari: [{"ad": "Eleştirel Teori ve Tanınma Kuramı", "url": "/konular/honneth-taninma/"}]
+      konu_baglari: [{"ad": "Toplum ve Siyaset Felsefesi", "url": "/konular/machiavelli-siyaset-felsefesi/"}, {"ad": "Eleştirel Teori ve Tanınma Kuramı", "url": "/konular/honneth-taninma/"}, {"ad": "Teknoloji Felsefesi ve Yapay Zekâ Etiği", "url": "/konular/teknoloji-yapay-zeka/"}, {"ad": "Çocukluk Felsefesi ve P4C", "url": "/konular/cocukluk-felsefesi-p4c/"}]
     design:
       background:
         gradient_mesh:
