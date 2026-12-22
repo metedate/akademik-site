@@ -12,6 +12,7 @@ etkinlik: "Karşıyaka University of the Third Age"
 tarih: "11 March 2022"
 konu: ""
 yer: "Karşıyaka, Izmir"
+kartli: false
 belge: false
 ozgun: "Joel Feinberg'in Nowheresville'i Üzerinden Bir Adalet Tartışması"
 ---

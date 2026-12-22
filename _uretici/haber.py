@@ -1,18 +1,19 @@
-# Ana sayfadaki "Son Gelişmeler" listesi: en yeni beş kayıt. Konuşmalar talks_*.md dosyasından kendiliğinden gelir.
-# Yayın ve görev haberleri aşağıdaki listeye elle eklenir (tarih: çevrimiçi yayım ya da göreve başlama günü).
+# Ana sayfanın sonundaki "Güncel" kartları: son makale (dergi kapağı), son konuşma (fotoğraf), son bildiri.
+# Hepsi pubs.py ile talks_*.md'den kendiliğinden seçilir; elle kayıt gerekmez.
+import os
 import etkinlik
-SAYI = 5
-KAYIT = [  # (tarih, tr, en)
- ("2026-09-14", "[Human-Weighted Ethical Pluralism in AI Decision Support](/yayinlar/wmde-omelas/) başlıklı makale *AI and Ethics* dergisinde yayımlandı",
-  "[Human-Weighted Ethical Pluralism in AI Decision Support](/en/publications/wmde-omelas/) was published in *AI and Ethics*"),
- ("2026-01-07", "Afyon Kocatepe Üniversitesi Felsefe Bölümü'nde doçent kadrosuna atandı", "Appointed Associate Professor in the Department of Philosophy, Afyon Kocatepe University"),
-]
-AY = {"tr": "Ocak Şubat Mart Nisan Mayıs Haziran Temmuz Ağustos Eylül Ekim Kasım Aralık".split(),
-      "en": "January February March April May June July August September October November December".split()}
+from pubs import PUBS
+KAPAK = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "assets", "kapak")
+L = {"tr": dict(makale="Son Makale", konusma="Son Konuşma", bildiri="Son Bildiri", on="/yayinlar/"),
+     "en": dict(makale="Latest Article", konusma="Latest Talk", bildiri="Latest Conference Paper", on="/en/publications/")}
 
-def liste(lang):
-    on = etkinlik.L[lang]["on"]
-    hepsi = [(e["iso"], f"[{e['baslik']}]({on}{e['ad']}/), {e['etkinlik']}") for e in etkinlik.oku(lang)]
-    hepsi += [(t, tr if lang == "tr" else en) for t, tr, en in KAYIT]
-    hepsi.sort(key=lambda x: x[0], reverse=True)
-    return "\n".join(f"- **{AY[lang][int(t[5:7]) - 1]} {t[:4]}** {m}." for t, m in hepsi[:SAYI])
+def yayin(lang, cat):
+    p = max((p for p in PUBS if p["cat"] == cat and os.path.exists(os.path.join(KAPAK, p["slug"] + ".jpg"))), key=lambda p: p["date"])
+    yer = p.get("venue_en", p["venue"]) if lang == "en" else p["venue"]
+    return dict(foto=f"kapak/{p['slug']}.jpg", kirp="", kapak=True, baslik=p.get("title_" + lang, p.get("title")),
+                etkinlik=yer, tarih=f"{L[lang][cat]} · {p['date'][:4]}", url=L[lang]["on"] + p["slug"] + "/")
+
+def kartlar(lang):
+    k = dict(next(k for k in etkinlik.kartlar(lang) if "/event" in k["url"] or "/etkinlik/" in k["url"]))
+    k["tarih"] = f"{L[lang]['konusma']} · {k['tarih']}"
+    return [yayin(lang, "makale"), k, yayin(lang, "bildiri")]

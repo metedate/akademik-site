@@ -96,4 +96,4 @@ def sayfalar(site, lang):
         with open(os.path.join(d, "index.md"), "w", encoding="utf-8") as f:
             f.write(f"---\ntitle: {j(e['baslik'])}\ndescription: {j(ac)}\ntranslationKey: etkinlik-{e['ad']}\ntype: etkinlik\ndate: {e['iso']}\n"
                     f"show_date: false\nreading_time: false\nshare: false\netkinlik: {j(e['etkinlik'])}\ntarih: {j(e['tarih'])}\nkonu: {j(e['konu'])}\nyer: {j(e['yer'])}\n"
-                    f"belge: {str(e['ad'] in BELGE).lower()}\nozgun: {j(ozgun)}\n---\n\n{oz}\n")
+                    f"kartli: {str(bool(foto(e['ad']))).lower()}\nbelge: {str(e['ad'] in BELGE).lower()}\nozgun: {j(ozgun)}\n---\n\n{oz}\n")

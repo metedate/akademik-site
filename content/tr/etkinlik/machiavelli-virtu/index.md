@@ -12,6 +12,7 @@ etkinlik: "Dokuz Eylül Üniversitesi yüksek lisans seminerleri"
 tarih: "3 Nisan 2014"
 konu: ""
 yer: "Felsefe Bölümü Seminer Odası, Tınaztepe Yerleşkesi"
+kartli: false
 belge: false
 ozgun: ""
 ---

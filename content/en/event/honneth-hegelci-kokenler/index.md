@@ -12,6 +12,7 @@ etkinlik: "Online seminar, Department of Philosophy, Dokuz Eylül University"
 tarih: "10 June 2021"
 konu: ""
 yer: ""
+kartli: false
 belge: false
 ozgun: "Axel Honneth'in Tanınma Teorisi ve Hegelci Kökenleri"
 ---

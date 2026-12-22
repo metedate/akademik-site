@@ -12,6 +12,7 @@ etkinlik: "Workshop on 100 Years of Childhood, TÜBİTAK 1001 project, Sakarya U
 tarih: "3–4 December 2026"
 konu: ""
 yer: ""
+kartli: false
 belge: true
 ozgun: "Çocuk ve Toplum: Çocuk, Politika ve Hukuk"
 ---

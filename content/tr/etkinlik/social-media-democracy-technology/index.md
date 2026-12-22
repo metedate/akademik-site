@@ -12,6 +12,7 @@ etkinlik: "Yale Global Justice Program Annual Conference: Justice and Technology
 tarih: "12 Kasım 2022"
 konu: "Panel: Political Use and Abuse of Social Media"
 yer: ""
+kartli: false
 belge: false
 ozgun: ""
 ---

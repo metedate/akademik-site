@@ -12,6 +12,7 @@ etkinlik: "Ege 3. Yaş Üniversitesi"
 tarih: "16 Mayıs 2022"
 konu: ""
 yer: "Çevrimiçi"
+kartli: false
 belge: false
 ozgun: ""
 ---

@@ -12,6 +12,7 @@ etkinlik: "Lecture at the Faculty of Science and Letters, Afyon Kocatepe Univers
 tarih: "16 November 2023"
 konu: ""
 yer: "Erdal Akar Conference Hall"
+kartli: false
 belge: false
 ozgun: "Toplum Sözleşmesi Kuramının Dünü ve Bugünü"
 ---

@@ -12,6 +12,7 @@ etkinlik: "Panel at the 14th Medical Informatics Congress, Izmir University of E
 tarih: "17 March 2023"
 konu: "Panel: Our Ethical Values Changing with Artificial Intelligence"
 yer: "Conference Hall, Balçova, Izmir"
+kartli: true
 belge: false
 ozgun: "Yapay Zekâ, Etik ve Felsefeye Düşen Görev"
 ---

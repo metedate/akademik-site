@@ -26,31 +26,13 @@ sections:
       avatar:
         size: medium
         shape: circle
-  - block: collection
+  - block: markdown
     id: secilmis
     content:
       title: "Selected Works"
-      count: 5
-      filters:
-        folders:
-          - publications
-        featured_only: true
-      archive:
-        enable: true
-        text: "All Publications"
-        link: publications/
-    design:
-      view: citation
-  - block: markdown
-    id: gelismeler
-    content:
-      title: "Recent News"
       text: |-
-        - **December 2026** [Child and Society: The Child, Politics and Law](/en/event/cocuk-ve-toplum/), Workshop on 100 Years of Childhood, TÜBİTAK 1001 project, Sakarya University (online).
-        - **November 2026** [Thinking Classrooms with P4C](/en/event/p4c-ile-dusunen-siniflar/), In-service training seminar for preschool teachers, Afyonkarahisar Provincial Directorate of National Education.
-        - **September 2026** [Human-Weighted Ethical Pluralism in AI Decision Support](/en/publications/wmde-omelas/) was published in *AI and Ethics*.
-        - **April 2026** [From Absolute Other to Tragic Precursor: The Dialectic of Conatus and Recognition in Honneth's Reading of Hobbes](/en/event/mutlak-otekiden-trajik-oncuye/), Political Philosophy Days 6: Our Age and Thomas Hobbes, Departments of Philosophy of MSGSÜ and Istanbul University, Istanbul.
-        - **January 2026** Appointed Associate Professor in the Department of Philosophy, Afyon Kocatepe University.
+        <ul class="secme"><li><span class="secme-yil">2025</span><span class="secme-ad"><a href="/en/publications/bauer-marx-emancipation/">From Bauer&#x27;s Critique to Marx&#x27;s Vision: Redefining Emancipation in &quot;On the Jewish Question&quot;</a><em>Beytulhikme An International Journal of Philosophy</em></span></li><li><span class="secme-yil">2021</span><span class="secme-ad"><a href="/en/publications/hegelian-roots-honneth/">Hegelian Roots of Axel Honneth&#x27;s Theory of Recognition</a><em>MSGSÜ Sosyal Bilimler Dergisi</em></span></li><li><span class="secme-yil">2015</span><span class="secme-ad"><a href="/en/publications/cocukluk-felsefesi/">Çocukluk Felsefesi</a><em>Farklı Perspektiflerden Çocukluk ve Sosyolojisi</em></span></li><li><span class="secme-yil">2026</span><span class="secme-ad"><a href="/en/publications/wmde-omelas/">Human-Weighted Ethical Pluralism in AI Decision Support: Introducing the Weighted Meta-Decision Engine (WMDE) through the Omelas Dilemma</a><em>AI and Ethics</em></span></li><li><span class="secme-yil">2016</span><span class="secme-ad"><a href="/en/publications/human-emancipation-technology/">Is Human Emancipation through Technology Possible?</a><em>Synthesis Philosophica</em></span></li></ul>
+        <p class="secme-tum"><a href="/en/publications/">All Publications →</a></p>
     design:
       columns: '2'
   - block: atif-ozeti
@@ -76,4 +58,12 @@ sections:
     id: egitim
     content:
       username: me
+  - block: markdown
+    id: guncel
+    content:
+      title: "Latest"
+      text: |-
+      kartlar: [{"foto": "kapak/wmde-omelas.jpg", "kirp": "", "kapak": true, "baslik": "Human-Weighted Ethical Pluralism in AI Decision Support: Introducing the Weighted Meta-Decision Engine (WMDE) through the Omelas Dilemma", "etkinlik": "AI and Ethics", "tarih": "Latest Article · 2026", "url": "/en/publications/wmde-omelas/"}, {"foto": "etkinlik/kareler/p4c-ile-dusunen-siniflar/2-2.jpg", "kirp": "Bottom", "baslik": "Thinking Classrooms with P4C", "etkinlik": "In-service training seminar for preschool teachers, Afyonkarahisar Provincial Directorate of National Education", "tarih": "Latest Talk · November 2026", "url": "/en/event/p4c-ile-dusunen-siniflar/"}, {"foto": "kapak/elestirel-teori-zorunlu-goc.jpg", "kirp": "", "kapak": true, "baslik": "Eleştirel Teori ve Sosyal Eşitsizlikler: Zorunlu Göçün Kapitalizm Tarafından Derinleştirilmesi", "etkinlik": "3rd International Congress of Social Sciences (full paper)", "tarih": "Latest Conference Paper · 2026", "url": "/en/publications/elestirel-teori-zorunlu-goc/"}]
+    design:
+      columns: '2'
 ---

@@ -12,6 +12,7 @@ etkinlik: "2. Aeneas Sanat ve Felsefe Günleri"
 tarih: "20 Mayıs 2018"
 konu: ""
 yer: "Aeneas Butik Otel, Altınoluk"
+kartli: true
 belge: false
 ozgun: ""
 ---

@@ -12,6 +12,7 @@ etkinlik: "9. İzmir Felsefe Günleri"
 tarih: "5 Haziran 2021"
 konu: "Özne Meselesi"
 yer: ""
+kartli: false
 belge: false
 ozgun: ""
 ---

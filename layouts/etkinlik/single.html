@@ -5,7 +5,7 @@
 <div class="mx-auto flex max-w-screen-xl">
   <article class="w-full break-words flex min-h-[calc(100vh-var(--navbar-height))] min-w-0 justify-center pb-8">
     <main id="icerik" class="w-full min-w-0 max-w-6xl px-6 pt-4 md:px-12">
-      <p class="etkinlik-geri"><a href="{{ if $tr }}/yayinlar/{{ else }}/en/publications/{{ end }}#konusmalar">← {{ if $tr }}Davetli Konuşmalar &amp; Etkinlikler{{ else }}Invited Talks &amp; Events{{ end }}</a></p>
+      <p class="etkinlik-geri"><a href="{{ if $tr }}/yayinlar/{{ else }}/en/publications/{{ end }}{{ if .Params.kartli }}#konusmalar{{ else }}#diger-konusmalar{{ end }}">← {{ if $tr }}Davetli Konuşmalar &amp; Etkinlikler{{ else }}Invited Talks &amp; Events{{ end }}</a></p>
       <div class="pub-hero"><div class="pub-hero-txt">
         <h1 class="text-4xl font-bold tracking-tight" data-pagefind-meta="title, yil:{{ .Date.Year }}" data-pagefind-body>{{ .Title }}</h1>
         <div class="mt-4 text-gray-500">{{ .Params.tarih }}</div>
