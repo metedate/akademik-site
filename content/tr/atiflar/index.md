@@ -7,7 +7,6 @@ description: "Mete Han Arıtürk'ün yayınlarına gelen atıflar, yıllara gör
 translationKey: atiflar
 title: "Atıflar"
 date: 2026-12-20
-genis: true
 ---
 
 <style>
