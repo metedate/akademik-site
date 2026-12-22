@@ -62,10 +62,10 @@ DUZEY = {"tr": {"L": "Lisans", "YL": "Yüksek Lisans", "D": "Doktora"},
          "en": {"L": "Undergraduate", "YL": "MA", "D": "PhD"}}
 METIN = {
  "tr": dict(h="Önceki Dönemlerde Verilen Dersler",
-   lead="2022'den bu yana Dokuz Eylül Üniversitesi'nde ve Afyon Kocatepe Üniversitesi'nde verdiğim dersler, yıllara göre. Parantez içinde felsefe dışındaki programlar belirtilmiştir.",
+   lead="2022'den bu yana Dokuz Eylül Üniversitesi'nde ve Afyon Kocatepe Üniversitesi'nde verdiğim dersler yıllara göre sıralanmıştır. Parantez içinde felsefe dışındaki programlar belirtilmiştir.",
    not_="Bunlara ek olarak her yıl yüksek lisans ve doktora programlarında Uzmanlık Alan Dersi, Seminer ve Tez Çalışması derslerini yürüttüm."),
  "en": dict(h="Courses Taught in Previous Semesters",
-   lead="Courses I have taught at Dokuz Eylül University and Afyon Kocatepe University since 2022, by year. Programmes other than philosophy are given in parentheses.",
+   lead="Courses I have taught at Dokuz Eylül University and Afyon Kocatepe University since 2022 are listed by year. Programmes other than philosophy are given in parentheses.",
    not_="Every year I also teach supervised research, seminar and thesis courses in the MA and PhD programmes."),
 }
 

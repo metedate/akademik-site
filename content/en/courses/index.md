@@ -9,9 +9,9 @@ title: "Courses"
 date: 2026-12-20
 ---
 
-These are the courses I teach in the Department of Philosophy at Afyon Kocatepe University in the 2026–2027 fall semester. Click a course title to see its syllabus, weekly topics and readings. Students can get the notes for each course from the button on its card, using their university e-mail address.
+The courses I teach in the Department of Philosophy at Afyon Kocatepe University in the 2026–2027 fall semester are listed below. Click a course title to see its syllabus, weekly topics and readings. Students can get the notes for each course from the button on its card, using their university e-mail address.
 
-## Courses This Semester
+## 2026–2027 Fall Semester Courses
 
 <div class="ders-grid">
 <div class="ders-kart"><span class="ders-kod">FEL207</span><p class="ders-ad"><a href="/en/courses/fel207/">Philosophy of Being</a></p><p class="ders-alt">Undergraduate · 2nd Year · Compulsory</p><p class="ders-alt ders-akts">3+0 · 5 ECTS</p><div class="ders-dugmeler"><button type="button" class="ders-not" data-kod="FEL207" data-ad="Philosophy of Being"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg><span>Get Notes</span></button><a class="ders-ayr" href="/en/courses/fel207/">Course Details →</a></div></div>
@@ -31,7 +31,7 @@ If you do not have a university e-mail address yet, you can get one at [usrposta
 
 ## Courses Taught in Previous Semesters
 
-Courses I have taught at Dokuz Eylül University and Afyon Kocatepe University since 2022, by year. Programmes other than philosophy are given in parentheses.
+Courses I have taught at Dokuz Eylül University and Afyon Kocatepe University since 2022 are listed by year. Programmes other than philosophy are given in parentheses.
 
 <div class="gecmis-ders">
 <section class="gd-yil"><h3>2025–2026 <span class="gd-kurum">· Afyon Kocatepe University</span></h3>
