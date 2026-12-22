@@ -2,6 +2,7 @@
 # Yayın adı, yılı ve yeri yayının kendi sayfasından gelir (layouts/konu/single.html). Metinler Mete'nin özetlerinden ve tezinden kısaltılmıştır.
 import os, json, shutil
 import etkinlik
+from konu_ek import MACHIAVELLI, TEKNOLOJI, P4C
 SEC = {"tr": ("konular", "/konular/", "Akademik Faaliyetler", "/yayinlar/"), "en": ("topics", "/en/topics/", "Academic Work", "/en/publications/")}
 # ilgi: ana sayfadaki çalışma alanı (data/authors/me.yaml ve data/tr/authors/me.yaml ile aynı yazım); o alan bu sayfaya bağlanır
 KONU = [dict(
@@ -49,6 +50,7 @@ KONU = [dict(
       ("Background", "/en/publications/critical-theory-legacy/", "The Intellectual Legacy of Critical Theory", "Article in English, 23 pages"),
       ("In Detail", "/en/publications/hegelian-roots-honneth/", "Hegelian Roots of Axel Honneth's Theory of Recognition", "Article in English, 13 pages")]),
 )]
+KONU = [MACHIAVELLI] + KONU + [TEKNOLOJI, P4C]  # ana sayfadaki çalışma alanlarıyla aynı sıra
 
 def baglar(lang):
     """Ana sayfadaki çalışma alanlarından konu sayfalarına bağlantılar."""
@@ -64,10 +66,12 @@ def sayfalar(site, lang):
         x = k[lang]; d = os.path.join(kok, k["ad"][lang]); os.makedirs(d)
         assert all(a in olay for a in k["konusmalar"]), k["anahtar"] + ": bilinmeyen konuşma"
         kartlar = [kart[a] for a in kart if a in k["konusmalar"] + k["bildiriler"]]
-        diger = [dict(yil=olay[a]["yil"], ad=olay[a]["baslik"], url=etkinlik.L[lang]["on"] + a + "/", yer=olay[a]["etkinlik"]) for a in k["konusmalar"] if a not in kart]
-        alan = dict(tanitim=x["tanitim"], pdf=dict(ad=x["pdf"][0], url=x["pdf"][1]), sayi=dict(yayin=len(k["yayinlar"]), konusma=len(k["konusmalar"])),
-          giris_baslik=x["giris_baslik"], giris=x["giris"], bicim_baslik=x["bicim_baslik"], bicim_var=x["bicim_var"], bicim_yok=x["bicim_yok"],
-          bicimler=[dict(ad=a, var=b, yok=c) for a, b, c in x["bicimler"]],
+        diger = [dict(yil=olay[a]["yil"], ad=olay[a]["baslik"], url=etkinlik.L[lang]["on"] + a + "/", yer=olay[a]["etkinlik"]) for a in sorted(k["konusmalar"], key=lambda a: olay[a]["iso"], reverse=True) if a not in kart]
+        ilgili = k.get("ilgili", [])
+        alan = dict(tanitim=x["tanitim"], pdf=dict(ad=x["pdf"][0], url=x["pdf"][1]), sayi=dict(yayin=len(k["yayinlar"] + ilgili), konusma=len(k["konusmalar"])),
+          giris_baslik=x["giris_baslik"], giris=x["giris"], bicimler=[dict(ad=a, var=b, yok=c) for a, b, c in x.get("bicimler", [])],
+          ilgili=ilgili, konular=[dict(ad=o[lang]["title"], url=on + o["ad"][lang] + "/") for o in KONU if o is not k],
+          **{a: x[a] for a in ("bicim_baslik", "bicim_var", "bicim_yok", "adim_baslik", "adimlar", "adim_not", "yayin_baslik", "ilgili_baslik", "konusma_baslik", "konusma_sayi", "diger_baslik") if a in x},
           sorular=[dict(soru=a, cevap=b, url=u, ad=c) for a, b, u, c in x["sorular"]],
           basla=[dict(etiket=a, url=u, ad=b, bilgi=c) for a, u, b, c in x["basla"]],
           yayinlar=k["yayinlar"], kartlar=kartlar, diger=diger)

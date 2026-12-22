@@ -1,6 +1,6 @@
 {
 "en/_index.md": [
-"8ebda1fcb3a3c989",
+"67fec2f9eccec47d",
 "2026-12-22"
 ],
 "en/citations/index.md": [
@@ -316,11 +316,23 @@
 "2026-12-22"
 ],
 "en/topics/honneth-recognition/index.md": [
-"402359b8437c645c",
+"d6a28636e56a59aa",
+"2026-12-22"
+],
+"en/topics/machiavelli-political-philosophy/index.md": [
+"70bb2e78edfcc85c",
+"2026-12-22"
+],
+"en/topics/philosophy-of-childhood-p4c/index.md": [
+"656d43b9f14bd050",
+"2026-12-22"
+],
+"en/topics/technology-ai-ethics/index.md": [
+"77956455dcbd9828",
 "2026-12-22"
 ],
 "tr/_index.md": [
-"adb90ad61f110867",
+"050eaa1f5720351e",
 "2026-12-22"
 ],
 "tr/atiflar/index.md": [
@@ -443,8 +455,20 @@
 "3ba6fa2735059076",
 "2026-12-22"
 ],
+"tr/konular/cocukluk-felsefesi-p4c/index.md": [
+"75943efceabd55cc",
+"2026-12-22"
+],
 "tr/konular/honneth-taninma/index.md": [
-"7008937914795d17",
+"4154a446f60a7b3d",
+"2026-12-22"
+],
+"tr/konular/machiavelli-siyaset-felsefesi/index.md": [
+"db70580a2b6a4179",
+"2026-12-22"
+],
+"tr/konular/teknoloji-yapay-zeka/index.md": [
+"891b982271475d17",
 "2026-12-22"
 ],
 "tr/kvkk/index.md": [
