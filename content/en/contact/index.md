@@ -6,6 +6,7 @@ description: "Contact Mete Han Arıtürk: institutional address, e-mail, office 
 translationKey: iletisim
 title: "Contact"
 date: 2026-12-20
+backlinks: false
 profiller:
   - ad: "Personal Website"
     icon: custom/mha

@@ -17,3 +17,7 @@ main:
   - {name: "Supervised Theses", parent: akademik, url: "publications/#yonetilen", weight: 9}
   - {name: "Positions and Service", parent: akademik, url: "publications/#gorev", weight: 10}
   - {name: "Academic Activities Abroad", parent: akademik, url: "publications/#yurtdisi", weight: 11}
+
+# Alt bilgi
+footer:
+  - {name: Privacy Notice, url: privacy/, weight: 10}
