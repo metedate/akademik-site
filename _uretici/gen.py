@@ -413,8 +413,6 @@ sections:
 """
     for c in cats:
         blocks += yayin_blok(c)
-        if c == "bildiri":
-            blocks += md_block("konusmalar", t["ek"]["konusma"], konusmalar(lang, t["ek"]["konusma_not"]), etkinlik.kartlar(lang))
     E = t["ek"]
     hk = [f"*{tr if lang == 'tr' else en}*" + (f" ({ek})" if (ek := "; ".join(x for x in (yil, (E["hakem_n"].format(n) if n != 1 or lang == "tr" else "1 review") if n else "", dz) if x)) else "")
           for tr, en, yil, n, dz in HAKEM]
@@ -425,6 +423,8 @@ sections:
     blocks += md_block("gorev", E["gorev"], liste(GOREV[lang]))
     blocks += md_block("yurtdisi", E["yurtdisi"], liste(YURTDISI[lang]))
     blocks += yayin_blok("tez")
+    # Görselli bölüm sayfanın en altında, Tezler'den sonra
+    blocks += md_block("konusmalar", E["konusma"], konusmalar(lang, E["konusma_not"]), etkinlik.kartlar(lang))
     # Ödüller bu sayfadan kaldırıldı
     # blocks += md_block("odul", E["odul"], liste(ODUL[lang]))
     w(f"content/{lang}/{t['pubs_slug']}/_index.md", f"""---

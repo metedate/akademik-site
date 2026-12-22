@@ -9,14 +9,14 @@ main:
   - {name: "Journal Articles", parent: akademik, url: "publications/#makale", weight: 1}
   - {name: "Book Chapters and Encyclopedia Entries", parent: akademik, url: "publications/#bolum", weight: 2}
   - {name: "Conference Papers", parent: akademik, url: "publications/#bildiri", weight: 3}
-  - {name: "Invited Talks & Events", parent: akademik, url: "publications/#konusmalar", weight: 4}
-  - {name: "Editorial Work", parent: akademik, url: "publications/#editorluk", weight: 5}
-  - {name: "Translations", parent: akademik, url: "publications/#ceviri", weight: 6}
-  - {name: "Peer Review", parent: akademik, url: "publications/#hakemlik", weight: 7}
-  - {name: "Supervised Theses", parent: akademik, url: "publications/#yonetilen", weight: 8}
-  - {name: "Positions and Service", parent: akademik, url: "publications/#gorev", weight: 9}
-  - {name: "Academic Activities Abroad", parent: akademik, url: "publications/#yurtdisi", weight: 10}
-  - {name: "Theses", parent: akademik, url: "publications/#tez", weight: 11}
+  - {name: "Editorial Work", parent: akademik, url: "publications/#editorluk", weight: 4}
+  - {name: "Translations", parent: akademik, url: "publications/#ceviri", weight: 5}
+  - {name: "Peer Review", parent: akademik, url: "publications/#hakemlik", weight: 6}
+  - {name: "Supervised Theses", parent: akademik, url: "publications/#yonetilen", weight: 7}
+  - {name: "Positions and Service", parent: akademik, url: "publications/#gorev", weight: 8}
+  - {name: "Academic Activities Abroad", parent: akademik, url: "publications/#yurtdisi", weight: 9}
+  - {name: "Theses", parent: akademik, url: "publications/#tez", weight: 10}
+  - {name: "Invited Talks & Events", parent: akademik, url: "publications/#konusmalar", weight: 11}
 
 # Alt bilgi
 footer:

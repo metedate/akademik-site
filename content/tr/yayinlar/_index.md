@@ -38,30 +38,6 @@ sections:
         tag: "Bildiri"
     design:
       view: citation
-  - block: markdown
-    id: konusmalar
-    content:
-      title: "Davetli Konuşmalar & Etkinlikler"
-      text: |-
-        <style>#konusmalar ul{list-style:none!important;padding-left:0!important}#konusmalar li{padding-left:0!important}#konusmalar li::marker{content:none}</style>
-
-        ### Diğer Konuşmalar ve Etkinlikler
-
-        - **2026** [Çocuk ve Toplum: Çocuk, Politika ve Hukuk](/etkinlik/cocuk-ve-toplum/). Çocukluğun 100 Yılı Çalıştayı, TÜBİTAK 1001 projesi, Sakarya Üniversitesi (çevrimiçi), 3–4 Aralık 2026.
-        - **2023** [Toplum Sözleşmesi Kuramının Dünü ve Bugünü](/etkinlik/toplum-sozlesmesi-kurami/). Afyon Kocatepe Üniversitesi Fen-Edebiyat Fakültesi konferansı, 16 Kasım 2023.
-        - **2023** [Felsefede Yeni Yaklaşımlar](/etkinlik/felsefede-yeni-yaklasimlar/). Dokuz Eylül Üniversitesi Kariyer Koordinatörlüğü, 25 Ocak 2023.
-        - **2022** [Teknoloji Felsefesi: Temel Problemler ve Tartışmalar](/etkinlik/teknoloji-felsefesi/). Conatus Academy semineri, 13–14 Kasım 2022.
-        - **2022** [Social Media in the Context of the Relationship between Democracy and Technology](/etkinlik/social-media-democracy-technology/). Yale Global Justice Program Annual Conference: Justice and Technology (çevrimiçi), 12 Kasım 2022.
-        - **2022** [Antikçağdan Günümüze Politika Felsefesi](/etkinlik/antikcagdan-gunumuze-politika-felsefesi/). Ege 3. Yaş Üniversitesi, 16 Mayıs 2022.
-        - **2022** [Toplumsal Patolojiler ve Sayılmama Deneyimleri Işığında Tanınma](/etkinlik/toplumsal-patolojiler-taninma/). 10. İzmir Felsefe Günleri, 12 Mayıs 2022.
-        - **2022** [Joel Feinberg'in Nowheresville'i Üzerinden Bir Adalet Tartışması](/etkinlik/nowheresville-adalet/). Karşıyaka 3. Yaş Üniversitesi, 11 Mart 2022.
-        - **2021** [Hegelian Roots of Axel Honneth's Theory of Recognition](/etkinlik/hegelian-roots-batumi/). Problems of Modern Philosophy, Batumi Shota Rustaveli State University (çevrimiçi), 26 Kasım 2021.
-        - **2021** [Axel Honneth'in Tanınma Teorisi ve Hegelci Kökenleri](/etkinlik/honneth-hegelci-kokenler/). Dokuz Eylül Üniversitesi Felsefe Bölümü çevrimiçi semineri, 10 Haziran 2021.
-        - **2021** [Öznelerarasılık Bağlamında Axel Honneth'in Tanınma Kuramı](/etkinlik/oznelerarasilik-honneth/). 9. İzmir Felsefe Günleri, 5 Haziran 2021.
-        - **2014** [Machiavelli'de Virtù Kavramı](/etkinlik/machiavelli-virtu/). Dokuz Eylül Üniversitesi yüksek lisans seminerleri, 3 Nisan 2014.
-      kartlar: [{"foto": "etkinlik/kareler/p4c-ile-dusunen-siniflar/2-1.jpg", "kirp": "Bottom", "baslik": "P4C ile Düşünen Sınıflar", "etkinlik": "Okul öncesi öğretmenlerine hizmet içi eğitim semineri, Afyonkarahisar İl Millî Eğitim Müdürlüğü", "tarih": "Kasım 2026", "url": "/etkinlik/p4c-ile-dusunen-siniflar/"}, {"foto": "etkinlik/kareler/mutlak-otekiden-trajik-oncuye/2-1.jpg", "kirp": "Bottom", "baslik": "Mutlak Ötekiden Trajik Öncüye: Honneth'in Hobbes Okumasında Conatus ve Tanınma Diyalektiği", "etkinlik": "Politik Felsefe Günleri 6: Çağımız ve Thomas Hobbes, MSGSÜ ve İstanbul Üniversitesi Felsefe Bölümleri, İstanbul", "tarih": "Nisan 2026", "url": "/etkinlik/mutlak-otekiden-trajik-oncuye/"}, {"foto": "etkinlik/kareler/normative-reconstruction-freedom/1-1.jpg", "kirp": "", "baslik": "The Normative Reconstruction of Freedom: Honneth's Dialogue with Hegel on the Ethical State", "etkinlik": "35. Uluslararası Hegel Kongresi, International Hegel Society, Tiflis, Gürcistan", "tarih": "2024 · Kongre Bildirisi", "url": "/yayinlar/normative-reconstruction-freedom/"}, {"foto": "etkinlik/kareler/yapay-zeka-etik-felsefe/1-2.jpg", "kirp": "Bottom", "baslik": "Yapay Zekâ, Etik ve Felsefeye Düşen Görev", "etkinlik": "14. Tıp Bilişimi Kongresi paneli, İzmir Ekonomi Üniversitesi", "tarih": "Mart 2023", "url": "/etkinlik/yapay-zeka-etik-felsefe/"}, {"foto": "etkinlik/kareler/hayata-felsefeyle-bakmak/1-1.jpg", "kirp": "1100x900 TopRight", "baslik": "Hayata Felsefeyle Bakmak", "etkinlik": "TED İzmir Koleji", "tarih": "Kasım 2019", "url": "/etkinlik/hayata-felsefeyle-bakmak/"}, {"foto": "etkinlik/kareler/insan-haklari-bildirgesi/2-2.jpg", "kirp": "", "baslik": "İnsan Hakları Bildirgesi'nin Felsefi Temelleri", "etkinlik": "Tevfik Fikret Okulları çalıştayı", "tarih": "Aralık 2018", "url": "/etkinlik/insan-haklari-bildirgesi/"}, {"foto": "etkinlik/kareler/machiavelli-guvenlik-ozgurluk/1-2.jpg", "kirp": "", "baslik": "Machiavelli'nin Politika Felsefesinde Güvenlik ve Özgürlük Dikotomisi", "etkinlik": "2. Aeneas Sanat ve Felsefe Günleri", "tarih": "Mayıs 2018", "url": "/etkinlik/machiavelli-guvenlik-ozgurluk/"}, {"foto": "etkinlik/kareler/meslek-etigi/1-3.jpg", "kirp": "1250x750 Right", "baslik": "Meslek Etiği", "etkinlik": "DSİ 2. Bölge Müdürlüğü", "tarih": "Nisan 2016", "url": "/etkinlik/meslek-etigi/"}, {"foto": "etkinlik/kareler/omelas/1-1.jpg", "kirp": "", "baslik": "Bir Masalla Düşünmek: Omelas'ı Bırakıp Gidenler", "etkinlik": "82. Dil Bayramı", "tarih": "Eylül 2014", "url": "/etkinlik/omelas/"}]
-    design:
-      columns: '2'
   - block: collection
     id: editorluk
     content:
@@ -160,4 +136,28 @@ sections:
         tag: "Tez"
     design:
       view: citation
+  - block: markdown
+    id: konusmalar
+    content:
+      title: "Davetli Konuşmalar & Etkinlikler"
+      text: |-
+        <style>#konusmalar ul{list-style:none!important;padding-left:0!important}#konusmalar li{padding-left:0!important}#konusmalar li::marker{content:none}</style>
+
+        ### Diğer Konuşmalar ve Etkinlikler
+
+        - **2026** [Çocuk ve Toplum: Çocuk, Politika ve Hukuk](/etkinlik/cocuk-ve-toplum/). Çocukluğun 100 Yılı Çalıştayı, TÜBİTAK 1001 projesi, Sakarya Üniversitesi (çevrimiçi), 3–4 Aralık 2026.
+        - **2023** [Toplum Sözleşmesi Kuramının Dünü ve Bugünü](/etkinlik/toplum-sozlesmesi-kurami/). Afyon Kocatepe Üniversitesi Fen-Edebiyat Fakültesi konferansı, 16 Kasım 2023.
+        - **2023** [Felsefede Yeni Yaklaşımlar](/etkinlik/felsefede-yeni-yaklasimlar/). Dokuz Eylül Üniversitesi Kariyer Koordinatörlüğü, 25 Ocak 2023.
+        - **2022** [Teknoloji Felsefesi: Temel Problemler ve Tartışmalar](/etkinlik/teknoloji-felsefesi/). Conatus Academy semineri, 13–14 Kasım 2022.
+        - **2022** [Social Media in the Context of the Relationship between Democracy and Technology](/etkinlik/social-media-democracy-technology/). Yale Global Justice Program Annual Conference: Justice and Technology (çevrimiçi), 12 Kasım 2022.
+        - **2022** [Antikçağdan Günümüze Politika Felsefesi](/etkinlik/antikcagdan-gunumuze-politika-felsefesi/). Ege 3. Yaş Üniversitesi, 16 Mayıs 2022.
+        - **2022** [Toplumsal Patolojiler ve Sayılmama Deneyimleri Işığında Tanınma](/etkinlik/toplumsal-patolojiler-taninma/). 10. İzmir Felsefe Günleri, 12 Mayıs 2022.
+        - **2022** [Joel Feinberg'in Nowheresville'i Üzerinden Bir Adalet Tartışması](/etkinlik/nowheresville-adalet/). Karşıyaka 3. Yaş Üniversitesi, 11 Mart 2022.
+        - **2021** [Hegelian Roots of Axel Honneth's Theory of Recognition](/etkinlik/hegelian-roots-batumi/). Problems of Modern Philosophy, Batumi Shota Rustaveli State University (çevrimiçi), 26 Kasım 2021.
+        - **2021** [Axel Honneth'in Tanınma Teorisi ve Hegelci Kökenleri](/etkinlik/honneth-hegelci-kokenler/). Dokuz Eylül Üniversitesi Felsefe Bölümü çevrimiçi semineri, 10 Haziran 2021.
+        - **2021** [Öznelerarasılık Bağlamında Axel Honneth'in Tanınma Kuramı](/etkinlik/oznelerarasilik-honneth/). 9. İzmir Felsefe Günleri, 5 Haziran 2021.
+        - **2014** [Machiavelli'de Virtù Kavramı](/etkinlik/machiavelli-virtu/). Dokuz Eylül Üniversitesi yüksek lisans seminerleri, 3 Nisan 2014.
+      kartlar: [{"foto": "etkinlik/kareler/p4c-ile-dusunen-siniflar/2-1.jpg", "kirp": "Bottom", "baslik": "P4C ile Düşünen Sınıflar", "etkinlik": "Okul öncesi öğretmenlerine hizmet içi eğitim semineri, Afyonkarahisar İl Millî Eğitim Müdürlüğü", "tarih": "Kasım 2026", "url": "/etkinlik/p4c-ile-dusunen-siniflar/"}, {"foto": "etkinlik/kareler/mutlak-otekiden-trajik-oncuye/2-1.jpg", "kirp": "Bottom", "baslik": "Mutlak Ötekiden Trajik Öncüye: Honneth'in Hobbes Okumasında Conatus ve Tanınma Diyalektiği", "etkinlik": "Politik Felsefe Günleri 6: Çağımız ve Thomas Hobbes, MSGSÜ ve İstanbul Üniversitesi Felsefe Bölümleri, İstanbul", "tarih": "Nisan 2026", "url": "/etkinlik/mutlak-otekiden-trajik-oncuye/"}, {"foto": "etkinlik/kareler/normative-reconstruction-freedom/1-1.jpg", "kirp": "", "baslik": "The Normative Reconstruction of Freedom: Honneth's Dialogue with Hegel on the Ethical State", "etkinlik": "35. Uluslararası Hegel Kongresi, International Hegel Society, Tiflis, Gürcistan", "tarih": "2024 · Kongre Bildirisi", "url": "/yayinlar/normative-reconstruction-freedom/"}, {"foto": "etkinlik/kareler/yapay-zeka-etik-felsefe/1-2.jpg", "kirp": "Bottom", "baslik": "Yapay Zekâ, Etik ve Felsefeye Düşen Görev", "etkinlik": "14. Tıp Bilişimi Kongresi paneli, İzmir Ekonomi Üniversitesi", "tarih": "Mart 2023", "url": "/etkinlik/yapay-zeka-etik-felsefe/"}, {"foto": "etkinlik/kareler/hayata-felsefeyle-bakmak/1-1.jpg", "kirp": "1100x900 TopRight", "baslik": "Hayata Felsefeyle Bakmak", "etkinlik": "TED İzmir Koleji", "tarih": "Kasım 2019", "url": "/etkinlik/hayata-felsefeyle-bakmak/"}, {"foto": "etkinlik/kareler/insan-haklari-bildirgesi/2-2.jpg", "kirp": "", "baslik": "İnsan Hakları Bildirgesi'nin Felsefi Temelleri", "etkinlik": "Tevfik Fikret Okulları çalıştayı", "tarih": "Aralık 2018", "url": "/etkinlik/insan-haklari-bildirgesi/"}, {"foto": "etkinlik/kareler/machiavelli-guvenlik-ozgurluk/1-2.jpg", "kirp": "", "baslik": "Machiavelli'nin Politika Felsefesinde Güvenlik ve Özgürlük Dikotomisi", "etkinlik": "2. Aeneas Sanat ve Felsefe Günleri", "tarih": "Mayıs 2018", "url": "/etkinlik/machiavelli-guvenlik-ozgurluk/"}, {"foto": "etkinlik/kareler/meslek-etigi/1-3.jpg", "kirp": "1250x750 Right", "baslik": "Meslek Etiği", "etkinlik": "DSİ 2. Bölge Müdürlüğü", "tarih": "Nisan 2016", "url": "/etkinlik/meslek-etigi/"}, {"foto": "etkinlik/kareler/omelas/1-1.jpg", "kirp": "", "baslik": "Bir Masalla Düşünmek: Omelas'ı Bırakıp Gidenler", "etkinlik": "82. Dil Bayramı", "tarih": "Eylül 2014", "url": "/etkinlik/omelas/"}]
+    design:
+      columns: '2'
 ---

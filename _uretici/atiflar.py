@@ -95,15 +95,15 @@ SLUGS = {p["slug"] for p in PUBS}
 assert set(SLUG) == set(W) and set(SLUG.values()) <= SLUGS
 T = {
  "tr": dict(slug="atiflar", title="Atıflar", lead="Yayınlarıma yapılan atıfları yıllara göre burada topluyorum. Her künyenin altında hangi çalışmama atıf yapıldığı yazıyor. Liste Aralık 2026 itibarıyladır.",
-            s=["Toplam Atıf", "h-indeksi", "i10-indeksi", "Atıf Alan Çalışma"], peryear="Yıllara Göre Atıflar",
+            s=["Toplam Atıf", "h-indeksi", "i10-indeksi", "Atıf Alan Çalışma", "Atıf Yapan Yayın"], peryear="Yıllara Göre Atıflar",
             cited="Atıf Yapılan Çalışma", pdf="Atıf Sayfası (PDF)", dizin="SOBİAD Dizin Kaydı (PDF)", src="Kaynak", dist="Atıf Yapan Yayınların Dağılımı", bylang="Dile Göre", bytype="Türe Göre", bynit="Niteliğe Göre", bywork="En Çok Atıf Alan Çalışmalar", rest="Diğer {} Çalışma", n=lambda c: f"{c} atıf"),
  "en": dict(slug="citations", title="Citations", lead="This page lists the works that cite my publications, grouped by year. Under each reference you can see which of my works it cites. The list is current as of December 2026.",
-            s=["Total Citations", "h-index", "i10-index", "Cited Works"], peryear="Citations by Year",
+            s=["Total Citations", "h-index", "i10-index", "Cited Works", "Citing Publications"], peryear="Citations by Year",
             cited="Cites", pdf="Citing Pages (PDF)", dizin="SOBİAD Index Record (PDF)", src="Source", dist="Citing Publications at a Glance", bylang="By Language", bytype="By Type", bynit="By Index and Type", bywork="Most Cited Works", rest="{} Other Works", n=lambda c: f"{c} citation" + ("" if c == 1 else "s")),
 }
 CSS = """<style>
-.cit-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem;margin:1.5rem 0 2rem}
-@media (max-width:40rem){.cit-stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.cit-stats{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:1rem;margin:1.5rem 0 2rem}
+@media (max-width:52rem){.cit-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.cit-stats div:last-child{grid-column:1/-1}}
 .cit-stats div{border:1px solid rgba(148,163,184,.3);border-radius:.75rem;padding:1rem}
 .cit-stats b{display:block;font-size:2rem;line-height:1.1}
 .cit-bars{margin:0 0 2.5rem}
@@ -114,7 +114,7 @@ CSS = """<style>
 .cit-list li{margin:0 0 1.1rem;padding-left:1.5rem;text-indent:-1.5rem;overflow-wrap:anywhere}
 .cit-pies{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2rem 1.75rem;margin:1rem 0 2.5rem;align-items:start}
 @media (max-width:52rem){.cit-pies{grid-template-columns:minmax(0,1fr)}}
-.cit-pie{display:flex;flex-direction:column;gap:1rem;align-items:flex-start;margin:0}
+.cit-pie{display:flex;flex-direction:column;gap:1rem;align-items:center;margin:0}
 .cit-pie li{white-space:nowrap}
 .cit-pie{min-width:0}.cit-pie figcaption,.cit-pie ul{max-width:100%;min-width:0}.cit-pie li{max-width:100%}
 .cit-pie li a{text-decoration:none;color:inherit;font-weight:inherit;overflow:hidden;text-overflow:ellipsis;min-width:0}
@@ -122,6 +122,7 @@ CSS = """<style>
 .cit-pie li a:hover{text-decoration:underline}
 .cit-pie .d{width:8.5rem;height:8.5rem;border-radius:50%;display:grid;place-items:center;flex:none;-webkit-mask:radial-gradient(circle,transparent 52%,#000 53%);mask:radial-gradient(circle,transparent 52%,#000 53%)}
 .cit-pie .d span{display:none}
+.cit-pie figcaption strong{display:block;text-align:center}
 .cit-pie ul{list-style:none;padding:0;margin:.4rem 0 0;font-size:.92em}
 .cit-pie li{margin:0;min-height:1.75rem;display:flex;align-items:center;gap:.45rem}
 .cit-pie li i{width:.75rem;height:.75rem;border-radius:.2rem;display:inline-block}
@@ -133,7 +134,7 @@ CSS = """<style>
 </style>"""
 for lang, t in T.items():
     out = [f'---\ntitle: "{t["title"]}"\ndate: 2026-12-20\n---\n', CSS, '<div class="cit-stats">']
-    for lab, val in zip(t["s"], [total, STATS["h"], STATS["i10"], works]):
+    for lab, val in zip(t["s"], [total, STATS["h"], STATS["i10"], works, pubs]):
         out.append(f'<div><b>{val}</b>{lab}</div>')
     out.append('</div>')
     out.append(f'\n## {t["peryear"]}\n')
