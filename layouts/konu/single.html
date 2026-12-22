@@ -1,0 +1,65 @@
+{{ define "main" }}
+{{/* Konu sayfası: bir konudaki giriş, sorular, yayınlar ve konuşmalar. Veri _uretici/konu.py'den gelir */}}
+{{ $tr := eq .Lang "tr" }}
+{{ $p := .Params }}
+{{ $sec := cond $tr "/yayinlar/" "/publications/" }}
+{{ $tur := dict "article-journal" (cond $tr "Makale" "Article") "paper-conference" (cond $tr "Bildiri" "Conference paper") "chapter" (cond $tr "Kitap bölümü" "Book chapter") "book" (cond $tr "Kitap" "Book") }}
+<div class="mx-auto flex max-w-screen-xl">
+  <article class="w-full break-words flex min-h-[calc(100vh-var(--navbar-height))] min-w-0 justify-center pb-8">
+    <main id="icerik" class="konu w-full min-w-0 max-w-6xl px-6 pt-4 md:px-12">
+      <div class="konu-bant">
+        <div>
+          <h1 data-pagefind-meta="title" data-pagefind-body>{{ .Title }}</h1>
+          <p>{{ $p.tanitim }}</p>
+          <div class="konu-dugme"><a class="konu-ana" href="{{ $p.pdf.url }}">{{ $p.pdf.ad }}</a><a href="#yayinlar">{{ if $tr }}Yayınlar{{ else }}Publications{{ end }}</a></div>
+        </div>
+        <ul class="konu-sayi">
+          <li><b>{{ $p.sayi.yayin }}</b> {{ if $tr }}Yayın{{ else }}Publications{{ end }}</li>
+          <li><b>{{ $p.sayi.konusma }}</b> {{ if $tr }}Konuşma{{ else }}Talks{{ end }}</li>
+        </ul>
+      </div>
+      <div data-pagefind-body>
+      <section aria-labelledby="giris"><h2 id="giris">{{ $p.giris_baslik }}</h2>
+        {{ range $p.giris }}<p class="konu-giris">{{ . | $.Page.RenderString }}</p>{{ end }}
+      </section>
+      <section aria-labelledby="bicimler"><h2 id="bicimler">{{ $p.bicim_baslik }}</h2>
+        <div class="konu-uclu">
+          {{ range $p.bicimler }}<div><h3>{{ .ad }}</h3><dl><dt>{{ $p.bicim_var }}</dt><dd>{{ .var }}</dd><dt>{{ $p.bicim_yok }}</dt><dd>{{ .yok }}</dd></dl></div>{{ end }}
+        </div>
+      </section>
+      <section aria-labelledby="sorular"><h2 id="sorular">{{ if $tr }}Tartışılan Sorular{{ else }}Questions Discussed{{ end }}</h2>
+        <div class="konu-sorular">
+          {{ range $p.sorular }}{{ if not (site.GetPage (strings.TrimPrefix "/en" .url)) }}{{ errorf "Konu sayfası: %s bulunamadı" .url }}{{ end }}
+          <div><h3>{{ .soru }}</h3><p>{{ .cevap | $.Page.RenderString }}</p><a href="{{ .url }}">{{ .ad | $.Page.RenderString }}</a></div>{{ end }}
+        </div>
+      </section>
+      <section aria-labelledby="basla"><h2 id="basla">{{ if $tr }}Nereden Başlamalı?{{ else }}Where to Start{{ end }}</h2>
+        <ol class="konu-basla">
+          {{ range $p.basla }}<li><b>{{ .etiket }}</b> <a href="{{ .url }}">{{ .ad | $.Page.RenderString }}</a> <small>{{ .bilgi }}</small></li>{{ end }}
+        </ol>
+      </section>
+      <section aria-labelledby="yayinlar"><h2 id="yayinlar">{{ if $tr }}Yayınlar{{ else }}Publications{{ end }}</h2>
+        <ul class="konu-liste">
+          {{ $y := slice }}{{ range $p.yayinlar }}{{ with site.GetPage (printf "%s%s" $sec .) }}{{ $y = $y | append . }}{{ else }}{{ errorf "Konu sayfası: %s yayını bulunamadı" . }}{{ end }}{{ end }}
+          {{ range sort $y "Date" "desc" }}
+          {{ $pub := .Params.publication }}{{ $t := index $tur (index .Params.publication_types 0) }}
+          <li><b>{{ .Date.Year }}</b><span><a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ with .Params.en_title }} <span class="ingilizce-ad">[{{ . }}]</span>{{ end }}
+            <small>{{ with $t }}{{ . }}, {{ end }}{{ $pub.name }}{{ with $pub.volume }}, {{ . }}{{ with $pub.issue }}({{ . }}){{ end }}{{ end }}</small></span></li>
+          {{ end }}
+        </ul>
+      </section>
+      <section aria-labelledby="konusmalar"><h2 id="konusmalar">{{ if $tr }}Konuşmalar{{ else }}Talks{{ end }}</h2>
+        <ul class="etk-kartlar">
+          {{ range $p.kartlar }}{{ partial "etk-kart.html" . }}{{ end }}
+          {{ with $p.diger }}
+          <li class="konu-diger"><h3>{{ if $tr }}Diğer Konuşmalar{{ else }}Other Talks{{ end }}</h3>
+            <ul class="konu-liste">{{ range . }}<li><b>{{ .yil }}</b><span><a href="{{ .url }}">{{ .ad | $.Page.RenderString }}</a><small>{{ .yer }}</small></span></li>{{ end }}</ul>
+          </li>
+          {{ end }}
+        </ul>
+      </section>
+      </div>
+    </main>
+  </article>
+</div>
+{{ end }}

@@ -16,6 +16,7 @@ sections:
         education: ''
         interests: "Research Areas"
       education: false  # eğitim, sayfanın sonundaki kendi bölümünde
+      konu_baglari: [{"ad": "Critical Theory and Recognition", "url": "/en/topics/honneth-recognition/"}]
     design:
       background:
         gradient_mesh:

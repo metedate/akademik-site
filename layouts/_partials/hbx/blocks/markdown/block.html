@@ -24,14 +24,7 @@
   {{/* Yerel: fotoğraflı etkinlik kartları (_uretici/etkinlik.py kartlar()) */}}
   {{ with index $content "kartlar" }}
   <ul class="etk-kartlar">
-    {{ range . }}
-    {{ $f := resources.Get .foto }}
-    {{ if not $f }}{{ errorf "Kart fotoğrafı bulunamadı: %s" .foto }}{{ end }}
-    {{ if in .kirp "x" }}{{ $f = $f.Crop .kirp }}{{ end }}
-    {{ $yon := cond (or (not .kirp) (in .kirp "x")) "Center" .kirp }}
-    {{ $k := $f.Fill (printf "760x456 %s webp q80" $yon) }}
-    <li><a href="{{ .url }}"><img src="{{ $k.RelPermalink }}" width="{{ $k.Width }}" height="{{ $k.Height }}" alt="" loading="lazy" decoding="async"><span class="etk-metin"><span class="etk-tarih">{{ .tarih }}</span><strong>{{ .baslik }}</strong><span>{{ .etkinlik }}</span></span></a></li>
-    {{ end }}
+    {{ range . }}{{ partial "etk-kart.html" . }}{{ end }}
   </ul>
   {{ end }}
   {{/* We use DIV rather than P to support `prose` class and multiple paragraphs */}}
