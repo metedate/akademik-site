@@ -125,7 +125,7 @@ PUBS = [
  dict(slug="toplum-sozlesmesi-leviathan", en_title='The Past and Present of Social Contract Theory: The Search for Legitimacy from Leviathan to the Minimal State', cat="bildiri", date="2025-08-30", authors=[ME],
       title="Toplum Sözleşmesi Teorisinin Dünü ve Bugünü: Leviathan'dan Minimal Devlete Meşruiyet Arayışı",
       venue="Cumhuriyet 15. Uluslararası Sosyal Bilimler Kongresi", pp="269", publisher="Academy Global Publishing House"),
- dict(slug="elestirel-teori-zorunlu-goc", en_title='Critical Theory and Social Inequalities: The Deepening of Forced Migration by Capitalism', cat="bildiri", date="2025-06-01", authors=[ME, "Ceren Boyacı"],
+ dict(slug="elestirel-teori-zorunlu-goc", en_title='Critical Theory and Social Inequalities: The Deepening of Forced Migration by Capitalism', cat="bildiri", date="2026-01-15", authors=[ME, "Ceren Boyacı"],
       title="Eleştirel Teori ve Sosyal Eşitsizlikler: Zorunlu Göçün Kapitalizm Tarafından Derinleştirilmesi",
       venue="3. Uluslararası Sosyal Bilimler Kongresi (tam metin)", venue_en="3rd International Congress of Social Sciences (full paper)",
       pp="95–103", publisher="Istanbul University Press", doi="10.26650/PB/SSc21.2026.004.010"),

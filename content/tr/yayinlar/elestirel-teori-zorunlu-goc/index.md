@@ -5,7 +5,7 @@ title: "Eleştirel Teori ve Sosyal Eşitsizlikler: Zorunlu Göçün Kapitalizm T
 authors:
   - "me"
   - "Ceren Boyacı"
-date: "2025-06-01"
+date: "2026-01-15"
 publication_types: ["paper-conference"]
 publication:
   name: "3. Uluslararası Sosyal Bilimler Kongresi (tam metin)"
@@ -13,12 +13,12 @@ publication:
 tags:
   - "Bildiri"
 featured: false
-apa: "Arıtürk, M. H., & Boyacı, C. (2025). Eleştirel Teori ve Sosyal Eşitsizlikler: Zorunlu Göçün Kapitalizm Tarafından Derinleştirilmesi. <i>3. Uluslararası Sosyal Bilimler Kongresi</i> içinde (ss. 95–103). Istanbul University Press. https://doi.org/10.26650/PB/SSc21.2026.004.010"
+apa: "Arıtürk, M. H., & Boyacı, C. (2026). Eleştirel Teori ve Sosyal Eşitsizlikler: Zorunlu Göçün Kapitalizm Tarafından Derinleştirilmesi. <i>3. Uluslararası Sosyal Bilimler Kongresi</i> içinde (ss. 95–103). Istanbul University Press. https://doi.org/10.26650/PB/SSc21.2026.004.010"
 scholar:
   - ["citation_title", "Eleştirel Teori ve Sosyal Eşitsizlikler: Zorunlu Göçün Kapitalizm Tarafından Derinleştirilmesi"]
   - ["citation_author", "Arıtürk, Mete Han"]
   - ["citation_author", "Boyacı, Ceren"]
-  - ["citation_publication_date", "2025"]
+  - ["citation_publication_date", "2026"]
   - ["citation_conference_title", "3. Uluslararası Sosyal Bilimler Kongresi"]
   - ["citation_publisher", "Istanbul University Press"]
   - ["citation_firstpage", "95"]

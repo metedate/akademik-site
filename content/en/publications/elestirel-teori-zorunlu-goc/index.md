@@ -5,7 +5,7 @@ title: "Eleştirel Teori ve Sosyal Eşitsizlikler: Zorunlu Göçün Kapitalizm T
 authors:
   - "me"
   - "Ceren Boyacı"
-date: "2025-06-01"
+date: "2026-01-15"
 publication_types: ["paper-conference"]
 publication:
   name: "3rd International Congress of Social Sciences (full paper)"
@@ -13,7 +13,7 @@ publication:
 tags:
   - "Conference Paper"
 featured: false
-apa: "Arıtürk, M. H., & Boyacı, C. (2025). Eleştirel Teori ve Sosyal Eşitsizlikler: Zorunlu Göçün Kapitalizm Tarafından Derinleştirilmesi [Critical Theory and Social Inequalities: The Deepening of Forced Migration by Capitalism]. In <i>3. Uluslararası Sosyal Bilimler Kongresi</i> (pp. 95–103). Istanbul University Press. https://doi.org/10.26650/PB/SSc21.2026.004.010"
+apa: "Arıtürk, M. H., & Boyacı, C. (2026). Eleştirel Teori ve Sosyal Eşitsizlikler: Zorunlu Göçün Kapitalizm Tarafından Derinleştirilmesi [Critical Theory and Social Inequalities: The Deepening of Forced Migration by Capitalism]. In <i>3. Uluslararası Sosyal Bilimler Kongresi</i> (pp. 95–103). Istanbul University Press. https://doi.org/10.26650/PB/SSc21.2026.004.010"
 ld_lang: tr
 ld_authors:
   - "Mete Han Arıtürk"
