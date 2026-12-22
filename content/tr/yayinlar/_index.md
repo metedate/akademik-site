@@ -145,7 +145,7 @@ sections:
         - Misafir Araştırmacı, Batum Shota Rustaveli Devlet Üniversitesi, Felsefe Bölümü ve Kütüphanesi, Batum, Gürcistan (2021)
         - Misafir Araştırmacı, Ruhr-Universität Bochum, Forschungszentrum für Klassische Deutsche Philosophie / Hegel-Archiv, Bochum, Almanya (2018)
         - Misafir Araştırmacı, Universität Stuttgart, Institut für Philosophie, Stuttgart, Almanya (2018)
-        - Davetli Katılımcı, Immunity and Modernity: Picturing Threat and Protection Konferansı, KU Leuven, Belçika (2015)
+        - Misafir Araştırmacı, Immunity and Modernity: Picturing Threat and Protection Konferansı, KU Leuven, Belçika (2015)
         - Bildiri Sunumu, 23rd Days of Frane Petrić, The Man-Made World Symposium, Cres, Hırvatistan (2014)
     design:
       columns: '2'
