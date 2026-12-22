@@ -12,6 +12,7 @@ etkinlik: "14. Tıp Bilişimi Kongresi paneli, İzmir Ekonomi Üniversitesi"
 tarih: "17 Mart 2023"
 konu: "Panel: Yapay Zekâ ile Değişen Etik Değerlerimiz"
 yer: "Konferans Salonu, Balçova, İzmir"
+kartli: true
 belge: false
 ozgun: ""
 ---

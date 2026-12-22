@@ -12,6 +12,7 @@ etkinlik: "DSİ 2. Bölge Müdürlüğü"
 tarih: "7 Nisan 2016"
 konu: ""
 yer: "Toplantı Salonu, İzmir"
+kartli: true
 belge: false
 ozgun: ""
 ---

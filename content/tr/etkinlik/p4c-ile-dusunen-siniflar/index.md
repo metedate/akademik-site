@@ -12,6 +12,7 @@ etkinlik: "Okul öncesi öğretmenlerine hizmet içi eğitim semineri, Afyonkara
 tarih: "23–27 Kasım 2026"
 konu: ""
 yer: ""
+kartli: true
 belge: false
 ozgun: ""
 ---

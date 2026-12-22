@@ -12,6 +12,7 @@ etkinlik: "Tevfik Fikret Okulları çalıştayı"
 tarih: "11 Aralık 2018"
 konu: "İnsan Hakları Günü"
 yer: "Çok Amaçlı Salon"
+kartli: true
 belge: false
 ozgun: ""
 ---

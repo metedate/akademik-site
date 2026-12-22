@@ -12,6 +12,7 @@ etkinlik: "Afyon Kocatepe Üniversitesi Fen-Edebiyat Fakültesi konferansı"
 tarih: "16 Kasım 2023"
 konu: ""
 yer: "Erdal Akar Konferans Salonu"
+kartli: false
 belge: false
 ozgun: ""
 ---

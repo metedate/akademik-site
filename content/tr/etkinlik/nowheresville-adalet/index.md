@@ -12,6 +12,7 @@ etkinlik: "Karşıyaka 3. Yaş Üniversitesi"
 tarih: "11 Mart 2022"
 konu: ""
 yer: "Karşıyaka, İzmir"
+kartli: false
 belge: false
 ozgun: ""
 ---

@@ -12,6 +12,7 @@ etkinlik: "Politik Felsefe Günleri 6: Çağımız ve Thomas Hobbes, MSGSÜ ve �
 tarih: "20 Nisan 2026"
 konu: ""
 yer: "MSGSÜ Bomonti Konferans Salonu"
+kartli: true
 belge: false
 ozgun: ""
 ---

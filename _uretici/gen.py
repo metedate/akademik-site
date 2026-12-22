@@ -1,3 +1,4 @@
+import html
 import os, sys, shutil, json
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from pubs import PUBS, ME
@@ -272,11 +273,11 @@ T = {
    alan="Çalışma Alanları",
    stats_title="Atıflar", stats_text="Sayılar Aralık 2026 itibarıyladır.",
    s1="Toplam Atıf", s2="h-indeksi", s3="i10-indeksi", s4="Atıf Alan Çalışma",
-   featured="Seçilmiş Çalışmalar", haber="Son Gelişmeler", all_pubs="Tüm Yayınlar",
+   featured="Seçilmiş Çalışmalar", haber="Güncel", all_pubs="Tüm Yayınlar",
    contact="İletişim", visit="Adres", connect="Bağlantılar",
    addr=["Afyon Kocatepe Üniversitesi", "Fen-Edebiyat Fakültesi, Felsefe Bölümü", "Ahmet Necdet Sezer Kampüsü, Eğitim Binası 2", "Gazlıgöl Yolu, 03200 Afyonkarahisar"],
    pubs_title="Akademik Faaliyetler", sec=dict(makale="Makaleler", bolum="Kitap Çalışmaları", editorluk="Editörlük", ceviri="Çeviriler", bildiri="Bildiriler", tez="Tezler"),
-   ek=dict(konusma="Davetli Konuşmalar & Etkinlikler", konusma_not="", hakem="Hakemlikler", hakem_n="{} değerlendirme", yonetilen="Yönetilen Tezler", gorev="Görevler", yurtdisi="Yurt Dışı Akademik Faaliyetler", odul="Ödüller ve Teşvikler"),
+   ek=dict(konusma="Davetli Konuşmalar & Etkinlikler", diger="Diğer Konuşmalar ve Etkinlikler", konusma_not="", hakem="Hakemlikler", hakem_n="{} değerlendirme", yonetilen="Yönetilen Tezler", gorev="Görevler", yurtdisi="Yurt Dışı Akademik Faaliyetler", odul="Ödüller ve Teşvikler"),
    cv_title="Özgeçmiş", awards="Ödüller", talks_title="Konuşmalar",
    menu=[("Ana Sayfa", "/", 10), ("Yayınlar", "yayinlar/", 20), ("Konuşmalar", "konusmalar/", 30), ("Özgeçmiş", "ozgecmis/", 40), ("İletişim", "iletisim/", 50)],
    pubs_slug="yayinlar", cv_slug="ozgecmis", talks_slug="konusmalar",
@@ -285,11 +286,11 @@ T = {
    alan="Research Areas",
    stats_title="Citations", stats_text="Figures as of December 2026.",
    s1="Total Citations", s2="h-index", s3="i10-index", s4="Cited Works",
-   featured="Selected Works", haber="Recent News", all_pubs="All Publications",
+   featured="Selected Works", haber="Latest", all_pubs="All Publications",
    contact="Contact", visit="Address", connect="Profiles",
    addr=["Department of Philosophy", "Faculty of Science and Letters", "Afyon Kocatepe University", "Education Building 2", "Ahmet Necdet Sezer Campus, Gazlıgöl Yolu", "03200 Afyonkarahisar, Türkiye"],
    pubs_title="Academic Work", sec=dict(makale="Journal Articles", bolum="Book Chapters and Encyclopedia Entries", editorluk="Editorial Work", ceviri="Translations", bildiri="Conference Papers", tez="Theses"),
-   ek=dict(konusma="Invited Talks & Events", konusma_not="", hakem="Peer Review", hakem_n="{} reviews", yonetilen="Supervised Theses", gorev="Positions and Service", yurtdisi="Academic Activities Abroad", odul="Awards and Incentives"),
+   ek=dict(konusma="Invited Talks & Events", diger="Other Talks and Events", konusma_not="", hakem="Peer Review", hakem_n="{} reviews", yonetilen="Supervised Theses", gorev="Positions and Service", yurtdisi="Academic Activities Abroad", odul="Awards and Incentives"),
    cv_title="CV", awards="Awards", talks_title="Talks",
    menu=[("Home", "/", 10), ("Publications", "publications/", 20), ("Talks", "talks/", 30), ("CV", "cv/", 40), ("Contact", "contact/", 50)],
    pubs_slug="publications", cv_slug="cv", talks_slug="talks",
@@ -300,9 +301,16 @@ from faaliyet_veri import HAKEM, YONETILEN, GOREV, YURTDISI, ODUL
 def liste(items):
     return "\n".join("- " + i for i in items)
 def konusmalar(lang, not_):
-    css = "<style>#konusmalar ul{list-style:none!important;padding-left:0!important}#konusmalar li{padding-left:0!important}#konusmalar li::marker{content:none}</style>"
-    diger = "### Diğer Konuşmalar ve Etkinlikler" if lang == "tr" else "### Other Talks and Events"
-    return css + "\n\n" + ((not_ + "\n\n") if not_ else "") + diger + "\n\n" + "\n".join(etkinlik.liste(lang))
+    css = "<style>#diger-konusmalar ul{list-style:none!important;padding-left:0!important}#diger-konusmalar li{padding-left:0!important}#diger-konusmalar li::marker{content:none}</style>"
+    return css + "\n\n" + ((not_ + "\n\n") if not_ else "") + "\n".join(etkinlik.liste(lang))
+def secilmis(lang, t):
+    # İlk yazarı olduğum çalışmalar önce, her öbekte yeniden eskiye
+    sec = sorted((p for p in PUBS if p.get("featured")), key=lambda p: p["date"], reverse=True)
+    sec.sort(key=lambda p: p["authors"][0] != ME)
+    on = f"/{'en/' if lang == 'en' else ''}{t['pubs_slug']}/"
+    li = "".join(f'<li><span class="secme-yil">{p["date"][:4]}</span><span class="secme-ad"><a href="{on}{p["slug"]}/">{html.escape(p.get("title_" + lang, p.get("title")))}</a>'
+                 f'<em>{html.escape((p.get("book_en") if lang == "en" else None) or p.get("venue") or p["book"])}</em></span></li>' for p in sec)
+    return f'<ul class="secme">{li}</ul>\n<p class="secme-tum"><a href="{on}">{html.escape(t["all_pubs"])} →</a></p>'
 def md_block(id_, title, text, kartlar=None):
     kart = f"      kartlar: {json.dumps(kartlar, ensure_ascii=False)}\n" if kartlar else ""
     ind = "".join("        " + l + "\n" if l else "\n" for l in text.splitlines())
@@ -356,22 +364,7 @@ sections:
       avatar:
         size: medium
         shape: circle
-  - block: collection
-    id: secilmis
-    content:
-      title: {q(t['featured'])}
-      count: 5
-      filters:
-        folders:
-          - {t['pubs_slug']}
-        featured_only: true
-      archive:
-        enable: true
-        text: {q(t['all_pubs'])}
-        link: {t['pubs_slug']}/
-    design:
-      view: citation
-{md_block("gelismeler", t["haber"], haber.liste(lang))}  - block: atif-ozeti
+{md_block("secilmis", t["featured"], secilmis(lang, t))}  - block: atif-ozeti
     id: citations
     content:
       title: {q(t['stats_title'])}
@@ -394,7 +387,7 @@ sections:
     id: egitim
     content:
       username: me
----
+{md_block("guncel", t["haber"], "", haber.kartlar(lang))}---
 """)
     # Yayınlar sayfası
     blocks = ""
@@ -413,6 +406,8 @@ sections:
 """
     for c in cats:
         blocks += yayin_blok(c)
+        if c == "bildiri":
+            blocks += md_block("diger-konusmalar", t["ek"]["diger"], konusmalar(lang, t["ek"]["konusma_not"]))
     E = t["ek"]
     hk = [f"*{tr if lang == 'tr' else en}*" + (f" ({ek})" if (ek := "; ".join(x for x in (yil, (E["hakem_n"].format(n) if n != 1 or lang == "tr" else "1 review") if n else "", dz) if x)) else "")
           for tr, en, yil, n, dz in HAKEM]
@@ -424,7 +419,7 @@ sections:
     blocks += md_block("yurtdisi", E["yurtdisi"], liste(YURTDISI[lang]))
     blocks += yayin_blok("tez")
     # Görselli bölüm sayfanın en altında, Tezler'den sonra
-    blocks += md_block("konusmalar", E["konusma"], konusmalar(lang, E["konusma_not"]), etkinlik.kartlar(lang))
+    blocks += md_block("konusmalar", E["konusma"], "", etkinlik.kartlar(lang))
     # Ödüller bu sayfadan kaldırıldı
     # blocks += md_block("odul", E["odul"], liste(ODUL[lang]))
     w(f"content/{lang}/{t['pubs_slug']}/_index.md", f"""---

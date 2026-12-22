@@ -12,6 +12,7 @@ etkinlik: "10. İzmir Felsefe Günleri"
 tarih: "12 Mayıs 2022"
 konu: "Tanıma ve Tanınma: Ben ve Öteki"
 yer: "Gençlik Tiyatrosu, Kültürpark, İzmir"
+kartli: false
 belge: false
 ozgun: ""
 ---

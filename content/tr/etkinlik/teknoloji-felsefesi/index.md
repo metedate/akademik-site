@@ -12,6 +12,7 @@ etkinlik: "Conatus Academy semineri"
 tarih: "13–14 Kasım 2022"
 konu: ""
 yer: "Çevrimiçi"
+kartli: false
 belge: false
 ozgun: ""
 ---

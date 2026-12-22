@@ -12,6 +12,7 @@ etkinlik: "2nd Aeneas Art and Philosophy Days"
 tarih: "20 May 2018"
 konu: ""
 yer: "Aeneas Butik Otel, Altınoluk"
+kartli: true
 belge: false
 ozgun: "Machiavelli'nin Politika Felsefesinde Güvenlik ve Özgürlük Dikotomisi"
 ---

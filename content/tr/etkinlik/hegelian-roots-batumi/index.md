@@ -12,6 +12,7 @@ etkinlik: "Problems of Modern Philosophy, Batumi Shota Rustaveli State Universit
 tarih: "26 Kasım 2021"
 konu: ""
 yer: ""
+kartli: false
 belge: false
 ozgun: ""
 ---

@@ -12,6 +12,7 @@ etkinlik: "10th Izmir Philosophy Days"
 tarih: "12 May 2022"
 konu: "Recognizing and Being Recognized: The Self and the Other"
 yer: "Gençlik Tiyatrosu, Kültürpark, Izmir"
+kartli: false
 belge: false
 ozgun: "Toplumsal Patolojiler ve Sayılmama Deneyimleri Işığında Tanınma"
 ---

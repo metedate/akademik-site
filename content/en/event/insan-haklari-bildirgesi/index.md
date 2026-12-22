@@ -12,6 +12,7 @@ etkinlik: "Workshop, Tevfik Fikret Schools"
 tarih: "11 December 2018"
 konu: "Human Rights Day"
 yer: "Multipurpose Hall"
+kartli: true
 belge: false
 ozgun: "İnsan Hakları Bildirgesi'nin Felsefi Temelleri"
 ---

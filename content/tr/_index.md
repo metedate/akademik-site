@@ -26,31 +26,13 @@ sections:
       avatar:
         size: medium
         shape: circle
-  - block: collection
+  - block: markdown
     id: secilmis
     content:
       title: "Seçilmiş Çalışmalar"
-      count: 5
-      filters:
-        folders:
-          - yayinlar
-        featured_only: true
-      archive:
-        enable: true
-        text: "Tüm Yayınlar"
-        link: yayinlar/
-    design:
-      view: citation
-  - block: markdown
-    id: gelismeler
-    content:
-      title: "Son Gelişmeler"
       text: |-
-        - **Aralık 2026** [Çocuk ve Toplum: Çocuk, Politika ve Hukuk](/etkinlik/cocuk-ve-toplum/), Çocukluğun 100 Yılı Çalıştayı, TÜBİTAK 1001 projesi, Sakarya Üniversitesi (çevrimiçi).
-        - **Kasım 2026** [P4C ile Düşünen Sınıflar](/etkinlik/p4c-ile-dusunen-siniflar/), Okul öncesi öğretmenlerine hizmet içi eğitim semineri, Afyonkarahisar İl Millî Eğitim Müdürlüğü.
-        - **Eylül 2026** [Human-Weighted Ethical Pluralism in AI Decision Support](/yayinlar/wmde-omelas/) başlıklı makale *AI and Ethics* dergisinde yayımlandı.
-        - **Nisan 2026** [Mutlak Ötekiden Trajik Öncüye: Honneth'in Hobbes Okumasında Conatus ve Tanınma Diyalektiği](/etkinlik/mutlak-otekiden-trajik-oncuye/), Politik Felsefe Günleri 6: Çağımız ve Thomas Hobbes, MSGSÜ ve İstanbul Üniversitesi Felsefe Bölümleri, İstanbul.
-        - **Ocak 2026** Afyon Kocatepe Üniversitesi Felsefe Bölümü'nde doçent kadrosuna atandı.
+        <ul class="secme"><li><span class="secme-yil">2025</span><span class="secme-ad"><a href="/yayinlar/bauer-marx-emancipation/">From Bauer&#x27;s Critique to Marx&#x27;s Vision: Redefining Emancipation in &quot;On the Jewish Question&quot;</a><em>Beytulhikme An International Journal of Philosophy</em></span></li><li><span class="secme-yil">2021</span><span class="secme-ad"><a href="/yayinlar/hegelian-roots-honneth/">Hegelian Roots of Axel Honneth&#x27;s Theory of Recognition</a><em>MSGSÜ Sosyal Bilimler Dergisi</em></span></li><li><span class="secme-yil">2015</span><span class="secme-ad"><a href="/yayinlar/cocukluk-felsefesi/">Çocukluk Felsefesi</a><em>Farklı Perspektiflerden Çocukluk ve Sosyolojisi</em></span></li><li><span class="secme-yil">2026</span><span class="secme-ad"><a href="/yayinlar/wmde-omelas/">Human-Weighted Ethical Pluralism in AI Decision Support: Introducing the Weighted Meta-Decision Engine (WMDE) through the Omelas Dilemma</a><em>AI and Ethics</em></span></li><li><span class="secme-yil">2016</span><span class="secme-ad"><a href="/yayinlar/human-emancipation-technology/">Is Human Emancipation through Technology Possible?</a><em>Synthesis Philosophica</em></span></li></ul>
+        <p class="secme-tum"><a href="/yayinlar/">Tüm Yayınlar →</a></p>
     design:
       columns: '2'
   - block: atif-ozeti
@@ -76,4 +58,12 @@ sections:
     id: egitim
     content:
       username: me
+  - block: markdown
+    id: guncel
+    content:
+      title: "Güncel"
+      text: |-
+      kartlar: [{"foto": "kapak/wmde-omelas.jpg", "kirp": "", "kapak": true, "baslik": "Human-Weighted Ethical Pluralism in AI Decision Support: Introducing the Weighted Meta-Decision Engine (WMDE) through the Omelas Dilemma", "etkinlik": "AI and Ethics", "tarih": "Son Makale · 2026", "url": "/yayinlar/wmde-omelas/"}, {"foto": "etkinlik/kareler/p4c-ile-dusunen-siniflar/2-2.jpg", "kirp": "Bottom", "baslik": "P4C ile Düşünen Sınıflar", "etkinlik": "Okul öncesi öğretmenlerine hizmet içi eğitim semineri, Afyonkarahisar İl Millî Eğitim Müdürlüğü", "tarih": "Son Konuşma · Kasım 2026", "url": "/etkinlik/p4c-ile-dusunen-siniflar/"}, {"foto": "kapak/elestirel-teori-zorunlu-goc.jpg", "kirp": "", "kapak": true, "baslik": "Eleştirel Teori ve Sosyal Eşitsizlikler: Zorunlu Göçün Kapitalizm Tarafından Derinleştirilmesi", "etkinlik": "3. Uluslararası Sosyal Bilimler Kongresi (tam metin)", "tarih": "Son Bildiri · 2026", "url": "/yayinlar/elestirel-teori-zorunlu-goc/"}]
+    design:
+      columns: '2'
 ---

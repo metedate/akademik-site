@@ -12,6 +12,7 @@ etkinlik: "TED Izmir College"
 tarih: "15 November 2019"
 konu: "World Philosophy Day Event"
 yer: "Conference Hall"
+kartli: true
 belge: false
 ozgun: "Hayata Felsefeyle Bakmak"
 ---

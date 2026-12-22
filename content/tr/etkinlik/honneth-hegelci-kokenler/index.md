@@ -12,6 +12,7 @@ etkinlik: "Dokuz Eylül Üniversitesi Felsefe Bölümü çevrimiçi semineri"
 tarih: "10 Haziran 2021"
 konu: ""
 yer: ""
+kartli: false
 belge: false
 ozgun: ""
 ---

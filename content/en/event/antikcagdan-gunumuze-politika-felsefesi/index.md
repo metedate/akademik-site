@@ -12,6 +12,7 @@ etkinlik: "Aegean University of the Third Age"
 tarih: "16 May 2022"
 konu: ""
 yer: "Online"
+kartli: false
 belge: false
 ozgun: "Antikçağdan Günümüze Politika Felsefesi"
 ---

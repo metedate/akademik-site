@@ -12,6 +12,7 @@ etkinlik: "82nd Turkish Language Day"
 tarih: "29 September 2014"
 konu: ""
 yer: "İzmir Özel Çamlaraltı College"
+kartli: true
 belge: false
 ozgun: "Bir Masalla Düşünmek: Omelas'ı Bırakıp Gidenler"
 ---

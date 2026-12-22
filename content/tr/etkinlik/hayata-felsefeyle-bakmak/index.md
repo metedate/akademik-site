@@ -12,6 +12,7 @@ etkinlik: "TED İzmir Koleji"
 tarih: "15 Kasım 2019"
 konu: "Dünya Felsefe Günü Etkinliği"
 yer: "Konferans Salonu"
+kartli: true
 belge: false
 ozgun: ""
 ---
