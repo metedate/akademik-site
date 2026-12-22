@@ -41,7 +41,7 @@
       {{ end }}
 
       {{ if $is_pub }}<div class="pub-hero"><div class="pub-hero-txt">{{ end }}
-      <h1 class="{{ if $has_overlap_icon }}mt-12{{ else }}mt-2{{ end }} text-4xl font-bold tracking-tight text-slate-900 dark:text-slate-100" data-pagefind-meta="title" data-pagefind-body>
+      <h1 class="{{ if $has_overlap_icon }}mt-12{{ else }}mt-2{{ end }} text-4xl font-bold tracking-tight text-slate-900 dark:text-slate-100" data-pagefind-meta="title{{ if $is_pub }}, yil:{{ .Date.Year }}{{ end }}" data-pagefind-body>
         {{/* Inline icon before title if specified */}}
         {{ if $cover }}
           {{ $icon_config := .Params.cover.icon | default (dict) }}
@@ -68,7 +68,7 @@
           {{- .Title -}}
         {{ end }}
       </h1>
-      {{ with .Params.en_title }}<p class="pub-ingilizce" lang="en">{{ . }}</p>{{ end }}
+      {{ with .Params.en_title }}<p class="pub-ingilizce" lang="en" data-pagefind-meta="ceviri">{{ . }}</p>{{ end }}
 
       {{ $display_date := .Params.event_start | default .Date }}
       <div class="mt-4 mb-16">

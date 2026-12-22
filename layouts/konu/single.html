@@ -29,7 +29,7 @@
       {{ if $p.bicimler }}
       <section aria-labelledby="bicimler"><h2 id="bicimler">{{ $p.bicim_baslik }}</h2>
         <div class="konu-uclu">
-          {{ range $p.bicimler }}<div><h3>{{ .ad }}</h3><dl><dt>{{ $p.bicim_var }}</dt><dd>{{ .var | $.Page.RenderString }}</dd><dt>{{ $p.bicim_yok }}</dt><dd>{{ .yok }}</dd></dl></div>{{ end }}
+          {{ range $p.bicimler }}<div><h3>{{ .ad }}</h3><dl><dt data-pagefind-ignore>{{ $p.bicim_var }}</dt><dd>{{ .var | $.Page.RenderString }}</dd><dt data-pagefind-ignore>{{ $p.bicim_yok }}</dt><dd>{{ .yok }}</dd></dl></div>{{ end }}
         </div>
       </section>
       {{ end }}
