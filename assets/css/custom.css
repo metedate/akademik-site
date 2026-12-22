@@ -1,9 +1,9 @@
 /* Yazı sütunlarını genişlet ve sola yasla (Lize Alberts tarzı, daha geniş metin) */
 .prose { max-width: none; }
-.max-w-prose { max-width: 80rem; }
+.max-w-prose { max-width: 67rem; }
 section .flex.flex-col.items-center.max-w-prose { align-items: stretch; padding-left: 1.5rem; padding-right: 1.5rem; }
 section .max-w-prose h1, section .max-w-prose h2, section .max-w-prose p { text-align: left; }
-.max-w-screen-lg { max-width: 80rem; }
+.max-w-screen-lg { max-width: 67rem; }
 h1, h2, h3, .font-heading { font-family: "Playfair Display", Georgia, serif; }
 details.cv-detay { border-bottom: 1px solid color-mix(in srgb, currentColor 18%, transparent); padding: .6rem 0; }
 details.cv-detay summary { cursor: pointer; font-weight: 600; font-size: 1.1rem; }
@@ -44,7 +44,7 @@ section.hbb-section { padding-top: .75rem !important; padding-bottom: .75rem !im
 /* Alt bilgideki "Hugo Blox ile yapıldı" satırı gizli */
 footer .powered-by { display: none !important; }
 /* Akademik Faaliyetler: liste bölümleri yayın sütunuyla aynı hizada */
-:is(#konusmalar,#hakemlik,#yonetilen,#gorev,#yurtdisi,#odul) > div { max-width: 80rem !important; }
+:is(#konusmalar,#hakemlik,#yonetilen,#gorev,#yurtdisi,#odul) > div { max-width: 67rem !important; }
 :is(#konusmalar,#hakemlik,#yonetilen,#gorev,#yurtdisi,#odul) .prose { width: 100%; max-width: 48rem !important; margin: .5rem auto 0; font-size: 1rem; line-height: 1.75; }
 :is(#konusmalar,#hakemlik,#yonetilen,#gorev,#yurtdisi,#odul) .prose li { margin: 0 0 .6rem; }
 
@@ -219,7 +219,7 @@ html { scroll-behavior: smooth; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .acilir-kutu, .acilir-ok svg { transition: none !important; } }
 /* Akademik Faaliyetler ve Özgeçmiş: sayfa başlığı (h1) */
-.sayfa-baslik { max-width: 80rem; margin: 0 auto; padding: 2.5rem 1.5rem 1rem; }
+.sayfa-baslik { max-width: 67rem; margin: 0 auto; padding: 2.5rem 1.5rem 1rem; }
 .sayfa-baslik h1 { margin: 0; font-size: clamp(2.1rem, 1.4rem + 2.2vw, 2.85rem); line-height: 1.15; }
 .sayfa-baslik-orta { text-align: center; }
 /* Özgeçmiş: kurum adları açık modda yeterince koyu (kontrast 4,5) */
@@ -276,7 +276,7 @@ html:not(.dark) .text-secondary-600 { color: var(--color-secondary-700); }
   .egitim-yil, .egitim-ad { grid-column: 2; }
   .egitim-yil { grid-row: 1; font-size: .9rem; }
 }
-#gelismeler > div { max-width: 80rem !important; }
+#gelismeler > div { max-width: 67rem !important; }
 #gelismeler .prose { width: 100%; max-width: 48rem !important; margin: .5rem auto 0; font-size: 1rem; line-height: 1.75; }
 #gelismeler .prose ul { list-style: none; padding-left: 0; }
 #gelismeler .prose li { margin: 0; padding: .7rem 0; border-bottom: 1px solid rgba(148,163,184,.3); }
@@ -286,7 +286,7 @@ html:not(.dark) .text-secondary-600 { color: var(--color-secondary-700); }
 .etkinlik-ozet h2 { margin: 0 0 .8rem; font-size: 1.45rem; font-weight: 700; }
 .etkinlik-ozet p { margin: 0 0 1rem; font-size: 1.05rem; line-height: 1.75; }
 /* Ana sayfa bölüm başlıkları ortada, liste sütunuyla aynı eksende */
-:is(#secilmis,#gelismeler) > .max-w-prose { max-width: 80rem !important; align-items: center !important; padding-top: 3rem; }
+:is(#secilmis,#gelismeler) > .max-w-prose { max-width: 67rem !important; align-items: center !important; padding-top: 3rem; }
 :is(#secilmis,#gelismeler) > .max-w-prose > h2 { text-align: center; width: 100%; margin-bottom: 0; }
 #secilmis > .max-w-prose > h2 { margin-bottom: 2rem; }
 #secilmis > .max-w-prose + div > div:first-child { margin-top: 0 !important; }
@@ -435,6 +435,6 @@ dialog.arama::backdrop { background: rgba(2,6,23,.6); }
 .cv-pdf { margin: -.35rem 0 1.25rem !important; }
 .cv-pdf a { margin-left: 0 !important; padding-left: 0 !important; text-decoration: none !important; }
 
-/* Bütün sayfalar aynı çerçevede: 80rem, iki yanda 1.5rem (ana sayfa ve Akademik Faaliyetler ile aynı) */
-main#icerik.max-w-6xl { max-width: 80rem; padding-left: 1.5rem; padding-right: 1.5rem; }
-#section-resume-experience > .max-w-4xl { max-width: 80rem; padding-left: 1.5rem; padding-right: 1.5rem; }
+/* Bütün sayfalar aynı çerçevede: 67rem, iki yanda 1.5rem (ana sayfa ve Akademik Faaliyetler ile aynı) */
+main#icerik.max-w-6xl { max-width: 67rem; padding-left: 1.5rem; padding-right: 1.5rem; }
+#section-resume-experience > .max-w-4xl { max-width: 67rem; padding-left: 1.5rem; padding-right: 1.5rem; }
