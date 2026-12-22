@@ -29,6 +29,10 @@ profiller:
     icon: academicons/academia
     alt: ""
     url: https://afyonkocatepe.academia.edu/metehanariturk
+  - ad: "Knowledge Commons"
+    icon: custom/kc
+    alt: "@metehanariturk"
+    url: https://profile.hcommons.org/members/metehanariturk/
   - ad: "PhilPeople"
     icon: academicons/philpapers
     alt: "PhilPapers"

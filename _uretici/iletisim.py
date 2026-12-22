@@ -15,6 +15,7 @@ PROFILES = [  # (ad TR, ad EN, simge, alt yazı, adres)
  ("Google Akademik", "Google Scholar", "academicons/google-scholar", "", "https://scholar.google.com/citations?user=y1ERKLUAAAAJ"),
  ("ResearchGate", "ResearchGate", "academicons/researchgate", "", "https://www.researchgate.net/profile/Mete-Han-Ariturk"),
  ("Academia.edu", "Academia.edu", "academicons/academia", "", "https://afyonkocatepe.academia.edu/metehanariturk"),
+ ("Knowledge Commons", "Knowledge Commons", "custom/kc", "@metehanariturk", "https://profile.hcommons.org/members/metehanariturk/"),
  ("PhilPeople", "PhilPeople", "academicons/philpapers", "PhilPapers", "https://philpeople.org/profiles/mete-han-ariturk"),
  ("Web of Science", "Web of Science", "academicons/researcherid", "R-9282-2018", "https://www.webofscience.com/wos/author/record/R-9282-2018"),
  ("Scopus", "Scopus", "academicons/scopus", "57194588795", "https://www.scopus.com/authid/detail.uri?authorId=57194588795"),
