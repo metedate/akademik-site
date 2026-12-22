@@ -9,9 +9,9 @@ title: "Dersler"
 date: 2026-12-20
 ---
 
-2026–2027 güz döneminde Afyon Kocatepe Üniversitesi Felsefe Bölümü'nde verdiğim dersler aşağıda. Dersin adına tıklayarak izlencesine, haftalık konularına ve kaynaklarına ulaşabilirsiniz. Her dersin notunu, kartındaki düğmeden okul e-posta adresinizle alabilirsiniz.
+2026–2027 güz döneminde Afyon Kocatepe Üniversitesi Felsefe Bölümü'nde verdiğim dersler aşağıda yer almaktadır. Dersin adına tıklayarak izlencesine, haftalık konularına ve kaynaklarına ulaşabilirsiniz. Her dersin notunu, kartındaki düğmeden okul e-posta adresinizle alabilirsiniz.
 
-## Bu Dönemki Dersler
+## 2026–2027 Güz Dönemi Dersleri
 
 <div class="ders-grid">
 <div class="ders-kart"><span class="ders-kod">FEL207</span><p class="ders-ad"><a href="/dersler/fel207/">Varlık Felsefesi</a></p><p class="ders-alt">Lisans · 2. Sınıf · Zorunlu</p><p class="ders-alt ders-akts">3+0 · 5 AKTS</p><div class="ders-dugmeler"><button type="button" class="ders-not" data-kod="FEL207" data-ad="Varlık Felsefesi"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg><span>Notları Al</span></button><a class="ders-ayr" href="/dersler/fel207/">Dersin Ayrıntıları →</a></div></div>
@@ -25,13 +25,13 @@ date: 2026-12-20
 
 ## Ders Notları Nasıl Alınır?
 
-Notlar yalnız AKÜ öğrencilerine açık. Dersin kartındaki **Notları Al** düğmesine basın, okul e-posta adresinizi (ad.soyad<span>@</span>usr.aku.edu.tr) yazın ve adresinize gelen 6 haneli kodu girin. Yalnız o dersin notları açılır. Kod 10 dakika geçerlidir; bu süre içinde başka bir dersin notunu yeniden kod istemeden açabilirsiniz.
+Notlar yalnız AKÜ öğrencilerine açıktır. Dersin kartındaki **Notları Al** düğmesine basın, okul e-posta adresinizi (ad.soyad<span>@</span>usr.aku.edu.tr) yazın ve adresinize gelen 6 haneli kodu girin. Yalnız o dersin notları açılır. Kod 10 dakika geçerlidir; bu süre içinde başka bir dersin notunu yeniden kod istemeden açabilirsiniz.
 
 Okul e-posta adresiniz yoksa [usrpostakayit.aku.edu.tr](https://usrpostakayit.aku.edu.tr/) adresinden alabilirsiniz. e-Devlet ile giriş yapıp formu doldurduğunuzda sistem ad.soyad<span>@</span>usr.aku.edu.tr biçiminde bir hesap açar; aynı adı taşıyan başka biri varsa adresin sonuna 1, 2 gibi bir sayı eklenir. Bu hesabı yalnız öğrenciliği süren öğrenciler alabilir.
 
 ## Önceki Dönemlerde Verilen Dersler
 
-2022'den bu yana Dokuz Eylül Üniversitesi'nde ve Afyon Kocatepe Üniversitesi'nde verdiğim dersler, yıllara göre. Parantez içinde felsefe dışındaki programlar belirtilmiştir.
+2022'den bu yana Dokuz Eylül Üniversitesi'nde ve Afyon Kocatepe Üniversitesi'nde verdiğim dersler yıllara göre sıralanmıştır. Parantez içinde felsefe dışındaki programlar belirtilmiştir.
 
 <div class="gecmis-ders">
 <section class="gd-yil"><h3>2025–2026 <span class="gd-kurum">· Afyon Kocatepe Üniversitesi</span></h3>
@@ -112,7 +112,7 @@ Bunlara ek olarak her yıl yüksek lisans ve doktora programlarında Uzmanlık A
 
 <dialog id="not-pencere" class="not-pencere">
 <div class="np-ust"><p class="np-baslik" id="np-ad"></p><button type="button" class="np-kapat" aria-label="Kapat">&times;</button></div>
-<p class="np-bilgi"><strong>Notlar yalnız AKÜ öğrencilerine açık</strong><br>Okul e-posta adresinizi yazın, gelen 6 haneli kodla bu dersin notlarını açın.</p>
+<p class="np-bilgi"><strong>Notlar yalnız AKÜ öğrencilerine açıktır</strong><br>Okul e-posta adresinizi yazın, gelen 6 haneli kodla bu dersin notlarını açın.</p>
 <form id="f1" class="np-satir">
 <input id="ep" type="email" required autocomplete="email" placeholder="ad.soyad&#64;usr.aku.edu.tr" aria-label="Okul E-posta Adresiniz">
 <button type="submit">Kod Gönder</button>

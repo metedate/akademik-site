@@ -419,7 +419,7 @@ sections:
     blocks += md_block("yurtdisi", E["yurtdisi"], liste(YURTDISI[lang]))
     blocks += yayin_blok("tez")
     # Görselli bölüm sayfanın en altında, Tezler'den sonra
-    blocks += md_block("konusmalar", E["konusma"], "", etkinlik.kartlar(lang))
+    blocks += md_block("konusmalar", E["konusma"], "", etkinlik.turlu_kartlar(lang))
     # Ödüller bu sayfadan kaldırıldı
     # blocks += md_block("odul", E["odul"], liste(ODUL[lang]))
     w(f"content/{lang}/{t['pubs_slug']}/_index.md", f"""---

@@ -77,6 +77,17 @@ def kartlar(lang):
         f, kirp = foto(ad); r.append(dict(foto=f, kirp=kirp, baslik=baslik, etkinlik=etk, tarih=tarih, url=url))
     return r
 
+# Kartlardaki tarih yanına yazılan etkinlik türü (yalnız Akademik Faaliyetler; kongre bildirisinde tür zaten yazılı)
+TUR = {"p4c-ile-dusunen-siniflar": ("Seminer", "Seminar"), "mutlak-otekiden-trajik-oncuye": ("Davetli Konuşma", "Invited Talk"),
+       "yapay-zeka-etik-felsefe": ("Panel", "Panel"), "hayata-felsefeyle-bakmak": ("Konuşma", "Talk"), "insan-haklari-bildirgesi": ("Çalıştay", "Workshop"),
+       "machiavelli-guvenlik-ozgurluk": ("Konuşma", "Talk"), "meslek-etigi": ("Seminer", "Seminar"), "omelas": ("Konuşma", "Talk")}
+def turlu_kartlar(lang):
+    r = kartlar(lang)
+    for k in r:
+        ad = k["url"].rstrip("/").rsplit("/", 1)[1]
+        if ad in TUR: k["tarih"] += " · " + TUR[ad][0 if lang == "tr" else 1]
+    return r
+
 def liste(lang):
     x = L[lang]
     return [f"- **{e['yil']}** [{e['baslik']}]({x['on'] + e['ad']}/). {e['etkinlik']}, {e['tarih']}." for e in oku(lang) if not foto(e["ad"])]

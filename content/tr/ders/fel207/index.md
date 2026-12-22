@@ -72,7 +72,7 @@ Bu dersi başarıyla tamamlayan öğrenci:
 
 <dialog id="not-pencere" class="not-pencere">
 <div class="np-ust"><p class="np-baslik" id="np-ad"></p><button type="button" class="np-kapat" aria-label="Kapat">&times;</button></div>
-<p class="np-bilgi"><strong>Notlar yalnız AKÜ öğrencilerine açık</strong><br>Okul e-posta adresinizi yazın, gelen 6 haneli kodla bu dersin notlarını açın.</p>
+<p class="np-bilgi"><strong>Notlar yalnız AKÜ öğrencilerine açıktır</strong><br>Okul e-posta adresinizi yazın, gelen 6 haneli kodla bu dersin notlarını açın.</p>
 <form id="f1" class="np-satir">
 <input id="ep" type="email" required autocomplete="email" placeholder="ad.soyad&#64;usr.aku.edu.tr" aria-label="Okul E-posta Adresiniz">
 <button type="submit">Kod Gönder</button>
