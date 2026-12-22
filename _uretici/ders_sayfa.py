@@ -46,8 +46,8 @@ ORNEK = """<details class="kilavuz-ornek"><summary>{baslik}</summary>
 
 </details>"""
 
-BICIM_TR = """- Yazı tipi **Times New Roman**, **12 punto**, satır aralığı **1,5**.
-- Paragraf başı **1,25 cm** içeriden; paragraflar arasında **önce 6 nk, sonra 6 nk**; metin **iki yana yaslı**.
+BICIM_TR = """- Metin **Times New Roman** yazı tipiyle, **12 punto** ve **1,5** satır aralığıyla yazılır.
+- Paragraflar **1,25 cm** içeriden başlar, aralarında **önce 6 nk ve sonra 6 nk** boşluk bırakılır, metin **iki yana yaslanır**.
 - Kenar boşlukları: **üst 3 cm, alt 3 cm, sol {sol}, sağ 2 cm**.
 - Üç satırı ya da 40 kelimeyi aşan doğrudan alıntılar **11 punto**, **tek satır aralığıyla**, sağdan ve soldan **1 cm** daraltılmış paragraf olarak yazılır.
 - {icindekiler}

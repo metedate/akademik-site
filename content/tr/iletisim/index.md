@@ -84,7 +84,7 @@ Bu formla gönderdiğiniz mesaj doğrudan AKÜ e-posta <span class="eposta-kutu"
 - Çarşamba 12.00–13.00
 - Perşembe 12.00–13.00
 
-Bu saatlerde 209 numaralı odama gelebilirsiniz. Başka bir saat için önceden e-posta ile yazmanız yeterli.
+Bu saatlerde 209 numaralı odama gelebilirsiniz. Başka bir saatte görüşmek için önceden e-posta göndermeniz yeterlidir.
 
 ## Adres
 

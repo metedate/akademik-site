@@ -96,7 +96,7 @@ Bu dersi başarıyla tamamlayan öğrenci:
 </dialog>
 <script>
 (function(){
-var M={"gonderildi": "Kod gönderildi. Birkaç dakika içinde gelmezse spam (gereksiz) klasörüne bakın.", "alan": "Yalnız @usr.aku.edu.tr uzantılı öğrenci adresleri kabul ediliyor.", "yanlis": "Kod yanlış ya da süresi dolmuş. Yeni kod isteyebilirsiniz.", "kapali": "Not bölümü şu an hazırlanıyor.", "hata": "Bir sorun çıktı, biraz sonra yeniden deneyin.", "bos": "Bu dersin notu henüz eklenmedi.", "dogrula": "Notları Aç"},DIL="tr";
+var M={"gonderildi": "Kod gönderildi. Birkaç dakika içinde gelmezse spam (gereksiz) klasörüne bakın.", "alan": "Yalnız @usr.aku.edu.tr uzantılı öğrenci adresleri kabul ediliyor.", "yanlis": "Girdiğiniz kod yanlış ya da kodun süresi doldu. Yeni bir kod isteyebilirsiniz.", "kapali": "Not bölümü hazırlanmaktadır.", "hata": "Bir sorun oluştu. Lütfen biraz sonra yeniden deneyin.", "bos": "Bu dersin notu henüz eklenmedi.", "dogrula": "Notları Aç"},DIL="tr";
 var dl=document.getElementById('not-pencere'),f1=document.getElementById('f1'),f2=document.getElementById('f2'),ep=document.getElementById('ep'),kd=document.getElementById('kd'),ms=document.getElementById('ms'),ls=document.getElementById('ls'),ad=document.getElementById('np-ad'),ders=null;
 function hata(h){ms.textContent=M[h==='alan'?'alan':h==='kod'?'yanlis':h==='kapali'?'kapali':'hata'];}
 function sakla(e,k){try{sessionStorage.setItem('notkod',JSON.stringify({e:e,k:k,t:Date.now()}));}catch(x){}}

@@ -8,7 +8,7 @@ date: 2026-12-22
 show_date: false
 reading_time: false
 share: false
-tanitim: "*Prens* kötülüğü mü öğretir? Machiavelli'de siyaset, ahlak ve özgürlük üzerine yayınlar ve konuşmalar."
+tanitim: "*Prens* kötülüğü mü öğretir? Bu sayfada Machiavelli'de siyaset, ahlak ve özgürlük üzerine yayınlarımı ve konuşmalarımı bulabilirsiniz."
 pdf: {"ad": "Yüksek Lisans Tezi (PDF)", "url": "/yayinlar/yuksek-lisans-tezi-machiavelli/yuksek-lisans-tezi-machiavelli.pdf"}
 sayi: {"yayin": 14, "konusma": 5}
 giris_baslik: "Kısaca Machiavelli Tartışması"

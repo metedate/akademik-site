@@ -8,7 +8,7 @@ date: 2026-12-22
 show_date: false
 reading_time: false
 share: false
-tanitim: "İnsan neden sayılmak ister, sayılmadığında ne olur? Honneth'in tanınma kuramı üzerine yayınlar ve konuşmalar."
+tanitim: "İnsan neden sayılmak ister, sayılmadığında ne olur? Bu sayfada Honneth'in tanınma kuramı üzerine yayınlarımı ve konuşmalarımı bulabilirsiniz."
 pdf: {"ad": "Doktora Tezi (PDF)", "url": "/yayinlar/doktora-tezi-honneth/doktora-tezi-honneth.pdf"}
 sayi: {"yayin": 6, "konusma": 5}
 giris_baslik: "Kısaca Tanınma Kuramı"

@@ -8,7 +8,7 @@ date: 2026-12-22
 show_date: false
 reading_time: false
 share: false
-tanitim: "Teknoloji özgürleştirir mi, makine ahlaki karar verebilir mi? Teknoloji felsefesi ve yapay zekâ etiği üzerine yayınlar ve konuşmalar."
+tanitim: "Teknoloji özgürleştirir mi, makine ahlaki karar verebilir mi? Bu sayfada teknoloji felsefesi ve yapay zekâ etiği üzerine yayınlarımı ve konuşmalarımı bulabilirsiniz."
 pdf: {"ad": "AI and Ethics Makalesi (PDF)", "url": "/en/publications/wmde-omelas/wmde-omelas.pdf"}
 sayi: {"yayin": 6, "konusma": 3}
 giris_baslik: "Kısaca Teknoloji Felsefesi"

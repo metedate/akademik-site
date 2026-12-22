@@ -183,15 +183,15 @@ I["SD307"] = dict(
 
 I["SD417"] = dict(
  yariyil=7, tur=("Seçmeli", "Elective"), deg=(40, 60),
- amac_tr="Teknolojinin ontolojik, epistemolojik, etik ve politik boyutlarını klasik ve çağdaş felsefi gelenekler üzerinden incelemek; teknik nesneler, insan-teknoloji ilişkisi, yapay zeka ve toplumsal dönüşüm arasındaki yapısal bağları sorunsallaştırmaktır.",
+ amac_tr="Bu dersin amacı, teknolojinin ontolojik, epistemolojik, etik ve politik boyutlarını klasik ve çağdaş felsefi gelenekler üzerinden incelemek; teknik nesneler, insan-teknoloji ilişkisi, yapay zekâ ve toplumsal dönüşüm arasındaki yapısal bağları sorunsallaştırmaktır.",
  amac_en="The course examines the ontological, epistemological, ethical and political dimensions of technology through classical and contemporary philosophical traditions, and questions the structural links between technical objects, the human–technology relation, artificial intelligence and social change.",
- icerik_tr="Bu ders; teknolojinin tanımı ve felsefe tarihi içindeki yerini, teknik nesnelerin ontolojisini (Simondon, Kapp), antik techne kavramından modern sanayi toplumuna geçişi ele alır. Heidegger’in \"Çerçeveleme\" (Gestell) kavramı ile postfenomenolojik insan-teknoloji ilişkilerini (Ihde, Verbeek), Jacques Ellul’ün teknolojik determinizm ve otonomi tezlerini inceler. Langdon Winner’ın nesnelerin siyaseti yaklaşımı, Frankfurt Okulu'nun teknik rasyonalite eleştirisi, analitik mühendislik felsefesi, Bernard Stiegler ile bellek/dijitalleşme, yapay zeka etiği ve transhumanizm/posthumanizm tartışmalarını 14 haftalık bir bütünlük içinde kapsar.",
+ icerik_tr="Bu ders; teknolojinin tanımı ve felsefe tarihi içindeki yerini, teknik nesnelerin ontolojisini (Simondon, Kapp), antik techne kavramından modern sanayi toplumuna geçişi ele alır. Heidegger’in \"Çerçeveleme\" (Gestell) kavramı ile postfenomenolojik insan-teknoloji ilişkilerini (Ihde, Verbeek), Jacques Ellul’ün teknolojik determinizm ve otonomi tezlerini inceler. Langdon Winner’ın nesnelerin siyaseti yaklaşımı, Frankfurt Okulu'nun teknik rasyonalite eleştirisi, analitik mühendislik felsefesi, Bernard Stiegler ile bellek/dijitalleşme, yapay zekâ etiği ve transhumanizm/posthumanizm tartışmalarını 14 haftalık bir bütünlük içinde kapsar.",
  icerik_en="The course covers the definition of technology and its place in the history of philosophy, the ontology of technical objects (Simondon, Kapp) and the passage from the ancient concept of techne to modern industrial society. It examines Heidegger's concept of enframing (Gestell), postphenomenological accounts of human–technology relations (Ihde, Verbeek) and Jacques Ellul's theses on technological determinism and autonomy. Over fourteen weeks it also takes up Langdon Winner's politics of artifacts, the Frankfurt School's critique of technical rationality, analytic philosophy of engineering, memory and digitalisation with Bernard Stiegler, the ethics of artificial intelligence, and the debates on transhumanism and posthumanism.",
  cikti_tr=[
   "Teknolojinin ontolojik, epistemolojik, etik ve politik boyutlarını kuramsal gelenekler bağlamında eleştirel bir gözle analiz edebilme.",
   "Klasik teknoloji felsefesi akımları (Heidegger, Ellul) ile çağdaş ampirik dönüş ve postfenomenolojik yaklaşımlar arasındaki metodolojik ve kavramsal farkları ayırt edebilme.",
   "Teknik nesnelerin (artifacts) varlık statüsünü, insan evrimi, dışsallaşma ve teknik aracılık (technological mediation) kavramları üzerinden değerlendirebilme.",
-  "Yapay zeka, otomasyon, biyoteknoloji ve dijitalleşmenin insan belleği, fail (agency) ve toplumsal yapılar üzerindeki felsefi sonuçlarını sorunsallaştırabilme.",
+  "Yapay zekâ, otomasyon, biyoteknoloji ve dijitalleşmenin insan belleği, fail (agency) ve toplumsal yapılar üzerindeki felsefi sonuçlarını sorunsallaştırabilme.",
   "Mühendislik etiği, teknolojik determinizm ve demokratik teknoloji kuramlarını kullanarak çağdaş teknolojik riskler ve politik krizler üzerine argüman üretebilme."],
  cikti_en=[
   "Critically analyses the ontological, epistemological, ethical and political dimensions of technology in the context of theoretical traditions.",
@@ -211,7 +211,7 @@ I["SD417"] = dict(
   "Max Horkheimer, Theodor Adorno ve Herbert Marcuse’de \"teknik rasyonalite\" eleştirisi. Jürgen Habermas’ın \"İdeoloji Olarak Bilim ve Teknik\" tezi ve Andrew Feenberg.",
   "Teknik bilgi, teknik işlevler, yapay nesnelerin tasarımı, risk, sorumluluk ve analitik teknoloji felsefesinin temel problemleri.",
   "Bernard Stiegler ekseninde teknolojinin insan belleği, dışsal hafıza araçları ve dikkat ekolojisi üzerindeki etkileri. Dijitalleşmenin epistemolojik kırılmaları.",
-  "Yapay zeka felsefesi: Makineler düşünebilir mi? Bilinç, fail ve sorumluluk sorunları. Algoritmik önyargı ve gözetim kapitalizmi.",
+  "Yapay zekâ felsefesi: Makineler düşünebilir mi? Bilinç, fail ve sorumluluk sorunları. Algoritmik önyargı ve gözetim kapitalizmi.",
   "Genetik mühendisliği, insanı iyileştirme tartışmaları. Donna Haraway’in Cyborg Manifestosu ve transhumanizm ile eleştirel posthumanizm arasındaki gerilimler.",
   "İklim krizi, antroposen ve ekolojik teknoloji felsefesi. Sürdürülebilirlik ile teknolojinin ilişkisi. Dönem boyunca işlenen akımların sentezi.",
   "Genel Değerlendirme", "Final Sınavı Haftası"],

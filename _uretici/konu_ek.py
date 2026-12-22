@@ -10,7 +10,7 @@ MACHIAVELLI = dict(
   tr=dict(
     title="Machiavelli ve Siyaset Felsefesi",
     description="Machiavelli'de siyaset, ahlak ve özgürlük: kısa bir giriş ve Mete Han Arıtürk'ün siyaset felsefesi üzerine yayınları ve konuşmaları.",
-    tanitim="*Prens* kötülüğü mü öğretir? Machiavelli'de siyaset, ahlak ve özgürlük üzerine yayınlar ve konuşmalar.",
+    tanitim="*Prens* kötülüğü mü öğretir? Bu sayfada Machiavelli'de siyaset, ahlak ve özgürlük üzerine yayınlarımı ve konuşmalarımı bulabilirsiniz.",
     pdf=("Yüksek Lisans Tezi (PDF)", Y + "yuksek-lisans-tezi-machiavelli/yuksek-lisans-tezi-machiavelli.pdf"),
     giris_baslik="Kısaca Machiavelli Tartışması",
     giris=["Niccolò Machiavelli modern siyaset felsefesinin kurucularından kabul edilir. Ölümünün üzerinden beş yüz yıla yakın zaman geçti ama eserleri üzerine tartışma dinmedi.",
@@ -60,7 +60,7 @@ TEKNOLOJI = dict(
   tr=dict(
     title="Teknoloji Felsefesi ve Yapay Zekâ Etiği",
     description="Teknoloji özgürleştirir mi, makine ahlaki karar verebilir mi? Kısa bir giriş ve Mete Han Arıtürk'ün bu konudaki yayınları ve konuşmaları.",
-    tanitim="Teknoloji özgürleştirir mi, makine ahlaki karar verebilir mi? Teknoloji felsefesi ve yapay zekâ etiği üzerine yayınlar ve konuşmalar.",
+    tanitim="Teknoloji özgürleştirir mi, makine ahlaki karar verebilir mi? Bu sayfada teknoloji felsefesi ve yapay zekâ etiği üzerine yayınlarımı ve konuşmalarımı bulabilirsiniz.",
     pdf=("AI and Ethics Makalesi (PDF)", P + "wmde-omelas/wmde-omelas.pdf"),
     giris_baslik="Kısaca Teknoloji Felsefesi",
     giris=["Teknoloji üzerine düşünmek *technē* kavramına kadar gider ama teknoloji felsefesi ayrı bir alan olarak 19. yüzyılda doğdu. Yirminci yüzyılda teknolojinin olumsuz yanlarını ele alan en etkili filozoflar Martin Heidegger ve Herbert Marcuse'dir.",
@@ -108,13 +108,13 @@ P4C = dict(
   tr=dict(
     title="Çocukluk Felsefesi ve P4C",
     description="Küçük çocuklarla felsefe yapılabilir mi? Çocukluk kavramı ve çocuklarla felsefe (P4C) üzerine kısa bir giriş, yayınlar, atölyeler ve öğretmen eğitimi.",
-    tanitim="Küçük çocuklarla felsefe yapılabilir mi? Çocukluk kavramı ve çocuklarla felsefe üzerine yayınlar, atölyeler ve öğretmen eğitimi.",
+    tanitim="Küçük çocuklarla felsefe yapılabilir mi? Bu sayfada çocukluk kavramı ve çocuklarla felsefe üzerine yayınlarımı, atölyelerimi ve verdiğim öğretmen eğitimini bulabilirsiniz.",
     pdf=("Ders Kitabı Bölümü (PDF)", Y + "cocukluk-kavraminin-dusunsel-temelleri/cocukluk-kavraminin-dusunsel-temelleri.pdf"),
     giris_baslik="Kısaca Çocukluk Felsefesi",
     giris=["Çocukluk felsefesi, çocuklarla yapılan felsefeden (P4C) ayrı bir alandır. İlki çocukluğun ne olduğunu ve bu kavramın çağdan çağa nasıl değiştiğini sorar. İkincisinde çocuklar öykü, oyun ve sorularla kendileri düşünür.",
            "Bu sayfadaki çalışmalar iki alana da uzanır. Kitap bölümleri çocukluk kavramını, çeviri ile öğretmen eğitimi ise sınıftaki uygulamayı ele alır."],
     adim_baslik="Bir Felsefe Oturumunun Yedi Öğesi", adimlar=["Uyarıcı", "Düşünme Zamanı", "Kavramsal Analiz", "Sorular", "Diyalog", "Kapanış", "Değerlendirme"],
-    adim_not="Sara Stanley'nin oturum düzeni. Afyonkarahisar'daki öğretmen eğitimi bu sırayı izledi.",
+    adim_not="Bu sıra Sara Stanley'nin oturum düzenidir. Afyonkarahisar'daki öğretmen eğitimi de bu sırayı izledi.",
     sorular=[
       ("Küçük Çocuklarla Felsefe Yapılabilir mi?", "Sara Stanley bu soruya oyunla cevap verir. Üç yaşındaki bir çocuk da oyun, öykü ve resimli kitaplar aracılığıyla büyük fikirler üzerine düşünebilir.", Y + "neden-dusunmeliyiz/", "Neden Düşünmeliyiz? 3 Yaştan 11 Yaşa Kadar Felsefi Oyunlar (2025)"),
       ("Bir Oturum Nasıl Yürür?", "Beş altı yaşındaki çocuklarla oturum yaklaşık yirmi beş dakika sürer. Seminerin örnek oturumu \"Ağustos Böceği ile Karınca\" masalı üzerine kuruldu.", E + "p4c-ile-dusunen-siniflar/", "P4C ile Düşünen Sınıflar (2026)"),
