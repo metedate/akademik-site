@@ -1,0 +1,26 @@
+{{/* Site içi arama penceresi. Dizin yayın sırasında Pagefind ile kurulur, betik onu pencere açılınca yükler. */}}
+{{- $tr := eq .Site.Language.Lang "tr" -}}
+<dialog id="arama" class="arama" aria-label="{{ if $tr }}Sitede Ara{{ else }}Search This Site{{ end }}" data-pagefind-ignore
+  data-sonuc="{{ if $tr }}sonuç{{ else }}results{{ end }}" data-tek="{{ if $tr }}sonuç{{ else }}result{{ end }}"
+  data-yok="{{ if $tr }}Sonuç bulunamadı. Daha kısa ya da başka bir sözcük deneyin.{{ else }}No results found. Try a shorter or a different word.{{ end }}"
+  data-hata="{{ if $tr }}Arama şu anda açılamıyor. Sayfayı yenileyip yeniden deneyin.{{ else }}Search is not available right now. Reload the page and try again.{{ end }}"
+  data-turler='{{ if $tr }}{"yayinlar":"Yayın","etkinlik":"Etkinlik","dersler":"Ders","konular":"Konu","":"Sayfa"}{{ else }}{"publications":"Publication","event":"Event","courses":"Course","topics":"Topic","":"Page"}{{ end }}'>
+  <div class="arama-ust">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m16.5 16.5 5 5"/></svg>
+    <input type="search" autofocus autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" aria-label="{{ if $tr }}Aranacak Sözcük{{ else }}Search Term{{ end }}" placeholder="{{ if $tr }}Yayın, konuşma, ders ya da konu{{ else }}Publications, talks, courses, topics{{ end }}">
+    <button type="button" class="arama-kapat" aria-label="{{ if $tr }}Aramayı Kapat{{ else }}Close Search{{ end }}">&times;</button>
+  </div>
+  <div class="arama-govde">
+    <p class="arama-durum" role="status"></p>
+    <nav class="arama-kisa" data-konu aria-label="{{ if $tr }}Konular{{ else }}Topics{{ end }}"><h2>{{ if $tr }}Konular{{ else }}Topics{{ end }}</h2>
+      <ul>{{ range (where site.RegularPages "Section" (cond $tr "konular" "topics")).ByTitle }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>{{ end }}</ul>
+    </nav>
+    <nav class="arama-kisa" data-sayfa aria-label="{{ if $tr }}Sayfalar{{ else }}Pages{{ end }}"><h2>{{ if $tr }}Sayfalar{{ else }}Pages{{ end }}</h2>
+      <ul>{{ range site.Menus.main }}{{ if not (in (slice "/" "/en/") .URL) }}<li><a href="{{ .URL | relLangURL }}"{{ if findRE "ozgecmis|cv" .URL }} data-ek="cv özgeçmiş resume curriculum vitae"{{ else if findRE "iletisim|contact" .URL }} data-ek="eposta e-posta mail email adres address ofis office"{{ end }}>{{ .Name }}</a></li>{{ range .Children }}<li class="alt"><a href="{{ .URL | relLangURL }}">{{ .Name }}</a></li>{{ end }}{{ end }}{{ end }}</ul>
+    </nav>
+    <ol class="arama-liste"></ol>
+    <button type="button" class="arama-daha" hidden>{{ if $tr }}Daha Fazla Göster{{ else }}Show More{{ end }}</button>
+  </div>
+</dialog>
+{{ $js := resources.Get "js/arama.js" | resources.Minify | resources.Fingerprint }}
+<script src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}" defer></script>
