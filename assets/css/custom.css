@@ -441,3 +441,15 @@ dialog.arama::backdrop { background: rgba(2,6,23,.6); }
 /* Bütün sayfalar aynı çerçevede: 67rem, iki yanda 1.5rem (ana sayfa ve Akademik Faaliyetler ile aynı) */
 main#icerik.max-w-6xl { max-width: 67rem; padding-left: 1.5rem; padding-right: 1.5rem; }
 #section-resume-experience > .max-w-4xl { max-width: 67rem; padding-left: 1.5rem; padding-right: 1.5rem; }
+
+/* İletişim: mesaj formu, görüşme saatleri ve adres ortada ve daha büyük */
+.iletisim-orta { text-align: center; font-size: 1.15rem; }
+.iletisim-orta p, .iletisim-orta li, .iletisim-orta h2, .iletisim-orta ~ h2 { text-align: center !important; }
+.iletisim-orta ul { list-style: none; padding-left: 0; }
+.iletisim-orta li { padding-left: 0; }
+.iletisim-orta .mesaj-form { max-width: 42rem; margin: 1.5rem auto; text-align: left; gap: 1rem; }
+.iletisim-orta .mesaj-form label { font-size: 1.05rem; }
+.iletisim-orta .mesaj-form input, .iletisim-orta .mesaj-form textarea { font-size: 1.1rem; padding: .7rem .85rem; }
+.iletisim-orta .mesaj-form button { justify-self: center; font-size: 1.1rem; padding: .65rem 2.4rem; }
+.iletisim-orta .mesaj-form .mf-kvkk { text-align: center !important; font-size: .95rem; }
+.iletisim-orta .mesaj-form .mf-durum { text-align: center; }

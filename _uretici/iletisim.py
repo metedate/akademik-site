@@ -46,6 +46,8 @@ date: 2026-12-20
 backlinks: false
 {profs}---
 
+<div class="iletisim-orta">
+
 ## {t['form_t']}
 
 {t['form_not'].format(kutu=KUTU)}
@@ -61,6 +63,8 @@ backlinks: false
 ## {t['addr_t']}
 
 {'  '+chr(10).join(t['addr'])}
+
+</div>
 
 ## {t['map_t']}
 
