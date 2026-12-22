@@ -479,3 +479,18 @@ main#icerik.max-w-6xl { max-width: 67rem; padding-left: 1.5rem; padding-right: 1
 .etk-oklar .kapak-ok { pointer-events: auto; }
 .etk-oklar .kapak-geri { left: .5rem; }
 .etk-oklar .kapak-ileri { right: .5rem; }
+/* Etkinlikten Kareler: büyük fotoğraf ve altında küçük görsel şeridi */
+.serit { max-width: 52rem; margin-left: auto; margin-right: auto; }
+.serit-sahne { position: relative; }
+.serit-buyuk { display: block; aspect-ratio: 3 / 2; border-radius: .75rem; overflow: hidden; background: #0b1730; cursor: zoom-in; }
+.serit-buyuk img { width: 100%; height: 100%; margin: 0; object-fit: contain; }
+.serit-sahne .kapak-geri { left: .6rem; }
+.serit-sahne .kapak-ileri { right: .6rem; }
+.serit-kucukler { position: relative; display: flex; gap: .5rem; overflow-x: auto; padding: .6rem 0 .4rem; }
+.serit-kucukler button { flex: 0 0 6.5rem; padding: 0; border: 2px solid transparent; border-radius: .5rem; overflow: hidden; background: none; cursor: pointer; opacity: .6; }
+.serit-kucukler button:first-child { margin-left: auto; }
+.serit-kucukler button:last-child { margin-right: auto; }
+.serit-kucukler button[aria-current] { border-color: #60a5fa; opacity: 1; }
+.serit-kucukler button:hover { opacity: 1; }
+.serit-kucukler button:focus-visible { outline: 3px solid #60a5fa; outline-offset: -3px; }
+.serit-kucukler img { display: block; width: 100%; height: auto; margin: 0; }
