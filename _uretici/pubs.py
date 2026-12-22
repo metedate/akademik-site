@@ -155,8 +155,7 @@ PUBS = [
       venue_tr="Yüksek Lisans Tezi, Dokuz Eylül Üniversitesi Sosyal Bilimler Enstitüsü (Danışman: Doç. Dr. Kurtul Gülenç)",
       venue_en="MA Thesis, Dokuz Eylül University, Graduate School of Social Sciences (Advisor: Assoc. Prof. Kurtul Gülenç)",
       en_title="Niccolò Machiavelli in the Context of Politics, Virtue and Liberty", cites=8),
- # Lisans bitirme tezi: yalnız künye, metin sitede yok
- # Lisans tezi sitede kalır (22.12.2026 kararı); kaldırılmaz.
+ # Lisans bitirme tezi: bilgileri (künye, danışman, özet) sitede durur, kaldırılmaz; içeriği (tez metni, PDF) konmaz.
  dict(slug="lisans-tezi-devlet-toplum", cat="tez", lisans=True, date="2012-06-10", authors=[ME],
       title="Machiavelli, Locke, Hobbes ve Rousseau'nun Devlet ve Toplum Anlayışları Üzerine Karşılaştırmalı Bir İnceleme",
       venue_tr="Lisans Bitirme Tezi, Ankara Üniversitesi Dil ve Tarih-Coğrafya Fakültesi Felsefe Bölümü (Danışman: Doç. Dr. Eyüp Ali Kılıçaslan)",
