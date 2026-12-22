@@ -46,10 +46,6 @@ date: 2026-12-20
 backlinks: false
 {profs}---
 
-## {t['addr_t']}
-
-{'  '+chr(10).join(t['addr'])}
-
 ## {t['form_t']}
 
 {t['form_not'].format(kutu=KUTU)}
@@ -61,6 +57,10 @@ backlinks: false
 {chr(10).join('- ' + h for h in t['hours'])}
 
 {t['ohtext']}
+
+## {t['addr_t']}
+
+{'  '+chr(10).join(t['addr'])}
 
 ## {t['map_t']}
 
