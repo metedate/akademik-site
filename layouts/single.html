@@ -154,7 +154,22 @@
         {{ with resources.Get (printf "kapak/%s.jpg" $slug) }}
         {{ $k := .Resize "360x webp q82" }}
         <figure class="pub-hero-kapak">
+          {{/* Yerel: assets/afis/<slug>.jpg varsa önce kongre afişi, okla katılım belgesi */}}
+          {{ $afis := resources.Get (printf "afis/%s.jpg" $slug) }}
+          {{ if $afis }}
+          {{ $tr := eq $.Lang "tr" }}
+          {{ $a := $afis.Resize "360x webp q82" }}
+          <div class="kapak-slayt">
+            <img src="{{ $a.RelPermalink }}" width="{{ $a.Width }}" height="{{ $a.Height }}" alt="{{ cond $tr "Kongre afişi" "Conference poster" }}" data-ad="{{ cond $tr "Afiş" "Poster" }}" loading="eager">
+            <img src="{{ $k.RelPermalink }}" width="{{ $k.Width }}" height="{{ $k.Height }}" alt="{{ cond $tr "Katılım belgesi" "Certificate of participation" }}" data-ad="{{ cond $tr "Katılım Belgesi" "Certificate" }}" loading="lazy" hidden>
+            <button type="button" class="kapak-ok kapak-geri" data-yon="-1" aria-label="{{ cond $tr "Önceki görsel" "Previous image" }}">‹</button>
+            <button type="button" class="kapak-ok kapak-ileri" data-yon="1" aria-label="{{ cond $tr "Sonraki görsel" "Next image" }}">›</button>
+          </div>
+          <p class="kapak-ad" aria-live="polite">{{ cond $tr "Afiş" "Poster" }}</p>
+          <script>(function(){var f=document.currentScript.parentElement,g=f.querySelectorAll('.kapak-slayt img'),ad=f.querySelector('.kapak-ad'),n=0;f.querySelectorAll('.kapak-ok').forEach(function(b){b.addEventListener('click',function(){g[n].hidden=true;n=(n+Number(b.dataset.yon)+g.length)%g.length;g[n].hidden=false;ad.textContent=g[n].dataset.ad;});});})();</script>
+          {{ else }}
           <img src="{{ $k.RelPermalink }}" width="{{ $k.Width }}" height="{{ $k.Height }}" alt="{{ with $.Params.publication.name }}{{ . }}{{ end }}" loading="eager">
+          {{ end }}
           {{ $tez := dict "doktora-tezi-honneth" (cond (eq $.Lang "tr") "Doktora Tezi" "PhD Dissertation") "yuksek-lisans-tezi-machiavelli" (cond (eq $.Lang "tr") "Yüksek Lisans Tezi" "MA Thesis") "lisans-tezi-devlet-toplum" (cond (eq $.Lang "tr") "Bitirme Tezi" "BA Thesis") }}
           {{ with index $tez $slug }}<figcaption>{{ . }}</figcaption>{{ else }}{{ with $.Params.publication.name }}<figcaption>{{ . }}</figcaption>{{ end }}{{ end }}
         </figure>

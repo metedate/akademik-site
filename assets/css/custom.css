@@ -459,3 +459,16 @@ main#icerik.max-w-6xl { max-width: 67rem; padding-left: 1.5rem; padding-right: 1
 .iletisim-orta .mesaj-form button { justify-self: center; font-size: 1.1rem; padding: .65rem 2.4rem; }
 .iletisim-orta .mesaj-form .mf-kvkk { text-align: center !important; font-size: .95rem; }
 .iletisim-orta .mesaj-form .mf-durum { text-align: center; }
+
+/* Bildiri sayfası: kongre afişi ile katılım belgesi arasında oklarla geçiş */
+.kapak-slayt { position: relative; height: 15rem; display: flex; align-items: center; justify-content: center; padding: 0 1.6rem; }
+.kapak-slayt img { max-width: 100%; max-height: 100%; width: auto !important; height: auto; object-fit: contain; }
+.kapak-slayt img[hidden] { display: none !important; }
+.kapak-ok { position: absolute; top: 50%; transform: translateY(-50%); width: 2rem; height: 2rem; border-radius: 999px; border: 1px solid rgba(255,255,255,.35); background: rgba(15,23,42,.75); color: #fff; font-size: 1.3rem; line-height: 1; cursor: pointer; }
+.kapak-ok:hover { background: rgba(15,23,42,.95); }
+.kapak-ok:focus-visible { outline: 3px solid #60a5fa; outline-offset: 2px; }
+.kapak-geri { left: -.6rem; }
+.kapak-ileri { right: -.6rem; }
+.kapak-ad { margin: .4rem 0 0; text-align: center; font-size: .85rem; font-weight: 600; opacity: .85; }
+.pub-hero-kapak:has(.kapak-slayt) { width: 14rem; flex: none; }
+@media (max-width: 768px) { .pub-hero-kapak:has(.kapak-slayt) { width: 100%; text-align: center; } }
