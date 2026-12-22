@@ -64,6 +64,10 @@ S = {
     "Meslek Etiği, DSİ 2. Bölge Müdürlüğü (2016) — Konuşma",
     "Bir Masalla Düşünmek: Omelas'ı Bırakıp Gidenler, 82. Dil Bayramı (2014) — Konuşma",
     "Machiavelli'de Virtù Kavramı, Dokuz Eylül Üniversitesi Yüksek Lisans Seminerleri (2014) — Seminer"]),
+  ("Diller", [
+    "İngilizce: YDS 96,25 (2022)",
+    "Almanca: Akademik Okuma Düzeyi (Altı Yarıyıl Dil Eğitimi)",
+    "Latince: Temel Düzey (İki Yarıyıl Dil Eğitimi)"]),
  ]),
  "en": dict(baslik="Detailed CV", pdf="Download the CV (PDF)", dosya="Mete_Han_Ariturk_CV.pdf", bolumler=[
   ("Academic Positions", [
@@ -125,6 +129,10 @@ S = {
     "Professional Ethics, State Hydraulic Works, 2nd Regional Directorate (2016) — Talk",
     "Thinking with a Tale: The Ones Who Walk Away from Omelas, 82nd Turkish Language Day (2014) — Talk",
     "The Concept of Virtù in Machiavelli, MA Seminars, Dokuz Eylül University (2014) — Seminar"]),
+  ("Languages", [
+    "English: 96.25/100 in YDS, the National Foreign Language Exam of Türkiye (2022)",
+    "German: Academic Reading Proficiency (Six Semesters of Language Study)",
+    "Latin: Basic (Two Semesters of Language Study)"]),
  ]),
 }
 # Yalnız PDF'e giren bölümler: eğitim (sayfada zaman çizelgesi olarak zaten var; kaynağı data/authors/me.yaml) ve
@@ -157,7 +165,10 @@ TR_FILE = {"tr": "content/tr/ozgecmis.md", "en": "content/en/cv.md"}
 for lang, s in S.items():
     # 1) Sayfaya açılır bölümler
     tr = lang == "tr"
-    parts = [f"\n## {s['baslik']}\n", f"\n[{s['pdf']}](/cv/{s['dosya']})\n\n"]
+    # Yayınların altındaki PDF bağlantısıyla aynı görünüm (simge + PDF)
+    simge = ('<svg style="height:1em" class="inline-block" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" '
+             'd="M19.5 14.25v-2.625a3.375 3.375 0 0 0-3.375-3.375h-1.5A1.125 1.125 0 0 1 13.5 7.125v-1.5a3.375 3.375 0 0 0-3.375-3.375H8.25m0 12.75h7.5m-7.5 3H12M10.5 2.25H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 0 0-9-9"/></svg>')
+    parts = [f"\n## {s['baslik']}\n", f"\n<p class=\"cv-pdf\"><a class=\"hb-attachment-link hb-attachment-link-small hb-pdf\" href=\"/cv/{s['dosya']}\" title=\"{s['pdf']}\" aria-label=\"{s['pdf']}\">{simge} PDF</a></p>\n\n"]
     EK = {"Bildiriler": "Bildirilerin tam listesi ve PDF'leri [Akademik Faaliyetler](/yayinlar/#bildiri) sayfasındadır.",
           "Conference Papers": "The full list of papers, with PDFs, is on the [Academic Work](/en/publications/#bildiri) page.",
           "Konuşmalar, Seminerler ve Atölyeler": "Ayrıntılar [Akademik Faaliyetler](/yayinlar/#konusmalar) sayfasındadır.",
