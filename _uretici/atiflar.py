@@ -95,14 +95,15 @@ SLUGS = {p["slug"] for p in PUBS}
 assert set(SLUG) == set(W) and set(SLUG.values()) <= SLUGS
 T = {
  "tr": dict(slug="atiflar", title="Atıflar", lead="Yayınlarıma yapılan atıfları yıllara göre burada topluyorum. Her künyenin altında hangi çalışmama atıf yapıldığı yazıyor. Liste Aralık 2026 itibarıyladır.",
-            s=["Toplam Atıf", "h-indeksi", "i10-indeksi", "Atıf Alan Çalışma", "Atıf Yapan Yayın"], peryear="Yıllara Göre Atıflar",
+            s=["Toplam Atıf", "h-indeksi", "i10-indeksi", "Atıf Alan Çalışma"], peryear="Yıllara Göre Atıflar",
             cited="Atıf Yapılan Çalışma", pdf="Atıf Sayfası (PDF)", dizin="SOBİAD Dizin Kaydı (PDF)", src="Kaynak", dist="Atıf Yapan Yayınların Dağılımı", bylang="Dile Göre", bytype="Türe Göre", bynit="Niteliğe Göre", bywork="En Çok Atıf Alan Çalışmalar", rest="Diğer {} Çalışma", n=lambda c: f"{c} atıf"),
  "en": dict(slug="citations", title="Citations", lead="This page lists the works that cite my publications, grouped by year. Under each reference you can see which of my works it cites. The list is current as of December 2026.",
-            s=["Total Citations", "h-index", "i10-index", "Cited Works", "Citing Publications"], peryear="Citations by Year",
+            s=["Total Citations", "h-index", "i10-index", "Cited Works"], peryear="Citations by Year",
             cited="Cites", pdf="Citing Pages (PDF)", dizin="SOBİAD Index Record (PDF)", src="Source", dist="Citing Publications at a Glance", bylang="By Language", bytype="By Type", bynit="By Index and Type", bywork="Most Cited Works", rest="{} Other Works", n=lambda c: f"{c} citation" + ("" if c == 1 else "s")),
 }
 CSS = """<style>
-.cit-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(9rem,1fr));gap:1rem;margin:1.5rem 0 2rem}
+.cit-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem;margin:1.5rem 0 2rem}
+@media (max-width:40rem){.cit-stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .cit-stats div{border:1px solid rgba(148,163,184,.3);border-radius:.75rem;padding:1rem}
 .cit-stats b{display:block;font-size:2rem;line-height:1.1}
 .cit-bars{margin:0 0 2.5rem}
@@ -131,8 +132,8 @@ CSS = """<style>
 .cit-list .w{display:block;text-indent:0;font-size:.9em;opacity:.75;margin-top:.2rem}
 </style>"""
 for lang, t in T.items():
-    out = [f'---\ntitle: "{t["title"]}"\ndate: 2026-12-20\n---\n', CSS, '<div class="cit-stats">']
-    for lab, val in zip(t["s"], [total, STATS["h"], STATS["i10"], works, pubs]):
+    out = [f'---\ntitle: "{t["title"]}"\ndate: 2026-12-20\ngenis: true\n---\n', CSS, '<div class="cit-stats">']
+    for lab, val in zip(t["s"], [total, STATS["h"], STATS["i10"], works]):
         out.append(f'<div><b>{val}</b>{lab}</div>')
     out.append('</div>')
     out.append(f'\n## {t["peryear"]}\n')

@@ -16,8 +16,11 @@
 
 <div class="mx-auto flex max-w-screen-xl">
   {{/* Yerel: yan menü yok. Temadaki sürüm telefonda ekran dışında 58 gizli bağlantı bırakıyordu; yalnız masaüstündeki boşluğu korunur. */}}
+  {{/* genis: true olan sayfada (Atıflar) "Bu Sayfada" listesi ve yan boşluklar yok */}}
+  {{ if not .Params.genis }}
   <div class="hidden xl:block"><div class="h-0 w-64 shrink-0"></div></div>
   {{ partial "components/toc.html" . }}
+  {{ end }}
   <article class="w-full break-words flex min-h-[calc(100vh-var(--navbar-height))] min-w-0 justify-center pb-8 pr-[calc(env(safe-area-inset-right)-1.5rem)]">
     <main id="icerik" class="w-full min-w-0 max-w-6xl px-6 pt-4 md:px-12">
 

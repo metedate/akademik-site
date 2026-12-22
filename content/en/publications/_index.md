@@ -145,7 +145,7 @@ sections:
         - Visiting Scholar, Batumi Shota Rustaveli State University, Department of Philosophy and Library, Batumi, Georgia (2021)
         - Visiting Scholar, Ruhr-Universität Bochum, Forschungszentrum für Klassische Deutsche Philosophie / Hegel-Archiv, Bochum, Germany (2018)
         - Visiting Scholar, Universität Stuttgart, Institut für Philosophie, Stuttgart, Germany (2018)
-        - Invited Participant, Immunity and Modernity: Picturing Threat and Protection Conference, KU Leuven, Belgium (2015)
+        - Visiting Scholar, Immunity and Modernity: Picturing Threat and Protection Conference, KU Leuven, Belgium (2015)
         - Paper Presentation, 23rd Days of Frane Petrić, The Man-Made World Symposium, Cres, Croatia (2014)
     design:
       columns: '2'

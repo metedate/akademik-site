@@ -7,10 +7,12 @@ description: "Mete Han Arıtürk'ün yayınlarına gelen atıflar, yıllara gör
 translationKey: atiflar
 title: "Atıflar"
 date: 2026-12-20
+genis: true
 ---
 
 <style>
-.cit-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(9rem,1fr));gap:1rem;margin:1.5rem 0 2rem}
+.cit-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem;margin:1.5rem 0 2rem}
+@media (max-width:40rem){.cit-stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .cit-stats div{border:1px solid rgba(148,163,184,.3);border-radius:.75rem;padding:1rem}
 .cit-stats b{display:block;font-size:2rem;line-height:1.1}
 .cit-bars{margin:0 0 2.5rem}
@@ -43,7 +45,6 @@ date: 2026-12-20
 <div><b>7</b>h-indeksi</div>
 <div><b>5</b>i10-indeksi</div>
 <div><b>19</b>Atıf Alan Çalışma</div>
-<div><b>138</b>Atıf Yapan Yayın</div>
 </div>
 
 ## Yıllara Göre Atıflar
