@@ -48,7 +48,7 @@ def oku(lang):
 # (fotoğraf, kırpma): kırpma boşsa ortadan; "Bottom" gibi yön ya da önce alınacak parça ("1000x600 Right"). Burada yoksa ilk fotoğraf kullanılır.
 FOTO = {
  "p4c-ile-dusunen-siniflar": ("2-1", "Bottom"), "mutlak-otekiden-trajik-oncuye": ("2-1", "Bottom"), "yapay-zeka-etik-felsefe": ("1-2", "Bottom"),
- "hayata-felsefeyle-bakmak": ("1-1", "1000x600 Right"), "insan-haklari-bildirgesi": ("2-2", ""), "machiavelli-guvenlik-ozgurluk": ("1-2", ""),
+ "hayata-felsefeyle-bakmak": ("1-1", "1100x900 TopRight"), "insan-haklari-bildirgesi": ("2-2", ""), "machiavelli-guvenlik-ozgurluk": ("1-2", ""),
  "meslek-etigi": ("1-3", "1250x750 Right"), "omelas": ("1-1", ""), "normative-reconstruction-freedom": ("1-1", ""),
 }
 # Fotoğrafı olan kongre bildirileri: Bildiriler listesinde de durur, kartı yayın sayfasına gider
