@@ -9,26 +9,9 @@
   <nav class="navbar px-3 flex justify-start">
     <div class="order-0 h-full">
       <!-- Brand -->
-      <a class="navbar-brand" href="{{ site.Home.RelPermalink }}" title="{{ $branding.site_title }}">
-        {{/* Auto-detect logo from assets/media/logo.{svg,png} */}}
-        {{ if $show_logo }}
-        {{ with $logo.resource }}
-          {{ if $logo.is_svg }}
-            {{- .Content | safeHTML -}}
-          {{ else }}
-            <img
-              fetchpriority="high"
-              decoding="async"
-              class=""
-              width="{{ .Width }}"
-              height="{{ .Height }}"
-              src="{{ .RelPermalink }}"
-              alt="{{ $branding.name }}" />
-          {{ end }}
-        {{ end }}
-        {{ end }}
-        {{/* Display brand name */}}
-        {{ if $show_title }}{{ $navbar_title }}{{ end }}
+      {{/* MHA logosu: ana sayfaya döner. viewBox, amblemin çevresindeki boşluğu atar */}}
+      <a class="navbar-brand ust-logo" href="{{ site.Home.RelPermalink }}" title="{{ $navbar_title }}" aria-label="{{ $navbar_title }}, {{ if $tr }}Ana Sayfa{{ else }}Home{{ end }}">
+        {{ (resources.Get "media/icons/custom/mha.svg").Content | replaceRE `viewBox="[^"]*"` `viewBox="51 37 845 588" aria-hidden="true"` | safeHTML }}
       </a>
     </div>
     <!-- Mobile menu -->
