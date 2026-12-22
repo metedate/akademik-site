@@ -44,9 +44,42 @@ def oku(lang):
                         konu=k[1 if lang == "tr" else 2], yer=k[3 if lang == "tr" else 4]))
     return out
 
+# Fotoğraflı etkinlikler kartla gösterilir: assets/etkinlik/kareler/<ad>/ içinde fotoğraf varsa etkinlik kendiliğinden karta geçer.
+# (fotoğraf, kırpma): kırpma boşsa ortadan; "Bottom" gibi yön ya da önce alınacak parça ("1000x600 Right"). Burada yoksa ilk fotoğraf kullanılır.
+FOTO = {
+ "p4c-ile-dusunen-siniflar": ("2-1", "Bottom"), "mutlak-otekiden-trajik-oncuye": ("2-1", "Bottom"), "yapay-zeka-etik-felsefe": ("1-2", "Bottom"),
+ "hayata-felsefeyle-bakmak": ("1-1", "1000x600 Right"), "insan-haklari-bildirgesi": ("2-2", ""), "machiavelli-guvenlik-ozgurluk": ("1-2", ""),
+ "meslek-etigi": ("1-3", "1250x750 Right"), "omelas": ("1-1", ""), "normative-reconstruction-freedom": ("1-1", ""),
+}
+# Fotoğrafı olan kongre bildirileri: Bildiriler listesinde de durur, kartı yayın sayfasına gider
+BILDIRI = [dict(ad="normative-reconstruction-freedom", iso="2024-10-02",
+  tr=("The Normative Reconstruction of Freedom: Honneth's Dialogue with Hegel on the Ethical State", "35. Uluslararası Hegel Kongresi, International Hegel Society, Tiflis, Gürcistan", "2024 · Kongre Bildirisi", "/yayinlar/"),
+  en=("The Normative Reconstruction of Freedom: Honneth's Dialogue with Hegel on the Ethical State", "35th International Hegel Congress, International Hegel Society, Tbilisi, Georgia", "2024 · Conference Paper", "/en/publications/"))]
+KARE = os.path.join(BURA, "..", "assets", "etkinlik", "kareler")
+def foto(ad):
+    d = os.path.join(KARE, ad)
+    var = sorted(f for f in os.listdir(d) if f.endswith(".jpg")) if os.path.isdir(d) else []
+    if not var: return None
+    f, kirp = FOTO.get(ad, (var[0][:-4], ""))
+    assert f + ".jpg" in var, f"{ad}: {f}.jpg yok"
+    return f"etkinlik/kareler/{ad}/{f}.jpg", kirp
+
+def kartlar(lang):
+    x = L[lang]; out = []
+    for e in oku(lang):
+        if foto(e["ad"]):
+            out.append((e["iso"], e["ad"], e["baslik"], e["etkinlik"], " ".join(e["tarih"].split()[-2:]), x["on"] + e["ad"] + "/"))
+    for b in BILDIRI:
+        baslik, etk, tarih, on = b[lang]
+        out.append((b["iso"], b["ad"], baslik, etk, tarih, on + b["ad"] + "/"))
+    r = []
+    for _, ad, baslik, etk, tarih, url in sorted(out, reverse=True):
+        f, kirp = foto(ad); r.append(dict(foto=f, kirp=kirp, baslik=baslik, etkinlik=etk, tarih=tarih, url=url))
+    return r
+
 def liste(lang):
     x = L[lang]
-    return [f"- **{e['yil']}** [{e['baslik']}]({x['on'] + e['ad']}/). {e['etkinlik']}, {e['tarih']}." for e in oku(lang)]
+    return [f"- **{e['yil']}** [{e['baslik']}]({x['on'] + e['ad']}/). {e['etkinlik']}, {e['tarih']}." for e in oku(lang) if not foto(e["ad"])]
 
 def sayfalar(site, lang):
     x = L[lang]; kok = os.path.join(site, "content", lang, x["sec"]); j = lambda s: json.dumps(s, ensure_ascii=False)
