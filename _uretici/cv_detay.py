@@ -10,7 +10,7 @@ S = {
     "Doktor Öğretim Üyesi, Afyon Kocatepe Üniversitesi, Fen-Edebiyat Fakültesi, Felsefe Bölümü (2024–2026)",
     "Doktor Öğretim Üyesi, Dokuz Eylül Üniversitesi, Edebiyat Fakültesi, Felsefe Bölümü (2022–2024)",
     "Araştırma Görevlisi, Dokuz Eylül Üniversitesi, Edebiyat Fakültesi, Felsefe Bölümü (2012–2022)"]),
-  ("Yurtdışı Akademik Faaliyetler", [
+  ("Yurt Dışı Akademik Faaliyetler", [
     "Bildiri Sunumu, 35. Uluslararası Hegel Kongresi, International Hegel Society, Tiflis, Gürcistan (2024)",
     "Misafir Araştırmacı, Batum Shota Rustaveli Devlet Üniversitesi, Felsefe Bölümü ve Kütüphanesi, Batum, Gürcistan (2021)",
     "Misafir Araştırmacı, Ruhr-Universität Bochum, Forschungszentrum für Klassische Deutsche Philosophie / Hegel-Archiv, Bochum, Almanya (2018)",
@@ -26,7 +26,7 @@ S = {
   ("Yönetilen Tezler", [
     "Ceren Boyacı, *Dijitalleşme Ekseninde Ebeveynlik Stilleri ve Çocuğun Kimlik Gelişimi Üzerine Bir İnceleme*, Yüksek Lisans, Afyon Kocatepe Üniversitesi Sosyoloji (2026)",
     "Betül Zehra Akkoç, *Çocukluk Felsefesi Çerçevesinde Bilişsel Gelişim ve Dil İlişkisi: Matthews ve Piaget'nin Perspektifleriyle Bir Analiz*, Yüksek Lisans, Afyon Kocatepe Üniversitesi Felsefe (Sürüyor)",
-    "Yücel Emre Er, *Merleau-Ponty'nin Felsefesinde Diyalektik İnsan ve Diyalektik Doğa: İnsan-Doğa İlişkisi*, Yüksek Lisans, Afyon Kocatepe Üniversitesi Felsefe (2027)"]),
+    "Yücel Emre Er, *Merleau-Ponty'nin Felsefesinde Diyalektik İnsan ve Diyalektik Doğa: İnsan-Doğa İlişkisi*, Yüksek Lisans, Afyon Kocatepe Üniversitesi Felsefe (Sürüyor)"]),
   ("Verilen Dersler", [
     "Lisans: Varlık Felsefesi; Felsefede Ütopyalar ve Distopyalar; Teknoloji ve Felsefe; Siyaset Felsefesi; İlkçağ Felsefe Tarihi I–II; Metin Okuma ve Anlama I–II; Felsefe Metinleri II; Felsefe Semineri I–II; Bitirme Projesi I–II",
     "Öğretmenlik ve Pedagojik Formasyon: Eğitim Felsefesi; Eğitim Antropolojisi; Özel Öğretim Yöntemleri; Öğretmenlik Uygulaması",
@@ -37,7 +37,7 @@ S = {
     "Eros, Thanatos, and the State: The Inevitable Tragedy of Political Life, 16th International \"Başkent\" Congress (2025)",
     "Machiavelli'yi Yeniden Değerlendirmek: Prens ve Söylevler Ekseninde Siyaset, Ahlak ve Erdem, II. Uluslararası Rabat Bilimsel Araştırmalar ve İnovasyon Kongresi (2025)",
     "Toplum Sözleşmesi Teorisinin Dünü ve Bugünü: Leviathan'dan Minimal Devlete Meşruiyet Arayışı, Cumhuriyet 15. Uluslararası Sosyal Bilimler Kongresi (2025)",
-    "Eleştirel Teori ve Sosyal Eşitsizlikler Bağlamında Zorunlu Göçün Kapitalizm Tarafından Derinleştirilmesi (Ceren Boyacı ile), USBK'25 (2025)",
+    "Eleştirel Teori ve Sosyal Eşitsizlikler: Zorunlu Göçün Kapitalizm Tarafından Derinleştirilmesi (Ceren Boyacı ile), 3. Uluslararası Sosyal Bilimler Kongresi (2025)",
     "Jean-Jacques Rousseau'da Özgürlüğün Politik ve Estetik Boyutları, 11. Çağdaş Siyaset Felsefesi Sempozyumu (2025)",
     "The Normative Reconstruction of Freedom: Honneth's Dialogue with Hegel on the Ethical State, 35th International Hegel Congress, Tiflis (2024)",
     "Machine Ethics and Utilitarianism: Social and Philosophical Implications of Artificial Intelligence, Latin American International Congress on Social Sciences and Humanities V (2023)",
@@ -81,13 +81,13 @@ S = {
   ("Administrative and Editorial Roles", [
     "Vice Dean and Member of the Faculty Executive Board, Faculty of Letters, Dokuz Eylül University (2022–2023)",
     "Bologna Coordinator (2017–2022) and Erasmus Coordinator (2012–2017), Department of Philosophy, Dokuz Eylül University",
-    "Editorial Board Member and Assistant Editor, *Journal of the Faculty of Letters*, Dokuz Eylül University",
+    "Editorial Board Member and Assistant Editor, *Dokuz Eylül University Journal of Humanities*",
     "Organising Committee Member, 1st International Social Sciences Congress, Dokuz Eylül University (2022)",
     "Editorial Board Member, *Journal of Applied Philosophy of Education* (JOAPOE)"]),
   ("Supervised Theses", [
     "Ceren Boyacı, *An Inquiry into Parenting Styles and Children's Identity Development in the Context of Digitalisation*, MA, Afyon Kocatepe University, Sociology (2026)",
     "Betül Zehra Akkoç, *Cognitive Development and Language in the Philosophy of Childhood: An Analysis through Matthews and Piaget*, MA, Afyon Kocatepe University, Philosophy (In Progress)",
-    "Yücel Emre Er, *Dialectical Human and Dialectical Nature in Merleau-Ponty's Philosophy: The Human–Nature Relation*, MA, Afyon Kocatepe University, Philosophy (2027)"]),
+    "Yücel Emre Er, *Dialectical Human and Dialectical Nature in Merleau-Ponty's Philosophy: The Human–Nature Relation*, MA, Afyon Kocatepe University, Philosophy (In Progress)"]),
   ("Teaching", [
     "Undergraduate: Philosophy of Being; Utopias and Dystopias in Philosophy; Technology and Philosophy; Political Philosophy; History of Ancient Philosophy I–II; Text Reading and Comprehension I–II; Philosophical Texts II; Philosophy Seminar I–II; Graduation Project I–II",
     "Teacher Education: Philosophy of Education; Anthropology of Education; Special Teaching Methods; Teaching Practice",
@@ -96,9 +96,9 @@ S = {
     "Rethinking Scientific Revolutions in the Shadow of Political Revolutions, Efes International Scientific Research and Innovation Congress-III (2025)",
     "Axel Honneth, Critical Theory and the Struggle for Recognition, 7th Bilsel International Sümela Scientific Research Congress (2025)",
     "Eros, Thanatos, and the State: The Inevitable Tragedy of Political Life, 16th International \"Başkent\" Congress (2025)",
-    "Reassessing Machiavelli: Politics, Morality and Virtue in The Prince and the Discourses, 2nd International Rabat Scientific Research and Innovation Congress (2025)",
-    "The Social Contract Theory Then and Now: The Search for Legitimacy from Leviathan to the Minimal State, Cumhuriyet 15th International Social Sciences Congress (2025)",
-    "Capitalism's Deepening of Forced Migration in the Context of Critical Theory and Social Inequalities (with Ceren Boyacı), USBK'25 (2025)",
+    "Re-evaluating Machiavelli: Politics, Morality, and Virtue in the Axis of The Prince and The Discourses, 2nd International Rabat Scientific Research and Innovation Congress (2025)",
+    "The Past and Present of Social Contract Theory: The Search for Legitimacy from Leviathan to the Minimal State, Cumhuriyet 15th International Social Sciences Congress (2025)",
+    "Critical Theory and Social Inequalities: The Deepening of Forced Migration by Capitalism (with Ceren Boyacı), 3rd International Congress of Social Sciences (2025)",
     "The Political and Aesthetic Dimensions of Freedom in Jean-Jacques Rousseau, 11th Contemporary Political Philosophy Symposium (2025)",
     "The Normative Reconstruction of Freedom: Honneth's Dialogue with Hegel on the Ethical State, 35th International Hegel Congress, Tbilisi (2024)",
     "Machine Ethics and Utilitarianism: Social and Philosophical Implications of Artificial Intelligence, Latin American International Congress on Social Sciences and Humanities V (2023)",

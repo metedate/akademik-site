@@ -37,7 +37,7 @@ sections:
         - Araştırma Görevlisi, Dokuz Eylül Üniversitesi, Edebiyat Fakültesi, Felsefe Bölümü (2012–2022)
 
         </details>
-        <details class="cv-detay"><summary>Yurtdışı Akademik Faaliyetler</summary>
+        <details class="cv-detay"><summary>Yurt Dışı Akademik Faaliyetler</summary>
 
         - Bildiri Sunumu, 35. Uluslararası Hegel Kongresi, International Hegel Society, Tiflis, Gürcistan (2024)
         - Misafir Araştırmacı, Batum Shota Rustaveli Devlet Üniversitesi, Felsefe Bölümü ve Kütüphanesi, Batum, Gürcistan (2021)
@@ -60,7 +60,7 @@ sections:
 
         - Ceren Boyacı, *Dijitalleşme Ekseninde Ebeveynlik Stilleri ve Çocuğun Kimlik Gelişimi Üzerine Bir İnceleme*, Yüksek Lisans, Afyon Kocatepe Üniversitesi Sosyoloji (2026)
         - Betül Zehra Akkoç, *Çocukluk Felsefesi Çerçevesinde Bilişsel Gelişim ve Dil İlişkisi: Matthews ve Piaget'nin Perspektifleriyle Bir Analiz*, Yüksek Lisans, Afyon Kocatepe Üniversitesi Felsefe (Sürüyor)
-        - Yücel Emre Er, *Merleau-Ponty'nin Felsefesinde Diyalektik İnsan ve Diyalektik Doğa: İnsan-Doğa İlişkisi*, Yüksek Lisans, Afyon Kocatepe Üniversitesi Felsefe (2027)
+        - Yücel Emre Er, *Merleau-Ponty'nin Felsefesinde Diyalektik İnsan ve Diyalektik Doğa: İnsan-Doğa İlişkisi*, Yüksek Lisans, Afyon Kocatepe Üniversitesi Felsefe (Sürüyor)
 
         </details>
         <details class="cv-detay"><summary>Verilen Dersler</summary>
@@ -77,7 +77,7 @@ sections:
         - Eros, Thanatos, and the State: The Inevitable Tragedy of Political Life, 16th International "Başkent" Congress (2025)
         - Machiavelli'yi Yeniden Değerlendirmek: Prens ve Söylevler Ekseninde Siyaset, Ahlak ve Erdem, II. Uluslararası Rabat Bilimsel Araştırmalar ve İnovasyon Kongresi (2025)
         - Toplum Sözleşmesi Teorisinin Dünü ve Bugünü: Leviathan'dan Minimal Devlete Meşruiyet Arayışı, Cumhuriyet 15. Uluslararası Sosyal Bilimler Kongresi (2025)
-        - Eleştirel Teori ve Sosyal Eşitsizlikler Bağlamında Zorunlu Göçün Kapitalizm Tarafından Derinleştirilmesi (Ceren Boyacı ile), USBK'25 (2025)
+        - Eleştirel Teori ve Sosyal Eşitsizlikler: Zorunlu Göçün Kapitalizm Tarafından Derinleştirilmesi (Ceren Boyacı ile), 3. Uluslararası Sosyal Bilimler Kongresi (2025)
         - Jean-Jacques Rousseau'da Özgürlüğün Politik ve Estetik Boyutları, 11. Çağdaş Siyaset Felsefesi Sempozyumu (2025)
         - The Normative Reconstruction of Freedom: Honneth's Dialogue with Hegel on the Ethical State, 35th International Hegel Congress, Tiflis (2024)
         - Machine Ethics and Utilitarianism: Social and Philosophical Implications of Artificial Intelligence, Latin American International Congress on Social Sciences and Humanities V (2023)

@@ -31,7 +31,7 @@
 </section>
 <script>
 (function () {
-  var s = document.querySelector('.kareler'), d = s.querySelector('dialog'), a = [].slice.call(s.querySelectorAll('.kareler-satir a')), g = d.querySelector('img'), say = d.querySelector('.kb-say'), i = 0, x0 = null;
+  var s = document.querySelector('.kareler:not(.etkinlik-gorsel)'), d = s.querySelector('dialog'), a = [].slice.call(s.querySelectorAll('.kareler-satir a')), g = d.querySelector('img'), say = d.querySelector('.kb-say'), i = 0, x0 = null;
   if (!d.showModal) return;
   function git(n) { i = (n + a.length) % a.length; g.src = a[i].href; g.alt = a[i].querySelector('img').alt; if (say) say.textContent = (i + 1) + ' / ' + a.length; }
   a.forEach(function (e, n) { e.addEventListener('click', function (o) { if (o.ctrlKey || o.metaKey || o.shiftKey) return; o.preventDefault(); git(n); d.showModal(); }); });
