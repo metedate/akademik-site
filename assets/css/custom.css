@@ -420,3 +420,7 @@ dialog.arama::backdrop { background: rgba(2,6,23,.6); }
 .navbar-brand.ust-logo { display: flex; align-items: center; height: 2.5rem; padding-block: 0; }
 .navbar-brand.ust-logo svg { height: 2.1rem; width: auto; max-width: none; }
 .navbar-brand.ust-logo:focus-visible { outline: 3px solid #60a5fa; outline-offset: 3px; border-radius: .3rem; }
+
+/* Özgeçmiş: başlığın altındaki PDF bağlantısı */
+.cv-pdf { margin: -.35rem 0 1.25rem !important; }
+.cv-pdf a { margin-left: 0 !important; padding-left: 0 !important; text-decoration: none !important; }

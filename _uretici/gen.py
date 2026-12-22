@@ -277,7 +277,7 @@ T = {
    addr=["Afyon Kocatepe Üniversitesi", "Fen-Edebiyat Fakültesi, Felsefe Bölümü", "Ahmet Necdet Sezer Kampüsü, Eğitim Binası 2", "Gazlıgöl Yolu, 03200 Afyonkarahisar"],
    pubs_title="Akademik Faaliyetler", sec=dict(makale="Makaleler", bolum="Kitap Çalışmaları", editorluk="Editörlük", ceviri="Çeviriler", bildiri="Bildiriler", tez="Tezler"),
    ek=dict(konusma="Davetli Konuşmalar & Etkinlikler", konusma_not="", hakem="Hakemlikler", hakem_n="{} değerlendirme", yonetilen="Yönetilen Tezler", gorev="Görevler", yurtdisi="Yurt Dışı Akademik Faaliyetler", odul="Ödüller ve Teşvikler"),
-   cv_title="Özgeçmiş", awards="Ödüller", langs="Diller", lang_lines="**İngilizce:** YDS 96,25 (2022)<br>**Almanca:** Akademik Okuma Düzeyi (Altı Yarıyıl Dil Eğitimi)<br>**Latince:** Temel Düzey (İki Yarıyıl Dil Eğitimi)", talks_title="Konuşmalar",
+   cv_title="Özgeçmiş", awards="Ödüller", talks_title="Konuşmalar",
    menu=[("Ana Sayfa", "/", 10), ("Yayınlar", "yayinlar/", 20), ("Konuşmalar", "konusmalar/", 30), ("Özgeçmiş", "ozgecmis/", 40), ("İletişim", "iletisim/", 50)],
    pubs_slug="yayinlar", cv_slug="ozgecmis", talks_slug="konusmalar",
  ),
@@ -290,7 +290,7 @@ T = {
    addr=["Department of Philosophy", "Faculty of Science and Letters", "Afyon Kocatepe University", "Education Building 2", "Ahmet Necdet Sezer Campus, Gazlıgöl Yolu", "03200 Afyonkarahisar, Türkiye"],
    pubs_title="Academic Work", sec=dict(makale="Journal Articles", bolum="Book Chapters and Encyclopedia Entries", editorluk="Editorial Work", ceviri="Translations", bildiri="Conference Papers", tez="Theses"),
    ek=dict(konusma="Invited Talks & Events", konusma_not="", hakem="Peer Review", hakem_n="{} reviews", yonetilen="Supervised Theses", gorev="Positions and Service", yurtdisi="Academic Activities Abroad", odul="Awards and Incentives"),
-   cv_title="CV", awards="Awards", langs="Languages", lang_lines="**English:** 96.25/100 in YDS, the National Foreign Language Exam of Türkiye (2022)<br>**German:** Academic Reading Proficiency (Six Semesters of Language Study)<br>**Latin:** Basic (Two Semesters of Language Study)", talks_title="Talks",
+   cv_title="CV", awards="Awards", talks_title="Talks",
    menu=[("Home", "/", 10), ("Publications", "publications/", 20), ("Talks", "talks/", 30), ("CV", "cv/", 40), ("Contact", "contact/", 50)],
    pubs_slug="publications", cv_slug="cv", talks_slug="talks",
  ),
@@ -451,12 +451,6 @@ sections:
     design:
       date_format: 'January 2006'
       is_education_first: false
-  - block: markdown
-    id: diller
-    content:
-      title: {q(t['langs'])}
-      text: |-
-        {t['lang_lines']}
 ---
 """)
     # Etiket ve yayın türü sayfaları yalnız iç süzme için: yayımlanmasın (sayfa nesnesi kalır, filtreler çalışır)
