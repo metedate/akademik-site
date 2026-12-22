@@ -7,7 +7,6 @@ description: "Full list of works citing Mete Han Arıtürk's publications, arran
 translationKey: atiflar
 title: "Citations"
 date: 2026-12-20
-genis: true
 ---
 
 <style>

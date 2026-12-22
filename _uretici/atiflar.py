@@ -132,7 +132,7 @@ CSS = """<style>
 .cit-list .w{display:block;text-indent:0;font-size:.9em;opacity:.75;margin-top:.2rem}
 </style>"""
 for lang, t in T.items():
-    out = [f'---\ntitle: "{t["title"]}"\ndate: 2026-12-20\ngenis: true\n---\n', CSS, '<div class="cit-stats">']
+    out = [f'---\ntitle: "{t["title"]}"\ndate: 2026-12-20\n---\n', CSS, '<div class="cit-stats">']
     for lab, val in zip(t["s"], [total, STATS["h"], STATS["i10"], works]):
         out.append(f'<div><b>{val}</b>{lab}</div>')
     out.append('</div>')
