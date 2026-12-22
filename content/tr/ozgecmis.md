@@ -73,12 +73,12 @@ sections:
         </details>
         <details class="cv-detay"><summary>Bildiriler</summary>
 
+        - Eleştirel Teori ve Sosyal Eşitsizlikler: Zorunlu Göçün Kapitalizm Tarafından Derinleştirilmesi (Ceren Boyacı ile), 3. Uluslararası Sosyal Bilimler Kongresi (2026)
         - Bilimsel Devrimleri Politik Devrimlerin Gölgesinde Yeniden Düşünmek, Efes International Scientific Research and Innovation Congress-III (2025)
         - Axel Honneth, Eleştirel Teori ve Tanınma Uğruna Mücadele, VII. Bilsel Uluslararası Sümela Bilimsel Araştırmalar Kongresi (2025)
         - Eros, Thanatos, and the State: The Inevitable Tragedy of Political Life, 16th International "Başkent" Congress (2025)
         - Machiavelli'yi Yeniden Değerlendirmek: Prens ve Söylevler Ekseninde Siyaset, Ahlak ve Erdem, II. Uluslararası Rabat Bilimsel Araştırmalar ve İnovasyon Kongresi (2025)
         - Toplum Sözleşmesi Teorisinin Dünü ve Bugünü: Leviathan'dan Minimal Devlete Meşruiyet Arayışı, Cumhuriyet 15. Uluslararası Sosyal Bilimler Kongresi (2025)
-        - Eleştirel Teori ve Sosyal Eşitsizlikler: Zorunlu Göçün Kapitalizm Tarafından Derinleştirilmesi (Ceren Boyacı ile), 3. Uluslararası Sosyal Bilimler Kongresi (2025)
         - Jean-Jacques Rousseau'da Özgürlüğün Politik ve Estetik Boyutları, 11. Çağdaş Siyaset Felsefesi Sempozyumu (2025)
         - The Normative Reconstruction of Freedom: Honneth's Dialogue with Hegel on the Ethical State, 35th International Hegel Congress, Tiflis (2024)
         - Machine Ethics and Utilitarianism: Social and Philosophical Implications of Artificial Intelligence, Latin American International Congress on Social Sciences and Humanities V (2023)

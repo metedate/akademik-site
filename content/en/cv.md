@@ -73,12 +73,12 @@ sections:
         </details>
         <details class="cv-detay"><summary>Conference Papers</summary>
 
+        - Critical Theory and Social Inequalities: The Deepening of Forced Migration by Capitalism (with Ceren Boyacı), 3rd International Congress of Social Sciences (2026)
         - Rethinking Scientific Revolutions in the Shadow of Political Revolutions, Efes International Scientific Research and Innovation Congress-III (2025)
         - Axel Honneth, Critical Theory and the Struggle for Recognition, 7th Bilsel International Sümela Scientific Research Congress (2025)
         - Eros, Thanatos, and the State: The Inevitable Tragedy of Political Life, 16th International "Başkent" Congress (2025)
         - Re-evaluating Machiavelli: Politics, Morality, and Virtue in the Axis of The Prince and The Discourses, 2nd International Rabat Scientific Research and Innovation Congress (2025)
         - The Past and Present of Social Contract Theory: The Search for Legitimacy from Leviathan to the Minimal State, Cumhuriyet 15th International Social Sciences Congress (2025)
-        - Critical Theory and Social Inequalities: The Deepening of Forced Migration by Capitalism (with Ceren Boyacı), 3rd International Congress of Social Sciences (2025)
         - The Political and Aesthetic Dimensions of Freedom in Jean-Jacques Rousseau, 11th Contemporary Political Philosophy Symposium (2025)
         - The Normative Reconstruction of Freedom: Honneth's Dialogue with Hegel on the Ethical State, 35th International Hegel Congress, Tbilisi (2024)
         - Machine Ethics and Utilitarianism: Social and Philosophical Implications of Artificial Intelligence, Latin American International Congress on Social Sciences and Humanities V (2023)
