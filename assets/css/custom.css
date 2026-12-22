@@ -268,7 +268,8 @@ html:not(.dark) .text-secondary-600 { color: var(--color-secondary-700); }
 .egitim-logo { display: flex; align-items: center; justify-content: center; height: 3.25rem; }
 .egitim-logo img { max-width: 3.25rem; max-height: 3rem; width: auto; height: auto; object-fit: contain; }
 .dark .egitim-logo img { background: #fff; border-radius: 999px; }
-.dark .egitim-logo-deu img { box-sizing: border-box; width: 3.25rem; height: 3.25rem; max-height: none; padding: .25rem; }
+.dark .egitim-logo-deu { width: 3.25rem; justify-self: center; background: #fff; border-radius: 50%; }
+.dark .egitim-logo-deu img { background: none; border-radius: 0; max-width: 2.6rem; }
 @media (max-width: 480px) {
   .egitim li { grid-template-columns: 3.25rem minmax(0, 1fr); gap: .15rem 1.1rem; }
   .egitim-logo { grid-row: 1 / span 2; }
