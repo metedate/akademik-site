@@ -1,22 +1,13 @@
 role: Doç. Dr., Felsefe Bölümü
 postnominals: []
 bio: |
-  Doç. Dr. Mete Han Arıtürk, Orta Doğu Teknik Üniversitesi Ekonomi Bölümü'nde başladığı lisans eğitimini Ankara Üniversitesi Dil ve Tarih-Coğrafya Fakültesi Felsefe Bölümü'ne geçerek tamamladı. Yüksek lisans (2015) ve doktora (2022) derecelerini Dokuz Eylül Üniversitesi Felsefe Bölümü'nden aldı ve aynı bölümde on iki yıl (2012–2024) araştırma görevlisi ve doktor öğretim üyesi olarak çalıştı. Doktora tezinde Axel Honneth'in tanınma kuramını eleştirel teori içinde inceledi. Ruhr-Universität Bochum Hegel Arşivi, Stuttgart Üniversitesi, KU Leuven ve Batum Shota Rustaveli Devlet Üniversitesi'nde misafir araştırmacı olarak akademik çalışmalarda bulundu. Başlıca çalışma alanları toplum ve siyaset felsefesi, eleştirel teori, teknoloji felsefesi ve çocukluk felsefesidir. Halen Afyon Kocatepe Üniversitesi Fen-Edebiyat Fakültesi Felsefe Bölümü'nde çalışmaktadır.
+  Doç. Dr. Mete Han Arıtürk, Orta Doğu Teknik Üniversitesi Ekonomi Bölümü'nde başladığı lisans eğitimini Ankara Üniversitesi Dil ve Tarih-Coğrafya Fakültesi Felsefe Bölümü'ne geçerek tamamladı. Yüksek lisans (2015) ve doktora (2022) derecelerini Dokuz Eylül Üniversitesi Felsefe Bölümü'nden aldı ve aynı bölümde on iki yıl (2012–2024) araştırma görevlisi ve doktor öğretim üyesi olarak çalıştı. Doktora tezinde Axel Honneth'in tanınma kuramını eleştirel teori içinde inceledi. Ruhr-Universität Bochum Hegel Arşivi, Stuttgart Üniversitesi ve Batum Shota Rustaveli Devlet Üniversitesi'nde misafir araştırmacı olarak çalıştı, KU Leuven'deki bir konferansa davetli katılımcı olarak katıldı. Başlıca çalışma alanları toplum ve siyaset felsefesi, eleştirel teori, teknoloji felsefesi ve çocukluk felsefesidir. 2026'da okul öncesi öğretmenlerine çocuklar için felsefe (P4C) eğitimi verdi. Halen Afyon Kocatepe Üniversitesi Fen-Edebiyat Fakültesi Felsefe Bölümü'nde çalışmaktadır.
 
 affiliations:
   - name: Afyon Kocatepe Üniversitesi
     url: https://www.aku.edu.tr/
 
 links:
-  - icon: custom/mha
-    url: /
-    label: metehanariturk.com
-  - icon: brands/instagram
-    url: https://www.instagram.com/metehanariturk/
-    label: Instagram
-  - icon: brands/linkedin
-    url: https://www.linkedin.com/in/metehanariturk/
-    label: LinkedIn
   - icon: academicons/orcid
     url: https://orcid.org/0000-0003-3773-9610
     label: ORCID
@@ -26,12 +17,24 @@ links:
   - icon: academicons/researchgate
     url: https://www.researchgate.net/profile/Mete-Han-Ariturk
     label: ResearchGate
-  - icon: academicons/academia
-    url: https://afyonkocatepe.academia.edu/metehanariturk
-    label: Academia
   - icon: academicons/philpapers
     url: https://philpeople.org/profiles/mete-han-ariturk
     label: PhilPapers
+  - icon: hero/academic-cap
+    url: https://bys.aku.edu.tr/cv.php?cvGonder=90d3688f3fd76f8ce3abce6dc54666f22939d8de
+    label: AKÜ Akademik Sayfa
+  - icon: custom/mha
+    url: /
+    label: metehanariturk.com
+  - icon: brands/instagram
+    url: https://www.instagram.com/metehanariturk/
+    label: Instagram
+  - icon: brands/linkedin
+    url: https://www.linkedin.com/in/metehanariturk/
+    label: LinkedIn
+  - icon: academicons/academia
+    url: https://afyonkocatepe.academia.edu/metehanariturk
+    label: Academia
   - icon: academicons/researcherid
     url: https://www.webofscience.com/wos/author/record/R-9282-2018
     label: Web of Science
@@ -41,9 +44,6 @@ links:
   - icon: hero/building-library
     url: https://akademik.yok.gov.tr/academician-details?authorGuidId=290DCA069405659D
     label: YÖK Akademik
-  - icon: hero/academic-cap
-    url: https://bys.aku.edu.tr/cv.php?cvGonder=90d3688f3fd76f8ce3abce6dc54666f22939d8de
-    label: AKÜ Akademik Sayfa
   - icon: hero/book-open
     url: https://dergipark.org.tr/tr/pub/@metehanariturk
     label: DergiPark
@@ -53,6 +53,12 @@ links:
   - icon: academicons/open-data
     url: https://openalex.org/authors/A5077084680
     label: OpenAlex
+
+interests:
+  - Toplum ve Siyaset Felsefesi
+  - Eleştirel Teori ve Tanınma Kuramı
+  - Teknoloji Felsefesi ve Yapay Zekâ Etiği
+  - Çocukluk Felsefesi ve P4C
 
 education:
   - degree: Doktora, Felsefe

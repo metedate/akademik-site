@@ -137,7 +137,7 @@ I["SD307"] = dict(
   "Ütopya ve distopya kavramlarına giriş: terminoloji (ou-topos / eu-topos), ideal toplum fikri ve ütopyacılığın biçimleri (edebî ütopya, ütopyacı pratik, ütopyacı toplumsal kuram).",
   "Ütopya ve distopyanın tarihsel çerçevesi: Rönesans ve modernite bağlamı; ütopya–ideoloji ilişkisi, ütopyacılık ve anti-ütopyacılık; distopyanın ütopyayla ilişkisi.",
   "The Matrix I – Gerçeklik ve epistemolojik şüphe: Descartes’ın kötü cini ve kavanozdaki beyin, Platon’un Mağara Alegorisi, Baudrillard ve simülakr, Cypher’ın tercihi ve Nozick’in deneyim makinesi.",
-  "The Matrix II – Özgürlük, otonomi ve iktidar: determinizm ve ahlaki otonomi (Kant), Zizek’in “büyük Öteki” okuması, başarısız ilk Matrix ütopyası, modernite eleştirisi ve devrimin sınırları.",
+  "The Matrix II – Özgürlük, otonomi ve iktidar: determinizm ve ahlaki otonomi (Kant), Žižek’in “büyük Öteki” okuması, başarısız ilk Matrix ütopyası, modernite eleştirisi ve devrimin sınırları.",
   "Bulut Atlası I – Anlatı yapısı ve tarih felsefesi: iç içe geçmiş altı anlatı; ilerlemeci tarih anlayışının eleştirisi (Popper, Foucault); Nietzsche’nin bengi dönüşü ve döngüsel tarih.",
   "Bulut Atlası II – İktidar, insan doğası ve direniş: güç istenci ve yırtıcılık; Hobbes–Rousseau doğa durumu bağlamında Moriori ve Maori; Nea So Copros distopyası; özgeci ütopya olasılığı.",
   "Platon’un Devlet’i I – Adalet sorunu, ruh–devlet analojisi, ideal devletin sınıfsal yapısı, koruyucuların eğitimi, mülkiyet ve aile ortaklığı.",

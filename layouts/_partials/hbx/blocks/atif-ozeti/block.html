@@ -1,0 +1,19 @@
+{{/* Yerel blok: atıf sayıları. Sayılar HTML'de durur, JavaScript gerekmez. Bütün kutu atıflar sayfasına götürür. */}}
+{{ $c := .wcBlock.content }}
+<div class="py-8 sm:py-12">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-10">
+      <h2 class="text-3xl font-bold text-gray-900 dark:text-white tracking-tight mb-4">{{ $c.title }}</h2>
+      {{ with $c.text }}<p class="text-lg text-gray-600 dark:text-gray-400 max-w-3xl mx-auto">{{ . }}</p>{{ end }}
+    </div>
+    <a class="atif-ozet" href="{{ $c.link | relLangURL }}">
+      {{ range $c.items }}
+      <span class="atif-ozet-kutu">
+        <span class="atif-ozet-simge">{{ partial "functions/get_icon" (dict "name" .icon "attributes" "class=\"w-6 h-6\" aria-hidden=\"true\"") }}</span>
+        <strong>{{ .statistic }}</strong>
+        <span>{{ .description }}</span>
+      </span>
+      {{ end }}
+    </a>
+  </div>
+</div>

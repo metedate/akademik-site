@@ -1,6 +1,7 @@
 ---
+lastmod: 2026-12-22
 title: "İnsan Hakları Bildirgesi'nin Felsefi Temelleri"
-description: "Mete Han Arıtürk, İnsan Hakları Bildirgesi'nin Felsefi Temelleri. Tevfik Fikret Okulları çalıştayı, 11 Aralık 2018."
+description: "İnsan Hakları Günü için hazırlanan bu etkileşimli felsefe atölyesinde İzmir Özel Tevfik Fikret Okulları'nın altıncı sınıf öğrencileriyle İnsan Hakları…"
 translationKey: etkinlik-insan-haklari-bildirgesi
 type: etkinlik
 date: 2018-12-11
@@ -12,4 +13,7 @@ tarih: "11 Aralık 2018"
 konu: "İnsan Hakları Günü"
 yer: "Çok Amaçlı Salon"
 belge: false
+ozgun: ""
 ---
+
+İnsan Hakları Günü için hazırlanan bu etkileşimli felsefe atölyesinde İzmir Özel Tevfik Fikret Okulları'nın altıncı sınıf öğrencileriyle İnsan Hakları Evrensel Bildirgesi'nin arkasındaki felsefi fikirler konuşuldu.

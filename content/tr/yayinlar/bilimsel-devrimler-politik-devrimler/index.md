@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-12-22
 description: "Bu bildiri, bilimsel ve politik değişimlerin kökleri ile kesişim noktaları üzerine felsefi bir tartışma sunmayı hedeflemektedir. Bu bağlamda, devrim…"
 translationKey: yayin-bilimsel-devrimler-politik-devrimler
 title: "Bilimsel Devrimleri Politik Devrimlerin Gölgesinde Yeniden Düşünmek"
@@ -12,7 +13,7 @@ publication:
 tags:
   - "Bildiri"
 featured: false
-apa: "Arıtürk, M. H. (2025). Bilimsel Devrimleri Politik Devrimlerin Gölgesinde Yeniden Düşünmek. <i>Efes International Scientific Research and Innovation Congress-III</i> içinde (ss. 558–559). Liberty Publishing House."
+apa: "Arıtürk, M. H. (2025). Bilimsel devrimleri politik devrimlerin gölgesinde yeniden düşünmek. <i>Efes International Scientific Research and Innovation Congress-III</i> içinde (ss. 558–559). Liberty Publishing House."
 scholar:
   - ["citation_title", "Bilimsel Devrimleri Politik Devrimlerin Gölgesinde Yeniden Düşünmek"]
   - ["citation_author", "Arıtürk, Mete Han"]
@@ -21,15 +22,13 @@ scholar:
   - ["citation_publisher", "Liberty Publishing House"]
   - ["citation_firstpage", "558"]
   - ["citation_lastpage", "559"]
-  - ["citation_pdf_url", "https://metehanariturk.com/yayin/bilimsel-devrimler-politik-devrimler.pdf"]
-ld_lang: tr
-ld_authors:
-  - "Mete Han Arıtürk"
+  - ["citation_pdf_url", "https://metehanariturk.com/yayinlar/bilimsel-devrimler-politik-devrimler/bilimsel-devrimler-politik-devrimler.pdf"]
+ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"Bilimsel Devrimleri Politik Devrimlerin Gölgesinde Yeniden Düşünmek\", \"headline\": \"Bilimsel Devrimleri Politik Devrimlerin Gölgesinde Yeniden Düşünmek\", \"datePublished\": \"2025\", \"inLanguage\": \"tr\", \"alternateName\": \"Rethinking Scientific Revolutions in the Shadow of Political Revolutions\", \"pagination\": \"558–559\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460927\", \"author\": [{\"@type\": \"Person\", \"name\": \"Mete Han Arıtürk\"}], \"isPartOf\": {\"@type\": \"Book\", \"name\": \"Efes International Scientific Research and Innovation Congress-III\", \"publisher\": {\"@type\": \"Organization\", \"name\": \"Liberty Publishing House\"}}}"
 links:
   - type: doi
     url: https://doi.org/10.5281/zenodo.25460927
   - type: pdf
-    url: /yayin/bilimsel-devrimler-politik-devrimler.pdf
+    url: /yayinlar/bilimsel-devrimler-politik-devrimler/bilimsel-devrimler-politik-devrimler.pdf
 ---
 
 ## Özet
@@ -42,10 +41,10 @@ Günümüzde de küresel ısınma, dünyanın günden güne tüketilmesi ve yok 
 
 ## Abstract
 
-This paper aims to present a philosophical discussion on the roots and intersections of scientific and political change. In this context, the concept of revolution itself, its origins and historical evolution will be examined. Nicolaus Copernicus used the term ‘revolution,’ which means movement, in his work De Revolutionibus Orbium Coelestium (On the Revolutions of the Heavenly Spheres). However, the concept did not acquire its current political meaning until much later. Christopher Hill argues that the modern political meaning of revolution was acquired after 1688, and that before that, as seen in Copernicus, it had an astronomical and astrological meaning, implying the movement and circular motion of the heavens. In other words, even at the origin of the concept of political revolution, there is the concept of revolution in the scientific sense. Even Copernicus's celestial revolution, which placed the sun at the centre, developed under the influence of the social and intellectual conditions of the time. Copernicus aimed to eliminate the complexity of Claudius Ptolemy's geocentric model by using the data at his disposal and proposed a simpler and mathematically consistent system with the sun at the centre.
+This paper aims to present a philosophical discussion on the roots and intersections of scientific and political change. In this context, the concept of revolution itself, its origins and historical evolution will be examined. Nicolaus Copernicus used the term ‘revolution,’ which means movement, in his work De Revolutionibus Orbium Coelestium (On the Revolutions of the Heavenly Spheres). However, the concept did not acquire its current political meaning until much later. Christopher Hill argues that the modern political meaning of revolution was acquired after 1688, and that before that, as seen in Copernicus, it had an astronomical and astrological meaning, implying the movement and circular motion of the heavens. In other words, even at the origin of the concept of political revolution, there is the concept of revolution in the scientific sense. Even Copernicus’s celestial revolution, which placed the sun at the centre, developed under the influence of the social and intellectual conditions of the time. Copernicus aimed to eliminate the complexity of Claudius Ptolemy’s geocentric model by using the data at his disposal and proposed a simpler and mathematically consistent system with the sun at the centre.
 
-Today, in the face of problems such as global warming and the daily consumption and destruction of the world, the development of renewable energy technologies, rather than the consumption of nuclear energy and fossil fuels, is again shaped by the political atmosphere. All of this reveals that science and politics are intertwined in a complex structure, and therefore scientific and political revolutions cannot be considered separately from one another. This paper will examine the political causes and consequences of the problems stemming from scientific and technological applications today from a philosophical perspective. This discussion will be based primarily on Thomas Samuel Kuhn's view, as stated in his work The Structure of Scientific Revolutions, that science does not progress as a whole and in an orderly manner, but rather through revolutions, influenced by conflicts and the conditions and structures around it, as in nature and society. Building on Kuhn's approach, this paper will explore the relationship between scientific revolutions and social and political revolutions.
+Today, in the face of problems such as global warming and the daily consumption and destruction of the world, the development of renewable energy technologies, rather than the consumption of nuclear energy and fossil fuels, is again shaped by the political atmosphere. All of this reveals that science and politics are intertwined in a complex structure, and therefore scientific and political revolutions cannot be considered separately from one another. This paper will examine the political causes and consequences of the problems stemming from scientific and technological applications today from a philosophical perspective. This discussion will be based primarily on Thomas Samuel Kuhn’s view, as stated in his work The Structure of Scientific Revolutions, that science does not progress as a whole and in an orderly manner, but rather through revolutions, influenced by conflicts and the conditions and structures around it, as in nature and society. Building on Kuhn’s approach, this paper will explore the relationship between scientific revolutions and social and political revolutions.
 
 *Keywords:* Scientific Revolution, Political Revolution, Kuhn, Copernicus
 
-[PDF Olarak İndir](/yayin/bilimsel-devrimler-politik-devrimler.pdf)
+[PDF Olarak İndir](/yayinlar/bilimsel-devrimler-politik-devrimler/bilimsel-devrimler-politik-devrimler.pdf)

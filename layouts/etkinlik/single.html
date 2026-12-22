@@ -4,7 +4,7 @@
 {{ $img := resources.Get (printf "etkinlik/%s.jpg" (path.Base .File.Dir)) }}
 <div class="mx-auto flex max-w-screen-xl">
   <article class="w-full break-words flex min-h-[calc(100vh-var(--navbar-height))] min-w-0 justify-center pb-8">
-    <main class="w-full min-w-0 max-w-6xl px-6 pt-4 md:px-12">
+    <main id="icerik" class="w-full min-w-0 max-w-6xl px-6 pt-4 md:px-12">
       <p class="etkinlik-geri"><a href="{{ if $tr }}/yayinlar/{{ else }}/en/publications/{{ end }}#konusmalar">← {{ if $tr }}Davetli Konuşmalar &amp; Etkinlikler{{ else }}Invited Talks &amp; Events{{ end }}</a></p>
       <div class="pub-hero"><div class="pub-hero-txt">
         <h1 class="text-4xl font-bold tracking-tight" data-pagefind-meta="title" data-pagefind-body>{{ .Title }}</h1>
@@ -22,10 +22,17 @@
         <div class="etkinlik-sag">
         <dl class="etkinlik-bilgi">
           <div><dt>{{ if $tr }}Etkinlik{{ else }}Event{{ end }}</dt><dd>{{ .Params.etkinlik }}</dd></div>
+          {{ with .Params.ozgun }}<div><dt>Original Title</dt><dd lang="tr">{{ . }}</dd></div>{{ end }}
           {{ with .Params.konu }}<div><dt>{{ if $tr }}Konu{{ else }}Theme{{ end }}</dt><dd>{{ . }}</dd></div>{{ end }}
           <div><dt>{{ if $tr }}Tarih{{ else }}Date{{ end }}</dt><dd>{{ .Params.tarih }}</dd></div>
           {{ with .Params.yer }}<div><dt>{{ if $tr }}Yer{{ else }}Venue{{ end }}</dt><dd>{{ . }}</dd></div>{{ end }}
         </dl>
+        {{ with .Content }}
+        <section class="etkinlik-ozet" aria-labelledby="ozet-baslik">
+          <h2 id="ozet-baslik">{{ if $tr }}Özet{{ else }}Summary{{ end }}</h2>
+          {{ . }}
+        </section>
+        {{ end }}
         {{/* Afişi olan etkinliğin belgesi: assets/etkinlik/belge/<sayfa adı>.jpg */}}
         {{ with resources.Get (printf "etkinlik/belge/%s.jpg" (path.Base .File.Dir)) }}
         {{ $b := .Resize (printf "%dx webp q88" .Width) }}

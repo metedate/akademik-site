@@ -1,9 +1,9 @@
 import os, sys, shutil, json
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from pubs import PUBS, ME
-import etkinlik
+import etkinlik, haber
 from ozetler import OZ
-from apa import apa, scholar
+from apa import apa, scholar, own, pdf_url, AD, kitap_bas
 SITE = sys.argv[1]
 def w(path, text):
     p = os.path.join(SITE, path); os.makedirs(os.path.dirname(p), exist_ok=True)
@@ -117,6 +117,52 @@ EK = {"klu-ansiklopedi-maddeleri": [
   ("Berlin, Isaiah", "Berlin, Isaiah", "https://www.klufelsefe.com/kelime/berlin-isaiah/", "hero/book-open"),
   ("Frankfurt Okulu", "Frankfurt Okulu (Frankfurt School)", "https://www.klufelsefe.com/kelime/frankfurt-okulu/", "hero/book-open"),
   ("Ansiklopedi Sitesi", "Encyclopedia Website", "https://www.klufelsefe.com/", "hero/globe-alt")]}
+CEVIRMEN = {"neden-dusunmeliyiz": ["N. P. Boyacı", "Kurtul Gülenç", "Mete Han Arıtürk"], "iklim-krizindeki-etik-guclukler": ["Mete Han Arıtürk"]}
+def ld(p, lang, d):
+    """schema.org kaydı: makale ScholarlyArticle, bölüm Chapter, kitap Book, tez Thesis, dergi görevi Periodical."""
+    kisi = lambda a: {"@type": "Person", "name": "Mete Han Arıtürk" if a == ME else a}
+    c, tr = p["cat"], own(p) == "tr"
+    baslik = p.get("title") or p.get("title_" + lang)
+    x = {"@context": "https://schema.org", "@type": {"makale": "ScholarlyArticle", "bolum": "Chapter", "bildiri": "ScholarlyArticle", "tez": "Thesis"}.get(c, "Book"),
+         "name": baslik, "headline": baslik, "datePublished": p["date"][:4], "inLanguage": "tr" if tr else "en"}
+    if p.get("en_title"): x["alternateName"] = p["en_title"]
+    sayfa = p.get("pages") or p.get("pp")
+    if sayfa and c in ("makale", "bolum", "bildiri"): x["pagination"] = sayfa
+    if d: x["sameAs"] = "https://doi.org/" + d
+    isbn = ISBN.get(p["slug"])
+    kitap = lambda ad, ed, yay: {k: v for k, v in {"@type": "Book", "name": ad, "isbn": isbn,
+        "editor": [{"@type": "Person", "name": e.strip()} for e in ed.split("&")] if ed else None,
+        "publisher": {"@type": "Organization", "name": yay} if yay else None}.items() if v}
+    if p.get("dergi"):
+        x["@type"] = "Periodical"; x["editor"] = [kisi(a) for a in p["authors"]]; x.pop("headline")
+        return x
+    if c == "editorluk":
+        x["editor"] = [kisi(a) for a in p["authors"]]; x["publisher"] = {"@type": "Organization", "name": "Nobel Akademik Yayıncılık"}
+        if isbn: x["isbn"] = isbn
+        return x
+    x["author"] = [kisi(a) for a in p["authors"]]
+    if c == "makale":
+        k = {"@type": "Periodical", "name": p["venue"]}
+        if p.get("volume"): k = {"@type": "PublicationVolume", "volumeNumber": p["volume"], "isPartOf": k}
+        sayi = p.get("issue") or p.get("issue_" + lang)
+        if sayi: k = {"@type": "PublicationIssue", "issueNumber": sayi, "isPartOf": k}
+        x["isPartOf"] = k
+    elif c == "bolum":
+        x["isPartOf"] = kitap(kitap_bas(p["book"])[0], p["eds"], p["publisher"])
+    elif c == "bildiri":
+        x["isPartOf"] = kitap(p.get("venue_en", p["venue"]) if lang == "en" else p["venue"], "", p.get("publisher"))
+    elif c == "tez":
+        lis = p.get("lisans")
+        x["inSupportOf"] = (("Lisans" if lis else "Doktora" if "doktora" in p["slug"] else "Yüksek Lisans") if lang == "tr"
+                            else ("BA" if lis else "PhD" if "doktora" in p["slug"] else "MA"))
+        x["sourceOrganization"] = {"@type": "CollegeOrUniversity", "name": ("Ankara Üniversitesi" if lis else "Dokuz Eylül Üniversitesi") if lang == "tr"
+                                   else ("Ankara University" if lis else "Dokuz Eylül University")}
+    elif c == "ceviri":
+        x["translator"] = [kisi(a) for a in CEVIRMEN[p["slug"]]]
+        if p["slug"] == "iklim-krizindeki-etik-guclukler":
+            x["@type"] = "Chapter"; x["isPartOf"] = kitap("İklim Krizi Üzerine Felsefi Yaklaşımlar", "E. Cengiz & C. A. Cengiz", "Nobel Bilimsel Eserler")
+        elif isbn: x["isbn"] = isbn
+    return x
 def pub_page(p, lang):
     title = p.get("title_"+lang, p.get("title"))
     authors = "\n".join(f"  - {q(a)}" for a in p.get("goster", p["authors"]))
@@ -133,25 +179,28 @@ def pub_page(p, lang):
     if p["slug"] in JURL:
         lab = "Dergi Sayfası" if lang == "tr" else "Journal Page"
         links = (links or "links:\n") + f"  - type: site\n    url: {JURL[p['slug']]}\n    label: {q(lab)}\n"
-    pdf = os.path.join(SITE, "static", "yayin", p["slug"] + ".pdf")
+    pdf = os.path.join(SITE, "static", pdf_url(p).lstrip("/"))
     if os.path.exists(pdf):
-        links = (links or "links:\n") + f"  - type: pdf\n    url: /yayin/{p['slug']}.pdf\n"
+        links = (links or "links:\n") + f"  - type: pdf\n    url: {pdf_url(p)}\n"
     for lt, le, u, ic in EK.get(p["slug"], []):
         links = (links or "links:\n") + f"  - type: site\n    url: {q(u)}\n    label: {q(lt if lang == 'tr' else le)}\n    icon: {ic}\n    contexts: [page]\n"
     # Google Akademik etiketleri yalnız eserin kendi dilindeki sayfada (aynı eser iki kez dizinlenmesin);
     # çeviri, editörlük ve yalnız özeti basılmış bildiri için hiç verilmez.
-    own = "tr" if (p.get("en_title") or p.get("title_tr")) else "en"
+    dil = own(p)
     scholar_yaml = ""
-    if lang == own and p["cat"] not in ("ceviri", "editorluk") and not p.get("ozet") and not p.get("lisans"):
+    if lang == dil and p["cat"] not in ("ceviri", "editorluk") and not p.get("ozet") and not p.get("lisans"):
         scholar_yaml = "scholar:\n" + "".join(f"  - [{q(k)}, {q(v)}]\n" for k, v in scholar(p, os.path.exists(pdf)))
-    scholar_yaml += "ld_lang: " + own + "\nld_authors:\n" + "".join(f"  - {q('Mete Han Arıtürk' if a == ME else a)}\n" for a in p["authors"])
-    if p.get("doi"): scholar_yaml += f"ld_doi: {q(p['doi'])}\n"
+    scholar_yaml += "ld: " + q(json.dumps(ld(p, lang, d), ensure_ascii=False)) + "\n"
+    if lang == "en" and p.get("en_title"):  # İngilizce sayfada Türkçe eserin İngilizce adı (başlığın altında ve listelerde)
+        scholar_yaml += f"en_title: {q(p['en_title'])}\nseo:\n  title: {q(p['en_title'] + ' | {brand}')}\n"
     body = []
     oz = OZ.get(p["slug"])
     if oz:
-        parts = {"tr": ("Özet", oz.get("tr"), "Anahtar Kelimeler", oz.get("kw_tr")),
-                 "en": ("Abstract", oz.get("en"), "Keywords", oz.get("kw_en"))}
-        for k in ([oz["sira"]] + [x for x in ("tr", "en") if x != oz["sira"]]):
+        # Sayfanın dilindeki özet önce gelir. Kitap ve dergi tanıtımlarında başlık "Tanıtım" / "Overview" olur.
+        tan = oz.get("tur") == "tanitim"
+        parts = {"tr": ("Tanıtım" if tan else "Özet", oz.get("tr"), "Anahtar Kelimeler", oz.get("kw_tr")),
+                 "en": ("Overview" if tan else "Abstract", oz.get("en"), "Keywords", oz.get("kw_en"))}
+        for k in (lang, "en" if lang == "tr" else "tr"):
             h, txt, kh, kw = parts[k]
             if txt:
                 body.append(f"## {h}\n\n{txt}" + (f"\n\n*{kh}:* {kw}" if kw else ""))
@@ -170,9 +219,7 @@ def pub_page(p, lang):
             isbn += f"  \n**DOI:** [{d}](https://doi.org/{d})"
         body.insert(0, isbn)
     if os.path.exists(pdf):
-        body.append(f"[{'PDF Olarak İndir' if lang == 'tr' else 'Download PDF'}](/yayin/{p['slug']}.pdf)")
-    if p.get("en_title") and lang == "en":
-        body.insert(0, f"*English title:* {p['en_title']}")
+        body.append(f"[{'PDF Olarak İndir' if lang == 'tr' else 'Download PDF'}]({pdf_url(p)})")
     if p.get("ozet"):
         body.insert(0, "Bu çalışmanın yalnız özeti yayımlanmıştır (kongre özet kitabı)." if lang == "tr" else "Only the abstract of this paper was published (conference book of abstracts).")
     return f"""---
@@ -186,7 +233,7 @@ publication:
 tags:
   - {q(CAT[lang][p['cat']])}
 featured: {str(bool(p.get('featured'))).lower()}
-apa: {q(apa(p, lang))}
+apa: {q(apa(p, lang, True))}
 {scholar_yaml}{links}---
 
 {chr(10).join(x + chr(10) for x in body)}"""
@@ -222,11 +269,10 @@ def bib(p):
 
 T = {
  "tr": dict(
-   home_research_title="Çalışmalarım",
-   research="""Toplum ve siyaset felsefesi üzerine çalışıyorum. Doktora tezimden bu yana en çok Axel Honneth'in tanınma kuramıyla ve eleştirel teorinin Hegel'e uzanan kökleriyle uğraşıyorum. Machiavelli, Hobbes ve Rousseau üzerine yazdıklarım modern siyaset düşüncesinin meşruiyet ve özgürlük sorunlarına bağlanır. Teknoloji felsefesi ve çocukluk felsefesi de 2014'ten beri yazdığım iki alan.""",
+   alan="Çalışma Alanları",
    stats_title="Atıflar", stats_text="Sayılar Aralık 2026 itibarıyladır.",
-   s1="Toplam Atıf", s2="h-indeksi", s3="i10-indeksi", s4="Atıf Alan Yayın",
-   featured="Öne Çıkan Yayınlar", recent="Son Yayınlar", all_pubs="Tüm Yayınlar",
+   s1="Toplam Atıf", s2="h-indeksi", s3="i10-indeksi", s4="Atıf Alan Çalışma",
+   featured="Seçilmiş Çalışmalar", haber="Son Gelişmeler", all_pubs="Tüm Yayınlar",
    contact="İletişim", visit="Adres", connect="Bağlantılar",
    addr=["Afyon Kocatepe Üniversitesi", "Fen-Edebiyat Fakültesi, Felsefe Bölümü", "Ahmet Necdet Sezer Kampüsü, Eğitim Binası 2", "Gazlıgöl Yolu, 03200 Afyonkarahisar"],
    pubs_title="Akademik Faaliyetler", sec=dict(makale="Makaleler", bolum="Kitap Çalışmaları", editorluk="Editörlük", ceviri="Çeviriler", bildiri="Bildiriler", tez="Tezler"),
@@ -236,16 +282,15 @@ T = {
    pubs_slug="yayinlar", cv_slug="ozgecmis", talks_slug="konusmalar",
  ),
  "en": dict(
-   home_research_title="Research",
-   research="""I work on social and political philosophy. Since my doctoral dissertation, most of my work has dealt with Axel Honneth's theory of recognition and with the Hegelian roots of critical theory. My writing on Machiavelli, Hobbes and Rousseau takes up the problems of legitimacy and freedom in modern political thought. Philosophy of technology and philosophy of childhood are two further fields I have been writing in since 2014.""",
+   alan="Research Areas",
    stats_title="Citations", stats_text="Figures as of December 2026.",
    s1="Total Citations", s2="h-index", s3="i10-index", s4="Cited Works",
-   featured="Selected Publications", recent="Recent Publications", all_pubs="All Publications",
+   featured="Selected Works", haber="Recent News", all_pubs="All Publications",
    contact="Contact", visit="Address", connect="Profiles",
    addr=["Department of Philosophy", "Faculty of Science and Letters", "Afyon Kocatepe University", "Education Building 2", "Ahmet Necdet Sezer Campus, Gazlıgöl Yolu", "03200 Afyonkarahisar, Türkiye"],
    pubs_title="Academic Work", sec=dict(makale="Journal Articles", bolum="Book Chapters and Encyclopedia Entries", editorluk="Editorial Work", ceviri="Translations", bildiri="Conference Papers", tez="Theses"),
-   ek=dict(konusma="Invited Talks & Events", konusma_not="Talk titles are given in the language in which they were delivered.", hakem="Peer Review", hakem_n="{} reviews", yonetilen="Supervised Theses", gorev="Positions and Service", yurtdisi="Academic Activities Abroad", odul="Awards and Incentives"),
-   cv_title="CV", awards="Awards", langs="Languages", lang_lines="**English:** YDS 96.25 (2022)<br>**German:** Academic Reading Proficiency (Six Semesters of Language Study)<br>**Latin:** Basic (Two Semesters of Language Study)", talks_title="Talks",
+   ek=dict(konusma="Invited Talks & Events", konusma_not="", hakem="Peer Review", hakem_n="{} reviews", yonetilen="Supervised Theses", gorev="Positions and Service", yurtdisi="Academic Activities Abroad", odul="Awards and Incentives"),
+   cv_title="CV", awards="Awards", langs="Languages", lang_lines="**English:** 96.25/100 in YDS, the National Foreign Language Exam of Türkiye (2022)<br>**German:** Academic Reading Proficiency (Six Semesters of Language Study)<br>**Latin:** Basic (Two Semesters of Language Study)", talks_title="Talks",
    menu=[("Home", "/", 10), ("Publications", "publications/", 20), ("Talks", "talks/", 30), ("CV", "cv/", 40), ("Contact", "contact/", 50)],
    pubs_slug="publications", cv_slug="cv", talks_slug="talks",
  ),
@@ -279,7 +324,7 @@ SOCIAL = [
 ]
 
 for lang, t in T.items():
-    cats = ["tez", "makale", "bolum", "bildiri", "editorluk", "ceviri"]
+    cats = ["makale", "bolum", "bildiri", "editorluk", "ceviri"]  # tezler sayfanın en altında
     contact_id = "iletisim" if lang == "tr" else "contact"
     social = "\n".join(f"        - icon: {i}\n          url: {u}" for i, u in SOCIAL[1:])
     addr = "\n".join(f"          - {q(a)}" for a in t["addr"])
@@ -297,7 +342,8 @@ sections:
       headings:
         about: ''
         education: ''
-        interests: ''
+        interests: {q(t['alan'])}
+      education: false  # eğitim, sayfanın sonundaki kendi bölümünde
     design:
       background:
         gradient_mesh:
@@ -308,23 +354,21 @@ sections:
         size: medium
         shape: circle
   - block: collection
-    id: {t['pubs_slug']}
+    id: secilmis
     content:
-      title: {q(t['recent'])}
-      count: 8
+      title: {q(t['featured'])}
+      count: 5
       filters:
         folders:
           - {t['pubs_slug']}
-        tags:
-          - {q(CAT[lang]['makale'])}
-          - {q(CAT[lang]['bolum'])}
+        featured_only: true
       archive:
         enable: true
         text: {q(t['all_pubs'])}
         link: {t['pubs_slug']}/
     design:
       view: citation
-  - block: stats
+{md_block("gelismeler", t["haber"], haber.liste(lang))}  - block: atif-ozeti
     id: citations
     content:
       title: {q(t['stats_title'])}
@@ -342,14 +386,17 @@ sections:
         - statistic: "19"
           description: {q(t['s4'])}
           icon: hero/document-text
-    design:
-      layout: compact
+      link: {'atiflar/' if lang == 'tr' else 'citations/'}
+  - block: egitim
+    id: egitim
+    content:
+      username: me
 ---
 """)
     # Yayınlar sayfası
     blocks = ""
-    for c in cats:
-        blocks += f"""  - block: collection
+    def yayin_blok(c):
+        return f"""  - block: collection
     id: {c}
     content:
       title: {q(t['sec'][c])}
@@ -361,6 +408,8 @@ sections:
     design:
       view: citation
 """
+    for c in cats:
+        blocks += yayin_blok(c)
         if c == "bildiri":
             blocks += md_block("konusmalar", t["ek"]["konusma"], konusmalar(lang, t["ek"]["konusma_not"]))
     E = t["ek"]
@@ -372,6 +421,7 @@ sections:
     blocks += md_block("yonetilen", E["yonetilen"], liste(YONETILEN[lang]))
     blocks += md_block("gorev", E["gorev"], liste(GOREV[lang]))
     blocks += md_block("yurtdisi", E["yurtdisi"], liste(YURTDISI[lang]))
+    blocks += yayin_blok("tez")
     # Ödüller bu sayfadan kaldırıldı
     # blocks += md_block("odul", E["odul"], liste(ODUL[lang]))
     w(f"content/{lang}/{t['pubs_slug']}/_index.md", f"""---

@@ -1,13 +1,16 @@
-{{- /* Yerel: iki dilin bütün sayfaları tek haritada. Dil başına harita (/tr/sitemap.xml), _redirects içindeki /tr/* kuralı yüzünden açılamıyordu. */ -}}
+{{- /* Yerel: iki dilin bütün sayfaları tek haritada. Dil başına harita (/tr/sitemap.xml), _redirects içindeki /tr/* kuralı yüzünden açılamıyordu.
+      Ders sayfaları genel listede yoktur (list: local), kendi bölümünden eklenir. lastmod: sayfanın gerçekten değiştiği gün (_uretici/tarih.py). */ -}}
 {{ printf "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\"?>" | safeHTML }}
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   {{- range . }}
-  {{- range where (where .Pages "Permalink" "!=" "") "Params.private" "ne" true }}
+  {{- $sayfalar := where (where .Pages "Permalink" "!=" "") "Params.private" "ne" true }}
+  {{- with .GetPage (cond (eq .Language.Lang "tr") "/ders" "/course") }}{{ $sayfalar = $sayfalar | append .RegularPages }}{{ end }}
+  {{- range $sayfalar }}
   {{- if not .Sitemap.Disable }}
   <url>
     <loc>{{ .Permalink }}</loc>
-    {{- if not .Lastmod.IsZero }}<lastmod>{{ .Lastmod.Format "2006-01-02T15:04:05-07:00" | safeHTML }}</lastmod>{{ end }}
+    {{- with .Params.lastmod }}<lastmod>{{ (time .).Format "2006-01-02" }}</lastmod>{{ end }}
     {{- if .IsTranslated }}
     {{- range .AllTranslations }}
     <xhtml:link rel="alternate" hreflang="{{ .Language.Lang }}" href="{{ .Permalink }}"/>

@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-12-22
 description: "Bu çalışmada, Axel Honneth’in tanınma teorisiyle şekillenen felsefesi ve geliştirdiği normatif rekonstrüksiyon yönteminin, Eleştirel Teori’de uzunca bir…"
 translationKey: yayin-doktora-tezi-honneth
 title: "Eleştirel Teori'de Normatif ve Metodolojik Arayışlar: Axel Honneth ve Tanınma Tartışmaları"
@@ -11,21 +12,19 @@ publication:
 tags:
   - "Tez"
 featured: false
-apa: "Arıtürk, M. H. (2022). <i>Eleştirel Teori'de Normatif ve Metodolojik Arayışlar: Axel Honneth ve Tanınma Tartışmaları</i> [Doktora tezi, Dokuz Eylül Üniversitesi]."
+apa: "Arıtürk, M. H. (2022). <i>Eleştirel Teori'de normatif ve metodolojik arayışlar: Axel Honneth ve tanınma tartışmaları</i> [Doktora tezi, Dokuz Eylül Üniversitesi]."
 scholar:
   - ["citation_title", "Eleştirel Teori'de Normatif ve Metodolojik Arayışlar: Axel Honneth ve Tanınma Tartışmaları"]
   - ["citation_author", "Arıtürk, Mete Han"]
   - ["citation_publication_date", "2022"]
   - ["citation_dissertation_institution", "Dokuz Eylül Üniversitesi"]
-  - ["citation_pdf_url", "https://metehanariturk.com/yayin/doktora-tezi-honneth.pdf"]
-ld_lang: tr
-ld_authors:
-  - "Mete Han Arıtürk"
+  - ["citation_pdf_url", "https://metehanariturk.com/yayinlar/doktora-tezi-honneth/doktora-tezi-honneth.pdf"]
+ld: "{\"@context\": \"https://schema.org\", \"@type\": \"Thesis\", \"name\": \"Eleştirel Teori'de Normatif ve Metodolojik Arayışlar: Axel Honneth ve Tanınma Tartışmaları\", \"headline\": \"Eleştirel Teori'de Normatif ve Metodolojik Arayışlar: Axel Honneth ve Tanınma Tartışmaları\", \"datePublished\": \"2022\", \"inLanguage\": \"tr\", \"alternateName\": \"Normative and Methodological Quest in the Critical Theory: Axel Honneth and the Debates on Recognition\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460899\", \"author\": [{\"@type\": \"Person\", \"name\": \"Mete Han Arıtürk\"}], \"inSupportOf\": \"Doktora\", \"sourceOrganization\": {\"@type\": \"CollegeOrUniversity\", \"name\": \"Dokuz Eylül Üniversitesi\"}}"
 links:
   - type: doi
     url: https://doi.org/10.5281/zenodo.25460899
   - type: pdf
-    url: /yayin/doktora-tezi-honneth.pdf
+    url: /yayinlar/doktora-tezi-honneth/doktora-tezi-honneth.pdf
 ---
 
 ## Özet
@@ -36,8 +35,8 @@ Bu çalışmada, Axel Honneth’in tanınma teorisiyle şekillenen felsefesi ve 
 
 ## Abstract
 
-This study investigates the extent of Axel Honneth's philosophy shaped by the theory of recognition and the method of normative reconstruction he developed providing solutions to the methodological searches that have long been a problematic aspect of Critical Theory. Accordingly, the conceptual and philosophical foundations of the theory of recognition are analyzed first; the ties of the concept of recognition with related concepts are examined later; and the philosophical foundations, especially as shaped by G. W. F. Hegel, are discussed here. In this context, the relationship between the recognition theory developed by Axel Honneth as a new social theory and the Critical Theory is considered. With this attempt, whether the theory of recognition qualifies to reshape the Critical Theory is discussed. In this context, it is possible to state that two main problems and a fundamental problem encapsulating these two main problems are visible for Axel Honneth's philosophy. The first of these main problems is shaped by Axel Honneth and Nancy Fraser's exchange about redistribution and recognition, the question of whether the recognition can be accepted as an overarching category that includes redistribution. One of the other significant problems within the context of Critical Theory concerning our current subject is whether the problem of method of which Honneth is a part of and which determines the framework and scope of his philosophy is considered inadequate in these times and whether this inadequacy can be solved by Honneth's normative reconstruction method. The fundamental problems encapsulating these two problems is shaped around the extent of success of Honneth in recognition theory and normative reconstruction with the purpose of creating a social philosophy purified from the Hegelian metaphysics by setting off from Hegel and whether it can abstract itself in the metaphysical context. The answer to this question suggested in the present study is that Honneth intends to abstain from a metaphysical context, but still has a metaphysical tone in his philosophy, attributing to certain rationality to society.
+This study investigates to what extent Axel Honneth’s philosophy, shaped by the theory of recognition, and the method of normative reconstruction he developed offer a solution to the methodological search that has long been a problematic aspect of Critical Theory. It first analyzes the conceptual and philosophical foundations of the theory of recognition. It then examines the ties of the concept of recognition with related concepts and discusses its philosophical foundations, especially as they took shape in G. W. F. Hegel. The study considers the relationship between Critical Theory and the theory of recognition, which Honneth developed as a new social theory, and discusses whether the theory of recognition is able to give direction to Critical Theory. Two main problems, and a fundamental problem that encompasses them, stand out in Honneth’s philosophy. The first main problem arises from the exchange between Axel Honneth and Nancy Fraser on redistribution and recognition. It is the question of whether recognition can be accepted as an overarching category that includes redistribution. The other concerns the method of Critical Theory, the tradition to which Honneth belongs and which determines the framework and scope of his philosophy. This method is considered inadequate in our time, and the question is whether Honneth’s normative reconstruction can overcome this inadequacy. The fundamental problem that encompasses these two is how far Honneth succeeds, by means of the theory of recognition and normative reconstruction, in creating a social philosophy that starts from Hegel but is purified of Hegelian metaphysics, and whether he can detach himself from this metaphysical context. The answer suggested in the present study is that Honneth intends to stay away from a metaphysical context, but that his philosophy still has a metaphysical tone because he attributes a certain rationality to society.
 
 *Keywords:* Axel Honneth, Critical Theory, Normative Reconstruction, Theory of Recognition, Redistribution, Social Pathologies
 
-[PDF Olarak İndir](/yayin/doktora-tezi-honneth.pdf)
+[PDF Olarak İndir](/yayinlar/doktora-tezi-honneth/doktora-tezi-honneth.pdf)

@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-12-22
 description: "This study explores Karl Marx’s “On the Jewish Question,” positioning his arguments against Bruno Bauer as a broader critique of political emancipation’s…"
 translationKey: yayin-bauer-marx-emancipation
 title: "From Bauer's Critique to Marx's Vision: Redefining Emancipation in \"On the Jewish Question\""
@@ -14,7 +15,7 @@ publication:
 tags:
   - "Article"
 featured: true
-apa: "Arıtürk, M. H. (2025). From Bauer's Critique to Marx's Vision: Redefining Emancipation in \"On the Jewish Question\". <i>Beytulhikme An International Journal of Philosophy</i>, <i>15</i>(3), 1155–1174. https://doi.org/10.29228/beytulhikme.82307"
+apa: "Arıtürk, M. H. (2025). From Bauer's critique to Marx's vision: Redefining emancipation in \"On the Jewish Question\". <i>Beytulhikme An International Journal of Philosophy</i>, <i>15</i>(3), 1155–1174. https://doi.org/10.29228/beytulhikme.82307"
 scholar:
   - ["citation_title", "From Bauer's Critique to Marx's Vision: Redefining Emancipation in \"On the Jewish Question\""]
   - ["citation_author", "Arıtürk, Mete Han"]
@@ -25,16 +26,13 @@ scholar:
   - ["citation_firstpage", "1155"]
   - ["citation_lastpage", "1174"]
   - ["citation_doi", "10.29228/beytulhikme.82307"]
-  - ["citation_pdf_url", "https://metehanariturk.com/yayin/bauer-marx-emancipation.pdf"]
-ld_lang: en
-ld_authors:
-  - "Mete Han Arıtürk"
-ld_doi: "10.29228/beytulhikme.82307"
+  - ["citation_pdf_url", "https://metehanariturk.com/en/publications/bauer-marx-emancipation/bauer-marx-emancipation.pdf"]
+ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"From Bauer's Critique to Marx's Vision: Redefining Emancipation in \\\"On the Jewish Question\\\"\", \"headline\": \"From Bauer's Critique to Marx's Vision: Redefining Emancipation in \\\"On the Jewish Question\\\"\", \"datePublished\": \"2025\", \"inLanguage\": \"en\", \"pagination\": \"1155–1174\", \"sameAs\": \"https://doi.org/10.29228/beytulhikme.82307\", \"author\": [{\"@type\": \"Person\", \"name\": \"Mete Han Arıtürk\"}], \"isPartOf\": {\"@type\": \"PublicationIssue\", \"issueNumber\": \"3\", \"isPartOf\": {\"@type\": \"PublicationVolume\", \"volumeNumber\": \"15\", \"isPartOf\": {\"@type\": \"Periodical\", \"name\": \"Beytulhikme An International Journal of Philosophy\"}}}}"
 links:
   - type: doi
     url: https://doi.org/10.29228/beytulhikme.82307
   - type: pdf
-    url: /yayin/bauer-marx-emancipation.pdf
+    url: /en/publications/bauer-marx-emancipation/bauer-marx-emancipation.pdf
 ---
 
 **Indexed in:** ESCI, TR Dizin, ERIH PLUS, The Philosopher's Index
@@ -51,4 +49,4 @@ Bu çalışma, Karl Marx’ın “Yahudi Sorunu Üzerine” adlı metnini, Bruno
 
 *Anahtar Kelimeler:* Marx, Bauer, Yahudi sorunu, siyasal özgürleşme, insan özgürleşmesi
 
-[Download PDF](/yayin/bauer-marx-emancipation.pdf)
+[Download PDF](/en/publications/bauer-marx-emancipation/bauer-marx-emancipation.pdf)

@@ -1,20 +1,10 @@
 ---
-description: "Mete Han Arıtürk'ün akademik faaliyetleri: tezler, makaleler, kitap çalışmaları, bildiriler, konuşmalar, editörlük, çeviriler, hakemlikler, yönetilen tezler ve görevler."
+lastmod: 2026-12-22
+description: "Mete Han Arıtürk'ün akademik faaliyetleri: makaleler, kitap çalışmaları, bildiriler, konuşmalar, editörlük, çeviriler, hakemlikler, yönetilen tezler, görevler ve tezler."
 translationKey: yayinlar
 title: "Akademik Faaliyetler"
 type: landing
 sections:
-  - block: collection
-    id: tez
-    content:
-      title: "Tezler"
-      count: 0
-      filters:
-        folders:
-          - yayinlar
-        tag: "Tez"
-    design:
-      view: citation
   - block: collection
     id: makale
     content:
@@ -160,8 +150,19 @@ sections:
         - Misafir Araştırmacı, Batum Shota Rustaveli Devlet Üniversitesi, Felsefe Bölümü ve Kütüphanesi, Batum, Gürcistan (2021)
         - Misafir Araştırmacı, Ruhr-Universität Bochum, Forschungszentrum für Klassische Deutsche Philosophie / Hegel-Archiv, Bochum, Almanya (2018)
         - Misafir Araştırmacı, Universität Stuttgart, Institut für Philosophie, Stuttgart, Almanya (2018)
-        - Misafir Araştırmacı, KU Leuven, Belçika (2015)
+        - Davetli Katılımcı, Immunity and Modernity: Picturing Threat and Protection Konferansı, KU Leuven, Belçika (2015)
         - Bildiri Sunumu, 23rd Days of Frane Petrić, The Man-Made World Symposium, Cres, Hırvatistan (2014)
     design:
       columns: '2'
+  - block: collection
+    id: tez
+    content:
+      title: "Tezler"
+      count: 0
+      filters:
+        folders:
+          - yayinlar
+        tag: "Tez"
+    design:
+      view: citation
 ---

@@ -1,5 +1,6 @@
 ---
-description: "Arıtürk, M. H. (2020). Çocukluk Kavramının Düşünsel Temelleri. L. Eraslan (Ed.), Çocukluk Sosyolojisi içinde (ss. 80–101). Anadolu Üniversitesi Yayınları."
+lastmod: 2026-12-22
+description: "Çocuk her çağda vardı ama çocukluktan ne anlaşıldığı çağdan çağa değişti. Üniversite öğrencileri için yazılan bu ders kitabı bölümü, çocukluk kavramının…"
 translationKey: yayin-cocukluk-kavraminin-dusunsel-temelleri
 title: "Çocukluk Kavramının Düşünsel Temelleri"
 authors:
@@ -12,7 +13,7 @@ publication:
 tags:
   - "Kitap Bölümü"
 featured: false
-apa: "Arıtürk, M. H. (2020). Çocukluk Kavramının Düşünsel Temelleri. L. Eraslan (Ed.), <i>Çocukluk Sosyolojisi</i> içinde (ss. 80–101). Anadolu Üniversitesi Yayınları."
+apa: "Arıtürk, M. H. (2020). Çocukluk kavramının düşünsel temelleri. L. Eraslan (Ed.), <i>Çocukluk sosyolojisi</i> içinde (ss. 80–101). Anadolu Üniversitesi Yayınları."
 scholar:
   - ["citation_title", "Çocukluk Kavramının Düşünsel Temelleri"]
   - ["citation_author", "Arıtürk, Mete Han"]
@@ -21,21 +22,31 @@ scholar:
   - ["citation_publisher", "Anadolu Üniversitesi Yayınları"]
   - ["citation_firstpage", "80"]
   - ["citation_lastpage", "101"]
-  - ["citation_pdf_url", "https://metehanariturk.com/yayin/cocukluk-kavraminin-dusunsel-temelleri.pdf"]
-ld_lang: tr
-ld_authors:
-  - "Mete Han Arıtürk"
+  - ["citation_pdf_url", "https://metehanariturk.com/yayinlar/cocukluk-kavraminin-dusunsel-temelleri/cocukluk-kavraminin-dusunsel-temelleri.pdf"]
+ld: "{\"@context\": \"https://schema.org\", \"@type\": \"Chapter\", \"name\": \"Çocukluk Kavramının Düşünsel Temelleri\", \"headline\": \"Çocukluk Kavramının Düşünsel Temelleri\", \"datePublished\": \"2020\", \"inLanguage\": \"tr\", \"alternateName\": \"The Intellectual Foundations of the Concept of Childhood\", \"pagination\": \"80–101\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460881\", \"author\": [{\"@type\": \"Person\", \"name\": \"Mete Han Arıtürk\"}], \"isPartOf\": {\"@type\": \"Book\", \"name\": \"Çocukluk Sosyolojisi\", \"isbn\": \"978-975-06-4124-4\", \"editor\": [{\"@type\": \"Person\", \"name\": \"L. Eraslan\"}], \"publisher\": {\"@type\": \"Organization\", \"name\": \"Anadolu Üniversitesi Yayınları\"}}}"
 links:
   - type: site
     url: "https://bookcites.com/books/wlihGKABAtLz9tQ7nWBu/%C3%A7ocukluk-sosyolojisi"
     label: ISBN
     icon: hero/link
   - type: pdf
-    url: /yayin/cocukluk-kavraminin-dusunsel-temelleri.pdf
+    url: /yayinlar/cocukluk-kavraminin-dusunsel-temelleri/cocukluk-kavraminin-dusunsel-temelleri.pdf
 ---
 
 **E-ISBN:** 978-975-06-4124-4  
 [BookCites Dizinindeki Kaydı](https://bookcites.com/books/wlihGKABAtLz9tQ7nWBu/%C3%A7ocukluk-sosyolojisi)  
 **DOI:** [10.5281/zenodo.25460881](https://doi.org/10.5281/zenodo.25460881)
 
-[PDF Olarak İndir](/yayin/cocukluk-kavraminin-dusunsel-temelleri.pdf)
+## Özet
+
+Çocuk her çağda vardı ama çocukluktan ne anlaşıldığı çağdan çağa değişti. Üniversite öğrencileri için yazılan bu ders kitabı bölümü, çocukluk kavramının düşünsel gelişimini felsefe ve tarih üzerinden anlatır. Gareth Matthews’un beş öğeyle tanımladığı çocukluk felsefesi, çocuklarla yapılan felsefeden (P4C) ayrılır. Philippe Ariès Orta Çağ’da çocukluğun ayrı bir dönem olarak görülmediğini ileri sürer ve bunu dönemin sanatından örneklerle destekler. Bölüm bu tezi, onu izleyen Duygular Ekolü’nü ve eleştirmenlerini tartışır. Sosyobiyolojik ve sosyoekonomik yaklaşımlar, Matthews’un Aristoteles’in dört neden kuramına başvurması ve Brian Fay’in perspektivizm ile rölativizm üzerine söyledikleri de çocukluğa neden tek bir disiplinin içinden bakılamayacağını gösterir.
+
+*Anahtar Kelimeler:* Çocukluk Kavramı, Çocukluk Felsefesi, Orta Çağ’da Çocukluk, Rönesans’ta Çocukluk, Postmodernizm ve Çocuk
+
+## Abstract
+
+There have been children in every age, but what was understood by childhood changed from one age to the next. This textbook chapter, written for university students, explains the intellectual development of the concept of childhood through philosophy and history. The philosophy of childhood, which Gareth Matthews defines by five elements, is distinguished from philosophy for children (P4C). Philippe Ariès claims that childhood was not seen as a separate stage of life in the Middle Ages and supports this with examples from the art of the period. The chapter discusses his thesis, the "sentiments school" that followed it, and its critics. It also takes up the sociobiological and socioeconomic approaches, Matthews’s use of Aristotle’s theory of the four causes, and what Brian Fay says about perspectivism and relativism. Taken together, they show why childhood cannot be studied within a single discipline.
+
+*Keywords:* Concept of Childhood, Philosophy of Childhood, Childhood in the Middle Ages, Childhood in the Renaissance, Postmodernism and the Child
+
+[PDF Olarak İndir](/yayinlar/cocukluk-kavraminin-dusunsel-temelleri/cocukluk-kavraminin-dusunsel-temelleri.pdf)

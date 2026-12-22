@@ -1,6 +1,7 @@
 ---
+lastmod: 2026-12-22
 title: "P4C ile Düşünen Sınıflar"
-description: "Mete Han Arıtürk, P4C ile Düşünen Sınıflar. Okul öncesi öğretmenlerine hizmet içi eğitim semineri, Afyonkarahisar İl Millî Eğitim Müdürlüğü, 23–27 Kasım 2026."
+description: "Bir felsefe oturumu okul öncesi sınıfında nasıl başlar, nasıl yürür, nasıl biter? Afyonkarahisar'daki okul öncesi öğretmenleri için hazırlanan beş günlük…"
 translationKey: etkinlik-p4c-ile-dusunen-siniflar
 type: etkinlik
 date: 2026-11-27
@@ -12,4 +13,9 @@ tarih: "23–27 Kasım 2026"
 konu: ""
 yer: ""
 belge: false
+ozgun: ""
 ---
+
+Bir felsefe oturumu okul öncesi sınıfında nasıl başlar, nasıl yürür, nasıl biter? Afyonkarahisar'daki okul öncesi öğretmenleri için hazırlanan beş günlük hizmet içi eğitim bu soruya uygulamalı bir cevap verdi. Seminer Sara Stanley'nin oturumu kuran yedi öğesini (uyarıcı, düşünme zamanı, kavramsal analiz, sorular, diyalog, kapanış ve değerlendirme) izledi, Gaut ve Gaut'un ders planlarından ve Haynes ile Murris'in kolaylaştırıcının tutumu üzerine yazdıklarından yararlandı.
+
+Örnek oturum “Ağustos Böceği ile Karınca” masalı üzerine kuruldu. Beş altı yaşındaki çocuklarla yaklaşık yirmi beş dakika süren böyle bir oturumda öğretmenin hazır sorusuyla çocukların kendi soruları arasındaki fark da ayrıca konuşuldu.

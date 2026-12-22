@@ -1,6 +1,7 @@
 ---
+lastmod: 2026-12-22
 title: "Antikçağdan Günümüze Politika Felsefesi"
-description: "Mete Han Arıtürk, Antikçağdan Günümüze Politika Felsefesi. Ege 3. Yaş Üniversitesi, 16 Mayıs 2022."
+description: "Ege Üniversitesi 3. Yaş Üniversitesi'nin çevrimiçi dersi, politika felsefesinin temel sorunlarını Antikçağ'dan bugüne izledi. Ders, ileri yaşta öğrenmeyi…"
 translationKey: etkinlik-antikcagdan-gunumuze-politika-felsefesi
 type: etkinlik
 date: 2022-05-16
@@ -12,4 +13,7 @@ tarih: "16 Mayıs 2022"
 konu: ""
 yer: "Çevrimiçi"
 belge: false
+ozgun: ""
 ---
+
+Ege Üniversitesi 3. Yaş Üniversitesi'nin çevrimiçi dersi, politika felsefesinin temel sorunlarını Antikçağ'dan bugüne izledi. Ders, ileri yaşta öğrenmeyi sürdüren katılımcılara yönelikti.

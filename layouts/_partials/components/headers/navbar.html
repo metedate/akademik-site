@@ -3,6 +3,8 @@
 {{- $show_logo := site.Params.hugoblox.header.show_logo | default true -}}
 {{- $show_title := site.Params.hugoblox.header.show_title | default true -}}
 {{- $navbar_title := site.Params.hugoblox.header.title | default $branding.name -}}
+{{- $tr := eq site.Language.Lang "tr" -}}
+<a class="atla" href="#icerik">{{ if $tr }}İçeriğe Geç{{ else }}Skip to Content{{ end }}</a>
 <header id="site-header" class="header">
   <nav class="navbar px-3 flex justify-start">
     <div class="order-0 h-full">
@@ -30,16 +32,16 @@
       </a>
     </div>
     <!-- Mobile menu -->
-    <input id="nav-toggle" type="checkbox" class="hidden" />
+    {{/* Yerel: klavyeyle de açılır (Tab ile gelinir, Enter ya da boşlukla açılır, Escape kapatır) */}}
+    <input id="nav-toggle" type="checkbox" class="nav-dugme" role="button" aria-expanded="false" aria-controls="nav-menu" aria-label="{{ if $tr }}Menü{{ else }}Menu{{ end }}" />
     <label
       for="nav-toggle"
+      aria-hidden="true"
       class="order-3 cursor-pointer flex items-center lg:hidden text-[var(--hb-color-header-fg)] lg:order-1">
       <svg id="show-button" class="h-6 fill-current block" viewBox="0 0 20 20">
-        <title>Open Menu</title>
         <path d="M0 3h20v2H0V3z m0 6h20v2H0V9z m0 6h20v2H0V0z"></path>
       </svg>
       <svg id="hide-button" class="h-6 fill-current hidden" viewBox="0 0 20 20">
-        <title>Close Menu</title>
         <polygon
           points="11 9 22 9 22 11 11 11 11 22 9 22 9 11 -2 11 -2 9 9 9 9 -2 11 -2"
           transform="rotate(45 10 10)"></polygon>
@@ -118,7 +120,7 @@
       {{ if $show_mode_toggle }}
       <div class="px-3 text-[var(--hb-color-header-fg)] hover:text-primary-500
             [&.active]:font-bold [&.active]:text-primary-500">
-        <button class="theme-toggle mt-1" accesskey="t" title="appearance">
+        <button class="theme-toggle mt-1" accesskey="t" title="{{ if $tr }}Açık ya da Koyu Görünüm{{ else }}Light or Dark Mode{{ end }}" aria-label="{{ if $tr }}Açık ya da Koyu Görünüm{{ else }}Light or Dark Mode{{ end }}">
           <svg id="moon" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
                stroke-linejoin="round" class="block dark:hidden">
@@ -191,6 +193,11 @@
 <script>
 (function () {
   var m = document.getElementById('nav-menu'), a = m && m.querySelector('.acilir'), t = document.getElementById('nav-toggle');
+  if (t) {
+    t.addEventListener('change', function () { t.setAttribute('aria-expanded', t.checked); });
+    t.addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); t.click(); } });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && t.checked) { t.click(); t.focus(); } });
+  }
   if (!a) return;
   var d = a.querySelector('.acilir-ok');
   function ac(v) { a.classList.toggle('acik', v); d.setAttribute('aria-expanded', v); }
@@ -199,7 +206,7 @@
   a.addEventListener('focusout', function (e) { if (!a.contains(e.relatedTarget)) { a.classList.remove('kapali'); if (innerWidth >= 1024) ac(false); } });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') { ac(false); a.classList.add('kapali'); } });
   document.addEventListener('click', function (e) { if (innerWidth >= 1024 && !a.contains(e.target)) ac(false); });
-  a.querySelectorAll('.acilir-kutu a').forEach(function (l) { l.addEventListener('click', function () { l.blur(); ac(false); a.classList.add('kapali'); t.checked = false; }); });
+  a.querySelectorAll('.acilir-kutu a').forEach(function (l) { l.addEventListener('click', function () { l.blur(); ac(false); a.classList.add('kapali'); if (t.checked) t.click(); }); });
 })();
 </script>
 

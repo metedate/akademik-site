@@ -1,6 +1,7 @@
 ---
+lastmod: 2026-12-22
 title: "Machiavelli'de Virtù Kavramı"
-description: "Mete Han Arıtürk, Machiavelli'de Virtù Kavramı. Dokuz Eylül Üniversitesi yüksek lisans seminerleri, 3 Nisan 2014."
+description: "Machiavelli'nin virtù sözcüğünü tek bir karşılıkla çevirmek güçtür. Latince vir (erkek) sözcüğünden gelen virtù, onun metinlerinde ahlaki erdem, siyasal…"
 translationKey: etkinlik-machiavelli-virtu
 type: etkinlik
 date: 2014-04-03
@@ -12,4 +13,7 @@ tarih: "3 Nisan 2014"
 konu: ""
 yer: "Felsefe Bölümü Seminer Odası, Tınaztepe Yerleşkesi"
 belge: false
+ozgun: ""
 ---
+
+Machiavelli'nin virtù sözcüğünü tek bir karşılıkla çevirmek güçtür. Latince vir (erkek) sözcüğünden gelen virtù, onun metinlerinde ahlaki erdem, siyasal yetenek, yararlılık ve güç anlamlarını taşır. Yüksek lisans semineri bu dört anlamı fortuna (talih) ve necessità (zorunluluk) kavramlarıyla birlikte inceledi. Virtù sahibi yönetici talihin değişmesine hazırlıklıdır ve zorunluluğun ne zaman başka türlü davranmayı gerektirdiğini bilir.

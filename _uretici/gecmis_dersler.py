@@ -22,19 +22,19 @@ G = [
   ("L", "PF302", "Özel Öğretim Yöntemleri", "Special Teaching Methods", None),
   ("L", "PF401", "Öğretmenlik Uygulaması", "Teaching Practice", None),
   ("YL", "FEL709", "Bilimsel Araştırma Yöntemleri ve Yayın Etiği", "Scientific Research Methods and Publication Ethics", None),
-  ("YL", "SOS709", "Bilimsel Araştırma ve Yöntemleri ve Yayın Etiği", "Scientific Research Methods and Publication Ethics", ("Sosyoloji", "Sociology")),
+  ("YL", "SOS709", "Bilimsel Araştırma Yöntemleri ve Yayın Etiği", "Scientific Research Methods and Publication Ethics", ("Sosyoloji", "Sociology")),
  ]),
  ("2024–2025", "2024–2025", AKU, [
   ("L", "FEL103", "İlkçağ Felsefe Tarihi I", "History of Ancient Philosophy I", None),
   ("L", "FEL102", "İlkçağ Felsefe Tarihi II", "History of Ancient Philosophy II", None),
   ("L", "FMB103 · OMB103 · TSMB103", "Eğitim Felsefesi", "Philosophy of Education", ("Eğitim Fakültesi", "Faculty of Education")),
   ("L", "MBG209", "Eğitim Antropolojisi", "Anthropology of Education", ("Eğitim Fakültesi", "Faculty of Education")),
-  ("YL", "SOS709", "Bilimsel Araştırma ve Yöntemleri ve Yayın Etiği", "Scientific Research Methods and Publication Ethics", ("Sosyoloji", "Sociology")),
+  ("YL", "SOS709", "Bilimsel Araştırma Yöntemleri ve Yayın Etiği", "Scientific Research Methods and Publication Ethics", ("Sosyoloji", "Sociology")),
   ("D", "SOS817", "Sosyal Bilimlerde Araştırma Yöntemleri ve Yayın Etiği", "Research Methods and Publication Ethics in the Social Sciences", ("Sosyoloji", "Sociology")),
  ]),
  ("2023–2024 Bahar", "2023–2024 Spring", AKU, [
   ("L", "FEL102", "İlkçağ Felsefe Tarihi II", "History of Ancient Philosophy II", None),
-  ("YL", "SOS709", "Bilimsel Araştırma ve Yöntemleri ve Yayın Etiği", "Scientific Research Methods and Publication Ethics", ("Sosyoloji", "Sociology")),
+  ("YL", "SOS709", "Bilimsel Araştırma Yöntemleri ve Yayın Etiği", "Scientific Research Methods and Publication Ethics", ("Sosyoloji", "Sociology")),
  ]),
  ("2023–2024 Güz", "2023–2024 Fall", DEU, [
   ("L", "FEL1001", "Felsefeye Giriş", "Introduction to Philosophy", None),
@@ -65,8 +65,8 @@ METIN = {
    lead="2022'den bu yana Dokuz Eylül Üniversitesi'nde ve Afyon Kocatepe Üniversitesi'nde verdiğim dersler, yıllara göre. Parantez içinde felsefe dışındaki programlar belirtilmiştir.",
    not_="Bunlara ek olarak her yıl yüksek lisans ve doktora programlarında Uzmanlık Alan Dersi, Seminer ve Tez Çalışması derslerini yürüttüm."),
  "en": dict(h="Courses Taught in Previous Semesters",
-   lead="Courses I have taught at Dokuz Eylül University and Afyon Kocatepe University since 2022, by year. Programmes other than philosophy are given in brackets.",
-   not_="In addition, every year I have taught the Specialisation Course, Seminar and Thesis courses in the MA and PhD programmes."),
+   lead="Courses I have taught at Dokuz Eylül University and Afyon Kocatepe University since 2022, by year. Programmes other than philosophy are given in parentheses.",
+   not_="Every year I also teach supervised research, seminar and thesis courses in the MA and PhD programmes."),
 }
 
 def bolum(lang):

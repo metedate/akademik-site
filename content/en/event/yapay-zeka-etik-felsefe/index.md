@@ -1,6 +1,7 @@
 ---
-title: "Yapay Zekâ, Etik ve Felsefeye Düşen Görev"
-description: "Mete Han Arıtürk, Yapay Zekâ, Etik ve Felsefeye Düşen Görev. Panel at the 14th Medical Informatics Congress, Izmir University of Economics, 17 March 2023."
+lastmod: 2026-12-22
+title: "Artificial Intelligence, Ethics and the Task of Philosophy"
+description: "What should machines that make their own decisions do when they face a moral dilemma? Asimov's laws of robotics are not enough for this question, because…"
 translationKey: etkinlik-yapay-zeka-etik-felsefe
 type: etkinlik
 date: 2023-03-17
@@ -9,7 +10,10 @@ reading_time: false
 share: false
 etkinlik: "Panel at the 14th Medical Informatics Congress, Izmir University of Economics"
 tarih: "17 March 2023"
-konu: "Panel: Yapay Zekâ ile Değişen Etik Değerlerimiz"
+konu: "Panel: Our Ethical Values Changing with Artificial Intelligence"
 yer: "Conference Hall, Balçova, Izmir"
 belge: false
+ozgun: "Yapay Zekâ, Etik ve Felsefeye Düşen Görev"
 ---
+
+What should machines that make their own decisions do when they face a moral dilemma? Asimov's laws of robotics are not enough for this question, because they do not say who should bear the harm when harm is unavoidable. The talk discussed the Moral Machine experiment, which collected about forty million decisions from 233 countries and territories on dilemmas facing autonomous vehicles. In general, participants preferred human beings to animals, more lives to fewer and the young to the old, but the preferences changed from culture to culture. These decisions cannot be left to engineers alone, nor to ethicists alone.

@@ -6,8 +6,8 @@ C = os.path.join(SITE, "content")
 D = {
  "tr/_index.md": "Doç. Dr. Mete Han Arıtürk, Afyon Kocatepe Üniversitesi Felsefe Bölümü. Toplum ve siyaset felsefesi, eleştirel teori, teknoloji ve çocukluk felsefesi.",
  "en/_index.md": "Assoc. Prof. Mete Han Arıtürk, Department of Philosophy, Afyon Kocatepe University. Social and political philosophy, critical theory, technology, childhood.",
- "tr/yayinlar/_index.md": "Mete Han Arıtürk'ün akademik faaliyetleri: tezler, makaleler, kitap çalışmaları, bildiriler, konuşmalar, editörlük, çeviriler, hakemlikler, yönetilen tezler ve görevler.",
- "en/publications/_index.md": "Academic work of Mete Han Arıtürk: theses, articles, book chapters, conference papers, talks, editorial work, translations, peer review, supervised theses and service.",
+ "tr/yayinlar/_index.md": "Mete Han Arıtürk'ün akademik faaliyetleri: makaleler, kitap çalışmaları, bildiriler, konuşmalar, editörlük, çeviriler, hakemlikler, yönetilen tezler, görevler ve tezler.",
+ "en/publications/_index.md": "Academic work of Mete Han Arıtürk: articles, book chapters, conference papers, talks, editorial work, translations, peer review, supervised theses, service and theses.",
  "tr/atiflar/index.md": "Mete Han Arıtürk'ün yayınlarına gelen atıflar, yıllara göre APA 7 biçiminde listelenmiş tam liste.",
  "en/citations/index.md": "Full list of works citing Mete Han Arıtürk's publications, arranged by year in APA 7 style.",
  "tr/ozgecmis.md": "Mete Han Arıtürk'ün özgeçmişi: eğitim, akademik görevler, yönetilen tezler, verilen dersler, bildiriler ve konuşmalar. PDF olarak indirilebilir.",
@@ -58,3 +58,6 @@ for rel in ("tr/iletisim/index.md", "en/contact/index.md", "tr/dersler/index.md"
     s = re.sub(r"^(show_date|reading_time|share):.*\n", "", s, flags=re.M)
     s = s.replace("---\n", "---\nshow_date: false\nreading_time: false\nshare: false\n", 1)
     open(p, "w", encoding="utf-8").write(s)
+# Güncelleme günleri (en son, içerik tamamlandıktan sonra)
+import tarih
+tarih.yaz(SITE)

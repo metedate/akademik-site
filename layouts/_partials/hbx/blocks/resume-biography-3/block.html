@@ -289,8 +289,16 @@
           {{ $links = slice $links_raw }}
         {{ end }}
         {{ if gt (len $links) 0 }}
-        <div class="flex flex-wrap justify-center gap-4">
-          {{ range $links }}
+        {{/* Yerel: ilk beş simge hep görünür, ötekiler "Tümünü Göster" ile açılır */}}
+        {{ $ilk := 5 }}
+        <div class="simgeler">
+          <div class="simge-satir">
+          {{ range $si, $_ := $links }}
+          {{ if eq $si $ilk }}
+          </div>
+          <details class="simge-ek"><summary><span class="simge-ac">{{ if eq site.Language.Lang "tr" }}Tümünü Göster{{ else }}Show All{{ end }}</span><span class="simge-kapa">{{ if eq site.Language.Lang "tr" }}Daha Az Göster{{ else }}Show Less{{ end }}</span></summary>
+          <div class="simge-satir">
+          {{ end }}
           {{ $linkUrl := "" }}
           {{ $iconName := "hero/link" }}
           {{ $linkLabel := "" }}
@@ -334,6 +342,8 @@
             </a>
           {{ end }}
           {{ end }}
+          </div>
+          {{ if gt (len $links) $ilk }}</details>{{ end }}
         </div>
         {{ end }}
       </div>
@@ -413,7 +423,7 @@
         {{ if reflect.IsSlice $education_raw }}
           {{ $education = $education_raw }}
         {{ end }}
-        {{ if gt (len $education) 0 }}
+        {{ if and (gt (len $education) 0) (ne (index $content "education") false) }}
         <div class="mb-16">
           <div class="flex items-center gap-4 mb-8">
             <div class="flex-shrink-0 w-12 h-12 bg-primary-100 dark:bg-primary-900/50 rounded-full flex items-center justify-center">

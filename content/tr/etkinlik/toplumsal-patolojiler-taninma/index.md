@@ -1,6 +1,7 @@
 ---
+lastmod: 2026-12-22
 title: "Toplumsal Patolojiler ve Sayılmama Deneyimleri Işığında Tanınma"
-description: "Mete Han Arıtürk, Toplumsal Patolojiler ve Sayılmama Deneyimleri Işığında Tanınma. 10. İzmir Felsefe Günleri, 12 Mayıs 2022."
+description: "Bir toplumun hasta olduğunu söylemek ne demektir? Axel Honneth'e göre toplum felsefesinin görevi toplumsal patolojileri teşhis etmektir, Eleştirel Teori ise…"
 translationKey: etkinlik-toplumsal-patolojiler-taninma
 type: etkinlik
 date: 2022-05-12
@@ -12,4 +13,7 @@ tarih: "12 Mayıs 2022"
 konu: "Tanıma ve Tanınma: Ben ve Öteki"
 yer: "Gençlik Tiyatrosu, Kültürpark, İzmir"
 belge: false
+ozgun: ""
 ---
+
+Bir toplumun hasta olduğunu söylemek ne demektir? Axel Honneth'e göre toplum felsefesinin görevi toplumsal patolojileri teşhis etmektir, Eleştirel Teori ise bunun yanında bir tedavi de arar. Honneth bu iddiayı temellendirmenin güç olduğunu kendisi de kabul eder. Konuşma bu güçlüğü sayılmama deneyimleri üzerinden ele aldı. Sevgi, haklar ve dayanışma alanlarında sayılmayan insanın kendisiyle ilişkisi de zedelenir. Engellilerin, siyahilerin, kadınların ve işçilerin farklı adlarla anılan mücadeleleri de tanınma kavramı altında birlikte düşünülebilir.

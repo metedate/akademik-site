@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-12-22
 description: "This study analyzes the evolution of bourgeois culture into a fascist conception of art through István Szabó’s film Mephisto, based on the theoretical…"
 translationKey: yayin-marcuse-mefisto
 title: "Burjuva Kültürü ve Faşist Sanatın Eleştirisi: Herbert Marcuse'de Kültürün Olumlayıcı Karakteri ve Istvan Szabo'nun Mefisto'su"
@@ -14,12 +15,11 @@ publication:
 tags:
   - "Article"
 featured: false
-apa: "Büyüktuncay, M., & Arıtürk, M. H. (2025). Burjuva Kültürü ve Faşist Sanatın Eleştirisi: Herbert Marcuse'de Kültürün Olumlayıcı Karakteri ve Istvan Szabo'nun Mefisto'su [Bourgeois Culture and Fascist Art Criticism: The Affirmative Character of Culture in Herbert Marcuse and István Szabó's Mephisto]. <i>SineFilozofi</i>, (2025 10th Anniversary Special Issue), 210–230. https://doi.org/10.31122/sinefilozofi.1758306"
-ld_lang: tr
-ld_authors:
-  - "Mehmet Büyüktuncay"
-  - "Mete Han Arıtürk"
-ld_doi: "10.31122/sinefilozofi.1758306"
+apa: "Büyüktuncay, M., & Arıtürk, M. H. (2025). Burjuva kültürü ve faşist sanatın eleştirisi: Herbert Marcuse'de kültürün olumlayıcı karakteri ve Istvan Szabo'nun Mefisto'su [Bourgeois culture and fascist art criticism: The affirmative character of culture in Herbert Marcuse and István Szabó's Mephisto]. <i>SineFilozofi</i>, (2025 10th Anniversary Special Issue), 210–230. https://doi.org/10.31122/sinefilozofi.1758306"
+ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"Burjuva Kültürü ve Faşist Sanatın Eleştirisi: Herbert Marcuse'de Kültürün Olumlayıcı Karakteri ve Istvan Szabo'nun Mefisto'su\", \"headline\": \"Burjuva Kültürü ve Faşist Sanatın Eleştirisi: Herbert Marcuse'de Kültürün Olumlayıcı Karakteri ve Istvan Szabo'nun Mefisto'su\", \"datePublished\": \"2025\", \"inLanguage\": \"tr\", \"alternateName\": \"Bourgeois Culture and Fascist Art Criticism: The Affirmative Character of Culture in Herbert Marcuse and István Szabó's Mephisto\", \"pagination\": \"210–230\", \"sameAs\": \"https://doi.org/10.31122/sinefilozofi.1758306\", \"author\": [{\"@type\": \"Person\", \"name\": \"Mehmet Büyüktuncay\"}, {\"@type\": \"Person\", \"name\": \"Mete Han Arıtürk\"}], \"isPartOf\": {\"@type\": \"PublicationIssue\", \"issueNumber\": \"2025 10th Anniversary Special Issue\", \"isPartOf\": {\"@type\": \"Periodical\", \"name\": \"SineFilozofi\"}}}"
+en_title: "Bourgeois Culture and Fascist Art Criticism: The Affirmative Character of Culture in Herbert Marcuse and István Szabó's Mephisto"
+seo:
+  title: "Bourgeois Culture and Fascist Art Criticism: The Affirmative Character of Culture in Herbert Marcuse and István Szabó's Mephisto | {brand}"
 links:
   - type: doi
     url: https://doi.org/10.31122/sinefilozofi.1758306
@@ -27,18 +27,10 @@ links:
     url: https://dergipark.org.tr/en/pub/sinefilozofi/article/1758306
     label: "Journal Page"
   - type: pdf
-    url: /yayin/marcuse-mefisto.pdf
+    url: /yayinlar/marcuse-mefisto/marcuse-mefisto.pdf
 ---
 
-*English title:* Bourgeois Culture and Fascist Art Criticism: The Affirmative Character of Culture in Herbert Marcuse and István Szabó's Mephisto
-
 **Indexed in:** TR Dizin, ERIH PLUS, The Philosopher's Index
-
-## Özet
-
-Bu çalışma, Herbert Marcuse’nin “Kültürün Olumlayıcı Karakteri” makalesindeki kuramsal çerçeveyi temel alarak, burjuva kültürünün faşist sanat anlayışına evrilme sürecini István Szabó’nun Mefisto filmi üzerinden analiz etmektedir. Marcuse’ye göre burjuva toplumunda gelişen olumlayıcı kültür, manevi ve ruhani dünyayı maddi yaşamın pratiklerinden ayırarak, toplumsal eşitsizlikleri ve baskıyı gizleyen yanılsamalı bir içsel özgürlük alanı yaratır. Bu kültür, başlangıçta ilerici bir potansiyel taşısa da zamanla otoriter devletlerin bireyleri topyekûn seferber etme ve tahakküm altına alma mekanizmalarına hizmet eder hale gelir. Çalışma, bu teorik altyapıyı kullanarak Mefisto filmindeki hırslı oyuncu Hendrik Höfgen karakterini inceler. Höfgen, sanatı siyasetten apayrı bir yüksek değerler alanı olarak görerek politik sorumluluktan kaçar ve Nazi rejiminin kültürel aygıtının bir parçası haline gelir. Film, rejimin Hamlet gibi bir klasiği bile kendi kahramanca gerçekçilik ideolojisiyle yeniden yorumlayarak sanatı nasıl bir propaganda aracına dönüştürdüğünü gösterir. Makale, Marcuse’nin teorisinin filmle somutlaştığını ortaya koyarken, aynı zamanda sanatın diyalektik doğasına dikkat çekerek, eserlerin baskıcı ideolojilere hizmet edebileceği gibi direniş potansiyeli de taşıyabileceğini vurgulamaktadır.
-
-*Anahtar Kelimeler:* Olumlayıcı Kültür, Faşist Sanat, Herbert Marcuse, Mefisto, İdeoloji
 
 ## Abstract
 
@@ -46,4 +38,10 @@ This study analyzes the evolution of bourgeois culture into a fascist conception
 
 *Keywords:* Affirmative Culture, Fascist Art, Herbert Marcuse, Mephisto, Ideology
 
-[Download PDF](/yayin/marcuse-mefisto.pdf)
+## Özet
+
+Bu çalışma, Herbert Marcuse’nin “Kültürün Olumlayıcı Karakteri” makalesindeki kuramsal çerçeveyi temel alarak, burjuva kültürünün faşist sanat anlayışına evrilme sürecini István Szabó’nun Mefisto filmi üzerinden analiz etmektedir. Marcuse’ye göre burjuva toplumunda gelişen olumlayıcı kültür, manevi ve ruhani dünyayı maddi yaşamın pratiklerinden ayırarak, toplumsal eşitsizlikleri ve baskıyı gizleyen yanılsamalı bir içsel özgürlük alanı yaratır. Bu kültür, başlangıçta ilerici bir potansiyel taşısa da zamanla otoriter devletlerin bireyleri topyekûn seferber etme ve tahakküm altına alma mekanizmalarına hizmet eder hale gelir. Çalışma, bu teorik altyapıyı kullanarak Mefisto filmindeki hırslı oyuncu Hendrik Höfgen karakterini inceler. Höfgen, sanatı siyasetten apayrı bir yüksek değerler alanı olarak görerek politik sorumluluktan kaçar ve Nazi rejiminin kültürel aygıtının bir parçası haline gelir. Film, rejimin Hamlet gibi bir klasiği bile kendi kahramanca gerçekçilik ideolojisiyle yeniden yorumlayarak sanatı nasıl bir propaganda aracına dönüştürdüğünü gösterir. Makale, Marcuse’nin teorisinin filmle somutlaştığını ortaya koyarken, aynı zamanda sanatın diyalektik doğasına dikkat çekerek, eserlerin baskıcı ideolojilere hizmet edebileceği gibi direniş potansiyeli de taşıyabileceğini vurgulamaktadır.
+
+*Anahtar Kelimeler:* Olumlayıcı Kültür, Faşist Sanat, Herbert Marcuse, Mefisto, İdeoloji
+
+[Download PDF](/yayinlar/marcuse-mefisto/marcuse-mefisto.pdf)

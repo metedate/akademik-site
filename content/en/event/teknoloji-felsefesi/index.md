@@ -1,6 +1,7 @@
 ---
-title: "Teknoloji Felsefesi: Temel Problemler ve Tartışmalar"
-description: "Mete Han Arıtürk, Teknoloji Felsefesi: Temel Problemler ve Tartışmalar. Conatus Academy seminar, 13–14 November 2022."
+lastmod: 2026-12-22
+title: "Philosophy of Technology: Basic Problems and Debates"
+description: "Thinking about technology goes back to the concept of technē in Democritus, Plato and Aristotle, but the philosophy of technology became a separate field in…"
 translationKey: etkinlik-teknoloji-felsefesi
 type: etkinlik
 date: 2022-11-14
@@ -12,4 +13,7 @@ tarih: "13–14 November 2022"
 konu: ""
 yer: "Online"
 belge: false
+ozgun: "Teknoloji Felsefesi: Temel Problemler ve Tartışmalar"
 ---
+
+Thinking about technology goes back to the concept of technē in Democritus, Plato and Aristotle, but the philosophy of technology became a separate field in the nineteenth century, with the book that Ernst Kapp published in 1877. This two-day seminar first presented this history and Carl Mitcham's distinction between the engineering and the humanities philosophy of technology. After showing how the field differs from the philosophy of science, it moved on to its main problems. Questions of risk, justice, knowledge and human existence were discussed through Marcuse, Feenberg, Heidegger and Ellul. The seminar also took up Thomas Misa's warning that a technology can only be judged within its own period and context.

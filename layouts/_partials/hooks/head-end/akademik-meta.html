@@ -6,11 +6,9 @@
 <meta name="citation_language" content="{{ $.Site.Language.Lang }}">
 <meta name="citation_abstract_html_url" content="{{ $.Permalink }}">
 {{- end }}
-{{- with .Params.ld_authors }}
-{{- $authors := slice }}
-{{- range . }}{{ $authors = $authors | append (dict "@type" "Person" "name" .) }}{{ end }}
-{{- $ld := dict "@context" "https://schema.org" "@type" "ScholarlyArticle" "headline" $.Title "name" $.Title "author" $authors "datePublished" ($.Date.Format "2006") "url" $.Permalink "inLanguage" ($.Params.ld_lang | default $.Site.Language.Lang) }}
-{{- with $.Params.ld_doi }}{{ $ld = merge $ld (dict "sameAs" (printf "https://doi.org/%s" .)) }}{{ end }}
+{{- /* Yayının türüne göre kayıt (Makale, Bölüm, Kitap, Tez, Dergi): alanlar _uretici/gen.py içindeki ld() işlevinden JSON olarak gelir */ -}}
+{{- with .Params.ld }}
+{{- $ld := merge (. | transform.Unmarshal) (dict "url" $.Permalink) }}
 {{- with $.Description }}{{ $ld = merge $ld (dict "description" .) }}{{ end }}
 <script type="application/ld+json">{{ $ld | jsonify | safeJS }}</script>
 {{- end }}

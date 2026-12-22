@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-12-22
 description: "Mete Han Arıtürk'ün özgeçmişi: eğitim, akademik görevler, yönetilen tezler, verilen dersler, bildiriler ve konuşmalar. PDF olarak indirilebilir."
 translationKey: ozgecmis
 title: "Özgeçmiş"
@@ -43,7 +44,7 @@ sections:
         - Misafir Araştırmacı, Batum Shota Rustaveli Devlet Üniversitesi, Felsefe Bölümü ve Kütüphanesi, Batum, Gürcistan (2021)
         - Misafir Araştırmacı, Ruhr-Universität Bochum, Forschungszentrum für Klassische Deutsche Philosophie / Hegel-Archiv, Bochum, Almanya (2018)
         - Misafir Araştırmacı, Universität Stuttgart, Institut für Philosophie, Stuttgart, Almanya (2018)
-        - Misafir Araştırmacı, KU Leuven, Belçika (2015)
+        - Davetli Katılımcı, Immunity and Modernity: Picturing Threat and Protection Konferansı, KU Leuven, Belçika (2015)
         - Bildiri Sunumu, 23rd Days of Frane Petrić, The Man-Made World Symposium, Cres, Hırvatistan (2014)
 
         </details>

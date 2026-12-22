@@ -19,7 +19,7 @@ PROFILES = [  # (ad TR, ad EN, simge, alt yazı, adres)
  ("Web of Science", "Web of Science", "academicons/researcherid", "R-9282-2018", "https://www.webofscience.com/wos/author/record/R-9282-2018"),
  ("Scopus", "Scopus", "academicons/scopus", "57194588795", "https://www.scopus.com/authid/detail.uri?authorId=57194588795"),
  ("YÖK Akademik", "YÖK Academic", "hero/building-library", "", "https://akademik.yok.gov.tr/academician-details?authorGuidId=290DCA069405659D"),
- ("AKÜ Akademik Sayfa", "AKÜ Academic Profile", "hero/academic-cap", "Afyon Kocatepe Üniversitesi", "https://bys.aku.edu.tr/cv.php?cvGonder=90d3688f3fd76f8ce3abce6dc54666f22939d8de"),
+ ("AKÜ Akademik Sayfa", "AKÜ Academic Profile", "hero/academic-cap", ("Afyon Kocatepe Üniversitesi", "Afyon Kocatepe University"), "https://bys.aku.edu.tr/cv.php?cvGonder=90d3688f3fd76f8ce3abce6dc54666f22939d8de"),
  ("DergiPark", "DergiPark", "hero/book-open", "@metehanariturk", "https://dergipark.org.tr/tr/pub/@metehanariturk"),
  ("TR Dizin", "TR Dizin", "hero/document-magnifying-glass", "", "https://search.trdizin.gov.tr/tr/yazar/detay/858741"),
  ("OpenAlex", "OpenAlex", "academicons/open-data", "", "https://openalex.org/authors/A5077084680"),
@@ -38,7 +38,7 @@ T = {
 }
 for lang, t in T.items():
     q = lambda x: '"' + x.replace('"', '\\"') + '"'
-    profs = "profiller:\n" + "".join(f"  - ad: {q(p[0] if lang == 'tr' else p[1])}\n    icon: {p[2]}\n    alt: {q(p[3])}\n    url: {'/en/' if lang == 'en' and p[4] == '/' else p[4]}\n" for p in PROFILES)
+    profs = "profiller:\n" + "".join(f"  - ad: {q(p[0] if lang == 'tr' else p[1])}\n    icon: {p[2]}\n    alt: {q(p[3] if isinstance(p[3], str) else p[3][0 if lang == 'tr' else 1])}\n    url: {'/en/' if lang == 'en' and p[4] == '/' else p[4]}\n" for p in PROFILES)
     KUTU = eposta.kutu(lang)
     md = f"""---
 title: "{t['title']}"

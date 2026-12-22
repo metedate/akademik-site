@@ -1,6 +1,7 @@
 # Davetli konuşma ve etkinlik sayfaları (TR /etkinlik/<ad>/, EN /en/event/<ad>/). Metin talks_*.md dosyasından,
 # afiş assets/etkinlik/<ad>.jpg dosyasından gelir; görsel yoksa sayfa afişsiz üretilir. gen.py çağırır.
 import os, re, json, shutil
+from etkinlik_ozet import OZET
 BURA = os.path.dirname(os.path.abspath(__file__))
 BELGE = {"cocuk-ve-toplum"}  # afiş yerine katılım belgesi
 # talks_*.md ile aynı sırada: (ad, konu/üst etkinlik tr, en, yer tr, en)
@@ -9,16 +10,16 @@ KAYIT = [
  ("p4c-ile-dusunen-siniflar", "", "", "", ""),
  ("mutlak-otekiden-trajik-oncuye", "", "", "MSGSÜ Bomonti Konferans Salonu", "MSGSÜ Bomonti Conference Hall"),
  ("toplum-sozlesmesi-kurami", "", "", "Erdal Akar Konferans Salonu", "Erdal Akar Conference Hall"),
- ("yapay-zeka-etik-felsefe", "Panel: Yapay Zekâ ile Değişen Etik Değerlerimiz", "Panel: Yapay Zekâ ile Değişen Etik Değerlerimiz", "Konferans Salonu, Balçova, İzmir", "Conference Hall, Balçova, Izmir"),
+ ("yapay-zeka-etik-felsefe", "Panel: Yapay Zekâ ile Değişen Etik Değerlerimiz", "Panel: Our Ethical Values Changing with Artificial Intelligence", "Konferans Salonu, Balçova, İzmir", "Conference Hall, Balçova, Izmir"),
  ("felsefede-yeni-yaklasimlar", "", "", "Çevrimiçi", "Online"),
  ("teknoloji-felsefesi", "", "", "Çevrimiçi", "Online"),
  ("social-media-democracy-technology", "Panel: Political Use and Abuse of Social Media", "Panel: Political Use and Abuse of Social Media", "", ""),
  ("antikcagdan-gunumuze-politika-felsefesi", "", "", "Çevrimiçi", "Online"),
- ("toplumsal-patolojiler-taninma", "Tanıma ve Tanınma: Ben ve Öteki", "Tanıma ve Tanınma: Ben ve Öteki", "Gençlik Tiyatrosu, Kültürpark, İzmir", "Gençlik Tiyatrosu, Kültürpark, Izmir"),
+ ("toplumsal-patolojiler-taninma", "Tanıma ve Tanınma: Ben ve Öteki", "Recognizing and Being Recognized: The Self and the Other", "Gençlik Tiyatrosu, Kültürpark, İzmir", "Gençlik Tiyatrosu, Kültürpark, Izmir"),
  ("nowheresville-adalet", "", "", "Karşıyaka, İzmir", "Karşıyaka, Izmir"),
  ("hegelian-roots-batumi", "", "", "", ""),
  ("honneth-hegelci-kokenler", "", "", "", ""),
- ("oznelerarasilik-honneth", "Özne Meselesi", "Özne Meselesi", "", ""),
+ ("oznelerarasilik-honneth", "Özne Meselesi", "The Question of the Subject", "", ""),
  ("hayata-felsefeyle-bakmak", "Dünya Felsefe Günü Etkinliği", "World Philosophy Day Event", "Konferans Salonu", "Conference Hall"),
  ("insan-haklari-bildirgesi", "İnsan Hakları Günü", "Human Rights Day", "Çok Amaçlı Salon", "Multipurpose Hall"),
  ("machiavelli-guvenlik-ozgurluk", "", "", "Aeneas Butik Otel, Altınoluk", "Aeneas Butik Otel, Altınoluk"),
@@ -28,8 +29,8 @@ KAYIT = [
 ]
 AY = {a: i + 1 for d in ("Ocak Şubat Mart Nisan Mayıs Haziran Temmuz Ağustos Eylül Ekim Kasım Aralık",
       "January February March April May June July August September October November December") for i, a in enumerate(d.split())}
-L = {"tr": dict(sec="etkinlik", on="/etkinlik/", not_=""),
-     "en": dict(sec="event", on="/en/event/", not_="Talk titles are given in the language in which they were delivered.")}
+L = {"tr": dict(sec="etkinlik", on="/etkinlik/", ad="Davetli Konuşmalar & Etkinlikler", ust="/yayinlar/#konusmalar", ozet="Özet"),
+     "en": dict(sec="event", on="/en/event/", ad="Invited Talks & Events", ust="/en/publications/#konusmalar", ozet="Summary")}
 
 def oku(lang):
     t = open(os.path.join(BURA, f"talks_{lang}.md"), encoding="utf-8").read()
@@ -50,12 +51,16 @@ def liste(lang):
 def sayfalar(site, lang):
     x = L[lang]; kok = os.path.join(site, "content", lang, x["sec"]); j = lambda s: json.dumps(s, ensure_ascii=False)
     shutil.rmtree(kok, ignore_errors=True); os.makedirs(kok)
-    open(os.path.join(kok, "_index.md"), "w", encoding="utf-8").write('---\ntitle: "-"\nbuild:\n  render: never\n  list: never\n---\n')
-    for e in oku(lang):
+    open(os.path.join(kok, "_index.md"), "w", encoding="utf-8").write(
+        f"---\ntitle: {j(x['ad'])}\nkirinti: {j(x['ust'])}\nbuild:\n  render: never\n  list: never\n---\n")
+    assert set(OZET) == {k[0] for k in KAYIT}, "etkinlik_ozet.py ile KAYIT aynı etkinlikleri içermiyor"
+    for e, tr in zip(oku(lang), oku("tr")):
+        oz = OZET[e["ad"]][0 if lang == "tr" else 1].strip()
+        ozgun = tr["baslik"] if tr["baslik"] != e["baslik"] else ""  # İngilizce sayfada konuşmanın özgün (Türkçe) adı
         d = os.path.join(kok, e["ad"]); os.makedirs(d)
-        ac = f"Mete Han Arıtürk, {e['baslik']}. {e['etkinlik']}, {e['tarih']}."
+        ac = " ".join(oz.split("\n\n")[0].split())
         if len(ac) > 158: ac = ac[:158].rsplit(" ", 1)[0].rstrip(",;:.") + "…"
         with open(os.path.join(d, "index.md"), "w", encoding="utf-8") as f:
             f.write(f"---\ntitle: {j(e['baslik'])}\ndescription: {j(ac)}\ntranslationKey: etkinlik-{e['ad']}\ntype: etkinlik\ndate: {e['iso']}\n"
                     f"show_date: false\nreading_time: false\nshare: false\netkinlik: {j(e['etkinlik'])}\ntarih: {j(e['tarih'])}\nkonu: {j(e['konu'])}\nyer: {j(e['yer'])}\n"
-                    f"belge: {str(e['ad'] in BELGE).lower()}\n---\n")
+                    f"belge: {str(e['ad'] in BELGE).lower()}\nozgun: {j(ozgun)}\n---\n\n{oz}\n")

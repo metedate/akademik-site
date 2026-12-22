@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-12-22
 description: "Artificial intelligence (AI) systems are increasingly involved in decisions with ethical consequences. Existing approaches to Moral AI include bottom-up…"
 translationKey: yayin-wmde-omelas
 title: "Human-Weighted Ethical Pluralism in AI Decision Support: Introducing the Weighted Meta-Decision Engine (WMDE) through the Omelas Dilemma"
@@ -11,11 +12,12 @@ publication_types: ["article-journal"]
 publication:
   name: "AI and Ethics"
   volume: "6"
+  issue: "5"
   pages: "Article 513"
 tags:
   - "Article"
 featured: true
-apa: "Göçen, A., Arıtürk, M. H., & Alhanahnah, M. (2026). Human-Weighted Ethical Pluralism in AI Decision Support: Introducing the Weighted Meta-Decision Engine (WMDE) through the Omelas Dilemma. <i>AI and Ethics</i>, <i>6</i>, Article 513. https://doi.org/10.1007/s43681-026-01356-0"
+apa: "Göçen, A., Arıtürk, M. H., & Alhanahnah, M. (2026). Human-weighted ethical pluralism in AI decision support: Introducing the Weighted Meta-Decision Engine (WMDE) through the Omelas dilemma. <i>AI and Ethics</i>, <i>6</i>(5), Article 513. https://doi.org/10.1007/s43681-026-01356-0"
 scholar:
   - ["citation_title", "Human-Weighted Ethical Pluralism in AI Decision Support: Introducing the Weighted Meta-Decision Engine (WMDE) through the Omelas Dilemma"]
   - ["citation_author", "Göçen, Ahmet"]
@@ -24,14 +26,10 @@ scholar:
   - ["citation_publication_date", "2026"]
   - ["citation_journal_title", "AI and Ethics"]
   - ["citation_volume", "6"]
+  - ["citation_issue", "5"]
   - ["citation_doi", "10.1007/s43681-026-01356-0"]
-  - ["citation_pdf_url", "https://metehanariturk.com/yayin/wmde-omelas.pdf"]
-ld_lang: en
-ld_authors:
-  - "Ahmet Göçen"
-  - "Mete Han Arıtürk"
-  - "Mohannad Alhanahnah"
-ld_doi: "10.1007/s43681-026-01356-0"
+  - ["citation_pdf_url", "https://metehanariturk.com/en/publications/wmde-omelas/wmde-omelas.pdf"]
+ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"Human-Weighted Ethical Pluralism in AI Decision Support: Introducing the Weighted Meta-Decision Engine (WMDE) through the Omelas Dilemma\", \"headline\": \"Human-Weighted Ethical Pluralism in AI Decision Support: Introducing the Weighted Meta-Decision Engine (WMDE) through the Omelas Dilemma\", \"datePublished\": \"2026\", \"inLanguage\": \"en\", \"sameAs\": \"https://doi.org/10.1007/s43681-026-01356-0\", \"author\": [{\"@type\": \"Person\", \"name\": \"Ahmet Göçen\"}, {\"@type\": \"Person\", \"name\": \"Mete Han Arıtürk\"}, {\"@type\": \"Person\", \"name\": \"Mohannad Alhanahnah\"}], \"isPartOf\": {\"@type\": \"PublicationIssue\", \"issueNumber\": \"5\", \"isPartOf\": {\"@type\": \"PublicationVolume\", \"volumeNumber\": \"6\", \"isPartOf\": {\"@type\": \"Periodical\", \"name\": \"AI and Ethics\"}}}}"
 links:
   - type: doi
     url: https://doi.org/10.1007/s43681-026-01356-0
@@ -39,7 +37,7 @@ links:
     url: https://link.springer.com/article/10.1007/s43681-026-01356-0
     label: "Journal Page"
   - type: pdf
-    url: /yayin/wmde-omelas.pdf
+    url: /en/publications/wmde-omelas/wmde-omelas.pdf
 ---
 
 **Indexed in:** INSPEC, DBLP, EBSCO, ProQuest, Norwegian Register for Scientific Journals
@@ -50,4 +48,10 @@ Artificial intelligence (AI) systems are increasingly involved in decisions with
 
 *Keywords:* AI ethics · Ethical theories · Human–AI decision support · Normative pluralism · Weighted decision making · Weighted meta-decision engine · WMDE
 
-[Download PDF](/yayin/wmde-omelas.pdf)
+## Özet
+
+Yapay zekâ (YZ) sistemleri, etik sonuçları olan kararlara giderek daha fazla dâhil oluyor. Ahlaki yapay zekâ için önerilen yaklaşımlar arasında aşağıdan yukarıya ahlaki öğrenme, kuram yönlendirmeli istemler, çoğulcu melez mimariler ve birden çok etik kuramın çıktısını birleştiren yöntemler var. Farklı etik kuramlar farklı eylemler önerdiğinde ise bir soru açıkta kalıyor. Hangi kuramın daha fazla ahlaki yetki taşıyacağına YZ sistemi ya da geliştiricisi karar vermeden, kuramların göreli ağırlığı nasıl belirlenebilir? Bu kavramsal makale soruya Ağırlıklı Meta-Karar Motoru (WMDE) ile cevap veriyor. İnsanın yönettiği ve YZ’nin destek verdiği bu prosedür, ilgili etik kuramların seçilmesini, her kurama özgü YZ önerilerinin üretilmesini, önerilerin değerlendirilmesini ve insanların verdiği ağırlıklarla birleştirilmesini birbirinden ayırıyor. WMDE’yi Ursula K. Le Guin’in Omelas’ı Bırakıp Gidenler ikilemi ve kaydedilmiş yedi büyük dil modeli çıktısı üzerinde gösteriyoruz. Çıktıların ikisi KAL, beşi BIRAKIP GİT öneriyor. Varsayımsal bir örnekte insanların verdiği destek, iki KAL önerisine toplam ağırlığın %60’ını, beş BIRAKIP GİT önerisine ise %40’ını kazandırıyor. Son öneri böylece kuramların sayılmasına değil, YZ’nin ürettiği somut etik argümanların insanlarca değerlendirilmesine dayanıyor. Çerçeve özerk bir ahlaki otorite olarak değil, karar desteği için tasarlandı.
+
+*Anahtar Kelimeler:* Yapay zekâ etiği · Etik kuramlar · İnsan–YZ karar desteği · Normatif çoğulculuk · Ağırlıklı karar verme · Ağırlıklı meta-karar motoru · WMDE
+
+[Download PDF](/en/publications/wmde-omelas/wmde-omelas.pdf)

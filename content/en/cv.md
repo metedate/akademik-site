@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-12-22
 description: "CV of Mete Han Arıtürk: education, academic positions, supervised theses, teaching, conference papers and talks. Available as a PDF."
 translationKey: ozgecmis
 title: "CV"
@@ -18,7 +19,7 @@ sections:
     content:
       title: "Languages"
       text: |-
-        **English:** YDS 96.25 (2022)<br>**German:** Academic Reading Proficiency (Six Semesters of Language Study)<br>**Latin:** Basic (Two Semesters of Language Study)
+        **English:** 96.25/100 in YDS, the National Foreign Language Exam of Türkiye (2022)<br>**German:** Academic Reading Proficiency (Six Semesters of Language Study)<br>**Latin:** Basic (Two Semesters of Language Study)
   - block: markdown
     id: ayrintili
     content:
@@ -43,7 +44,7 @@ sections:
         - Visiting Scholar, Batumi Shota Rustaveli State University, Department of Philosophy and Library, Batumi, Georgia (2021)
         - Visiting Scholar, Ruhr-Universität Bochum, Forschungszentrum für Klassische Deutsche Philosophie / Hegel-Archiv, Bochum, Germany (2018)
         - Visiting Scholar, Universität Stuttgart, Institut für Philosophie, Stuttgart, Germany (2018)
-        - Visiting Scholar, KU Leuven, Belgium (2015)
+        - Invited Participant, Immunity and Modernity: Picturing Threat and Protection Conference, KU Leuven, Belgium (2015)
         - Paper Presentation, 23rd Days of Frane Petrić, The Man-Made World Symposium, Cres, Croatia (2014)
 
         </details>
@@ -67,7 +68,7 @@ sections:
 
         - Undergraduate: Philosophy of Being; Utopias and Dystopias in Philosophy; Technology and Philosophy; Political Philosophy; History of Ancient Philosophy I–II; Text Reading and Comprehension I–II; Philosophical Texts II; Philosophy Seminar I–II; Graduation Project I–II
         - Teacher Education: Philosophy of Education; Anthropology of Education; Special Teaching Methods; Teaching Practice
-        - Graduate: Scientific Research Methods and Publication Ethics; Specialisation Course; Seminar; Research Methods and Publication Ethics in Social Sciences (PhD)
+        - Graduate: Scientific Research Methods and Publication Ethics; Supervised Research (Uzmanlık Alan Dersi); Seminar; Research Methods and Publication Ethics in Social Sciences (PhD)
 
         </details>
         <details class="cv-detay"><summary>Conference Papers</summary>
@@ -89,28 +90,28 @@ sections:
         </details>
         <details class="cv-detay"><summary>Talks, Seminars and Workshops</summary>
 
-        - Çocuk ve Toplum: Çocuk, Politika ve Hukuk, Workshop on 100 Years of Childhood, Sakarya University (2026) — Workshop
-        - P4C ile Düşünen Sınıflar, In-Service Training Seminar for Preschool Teachers, Afyonkarahisar Provincial Directorate of National Education (2026) — Seminar
-        - Mutlak Ötekiden Trajik Öncüye: Honneth'in Hobbes Okumasında Conatus ve Tanınma Diyalektiği, Political Philosophy Days 6: Our Age and Thomas Hobbes, MSGSÜ and Istanbul University (2026) — Talk
-        - Yapay Zekâ, Etik ve Felsefeye Düşen Görev, 14th Medical Informatics Congress, Izmir University of Economics (2023) — Panel
-        - Toplum Sözleşmesi Kuramının Dünü ve Bugünü, Faculty of Science and Letters, Afyon Kocatepe University (2023) — Lecture
-        - Felsefede Yeni Yaklaşımlar, Career Office, Dokuz Eylül University (2023) — Talk
+        - Child and Society: The Child, Politics and Law, Workshop on 100 Years of Childhood, Sakarya University (2026) — Workshop
+        - Thinking Classrooms with P4C, In-Service Training Seminar for Preschool Teachers, Afyonkarahisar Provincial Directorate of National Education (2026) — Seminar
+        - From Absolute Other to Tragic Precursor: The Dialectic of Conatus and Recognition in Honneth's Reading of Hobbes, Political Philosophy Days 6: Our Age and Thomas Hobbes, MSGSÜ and Istanbul University (2026) — Talk
+        - Artificial Intelligence, Ethics and the Task of Philosophy, 14th Medical Informatics Congress, Izmir University of Economics (2023) — Panel
+        - Social Contract Theory: Past and Present, Faculty of Science and Letters, Afyon Kocatepe University (2023) — Lecture
+        - New Approaches in Philosophy, Career Office, Dokuz Eylül University (2023) — Talk
         - Social Media in the Context of the Relationship between Democracy and Technology, Yale Global Justice Program Annual Conference "Justice and Technology" (online) (2022) — Talk
-        - Toplumsal Patolojiler ve Sayılmama Deneyimleri Işığında Tanınma, 10th Izmir Philosophy Days (2022) — Talk
-        - Teknoloji Felsefesi: Temel Problemler ve Tartışmalar, Conatus Academy (2022) — Seminar
-        - Antikçağdan Günümüze Politika Felsefesi, Aegean University of the Third Age (2022) — Talk
-        - Joel Feinberg'in Nowheresville'i Üzerinden Bir Adalet Tartışması, Karşıyaka University of the Third Age (2022) — Talk
+        - Recognition in the Light of Social Pathologies and Experiences of Disregard, 10th Izmir Philosophy Days (2022) — Talk
+        - Philosophy of Technology: Basic Problems and Debates, Conatus Academy (2022) — Seminar
+        - Political Philosophy from Antiquity to the Present, Aegean University of the Third Age (2022) — Talk
+        - A Discussion of Justice through Joel Feinberg's Nowheresville, Karşıyaka University of the Third Age (2022) — Talk
         - Hegelian Roots of Axel Honneth's Theory of Recognition, Problems of Modern Philosophy, Batumi Shota Rustaveli State University (online) (2021) — Talk
-        - Öznelerarasılık Bağlamında Axel Honneth'in Tanınma Kuramı, 9th Izmir Philosophy Days (2021) — Talk
-        - Axel Honneth'in Tanınma Teorisi ve Hegelci Kökenleri, Department of Philosophy, Dokuz Eylül University (online) (2021) — Seminar
-        - Hayata Felsefeyle Bakmak, TED Izmir College (2019) — Talk
-        - Machiavelli'nin Politika Felsefesinde Güvenlik ve Özgürlük Dikotomisi, 2nd Aeneas Art and Philosophy Days (2018) — Talk
-        - İnsan Hakları Bildirgesi'nin Felsefi Temelleri, Tevfik Fikret Schools (2018) — Workshop
-        - Meslek Etiği, State Hydraulic Works, 2nd Regional Directorate (2016) — Talk
-        - Bir Masalla Düşünmek: Omelas'ı Bırakıp Gidenler, 82nd Language Festival (2014) — Talk
-        - Machiavelli'de Virtù Kavramı, MA Seminars, Dokuz Eylül University (2014) — Seminar
+        - Axel Honneth's Theory of Recognition in the Context of Intersubjectivity, 9th Izmir Philosophy Days (2021) — Talk
+        - Axel Honneth's Theory of Recognition and Its Hegelian Origins, Department of Philosophy, Dokuz Eylül University (online) (2021) — Seminar
+        - Looking at Life with Philosophy, TED Izmir College (2019) — Talk
+        - The Dichotomy of Security and Freedom in Machiavelli's Political Philosophy, 2nd Aeneas Art and Philosophy Days (2018) — Talk
+        - The Philosophical Foundations of the Universal Declaration of Human Rights, Tevfik Fikret Schools (2018) — Workshop
+        - Professional Ethics, State Hydraulic Works, 2nd Regional Directorate (2016) — Talk
+        - Thinking with a Tale: The Ones Who Walk Away from Omelas, 82nd Turkish Language Day (2014) — Talk
+        - The Concept of Virtù in Machiavelli, MA Seminars, Dokuz Eylül University (2014) — Seminar
 
-        Talk titles are given in the language in which they were delivered. Details are on the [Academic Work](/en/publications/#konusmalar) page.
+        Details are on the [Academic Work](/en/publications/#konusmalar) page.
 
         </details>
     design:

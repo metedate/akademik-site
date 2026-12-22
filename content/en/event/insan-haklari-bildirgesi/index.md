@@ -1,6 +1,7 @@
 ---
-title: "İnsan Hakları Bildirgesi'nin Felsefi Temelleri"
-description: "Mete Han Arıtürk, İnsan Hakları Bildirgesi'nin Felsefi Temelleri. Workshop, Tevfik Fikret Schools, 11 December 2018."
+lastmod: 2026-12-22
+title: "The Philosophical Foundations of the Universal Declaration of Human Rights"
+description: "In this interactive philosophy workshop, prepared for Human Rights Day, sixth-grade students of Tevfik Fikret Schools in Izmir discussed the philosophical…"
 translationKey: etkinlik-insan-haklari-bildirgesi
 type: etkinlik
 date: 2018-12-11
@@ -12,4 +13,7 @@ tarih: "11 December 2018"
 konu: "Human Rights Day"
 yer: "Multipurpose Hall"
 belge: false
+ozgun: "İnsan Hakları Bildirgesi'nin Felsefi Temelleri"
 ---
+
+In this interactive philosophy workshop, prepared for Human Rights Day, sixth-grade students of Tevfik Fikret Schools in Izmir discussed the philosophical ideas behind the Universal Declaration of Human Rights.

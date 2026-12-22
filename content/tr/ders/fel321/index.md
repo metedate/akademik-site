@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-12-22
 title: "Felsefede Ütopyalar ve Distopyalar"
 description: "FEL321 (SD307) Felsefede Ütopyalar ve Distopyalar: Afyon Kocatepe Üniversitesi Felsefe Bölümü'nde Mete Han Arıtürk'ün verdiği dersin izlencesi, kaynakları ve ders notları."
 translationKey: ders-fel321
@@ -40,7 +41,7 @@ Bu dersi başarıyla tamamlayan öğrenci:
 | 1 | Ütopya ve distopya kavramlarına giriş: terminoloji (ou-topos / eu-topos), ideal toplum fikri ve ütopyacılığın biçimleri (edebî ütopya, ütopyacı pratik, ütopyacı toplumsal kuram). |
 | 2 | Ütopya ve distopyanın tarihsel çerçevesi: Rönesans ve modernite bağlamı; ütopya–ideoloji ilişkisi, ütopyacılık ve anti-ütopyacılık; distopyanın ütopyayla ilişkisi. |
 | 3 | The Matrix I – Gerçeklik ve epistemolojik şüphe: Descartes’ın kötü cini ve kavanozdaki beyin, Platon’un Mağara Alegorisi, Baudrillard ve simülakr, Cypher’ın tercihi ve Nozick’in deneyim makinesi. |
-| 4 | The Matrix II – Özgürlük, otonomi ve iktidar: determinizm ve ahlaki otonomi (Kant), Zizek’in “büyük Öteki” okuması, başarısız ilk Matrix ütopyası, modernite eleştirisi ve devrimin sınırları. |
+| 4 | The Matrix II – Özgürlük, otonomi ve iktidar: determinizm ve ahlaki otonomi (Kant), Žižek’in “büyük Öteki” okuması, başarısız ilk Matrix ütopyası, modernite eleştirisi ve devrimin sınırları. |
 | 5 | Bulut Atlası I – Anlatı yapısı ve tarih felsefesi: iç içe geçmiş altı anlatı; ilerlemeci tarih anlayışının eleştirisi (Popper, Foucault); Nietzsche’nin bengi dönüşü ve döngüsel tarih. |
 | 6 | Bulut Atlası II – İktidar, insan doğası ve direniş: güç istenci ve yırtıcılık; Hobbes–Rousseau doğa durumu bağlamında Moriori ve Maori; Nea So Copros distopyası; özgeci ütopya olasılığı. |
 | 7 | Platon’un Devlet’i I – Adalet sorunu, ruh–devlet analojisi, ideal devletin sınıfsal yapısı, koruyucuların eğitimi, mülkiyet ve aile ortaklığı. |
@@ -81,7 +82,7 @@ Bu dersi başarıyla tamamlayan öğrenci:
 <div class="np-ust"><p class="np-baslik" id="np-ad"></p><button type="button" class="np-kapat" aria-label="Kapat">&times;</button></div>
 <p class="np-bilgi"><strong>Notlar yalnız AKÜ öğrencilerine açık</strong><br>Okul e-posta adresinizi yazın, gelen 6 haneli kodla bu dersin notlarını açın.</p>
 <form id="f1" class="np-satir">
-<input id="ep" type="email" required autocomplete="email" placeholder="ad.soyad@usr.aku.edu.tr" aria-label="Okul E-posta Adresiniz">
+<input id="ep" type="email" required autocomplete="email" placeholder="ad.soyad&#64;usr.aku.edu.tr" aria-label="Okul E-posta Adresiniz">
 <button type="submit">Kod Gönder</button>
 </form>
 <form id="f2" class="np-satir" style="display:none">

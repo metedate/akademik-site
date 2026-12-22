@@ -66,15 +66,24 @@ DIL = [0] * 5; TUR = [0] * 7
 for a in APAS:
     DIL[dil(a)] += 1; TUR[tur(a)] += 1
 PAL = ["#60a5fa", "#f59e0b", "#34d399", "#f472b6", "#a78bfa", "#ef4444", "#eab308", "#22d3ee", "#94a3b8"]
+def yuzde(x, tr): return f"%{x:.0f}" if tr else f"{x:.0f}%"
 PAL8 = ["#ef4444", "#f59e0b", "#eab308", "#34d399", "#60a5fa", "#a78bfa", "#f472b6", "#94a3b8"]
-def pasta(baslik, adlar, sayilar, PAL=PAL):
+def pasta(baslik, adlar, sayilar, PAL=PAL, tr=True):
     tot = sum(sayilar); acc = 0; seg = []
     for i, n in enumerate(sayilar):
         if not n: continue
         seg.append(f"{PAL[i]} {acc/tot*360:.1f}deg {(acc+n)/tot*360:.1f}deg"); acc += n
-    leg = "".join(f'<li><i style="background:{PAL[i]}"></i>{adlar[i]} <b>{n}</b> <span>(%{n/tot*100:.0f})</span></li>' for i, n in enumerate(sayilar) if n)
+    leg = "".join(f'<li><i style="background:{PAL[i]}"></i>{adlar[i]} <b>{n}</b> <span>({yuzde(n/tot*100, tr)})</span></li>' for i, n in enumerate(sayilar) if n)
     return f'<figure class="cit-pie"><div class="d" style="background:conic-gradient({", ".join(seg)})"><span>{tot}</span></div><figcaption><strong>{baslik}</strong><ul>{leg}</ul></figcaption></figure>'
 
+# Tam metnine ulaşılamayan yayınlar: belge, atıf sayfasının değil dizin kaydının görüntüsü
+DIZIN = set("A015 A017 A019 A021 A025 A031 A038 A053 A072 A076 A081 A083 A084 A090 A091 A093 A101 A111 A114".split())
+# Künyedeki adresi açılmayan yayınların çalışan adresi
+YENI = {"https://doi.org/10.18491/beytulhikme.1950": "https://isamveri.org/pdfdrg/G00008/2022_3/2022_3_CENGIZ_GOKALP.pdf",
+        "https://doi.org/10.21798/kadem.2020162323": "https://dergipark.org.tr/tr/pub/kademkad/article/879821",
+        # Alan adı kapanmış siteler: bağlantı verilmez, atıf sayfasının PDF'i kalır
+        "https://www.tesadernegi.org/modern-oncesi-donem-ile-aydinlanma-doneminde-kadinlarin-politik-temsiline-iliskin-dusunceler.html": None,
+        "https://www.undv2019vietnam.com/Subtheme-01/en/33.pdf#page=1": None}
 STATS = dict(h=7, i10=5)
 # atıf alan eser -> yayın sayfası
 SLUG = dict(ayd="klu-ansiklopedi-maddeleri", mef="marcuse-mefisto", cf="cocukluk-felsefesi", hab="habermas-gadamer",
@@ -87,10 +96,10 @@ assert set(SLUG) == set(W) and set(SLUG.values()) <= SLUGS
 T = {
  "tr": dict(slug="atiflar", title="Atıflar", lead="Yayınlarıma yapılan atıfları yıllara göre burada topluyorum. Her künyenin altında hangi çalışmama atıf yapıldığı yazıyor. Liste Aralık 2026 itibarıyladır.",
             s=["Toplam Atıf", "h-indeksi", "i10-indeksi", "Atıf Alan Çalışma", "Atıf Yapan Yayın"], peryear="Yıllara Göre Atıflar",
-            cited="Atıf Yapılan Çalışma", pdf="Atıf Sayfası (PDF)", src="Kaynak", dist="Atıf Yapan Yayınların Dağılımı", bylang="Dile Göre", bytype="Türe Göre", bynit="Niteliğe Göre", bywork="En Çok Atıf Alan Çalışmalar", rest="Diğer {} Çalışma", n=lambda c: f"{c} atıf"),
+            cited="Atıf Yapılan Çalışma", pdf="Atıf Sayfası (PDF)", dizin="SOBİAD Dizin Kaydı (PDF)", src="Kaynak", dist="Atıf Yapan Yayınların Dağılımı", bylang="Dile Göre", bytype="Türe Göre", bynit="Niteliğe Göre", bywork="En Çok Atıf Alan Çalışmalar", rest="Diğer {} Çalışma", n=lambda c: f"{c} atıf"),
  "en": dict(slug="citations", title="Citations", lead="This page lists the works that cite my publications, grouped by year. Under each reference you can see which of my works it cites. The list is current as of December 2026.",
             s=["Total Citations", "h-index", "i10-index", "Cited Works", "Citing Publications"], peryear="Citations by Year",
-            cited="Cites", pdf="Citing Pages (PDF)", src="Source", dist="Citing Publications at a Glance", bylang="By Language", bytype="By Type", bynit="By Index and Type", bywork="Most Cited Works", rest="{} Other Works", n=lambda c: f"{c} citation" + ("" if c == 1 else "s")),
+            cited="Cites", pdf="Citing Pages (PDF)", dizin="SOBİAD Index Record (PDF)", src="Source", dist="Citing Publications at a Glance", bylang="By Language", bytype="By Type", bynit="By Index and Type", bywork="Most Cited Works", rest="{} Other Works", n=lambda c: f"{c} citation" + ("" if c == 1 else "s")),
 }
 CSS = """<style>
 .cit-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(9rem,1fr));gap:1rem;margin:1.5rem 0 2rem}
@@ -98,6 +107,7 @@ CSS = """<style>
 .cit-stats b{display:block;font-size:2rem;line-height:1.1}
 .cit-bars{margin:0 0 2.5rem}
 .cit-bars .row{display:grid;grid-template-columns:3.5rem minmax(0,1fr) 2.5rem;gap:.75rem;align-items:center;margin:.3rem 0}
+.cit-bars .row a{display:inline-block;padding:.15rem 0;line-height:1.5}
 .cit-bars .bar{height:.8rem;border-radius:.4rem;background:var(--color-primary-500,#3b82f6)}
 .cit-list{list-style:none;padding-left:0}
 .cit-list li{margin:0 0 1.1rem;padding-left:1.5rem;text-indent:-1.5rem;overflow-wrap:anywhere}
@@ -107,16 +117,17 @@ CSS = """<style>
 .cit-pie li{white-space:nowrap}
 .cit-pie{min-width:0}.cit-pie figcaption,.cit-pie ul{max-width:100%;min-width:0}.cit-pie li{max-width:100%}
 .cit-pie li a{text-decoration:none;color:inherit;font-weight:inherit;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.cit-pie li a{line-height:1.75rem}
 .cit-pie li a:hover{text-decoration:underline}
 .cit-pie .d{width:8.5rem;height:8.5rem;border-radius:50%;display:grid;place-items:center;flex:none;-webkit-mask:radial-gradient(circle,transparent 52%,#000 53%);mask:radial-gradient(circle,transparent 52%,#000 53%)}
 .cit-pie .d span{display:none}
 .cit-pie ul{list-style:none;padding:0;margin:.4rem 0 0;font-size:.92em}
-.cit-pie li{margin:.15rem 0;display:flex;align-items:center;gap:.45rem}
+.cit-pie li{margin:0;min-height:1.75rem;display:flex;align-items:center;gap:.45rem}
 .cit-pie li i{width:.75rem;height:.75rem;border-radius:.2rem;display:inline-block}
 .cit-pie li span{opacity:1}
 .cit-list .lnk{white-space:nowrap}
 .cit-list .lnk svg{display:inline-block!important;width:.95em!important;height:.95em!important;vertical-align:-.12em;margin:0 .25em 0 0!important}
-.cit-list .ln{display:block;text-indent:0;font-size:.9em;margin-top:.15rem}
+.cit-list .ln{display:block;text-indent:0;font-size:.9em;margin-top:.15rem;line-height:1.9}
 .cit-list .w{display:block;text-indent:0;font-size:.9em;opacity:.75;margin-top:.2rem}
 </style>"""
 for lang, t in T.items():
@@ -133,9 +144,9 @@ for lang, t in T.items():
     out.append(f'\n## {t["dist"]}\n')
     base = "/yayinlar/" if lang == "tr" else "/en/publications/"
     top = [(x, n) for x, n in WC if n >= 4]; rest = [n for x, n in WC if n < 4]
-    wn = [f'<a href="{base}{SLUG[x]}/" title="{html.escape(W[x])}">{html.escape(kisa(W[x]), quote=False)}</a>' for x, _ in top] + [t["rest"].format(len(rest))]
-    out.append('<div class="cit-pies">' + pasta(t["bylang"], *sirala(LANGS[lang], DIL)) + pasta(t["bytype"], *sirala(TYPES[lang], TUR))
-               + pasta(t["bywork"], wn, [n for _, n in top] + [sum(rest)]) + '</div>')
+    wn = [f'<a href="{base}{SLUG[x]}/" title="{html.escape(W[x])}" aria-label="{html.escape(kisa(W[x]) + ": " + W[x])}">{html.escape(kisa(W[x]), quote=False)}</a>' for x, _ in top] + [t["rest"].format(len(rest))]
+    out.append('<div class="cit-pies">' + pasta(t["bylang"], *sirala(LANGS[lang], DIL), tr=lang == "tr") + pasta(t["bytype"], *sirala(TYPES[lang], TUR), tr=lang == "tr")
+               + pasta(t["bywork"], wn, [n for _, n in top] + [sum(rest)], tr=lang == "tr") + '</div>')
     for y in sorted(years, reverse=True):
         out.append(f'\n## {y} ({t["n"](counts[y])}) {{#y{y}}}\n')
         out.append('<ul class="cit-list">')
@@ -148,10 +159,11 @@ for lang, t in T.items():
             mu = re.search(r"\s*(https?://\S+?)\.?$", ref)
             u = mu.group(1) if mu else SRC.get(nk(apa))
             if mu: ref = ref[:mu.start()].rstrip()
+            u = YENI.get(u, u)
             etiket = "DOI" if u and "doi.org/" in u else t["src"]
             ZN = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>'
             kay = f'<a class="lnk" href="{html.escape(u)}" target="_blank" rel="noopener">{ZN}{etiket}</a>' if u else ""
-            pdfs = [f'<a href="/atif/{k}.pdf" target="_blank" rel="noopener">{t["pdf"]}</a>' for k in ks[:1]]
+            pdfs = [f'<a href="/atif/{k}.pdf" target="_blank" rel="noopener">{t["dizin" if k in DIZIN else "pdf"]}</a>' for k in ks[:1]]
             parts = ([kay] if kay else []) + pdfs
             pdf = ('</span><span class="ln">' + " · ".join(parts)) if parts else ""
             out.append(f'<li>{linkify(ref)}<span class="w">{t["cited"]}: <em>{ws}</em>{pdf}</span></li>')

@@ -1,0 +1,13 @@
+{{/* Yerel blok: eğitim (data/…/authors/me.yaml içindeki education). Ana sayfanın sonunda durur. */}}
+{{ $profile := partial "functions/get_author_profile" (dict "slug" "me") }}
+<div class="egitim">
+  <h2 class="text-3xl font-bold text-gray-900 dark:text-white tracking-tight">{{ i18n "education" }}</h2>
+  <ul>
+    {{ range $profile.education }}
+    <li>
+      <span class="egitim-yil">{{ .year }}</span>
+      <span class="egitim-ad"><strong>{{ .degree }}</strong><span>{{ .institution }}</span></span>
+    </li>
+    {{ end }}
+  </ul>
+</div>
