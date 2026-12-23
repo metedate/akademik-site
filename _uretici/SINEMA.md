@@ -8,6 +8,12 @@
 
 Seçkideki 393 filmin tamamında Türkçe ve İngilizce özgün özet var. 19 film 10, 71 film 9, 303 film 8 puanlı. 23 Aralık 2026 itibarıyla iki dosyada toplam 786 metin bulunuyor. Sayıları yeniden hesaplarken IMDb kimliklerini karşılaştır. Özetlerde iki kısa cümleyle filmin başlangıcını ve ana çatışmayı anlat. Sonunu açıklama. Kişisel yorumları özetlerden ayrı tut.
 
+### 23 Aralık · Türkçe adlar ve aynı adlı filmler
+
+Kara Şahin Düştü, Ridley Scott’ın 2001 tarihli filmidir (tt0265086, 144 dakika). Önceki 1997 belgeselini (tt4330758) tekrar ekleme. IMDb kaydı, afiş bağlantısı, türler, iki özet ve sıra bilgisi doğru filme bağlandı. Seçkide 21 tür, 262 farklı yönetmen ve Ridley Scott’ın 7 filmi bulunuyor. Toplam 2.218 oy ve dağılımı değişmedi.
+
+The Yes Men (tt0379593, 2003) belgeselinin Gezici Festival programındaki adı Evet Efendim. Jim Carrey’nin oynadığı Yes Man (tt1068680, 2008) ayrı bir filmdir. Türkçe adlar düzenlenirken yalnızca duzeltmeler.json kullanılır. Yeni bir döküm elle girilen adları değiştirmemeli.
+
 ## Nerede çalışılır?
 
 | Dosya | İşlev |
@@ -36,7 +42,7 @@ Seçkideki 393 filmin tamamında Türkçe ve İngilizce özgün özet var. 19 fi
 
 ## İlk yayın ve kalan işler
 
-23 Aralık 2026 tarihli başlangıç denetiminde 2.218 eserden 394 film seçildi. 19 film 10, 72 film 9, 303 film 8 puan aldı. Bunlar ilk sürümün kontrol sayılarıdır. İstatistikleri arayüzde sabitleme. 21 tür ve 263 farklı yönetmen var. Bir film birden fazla türde sayılabilir ve birden fazla yönetmeni olabilir. Oyuncu verisi bu dökümde yer almıyor.
+23 Aralık 2026 tarihli başlangıç denetiminde 2.218 eserden 394 film seçildi. 19 film 10, 72 film 9, 303 film 8 puan aldı. Bunlar ilk sürümün kontrol sayılarıdır. İstatistikleri arayüzde sabitleme. İlk seçkide 21 tür ve 263 farklı yönetmen vardı. Bir film birden fazla türde sayılabilir ve birden fazla yönetmeni olabilir. Oyuncu verisi bu dökümde yer almıyor.
 
 - İlk 55 özet çiftine 23 Aralık’ta 9 puanlı 55 film daha eklendi. Ardından 8 puanlı 283 film için iki dilde 566 metin eklendi. Önceki 110 özet çifti korundu. Her filmde IMDb bağlantısı var. Kullanıcının 1bf02b8 sürümünde kesinleştirdiği iki giriş paragrafını koru. Özet yazmadan önce aynı adlı yapımlarda yılı ve IMDb kimliğini denetle. Afişlerin kullanım koşullarını ayrıca doğrula.
 - Afişler Cinemeta üzerinden dışarıdan yüklenir. Afiş yoksa başlık erişilebilir kalmalı. İzni doğrulanmış yerel kopya varsa `static/sinema/afis/tt….webp` konumuna kaydet ve `arsiv.json` içindeki isteğe bağlı `afisler` dizisine kimliği ekle. Kalıcı bir görsel kaynağına geçişte `assets/js/sinema.js` içindeki afiş adresini ve şablondaki kaynak satırını birlikte güncelle.
@@ -45,7 +51,7 @@ Seçkideki 393 filmin tamamında Türkçe ve İngilizce özgün özet var. 19 fi
 
 
 - Güncellenen özel önizlemede 393 afiş gömülü. Herkese açık depoda görsel kopyası yok. Dış kaynak Cinemeta, images.metahub.space. Küçük ve orta boylar birbirinin yedeğidir. İki istek de sonuçsuz kalırsa başlık gösterilir. Herhangi bir anda 393 uzak URL’nin tamamının çalışacağı garanti edilemez.
-- Türkçe adı boş olan ilk altı kimlik `tt4330758`, `tt1152758`, `tt11995650`, `tt37287335`, `tt0815241`, `tt0379593`. Bunların dışındaki yerel adların tümü tek tek denetlenmedi. Özetler IMDb metninin kopyası ya da çevirisi değildir. Film başlıkları için sayfa içi arama var, Pagefind'da tek tek film sayfaları oluşturulmaz.
+- 23 Aralık’ta altı Türkçe ad tamamlandı. 393 filmin her birinin Türkçe ad alanı dolu. Tüm yerel adlar tek tek denetlenmedi. Özetler IMDb metninin kopyası ya da çevirisi değildir. Film başlıkları için sayfa içi arama var, Pagefind'da tek tek film sayfaları oluşturulmaz.
 
 ## 23 Aralık teslim denetimi
 
