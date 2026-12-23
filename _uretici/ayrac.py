@@ -8,7 +8,8 @@
 #           "kunye": [["Yazan ve Çizen", "Art Spiegelman"], ...]}, "en": {aynı alanlar}}
 # Kendi sayfası: ayrac_yazi/KISA-AD.tr.md ve ayrac_yazi/KISA-AD.en.md. Dosya varsa kart /ayrac/KISA-AD/ sayfasını açar.
 # Yazı içinde görsel: ![sözlü karşılığı](dosya.jpg "üzerine gelince çıkan açıklama"). Art arda iki satırdaki görseller yan yana durur. Dar görselde genişlik piksel olarak eklenir: dosya.jpg#400. Yazının ilk satırına konan dosya.jpg#sag, ilk iki paragrafın sağında durur. Bütün görseller assets/ayrac/ içinde durur.
-# Dili olmayan kayıt o dilin sayfasında görünmez. Metinde Markdown kullanılabilir. En yeni kayıt en üstte durur.
+# Dili olmayan kayıt o dilin sayfasında görünmez. Metinde Markdown kullanılabilir.
+# Sıra karışıktır: en yeni kayıt başta durur, sonra türler dönüşümlü gelir, her türün içinde yeni olan öndedir (karistir). Yeni kaydı listenin başına ekle.
 import os, re, json, shutil, datetime
 BURA = os.path.dirname(os.path.abspath(__file__))
 TURLER = ("cizgiroman", "kitap", "film", "dizi", "anime", "oyun", "soz", "infografik", "not")
@@ -47,6 +48,21 @@ def denetle(site, veri):
                 assert os.path.exists(os.path.join(site, "assets/ayrac", gorsel)), f"Ayraç: {gorsel} assets/ayrac içinde yok"
                 assert k[dil].get("alt"), f"Ayraç: {ad} ({dil}) görselin sözlü karşılığı (alt) yok"
 
+def karistir(parcalar):
+    """Yeniden eskiye sıralı listeyi, aynı tür olabildiğince art arda gelmeyecek biçimde dizer. Aynı veri hep aynı sırayı verir."""
+    kalan = {}
+    for p in parcalar: kalan.setdefault(p["tur"], []).append(p)
+    son, sira = {t: i - len(kalan) for i, t in enumerate(kalan)}, []  # türün en son kullanıldığı yer, en eskisi önce gelir
+    while kalan:
+        toplam = sum(map(len, kalan.values()))
+        aday = [t for t in kalan if not sira or t != sira[-1]["tur"]] or list(kalan)
+        cok = [t for t in aday if 2 * len(kalan[t]) > toplam]  # sona yığılacak kadar çoksa öne alınır
+        t = cok[0] if cok else min(aday, key=son.get)
+        son[t] = len(sira)
+        sira.append(kalan[t].pop(0))
+        if not kalan[t]: del kalan[t]
+    return sira
+
 def yaz(site):
     veri = json.load(open(os.path.join(BURA, "ayrac_veri.json"), encoding="utf-8"))
     denetle(site, veri)
@@ -82,5 +98,5 @@ def yaz(site):
             parcalar.append({a: b for a, b in p.items() if a not in ("kunye", "kart_kapak")})
         if not parcalar: continue  # boş bölüm yayımlanmaz, menüye de girmez
         # menüde Sinema ile Özgeçmiş arasında
-        dosya(f"{K}/_index.md", dict(title=ad, **ortak, translationKey="ayrac", outputs=["HTML"], description=tanim, menus=dict(main=dict(name=ad, weight=38)), giris=giris, parcalar=parcalar))
+        dosya(f"{K}/_index.md", dict(title=ad, **ortak, translationKey="ayrac", outputs=["HTML"], description=tanim, menus=dict(main=dict(name=ad, weight=38)), giris=giris, parcalar=karistir(parcalar)))
     print("Ayraç:", len(veri), "parça,", sayfa, "yazı sayfası")
