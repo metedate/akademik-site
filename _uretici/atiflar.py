@@ -170,6 +170,8 @@ for lang, t in T.items():
             pdf = ('</span><span class="ln">' + " · ".join(parts)) if parts else ""
             out.append(f'<li>{linkify(ref)}<span class="w">{t["cited"]}: <em>{ws}</em>{pdf}</span></li>')
         out.append('</ul>')
+    if lang == "tr":
+        out.append('\n<p class="arsiv-baglanti"><a href="/arsiv/">Açık Arşiv</a></p>')
     p = os.path.join(SITE, f"content/{lang}/{t['slug']}/index.md")
     os.makedirs(os.path.dirname(p), exist_ok=True)
     open(p, "w", encoding="utf-8").write("\n".join(out) + "\n")

@@ -1,0 +1,15 @@
+{{ define "main" }}
+<div class="mx-auto flex max-w-screen-xl">
+  <article class="w-full break-words flex min-h-[calc(100vh-var(--navbar-height))] min-w-0 justify-center pb-8">
+    <main id="icerik" class="arsiv w-full min-w-0 max-w-6xl px-6 pt-4 md:px-12">
+      <h1>{{ .Title }}</h1>
+      <p>Bu sayfada yayınlarıma atıf yapan tezlerin tam metinleri bulunur. Tezler bana değil, adları yazılı araştırmacılara aittir.</p>
+      <ul class="arsiv-liste">
+        {{ range sort .RegularPages "Params.yazar" }}{{ $e := .Params.eser }}
+        <li>{{ .Params.yazar }} ({{ $e.yil }}). <a href="{{ .RelPermalink }}">{{ .Title }}</a>. {{ $e.tur }}, {{ $e.kurum }}. <a href="{{ .Params.pdf }}">PDF</a></li>{{ end }}
+      </ul>
+      <p class="arsiv-not">Hak sahibinin talebi hâlinde ilgili çalışma siteden kaldırılır. Bunun için <a href="/iletisim/">iletişim sayfasından</a> yazmanız yeterlidir.</p>
+    </main>
+  </article>
+</div>
+{{ end }}

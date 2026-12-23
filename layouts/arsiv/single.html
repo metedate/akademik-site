@@ -1,0 +1,28 @@
+{{ define "main" }}
+{{/* Açık Arşiv: yayınlarıma atıf yapan bir tezin sayfası. Veri _uretici/arsiv.py'den gelir. Site aramasına girmez (data-pagefind-body yok) */}}
+{{ $e := .Params.eser }}
+<div class="mx-auto flex max-w-screen-xl">
+  <article class="w-full break-words flex min-h-[calc(100vh-var(--navbar-height))] min-w-0 justify-center pb-8">
+    <main id="icerik" class="arsiv w-full min-w-0 max-w-6xl px-6 pt-4 md:px-12">
+      <p class="arsiv-ust"><a href="/arsiv/">Açık Arşiv</a></p>
+      <h1>{{ .Title }}</h1>
+      <p class="arsiv-yazar">{{ .Params.yazar }}</p>
+      <p class="arsiv-kunye">{{ $e.tur }}, {{ $e.kurum }}, {{ $e.birim }}, {{ $e.yil }}<br>YÖK Tez No. {{ $e.yok }}</p>
+      <p><a class="arsiv-pdf" href="{{ .Params.pdf }}">Tam Metin (PDF, {{ .Params.boy }})</a></p>
+      <section aria-labelledby="ozet"><h2 id="ozet">Özet</h2>
+        {{ range $e.ozet }}<p>{{ . }}</p>{{ end }}
+        <p><b>Anahtar Kelimeler:</b> {{ $e.anahtar }}</p>
+      </section>
+      <section aria-labelledby="abstract" lang="en"><h2 id="abstract">Abstract</h2>
+        <p class="arsiv-en">{{ $e.en }}</p>
+        {{ range $e.abstract }}<p>{{ . }}</p>{{ end }}
+        <p><b>Keywords:</b> {{ $e.keywords }}</p>
+      </section>
+      <section aria-labelledby="atif"><h2 id="atif">Atıf Yapılan Çalışma</h2>
+        <ul>{{ range $e.atif }}{{ with site.GetPage (printf "/yayinlar/%s" .) }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a> (Mete Han Arıtürk, {{ .Date.Year }})</li>{{ else }}{{ errorf "Açık Arşiv: %s yayını yok" . }}{{ end }}{{ end }}</ul>
+      </section>
+      <p class="arsiv-not">Hak sahibinin talebi hâlinde bu çalışma siteden kaldırılır. Bunun için <a href="/iletisim/">iletişim sayfasından</a> yazmanız yeterlidir.</p>
+    </main>
+  </article>
+</div>
+{{ end }}
