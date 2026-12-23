@@ -2,6 +2,12 @@
 
 Önce `git status --short`, `git log -1 --oneline -- .` ve `python3 -I _uretici/sinema_guncelle.py` çalıştır. Son commit için [dal geçmişi](https://github.com/metedate/akademik-site/commits/sinema-394/) ve [yayın dalını](https://github.com/metedate/akademik-site/commits/main/) karşılaştır. İlk taban 7bcf6a1, geliştirme dalı `sinema-394`. Yayın dalı `main` ve canlı alan adı [metehanariturk.com](https://metehanariturk.com/). Bir değişikliği önce kendi dalında denetle. Bu sayfa için kullanıcı testlerden sonra doğrudan yayını onayladı.
 
+## Güncel sıralama ve özetler
+
+İlk sürümden sonra süreye göre sıralama kaldırıldı. Açılışta Karışık seçilir. Diğer seçenekler Özgün ad (A–Z), En yeni, En eski ve IMDb ortalaması. Filmin süresi ayrıntıda kalır. Kişisel puana göre sıralama yok.
+
+İlk 55 çift özetin 19'u 10, 16'sı 9 ve 20'si 8 puanlı filmlere ait. Kalanlar 9 puanlı 56 ve 8 puanlı 283 film. Bir sonraki içerik kararında güncel veriyi yeniden say. Kısa olay özeti ve yazarın kişisel incelemesini ayrı tut.
+
 ## Nerede çalışılır?
 
 | Dosya | İşlev |
@@ -41,7 +47,7 @@
 
 - Hugo Extended 0.162.0 ve Pagefind ile üretim derlemesi geçti. Önceden var olan `.Site.Languages` uyarısı sürüyor. Ayrı dizinden derlemede content altında Sinema sayfası olmadan önceki 171 HTML yolunun tamamı korundu. İki ana sayfa ve iki Sinema çıktısı ilk tasarımdakiyle bayt düzeyinde eşleşti. Genel betikler değiştirilmedi.
 - Özel 03.08 dökümünde seçki farkı sıfır. İki kez aynı dosya, tek puan değişikliği, geri alma ve bir filmin eşiğin altına düşmesi sınandı. Değişiklikler yalnızca geçici kopyada yapıldı.
-- Derlenmiş sayfalarda iki dil için DOM testleri geçti. 30 karttan 394 benzersiz filme ilerleme, yeniden karışma, arama, yedi sıralama seçeneği, tür filtresi, puan, dil değiştirme, bağlantı, afiş hatası ve kapatınca odağın geri dönüşü sınandı. Chrome kontrollerinde 1440 px ekranda 1024 px içerik ve beş afiş, 1024 px ekranda 976 px içerik ve beş afiş, 390 px ekranda 342 px içerik ve iki afiş ölçüldü. Sayfada ve menüde yatay taşma yoktu. Enter ile Sin City açıldı, Türkçe ve İngilizcede 8/10 gösterildi, Escape odağı aynı filme döndürdü. Ekran görüntüleri özel teslimde tutuldu. Açık tema ve bütün uzak afişlerin tek tek çevrimiçi denetimi bu aşamada yapılmadı.
+- Derlenmiş sayfalarda iki dil için DOM testleri geçti. 30 karttan 394 benzersiz filme ilerleme, yeniden karışma, arama, ilk sürümdeki sıralama seçenekleri, tür filtresi, puan, dil değiştirme, bağlantı, afiş hatası ve kapatınca odağın geri dönüşü sınandı. Chrome kontrollerinde 1440 px ekranda 1024 px içerik ve beş afiş, 1024 px ekranda 976 px içerik ve beş afiş, 390 px ekranda 342 px içerik ve iki afiş ölçüldü. Sayfada ve menüde yatay taşma yoktu. Enter ile Sin City açıldı, Türkçe ve İngilizcede 8/10 gösterildi, Escape odağı aynı filme döndürdü. Ekran görüntüleri özel teslimde tutuldu. Açık tema ve bütün uzak afişlerin tek tek çevrimiçi denetimi bu aşamada yapılmadı.
 
 ## Derleme ve kabul denetimi
 
