@@ -1,5 +1,5 @@
-{{- /* Ayraç yazılarındaki görseller assets/ayrac/ içinden gelir. Tırnak içindeki başlık altyazı olur */ -}}
-{{- $r := resources.Get (printf "ayrac/%s" .Destination) -}}
+{{- /* Ayraç yazılarındaki görseller assets/ayrac/ içinden gelir. Tırnak içindeki başlık altyazı olur, # sonrası en büyük genişliktir (piksel) */ -}}
+{{- $d := split .Destination "#" -}}{{- $r := resources.Get (printf "ayrac/%s" (index $d 0)) -}}
 {{- if not $r }}{{ errorf "Ayraç: %s assets/ayrac içinde yok" .Destination }}{{ end -}}
 {{- $k := $r.Resize (printf "%dx webp q85" (math.Min $r.Width 1400 | int)) -}}
-<figure><img src="{{ $k.RelPermalink }}" width="{{ $k.Width }}" height="{{ $k.Height }}" alt="{{ .Text }}" loading="lazy">{{ with .Title }}<figcaption>{{ . }}</figcaption>{{ end }}</figure>
+<figure><img src="{{ $k.RelPermalink }}" width="{{ $k.Width }}" height="{{ $k.Height }}" alt="{{ .Text }}" loading="lazy"{{ if gt (len $d) 1 }} style="max-width: {{ index $d 1 | int }}px"{{ end }}>{{ with .Title }}<figcaption>{{ . }}</figcaption>{{ end }}</figure>

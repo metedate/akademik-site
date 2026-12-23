@@ -1,13 +1,13 @@
 # Ayraç bölümünü (TR /ayrac/, EN /en/bookmark/) ayrac_veri.json'dan üretir. arsiv.py çağırır, zincire ayrıca eklenmez.
 # Yeni parça: listeye bir kayıt ekle, zinciri çalıştır. Bölüm ve menü bağlantısı ilk kayıtla birlikte kendiliğinden açılır.
 #   {"id": "kisa-ad", "tarih": "2026-12-23", "tur": TURLER'den biri,
-#    "kapak": "dosya.jpg",       (çizgi roman, kitap, anime: kartta ve sayfada kapak)
+#    "kapak": "dosya.jpg",       (çizgi roman, kitap, anime: kartta ve sayfada kapak. Kartta başka kapak isteniyorsa tr ya da en içine "kart_kapak")
 #    "film": "tt0405094",        (yalnız film: afiş, ad ve yönetmen Sinema sayfasının verisinden gelir)
 #    "gorsel": "dosya.png",      (infografikte zorunlu. İki dilde ayrı görsel gerekiyorsa tr ve en içine yazılır)
 #    "tr": {"baslik": "", "alt_baslik": "Art Spiegelman, 1991", "metin": "karttaki kısa tanıtım", "kaynak": "", "alt": "görselin sözlü karşılığı",
 #           "kunye": [["Yazan ve Çizen", "Art Spiegelman"], ...]}, "en": {aynı alanlar}}
 # Kendi sayfası: ayrac_yazi/KISA-AD.tr.md ve ayrac_yazi/KISA-AD.en.md. Dosya varsa kart /ayrac/KISA-AD/ sayfasını açar.
-# Yazı içinde görsel: ![sözlü karşılığı](dosya.jpg "altyazı"). Bütün görseller assets/ayrac/ içinde durur.
+# Yazı içinde görsel: ![sözlü karşılığı](dosya.jpg "altyazı"). Dar görselde genişlik piksel olarak eklenir: dosya.jpg#400. Bütün görseller assets/ayrac/ içinde durur.
 # Dili olmayan kayıt o dilin sayfasında görünmez. Metinde Markdown kullanılabilir. En yeni kayıt en üstte durur.
 import os, re, json, shutil, datetime
 BURA = os.path.dirname(os.path.abspath(__file__))
@@ -40,6 +40,7 @@ def denetle(site, veri):
             assert k["tur"] == "infografik" or k[dil].get("metin"), f"Ayraç: {ad} ({dil}) metni boş"
             assert k["tur"] != "soz" or k[dil].get("kaynak"), f"Ayraç: {ad} ({dil}) sözün kaynağı yok"
             assert k.get("film") or k["tur"] in ("soz", "not") or k[dil].get("baslik"), f"Ayraç: {ad} ({dil}) başlığı yok"
+            assert not k[dil].get("kart_kapak") or os.path.exists(os.path.join(site, "assets/ayrac", k[dil]["kart_kapak"])), f"Ayraç: {ad} ({dil}) kart kapağı assets/ayrac içinde yok"
             gorsel = k[dil].get("gorsel") or k.get("gorsel")
             assert gorsel or k["tur"] != "infografik", f"Ayraç: {ad} ({dil}) görseli yok"
             if gorsel:
@@ -77,7 +78,8 @@ def yaz(site):
                 dosya(f"{K}/{k['id']}/index.md", dict(title=p["baslik"], **ortak, translationKey="ayrac-" + k["id"], description=duz, parca=p),
                       "\n" + open(yazi, encoding="utf-8").read().strip() + "\n")
                 p = p | dict(sayfa=True); sayfa += 1
-            parcalar.append({a: b for a, b in p.items() if a != "kunye"})
+            if p.get("kart_kapak"): p = p | dict(kapak=p["kart_kapak"])
+            parcalar.append({a: b for a, b in p.items() if a not in ("kunye", "kart_kapak")})
         if not parcalar: continue  # boş bölüm yayımlanmaz, menüye de girmez
         # menüde Sinema ile Özgeçmiş arasında
         dosya(f"{K}/_index.md", dict(title=ad, **ortak, translationKey="ayrac", outputs=["HTML"], description=tanim, menus=dict(main=dict(name=ad, weight=38)), giris=giris, parcalar=parcalar))
