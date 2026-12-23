@@ -2,7 +2,7 @@
 {{/* Ayraç: kısa sözler, film notları, infografikler, küçük yazılar. Veri _uretici/ayrac.py'den gelir */}}
 {{ $tr := eq .Lang "tr" }}
 {{ $adlar := partial "ayrac-tur.html" . }}
-{{ $cogul := cond $tr (dict "cizgiroman" "Çizgi Romanlar" "kitap" "Kitaplar" "film" "Filmler" "dizi" "Diziler" "anime" "Animeler" "soz" "Sözler" "infografik" "İnfografikler" "not" "Notlar") (dict "cizgiroman" "Graphic Novels" "kitap" "Books" "film" "Films" "dizi" "TV Series" "anime" "Anime" "soz" "Quotations" "infografik" "Infographics" "not" "Notes") }}
+{{ $cogul := cond $tr (dict "cizgiroman" "Çizgi Romanlar" "kitap" "Kitaplar" "film" "Filmler" "dizi" "Diziler" "anime" "Animeler" "oyun" "Oyunlar" "soz" "Sözler" "infografik" "İnfografikler" "not" "Notlar") (dict "cizgiroman" "Graphic Novels" "kitap" "Books" "film" "Films" "dizi" "TV Series" "anime" "Anime" "oyun" "Video Games" "soz" "Quotations" "infografik" "Infographics" "not" "Notes") }}
 {{ $turler := slice }}{{ range .Params.parcalar }}{{ $turler = $turler | append .tur }}{{ end }}{{ $turler = uniq $turler }}
 <main id="icerik" class="ayrac w-full min-w-0" data-pagefind-body>
   <h1>{{ .Title }}</h1>
@@ -10,7 +10,7 @@
   {{ if and (gt (len $turler) 1) (gt (len .Params.parcalar) 3) }}
   <div class="ayrac-suz" role="group" aria-label="{{ if $tr }}Türe göre göster{{ else }}Show by type{{ end }}" data-pagefind-ignore hidden>
     <button type="button" data-tur="" aria-pressed="true">{{ if $tr }}Hepsi{{ else }}All{{ end }}</button>
-    {{ range slice "cizgiroman" "kitap" "film" "dizi" "anime" "soz" "infografik" "not" }}{{ if in $turler . }}<button type="button" data-tur="{{ . }}" aria-pressed="false">{{ index $cogul . }}</button>{{ end }}{{ end }}
+    {{ range slice "cizgiroman" "kitap" "film" "dizi" "anime" "oyun" "soz" "infografik" "not" }}{{ if in $turler . }}<button type="button" data-tur="{{ . }}" aria-pressed="false">{{ index $cogul . }}</button>{{ end }}{{ end }}
   </div>
   {{ end }}
   <div class="ayrac-liste">

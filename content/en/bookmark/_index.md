@@ -7,8 +7,8 @@ reading_time: false
 share: false
 translationKey: "ayrac"
 outputs: ["HTML"]
-description: "Comics, books, films, series, anime, quotations and infographics that Mete Han Arıtürk has set aside to come back to."
+description: "Comics, books, films, series, anime, games and quotations that Mete Han Arıtürk has set aside to come back to."
 menus: {"main": {"name": "Bookmark", "weight": 38}}
-giris: "A bookmark goes between the pages so that we don't lose a place we want to come back to. This is where I keep the comics, books, films, quotations and infographics I want to return to."
-parcalar: [{"id": "pluribus", "tur": "dizi", "kapak": "pluribus-afis.jpg", "baslik": "Pluribus", "alt_baslik": "Vince Gilligan, 2025", "metin": "A virus from space makes everyone happy. But what if one person would rather not be?", "sayfa": true}, {"id": "maus", "tur": "cizgiroman", "kapak": "maus-kapak.jpg", "baslik": "Maus: A Survivor's Tale", "alt_baslik": "Art Spiegelman, 1991", "metin": "A son draws the story of his father, who survived Auschwitz. The Jews are mice and the Germans are cats, but the real question begins after the camp.", "sayfa": true}]
+giris: "A bookmark goes between the pages so that we don't lose a place we want to come back to. This is where I keep the comics, books, films, series, games and quotations I want to return to."
+parcalar: [{"id": "disco-elysium", "tur": "oyun", "kapak": "disco-elysium-kapak.jpg", "baslik": "Disco Elysium", "alt_baslik": "ZA/UM, 2019", "metin": "A detective who has lost his memory is trying to solve a murder. What goes on in his head is up to you.", "sayfa": true}, {"id": "pluribus", "tur": "dizi", "kapak": "pluribus-afis.jpg", "baslik": "Pluribus", "alt_baslik": "Vince Gilligan, 2025", "metin": "A virus from space makes everyone happy. But what if one person would rather not be?", "sayfa": true}, {"id": "maus", "tur": "cizgiroman", "kapak": "maus-kapak.jpg", "baslik": "Maus: A Survivor's Tale", "alt_baslik": "Art Spiegelman, 1991", "metin": "A son draws the story of his father, who survived Auschwitz. The Jews are mice and the Germans are cats, but the real question begins after the camp.", "sayfa": true}]
 ---

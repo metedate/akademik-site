@@ -1,0 +1,13 @@
+Disco Elysium şimdiye kadar oynadığım en felsefi oyun olabilir. Felsefi temaları birçok oyunda hissediyoruz. Beyond Good & Evil iyiyle kötüyü kimin belirlediğini soruyor, Braid'in küçük karakteri zamanı geri alarak bölümleri geçerken pişmanlıkla uğraşıyor. Yakın dönemden Clair Obscur: Expedition 33'te de ölüm, yas ve yaratıcının sorumluluğu var.
+
+![Dağılmış bir otel odasının ortasında ayakta duran dedektif](disco-elysium-1-dagilmis-oda.jpg "Dedektif oyunun başında, dağılmış odasında uyanıyor.")
+
+Oyun, akşamdan kalma ve hafızasını yitirmiş hâlde uyanan bir dedektifin hikâyesi ama sıradan bir polisiye gibi değil. Verdiğiniz kararlar her rol yapma oyununda olduğu gibi bu oyunu da etkiliyor. Burada bir de düşünce yapınızı değiştiriyor. Aynı ideolojiye yakın cevapları birkaç kez seçtiğinizde o fikir dedektifin aklına takılıyor. Üzerinde düşünmeyi kabul ederseniz zihnine yerleşiyor ve oyunun devamını da etkiliyor.
+
+![Karlı meydanda yan yana duran dedektif ile Kim](disco-elysium-2-karli-meydan.jpg "Dedektif ile ortağı Kim karlı meydanda.")
+
+Hayatımda ilk defa eleştirel teoriden bahseden bir oyun gördüm. Oyun kendi uydurduğu bir dünyada geçtiği için karşınıza Frankfurt Okulu değil, onu çok andıran Gottwald Okulu çıkıyor. İlerleyen günlerde tanışabileceğiniz komünist bir öğrencinin anlattığına göre bu okul, aydınların devrim yapamayacağını, kapitalizmi ancak içeriden eleştirebileceğini savunuyor. Öğrenciye sorarsanız komünizmin en iç karartıcı okulu bu. Üstelik oyun bütün bunları insanı hiç bunaltmadan anlatıyor.
+
+![Turuncu bulutların önünde şaha kalkmış bir atlı heykel](disco-elysium-3-atli-heykel.jpg "Oyunun dünyası yağlı boya bir tablo gibi çizilmiş.")
+
+Hem çok eğlenceli hem de baya felsefi bir oyun, bu karışım da onu mükemmel yapıyor. Oyun oynamayı seven herkese tavsiye ederim.

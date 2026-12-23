@@ -1,7 +1,7 @@
 # Ayraç bölümünü (TR /ayrac/, EN /en/bookmark/) ayrac_veri.json'dan üretir. arsiv.py çağırır, zincire ayrıca eklenmez.
 # Yeni parça: listeye bir kayıt ekle, zinciri çalıştır. Bölüm ve menü bağlantısı ilk kayıtla birlikte kendiliğinden açılır.
 #   {"id": "kisa-ad", "tarih": "2026-12-23", "tur": TURLER'den biri,
-#    "kapak": "dosya.jpg",       (çizgi roman, kitap, dizi, anime: kartta ve sayfada kapak. Kartta başka kapak isteniyorsa tr ya da en içine "kart_kapak")
+#    "kapak": "dosya.jpg",       (çizgi roman, kitap, dizi, anime, oyun: kartta ve sayfada kapak. Kartta başka kapak isteniyorsa tr ya da en içine "kart_kapak")
 #    "film": "tt0405094",        (yalnız film: afiş, ad ve yönetmen Sinema sayfasının verisinden gelir)
 #    "gorsel": "dosya.png",      (infografikte zorunlu. İki dilde ayrı görsel gerekiyorsa tr ve en içine yazılır)
 #    "tr": {"baslik": "", "alt_baslik": "Art Spiegelman, 1991", "metin": "karttaki kısa tanıtım", "kaynak": "", "alt": "görselin sözlü karşılığı",
@@ -11,14 +11,14 @@
 # Dili olmayan kayıt o dilin sayfasında görünmez. Metinde Markdown kullanılabilir. En yeni kayıt en üstte durur.
 import os, re, json, shutil, datetime
 BURA = os.path.dirname(os.path.abspath(__file__))
-TURLER = ("cizgiroman", "kitap", "film", "dizi", "anime", "soz", "infografik", "not")
+TURLER = ("cizgiroman", "kitap", "film", "dizi", "anime", "oyun", "soz", "infografik", "not")
 DIL = {
  "tr": ("ayrac", "Ayraç",
-        "Ayraç, sonra dönmek istediğimiz sayfayı unutmamak için kitabın arasına konur. Ben de dönüp yeniden bakmak istediğim çizgi romanları, kitapları, filmleri, dizileri, sözleri ve infografikleri burada ayırıyorum.",
-        "Mete Han Arıtürk'ün dönüp yeniden bakmak için ayırdığı çizgi romanlar, kitaplar, filmler, diziler, animeler, sözler ve infografikler."),
+        "Ayraç, sonra dönmek istediğimiz sayfayı unutmamak için kitabın arasına konur. Ben de dönüp yeniden bakmak istediğim çizgi romanları, kitapları, filmleri, dizileri, oyunları ve sözleri burada ayırıyorum.",
+        "Mete Han Arıtürk'ün dönüp yeniden bakmak için ayırdığı çizgi romanlar, kitaplar, filmler, diziler, animeler, oyunlar ve sözler."),
  "en": ("bookmark", "Bookmark",
-        "A bookmark goes between the pages so that we don't lose a place we want to come back to. This is where I keep the comics, books, films, quotations and infographics I want to return to.",
-        "Comics, books, films, series, anime, quotations and infographics that Mete Han Arıtürk has set aside to come back to."),
+        "A bookmark goes between the pages so that we don't lose a place we want to come back to. This is where I keep the comics, books, films, series, games and quotations I want to return to.",
+        "Comics, books, films, series, anime, games and quotations that Mete Han Arıtürk has set aside to come back to."),
 }
 j = lambda x: json.dumps(x, ensure_ascii=False)
 

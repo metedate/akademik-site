@@ -10,7 +10,7 @@ description: "Uzaydan gelen bir virüs herkesi mutlu ediyor. Peki mutlu olmak is
 parca: {"id": "pluribus", "tur": "dizi", "kapak": "pluribus-afis.jpg", "baslik": "Pluribus", "alt_baslik": "Vince Gilligan, 2025", "metin": "Uzaydan gelen bir virüs herkesi mutlu ediyor. Peki mutlu olmak istemeyen biri kalırsa?", "kunye": [["Yaratan", "Vince Gilligan"], ["Başrol", "Rhea Seehorn"], ["İlk Yayın", "7 Kasım 2025, Apple TV"], ["Sezon", "1 sezon, 9 bölüm (ikincisi çekiliyor)"], ["Ödül", "Rhea Seehorn'a 2026 Altın Küre ve Emmy, dramada en iyi kadın oyuncu"]]}
 ---
 
-Bir virüs düşünün. Vücudunuza girdiği andan itibaren son derece mutlu oluyorsunuz ve artık topluluk için var oluyorsunuz. Pluribus'ta uzaydan gelen böyle bir virüs büyük bir hızla bütün dünyayı ele geçiriyor. Herkes mutlu, herkes tek bir topluluk hâlinde yaşıyor, herkes birbirinin acısını hissedebiliyor. Bir avuç insan hariç. Başrol karakterimiz Carol da onlardan biri ve bu düzeni bozmak istiyor.
+Bir virüs düşünün. Vücudunuza girdiği andan itibaren son derece mutlu oluyorsunuz ve artık topluluk için var oluyorsunuz. Pluribus'ta uzaydan gelen böyle bir virüs bütün dünyayı ele geçiriyor. Bu da bir pandemi ama bir mutluluk pandemisi. Ortada gerçekten bulaşıcı bir hastalık var, insanlara inanılmaz bir hızla yayılıyor ama yaydığı şey mutluluk. Herkes mutlu, herkes tek bir topluluk hâlinde yaşıyor, herkes birbirinin acısını hissedebiliyor. Bir avuç insan hariç. Başrol karakterimiz Carol da onlardan biri ve bu düzeni bozmak istiyor.
 
 ![Sarı ceketli Carol gece vakti önde, arkasında kıpırdamadan duran insanlar](pluribus-1-salgin-gecesi.jpg "Carol, salgının başladığı gece (1. bölüm).")
 
