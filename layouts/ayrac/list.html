@@ -2,7 +2,7 @@
 {{/* Ayraç: kısa sözler, film notları, infografikler, küçük yazılar. Veri _uretici/ayrac.py'den gelir */}}
 {{ $tr := eq .Lang "tr" }}
 {{ $adlar := partial "ayrac-tur.html" . }}
-{{ $cogul := cond $tr (dict "cizgiroman" "Çizgi Romanlar" "kitap" "Kitaplar" "film" "Filmler" "dizi" "Diziler" "anime" "Animeler" "soz" "Sözler" "infografik" "İnfografikler" "not" "Notlar") (dict "cizgiroman" "Comics" "kitap" "Books" "film" "Films" "dizi" "Series" "anime" "Anime" "soz" "Quotes" "infografik" "Infographics" "not" "Notes") }}
+{{ $cogul := cond $tr (dict "cizgiroman" "Çizgi Romanlar" "kitap" "Kitaplar" "film" "Filmler" "dizi" "Diziler" "anime" "Animeler" "soz" "Sözler" "infografik" "İnfografikler" "not" "Notlar") (dict "cizgiroman" "Graphic Novels" "kitap" "Books" "film" "Films" "dizi" "TV Series" "anime" "Anime" "soz" "Quotations" "infografik" "Infographics" "not" "Notes") }}
 {{ $turler := slice }}{{ range .Params.parcalar }}{{ $turler = $turler | append .tur }}{{ end }}{{ $turler = uniq $turler }}
 <main id="icerik" class="ayrac w-full min-w-0" data-pagefind-body>
   <h1>{{ .Title }}</h1>
@@ -33,7 +33,7 @@
       {{ end }}
       {{ with .metin }}{{ if eq $p.tur "soz" }}<blockquote>{{ . | $.RenderString (dict "display" "block") }}</blockquote>{{ else }}<div class="ayrac-metin">{{ . | $.RenderString (dict "display" "block") }}</div>{{ end }}{{ end }}
       {{ with .kaynak }}<p class="ayrac-kaynak">{{ . | $.RenderString }}</p>{{ end }}
-      {{ if .sayfa }}<p class="ayrac-devam"><a href="{{ $adres }}" aria-label="{{ .baslik }}: {{ if $tr }}yazıyı oku{{ else }}read the piece{{ end }}">{{ if $tr }}Yazıyı Oku{{ else }}Read the Piece{{ end }}</a></p>{{ end }}
+      {{ if .sayfa }}<p class="ayrac-devam"><a href="{{ $adres }}" aria-label="{{ .baslik }}: {{ if $tr }}yazıyı oku{{ else }}read more{{ end }}">{{ if $tr }}Yazıyı Oku{{ else }}Read More{{ end }}</a></p>{{ end }}
     </article>
     {{ end }}
   </div>

@@ -17,8 +17,8 @@ DIL = {
         "Ayraç, sonra dönmek istediğimiz sayfayı unutmamak için kitabın arasına konur. Ben de dönüp yeniden bakmak istediğim çizgi romanları, kitapları, filmleri, dizileri, sözleri ve infografikleri burada ayırıyorum.",
         "Mete Han Arıtürk'ün dönüp yeniden bakmak için ayırdığı çizgi romanlar, kitaplar, filmler, diziler, animeler, sözler ve infografikler."),
  "en": ("bookmark", "Bookmark",
-        "We slip a bookmark into a book so that we can find our way back to a page. This is where I keep the comics, books, films, series, quotes and infographics I want to come back to.",
-        "Comics, books, films, series, anime, quotes and infographics that Mete Han Arıtürk has set aside to come back to."),
+        "A bookmark goes between the pages so that we don't lose a place we want to come back to. This is where I keep the comics, books, films, quotations and infographics I want to return to.",
+        "Comics, books, films, series, anime, quotations and infographics that Mete Han Arıtürk has set aside to come back to."),
 }
 j = lambda x: json.dumps(x, ensure_ascii=False)
 
