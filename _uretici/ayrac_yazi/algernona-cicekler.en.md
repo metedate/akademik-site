@@ -1,0 +1,19 @@
+Charlie Gordon is 32 and has a learning disability. He works in a bakery, goes to reading and writing classes in the evenings, and wants more than anything to be clever. One day he is offered an experimental operation that will raise his intelligence. A mouse called Algernon has already had it, and he is clever enough to beat Charlie in the maze tests.
+
+![A woman in a white coat holds up a maze while Charlie thinks, a finger to his temple](algernona-cicekler-1-labirent-testi.jpg "Charlie during the maze tests (Charly, 1968).")
+
+People often think that intelligence and happiness pull in opposite directions, and the book goes after that idea. Do we really become unhappier as we grow more intelligent? What makes us human: intelligence, love or compassion? Being clever looks like a good thing, but could it actually be a curse?
+
+At first the people at the bakery seem fond of Charlie. In fact they are making fun of him, and he thinks they are all laughing together. Once he becomes more intelligent, he sees it. Then their attitude changes completely. He makes them uncomfortable, and they no longer want him around.
+
+![Charlie smiling at a workmate in a white cap at the bakery](algernona-cicekler-2-firin.jpg "Charlie at the bakery where he works (Charly, 1968).")
+
+There is also the question of scientific ethics. Is it right to carry out an experiment like this on a human being? Charlie wants the operation himself, but how much can he understand of what is going to happen to him? And do the people running the experiment see a person, or just another test subject like Algernon?
+
+![Charlie in the laboratory, electrodes on his head, reading from a sheet of paper](algernona-cicekler-3-laboratuvar.jpg "Charlie in front of the cameras, with the researchers behind the glass (Charly, 1968).")
+
+The way the book is told is original too. You read everything in Charlie's own words. Right at the start the doctor asks him to write down what he thinks and what happens to him, and the book is made up of these reports. The first pages are full of spelling mistakes. Then Charlie discovers punctuation, his sentences grow longer and his writing gets better and better. Nobody needs to tell you that he is becoming more intelligent.
+
+It has something in common with Pluribus as well. There, a virus makes everyone happy, and Carol turns that happiness down because she doesn't want to stop being herself. Charlie, too, seems happier when he has no idea what is going on, but he doesn't give up on learning. Both bring you to the same question. What would you give up to be happy?
+
+It was first written as a short story in 1959, but I think it has only recently become popular in Turkey, and this was the first time I had come across it. It reads very easily, and I finished it very quickly.

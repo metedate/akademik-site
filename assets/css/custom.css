@@ -548,10 +548,21 @@ main.ayrac { max-width: 67rem; margin: 0 auto; padding: 2.5rem 1.5rem 3rem; --ka
 .ayrac-eser p { margin: .3rem 0 0; font-size: .95rem; color: var(--soluk); }
 .ayrac-eser p.ayrac-tur { margin: 0 2.5rem 1.4rem 0; font-size: .9rem; line-height: 1; }
 .ayrac-parca h2 a:hover { text-decoration: underline; text-underline-offset: .15em; }
-.ayrac-devam { margin: auto 0 0; padding-top: 1rem; }
-:is(.ayrac-devam, .ayrac-geri, .ayrac-yazi, .ayrac-iki aside) a { color: var(--color-primary-700); font-weight: 600; }
-.dark :is(.ayrac-devam, .ayrac-geri, .ayrac-yazi, .ayrac-iki aside) a { color: var(--color-primary-300); }
-:is(.ayrac-devam, .ayrac-geri, .ayrac-iki aside) a:hover, .ayrac-yazi a { text-decoration: underline; text-underline-offset: .2em; }
+.ayrac-parca h2 a::before { content: ""; position: absolute; inset: 0; border-radius: inherit; }
+.ayrac-parca :is(.ayrac-metin, .ayrac-kaynak, blockquote) a, .ayrac-gorsel { position: relative; z-index: 1; }
+.ayrac-parca:has(h2 a) { transition: border-color .15s ease; }
+.ayrac-parca:has(h2 a:hover) { border-color: var(--soluk); }
+.ayrac-parca:has(h2 a:focus-visible) { outline: 3px solid #60a5fa; outline-offset: 3px; }
+.ayrac-parca h2 a:focus-visible { outline: none; }
+/* Ok son satırın en sağında durur. Okun yeri son kelimeye bağlıdır, ok tek başına alt satıra düşmez */
+.ayrac-parca p:has(> .ayrac-devam) { position: relative; }
+.ayrac-devam { padding-right: 1.9rem; white-space: nowrap; }
+.ayrac-devam::after { content: "→"; content: "→" / ""; position: absolute; right: 0; bottom: 0; font-family: "Source Sans 3", sans-serif; font-size: 1.35rem; line-height: 1.65rem; font-weight: 600; color: var(--color-primary-700); transition: transform .15s ease; }
+.dark .ayrac-devam::after { color: var(--color-primary-300); }
+.ayrac-parca:has(h2 a:is(:hover, :focus-visible)) .ayrac-devam::after { transform: translateX(.25rem); }
+:is(.ayrac-geri, .ayrac-yazi, .ayrac-iki aside) a { color: var(--color-primary-700); font-weight: 600; }
+.dark :is(.ayrac-geri, .ayrac-yazi, .ayrac-iki aside) a { color: var(--color-primary-300); }
+:is(.ayrac-geri, .ayrac-iki aside) a:hover, .ayrac-yazi a { text-decoration: underline; text-underline-offset: .2em; }
 /* Ayraç yazısı: solda kapak ve künye, sağda metin */
 .ayrac-geri { margin: 0 0 1.75rem; }
 .ayrac-iki { display: grid; grid-template-columns: 15rem minmax(0, 1fr); column-gap: 3.5rem; color: var(--yazi); }

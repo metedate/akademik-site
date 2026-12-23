@@ -1,5 +1,74 @@
 [
  {
+  "id": "algernona-cicekler",
+  "tarih": "2026-12-23",
+  "tur": "kitap",
+  "kapak": "algernona-cicekler-kapak.jpg",
+  "tr": {
+   "baslik": "Algernon'a Çiçekler",
+   "alt_baslik": "Daniel Keyes, 1966",
+   "metin": "Charlie bir ameliyatla günden güne zekileşiyor. Peki zekileştikçe daha mı mutlu oluyor?",
+   "kunye": [
+    [
+     "Yazan",
+     "Daniel Keyes"
+    ],
+    [
+     "Özgün Adı",
+     "Flowers for Algernon"
+    ],
+    [
+     "İlk Yayın",
+     "1959'da öykü, 1966'da roman (Harcourt, Brace & World)"
+    ],
+    [
+     "Türkçe Baskı",
+     "Koridor Yayıncılık, 2015, 325 sayfa"
+    ],
+    [
+     "Çeviren",
+     "Handan Ünlü Haktanır"
+    ],
+    [
+     "Ödül",
+     "Öyküye 1960 Hugo, romana 1966 Nebula"
+    ],
+    [
+     "Görseller",
+     "Kitaptan uyarlanan Charly filmi (Ralph Nelson, 1968)"
+    ]
+   ]
+  },
+  "en": {
+   "baslik": "Flowers for Algernon",
+   "alt_baslik": "Daniel Keyes, 1966",
+   "kapak": "algernona-cicekler-kapak-en.jpg",
+   "metin": "After an operation, Charlie grows cleverer by the day. But does it make him any happier?",
+   "kunye": [
+    [
+     "Written by",
+     "Daniel Keyes"
+    ],
+    [
+     "First Published",
+     "As a short story in 1959, as a novel in 1966 (Harcourt, Brace & World)"
+    ],
+    [
+     "UK Edition",
+     "Gollancz, SF Masterworks, 2000, 224 pages"
+    ],
+    [
+     "Awards",
+     "Hugo Award for the story, 1960; Nebula Award for the novel, 1966"
+    ],
+    [
+     "Images",
+     "Charly, the film based on the book (Ralph Nelson, 1968)"
+    ]
+   ]
+  }
+ },
+ {
   "id": "vinland-saga",
   "tarih": "2026-12-23",
   "tur": "anime",
@@ -42,7 +111,7 @@
   "en": {
    "baslik": "Vinland Saga",
    "alt_baslik": "Shūhei Yabuta, 2019",
-   "metin": "A boy fights beside the man who killed his father, hoping to kill him. How do you break a cycle like that?",
+   "metin": "A boy fights alongside the man who killed his father, so that one day he can kill him. But how do you break a cycle of violence like that?",
    "kunye": [
     [
      "Directed by",
@@ -114,7 +183,7 @@
   "en": {
    "baslik": "Ghost in the Shell",
    "alt_baslik": "Mamoru Oshii, 1995",
-   "metin": "An officer with an artificial body hunts someone who breaks into minds. What separates a machine from a person?",
+   "metin": "An officer whose whole body is artificial is after someone who breaks into people's minds. What separates a thinking machine from a human being?",
    "kunye": [
     [
      "Directed by",
@@ -373,7 +442,7 @@
   "en": {
    "baslik": "Maus: A Survivor's Tale",
    "alt_baslik": "Art Spiegelman, 1991",
-   "metin": "A son draws the story of his father, who survived Auschwitz. But the real question begins after the camp.",
+   "metin": "A son draws the story of his father, who survived Auschwitz. The Jews are mice and the Germans are cats, but the real question begins after the camp.",
    "kunye": [
     [
      "Written and Drawn by",

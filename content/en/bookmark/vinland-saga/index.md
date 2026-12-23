@@ -6,8 +6,8 @@ show_date: false
 reading_time: false
 share: false
 translationKey: "ayrac-vinland-saga"
-description: "A boy fights beside the man who killed his father, hoping to kill him. How do you break a cycle like that?"
-parca: {"id": "vinland-saga", "tur": "anime", "kapak": "vinland-saga-afis.jpg", "baslik": "Vinland Saga", "alt_baslik": "Shūhei Yabuta, 2019", "metin": "A boy fights beside the man who killed his father, hoping to kill him. How do you break a cycle like that?", "kunye": [["Directed by", "Shūhei Yabuta"], ["Written by", "Hiroshi Seko"], ["Based on", "The manga by Makoto Yukimura (2005–2025, 29 volumes)"], ["Studios", "Wit Studio (series one), MAPPA (series two)"], ["First Shown", "8 July 2019, NHK"], ["Episodes", "Two series, 48 episodes (2019 and 2023)"]]}
+description: "A boy fights alongside the man who killed his father, so that one day he can kill him. But how do you break a cycle of violence like that?"
+parca: {"id": "vinland-saga", "tur": "anime", "kapak": "vinland-saga-afis.jpg", "baslik": "Vinland Saga", "alt_baslik": "Shūhei Yabuta, 2019", "metin": "A boy fights alongside the man who killed his father, so that one day he can kill him. But how do you break a cycle of violence like that?", "kunye": [["Directed by", "Shūhei Yabuta"], ["Written by", "Hiroshi Seko"], ["Based on", "The manga by Makoto Yukimura (2005–2025, 29 volumes)"], ["Studios", "Wit Studio (series one), MAPPA (series two)"], ["First Shown", "8 July 2019, NHK"], ["Episodes", "Two series, 48 episodes (2019 and 2023)"]]}
 ---
 
 For as long as there have been people, seeing justice done and the hero take his revenge has brought us a certain joy. Vinland Saga is built on violence, revenge and power too. But with its second series it goes through an incredible change.
