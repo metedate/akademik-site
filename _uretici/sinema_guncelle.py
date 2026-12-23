@@ -73,6 +73,8 @@ def main():
                 print("Özet", kod, bilgi["ad"])
             if not bilgi.get("tr"):
                 print("Türkçe ad", kod, bilgi["ad"])
+            if kod not in arsiv.get("afisler", []):
+                print("Afiş", kod, bilgi["ad"], "→ sinema_afis.py")
         kontrol(re.fullmatch(r"tt[0-9]+", kod) and kod not in puanlar, f"Kimlik {kod}")
         kontrol(film["puan"] in (8, 9, 10), f"Puan {kod}")
         kontrol(film["tur"] and "Animation" not in film["tur"], f"Tür {kod}")
