@@ -10,4 +10,6 @@ Böyle anlatınca felsefe dizisi gibi oldu ama aslında bir bilim kurgu. Breakin
 
 ![Gülümseyen Zosia ile ciddi bakan Carol yan yana](pluribus-3-gulumseyenler.jpg "Biri gülümsüyor, biri gülümsemiyor. Zosia ve Carol (2. bölüm).")
 
+Başroldeki Rhea Seehorn, Better Call Saul'da da inanılmaz bir oyunculuk sergiliyordu. Çok yetenekli bir oyuncu olduğunu düşünüyorum. Burada da rolünün hakkını fazlasıyla veriyor.
+
 Bilim kurgu, felsefe ya da dram, ne seviyorsanız sevin izleyebileceğiniz bir dizi. Ben de uzunca bir süredir ikinci sezonu çıksın diye bekliyorum.
