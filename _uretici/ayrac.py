@@ -1,24 +1,24 @@
 # Ayraç bölümünü (TR /ayrac/, EN /en/bookmark/) ayrac_veri.json'dan üretir. arsiv.py çağırır, zincire ayrıca eklenmez.
 # Yeni parça: listeye bir kayıt ekle, zinciri çalıştır. Bölüm ve menü bağlantısı ilk kayıtla birlikte kendiliğinden açılır.
 #   {"id": "kisa-ad", "tarih": "2026-12-23", "tur": TURLER'den biri,
-#    "kapak": "dosya.jpg",       (çizgi roman, kitap, anime: kartta ve sayfada kapak. Kartta başka kapak isteniyorsa tr ya da en içine "kart_kapak")
+#    "kapak": "dosya.jpg",       (çizgi roman, kitap, dizi, anime: kartta ve sayfada kapak. Kartta başka kapak isteniyorsa tr ya da en içine "kart_kapak")
 #    "film": "tt0405094",        (yalnız film: afiş, ad ve yönetmen Sinema sayfasının verisinden gelir)
 #    "gorsel": "dosya.png",      (infografikte zorunlu. İki dilde ayrı görsel gerekiyorsa tr ve en içine yazılır)
 #    "tr": {"baslik": "", "alt_baslik": "Art Spiegelman, 1991", "metin": "karttaki kısa tanıtım", "kaynak": "", "alt": "görselin sözlü karşılığı",
 #           "kunye": [["Yazan ve Çizen", "Art Spiegelman"], ...]}, "en": {aynı alanlar}}
 # Kendi sayfası: ayrac_yazi/KISA-AD.tr.md ve ayrac_yazi/KISA-AD.en.md. Dosya varsa kart /ayrac/KISA-AD/ sayfasını açar.
-# Yazı içinde görsel: ![sözlü karşılığı](dosya.jpg "altyazı"). Dar görselde genişlik piksel olarak eklenir: dosya.jpg#400. Bütün görseller assets/ayrac/ içinde durur.
+# Yazı içinde görsel: ![sözlü karşılığı](dosya.jpg "üzerine gelince çıkan açıklama"). Art arda iki satırdaki görseller yan yana durur. Dar görselde genişlik piksel olarak eklenir: dosya.jpg#400. Yazının ilk satırına konan dosya.jpg#sag, ilk iki paragrafın sağında durur. Bütün görseller assets/ayrac/ içinde durur.
 # Dili olmayan kayıt o dilin sayfasında görünmez. Metinde Markdown kullanılabilir. En yeni kayıt en üstte durur.
 import os, re, json, shutil, datetime
 BURA = os.path.dirname(os.path.abspath(__file__))
-TURLER = ("cizgiroman", "kitap", "film", "anime", "soz", "infografik", "not")
+TURLER = ("cizgiroman", "kitap", "film", "dizi", "anime", "soz", "infografik", "not")
 DIL = {
  "tr": ("ayrac", "Ayraç",
-        "Ayraç, sonra dönmek istediğimiz sayfayı unutmamak için kitabın arasına konur. Ben de dönüp yeniden bakmak istediğim çizgi romanları, kitapları, filmleri, sözleri ve infografikleri burada ayırıyorum.",
-        "Mete Han Arıtürk'ün dönüp yeniden bakmak için ayırdığı çizgi romanlar, kitaplar, filmler, animeler, sözler ve infografikler."),
+        "Ayraç, sonra dönmek istediğimiz sayfayı unutmamak için kitabın arasına konur. Ben de dönüp yeniden bakmak istediğim çizgi romanları, kitapları, filmleri, dizileri, sözleri ve infografikleri burada ayırıyorum.",
+        "Mete Han Arıtürk'ün dönüp yeniden bakmak için ayırdığı çizgi romanlar, kitaplar, filmler, diziler, animeler, sözler ve infografikler."),
  "en": ("bookmark", "Bookmark",
-        "We slip a bookmark into a book so that we can find our way back to a page. This is where I keep the comics, books, films, quotes and infographics I want to come back to.",
-        "Comics, books, films, anime, quotes and infographics that Mete Han Arıtürk has set aside to come back to."),
+        "We slip a bookmark into a book so that we can find our way back to a page. This is where I keep the comics, books, films, series, quotes and infographics I want to come back to.",
+        "Comics, books, films, series, anime, quotes and infographics that Mete Han Arıtürk has set aside to come back to."),
 }
 j = lambda x: json.dumps(x, ensure_ascii=False)
 
