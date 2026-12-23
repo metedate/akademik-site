@@ -58,8 +58,6 @@
     ['az', 'Özgün ad (A–Z)', 'Original title (A–Z)'],
     ['latest', 'En yeni', 'Newest first'],
     ['oldest', 'En eski', 'Oldest first'],
-    ['short', 'En kısa', 'Shortest first'],
-    ['long', 'En uzun', 'Longest first'],
     ['average', 'IMDb ortalaması', 'IMDb rating'],
   ];
   function orderLabels() {
@@ -105,8 +103,6 @@
       az: titleOrder,
       latest: (a, b) => b.y - a.y,
       oldest: (a, b) => a.y - b.y,
-      short: (a, b) => a.m - b.m,
-      long: (a, b) => b.m - a.m,
       average: (a, b) => a.rank - b.rank,
     };
     const comparator = comparators[sortSelect.value];
