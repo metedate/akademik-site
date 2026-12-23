@@ -6,8 +6,8 @@ show_date: false
 reading_time: false
 share: false
 translationKey: "ayrac-maus"
-description: "Auschwitz'den sağ çıkan bir babanın hikâyesini oğlu çiziyor. Yahudiler fare, Almanlar kedi, ama asıl soru kamptan sonra başlıyor."
-parca: {"id": "maus", "tur": "cizgiroman", "kapak": "maus-kapak.jpg", "baslik": "Maus: Hayatta Kalanın Öyküsü", "alt_baslik": "Art Spiegelman, 1991", "kart_kapak": "maus-kapak-tr.jpg", "metin": "Auschwitz'den sağ çıkan bir babanın hikâyesini oğlu çiziyor. Yahudiler fare, Almanlar kedi, ama asıl soru kamptan sonra başlıyor.", "kunye": [["Özgün Adı", "Maus: A Survivor's Tale"], ["Yazan ve Çizen", "Art Spiegelman"], ["İlk Yayım", "1980-1991 arasında tefrika, iki cilt hâlinde 1986 ve 1991"], ["Türkçe Baskı", "Çev. Ali Cevat Akkoyunlu, İletişim Yayınları, 2012 (ilk baskı)"], ["Sayfa Sayısı", "303"], ["Ödül", "Pulitzer Özel Ödülü, 1992"]]}
+description: "Auschwitz'den sağ çıkan bir babanın hikâyesini oğlu çiziyor. Ama asıl soru kamptan sonra başlıyor."
+parca: {"id": "maus", "tur": "cizgiroman", "kapak": "maus-kapak.jpg", "baslik": "Maus: Hayatta Kalanın Öyküsü", "alt_baslik": "Art Spiegelman, 1991", "kart_kapak": "maus-kapak-tr.jpg", "metin": "Auschwitz'den sağ çıkan bir babanın hikâyesini oğlu çiziyor. Ama asıl soru kamptan sonra başlıyor.", "kunye": [["Özgün Adı", "Maus: A Survivor's Tale"], ["Yazan ve Çizen", "Art Spiegelman"], ["İlk Yayım", "1980-1991 arasında tefrika, iki cilt hâlinde 1986 ve 1991"], ["Türkçe Baskı", "Çev. Ali Cevat Akkoyunlu, İletişim Yayınları, 2012 (ilk baskı)"], ["Sayfa Sayısı", "303"], ["Ödül", "Pulitzer Özel Ödülü, 1992"]]}
 ---
 
 ![Vladek ile Anja gamalı haç biçimindeki bir yol ayrımında yürüyor](maus-2-yol-ayrimi.jpg#sag "Vladek ile Anja'nın önündeki yollar gamalı haç biçiminde (s. 127).")
