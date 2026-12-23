@@ -1,0 +1,5 @@
+{{- /* Ayraç yazılarındaki görseller assets/ayrac/ içinden gelir. Tırnak içindeki başlık altyazı olur */ -}}
+{{- $r := resources.Get (printf "ayrac/%s" .Destination) -}}
+{{- if not $r }}{{ errorf "Ayraç: %s assets/ayrac içinde yok" .Destination }}{{ end -}}
+{{- $k := $r.Resize (printf "%dx webp q85" (math.Min $r.Width 1400 | int)) -}}
+<figure><img src="{{ $k.RelPermalink }}" width="{{ $k.Width }}" height="{{ $k.Height }}" alt="{{ .Text }}" loading="lazy">{{ with .Title }}<figcaption>{{ . }}</figcaption>{{ end }}</figure>

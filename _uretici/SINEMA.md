@@ -1,6 +1,6 @@
 # Sinema / Cinema · Devir ve bakım
 
-Önce `git status --short`, `git log -1 --oneline -- .` ve `python3 -I _uretici/sinema_guncelle.py` çalıştır. Son commit için [dal geçmişi](https://github.com/metedate/akademik-site/commits/sinema-394/) ve [yayın dalını](https://github.com/metedate/akademik-site/commits/main/) karşılaştır. İlk taban 7bcf6a1, geliştirme dalı `sinema-394`. Yayın dalı `main` ve canlı alan adı [metehanariturk.com](https://metehanariturk.com/). Bir değişikliği önce kendi dalında denetle. Bu sayfa için kullanıcı testlerden sonra doğrudan yayını onayladı.
+Önce `git status --short`, `git log -1 --oneline -- .` ve `python3 -I _uretici/sinema_guncelle.py` çalıştır. Son commit için [yayın dalına](https://github.com/metedate/akademik-site/commits/main/) bak. İşe güncel `main`'den açılan yeni bir dalda başla, eski `sinema-394` dalı artık kullanılmıyor. Yayın dalı `main` ve canlı alan adı [metehanariturk.com](https://metehanariturk.com/). Bir değişikliği önce kendi dalında denetle. Bu sayfa için kullanıcı testlerden sonra doğrudan yayını onayladı.
 
 ## Güncel sıralama ve özetler
 
@@ -79,4 +79,4 @@ python3 -m http.server 8080 --bind 127.0.0.1 --directory public
 
 ## Yeni oturuma başlangıç
 
-> metedate/akademik-site deposunda önce CLAUDE.md ve _uretici/SINEMA.md dosyalarını oku. main ile sinema-394 geçmişini karşılaştır. Güncel dosyalarla python3 -I _uretici/sinema_guncelle.py --eksikler çalıştır. En son yayımlanmış sürümü, eksikleri ve kullanıcı talebini doğrula. Özgün başlıkları, kişisel puanların yalnız ayrıntıda görünmesini, 1024 pikselde beş sütunu, her açılışta karışan sırayı ve iki dili koru. Ham CSV’yi depoya koyma. Girişleri sinema/tr ve sinema/en altında tut. Başka sayfalara dokunmadan sonucu denetle.
+> metedate/akademik-site deposunda önce CLAUDE.md ve _uretici/SINEMA.md dosyalarını oku. Güncel main'den yeni bir dal aç. Güncel dosyalarla python3 -I _uretici/sinema_guncelle.py --eksikler çalıştır. En son yayımlanmış sürümü, eksikleri ve kullanıcı talebini doğrula. Özgün başlıkları, kişisel puanların yalnız ayrıntıda görünmesini, 1024 pikselde beş sütunu, her açılışta karışan sırayı ve iki dili koru. Ham CSV’yi depoya koyma. Girişleri sinema/tr ve sinema/en altında tut. Başka sayfalara dokunmadan sonucu denetle.

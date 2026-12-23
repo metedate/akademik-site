@@ -1,20 +1,24 @@
-# Ayraç sayfasını (TR /ayrac/, EN /en/bookmark/) ayrac_veri.json'dan üretir. arsiv.py çağırır, zincire ayrıca eklenmez.
-# Yeni parça: listeye bir kayıt ekle, zinciri çalıştır. Sayfa ve menü bağlantısı ilk kayıtla birlikte kendiliğinden açılır.
-#   {"id": "kisa-ad", "tarih": "2026-12-23", "tur": "soz | sinema | infografik | not",
-#    "gorsel": "dosya.png",      (isteğe bağlı, assets/ayrac/ içinde; infografikte zorunlu. İki dilde ayrı görsel gerekiyorsa tr ve en içine yazılır)
-#    "film": "tt0405094",        (yalnız sinema; afiş ve ad Sinema sayfasının verisinden gelir)
-#    "tr": {"baslik": "", "metin": "", "kaynak": "", "alt": "görselin sözlü karşılığı"}, "en": {aynı alanlar}}
+# Ayraç bölümünü (TR /ayrac/, EN /en/bookmark/) ayrac_veri.json'dan üretir. arsiv.py çağırır, zincire ayrıca eklenmez.
+# Yeni parça: listeye bir kayıt ekle, zinciri çalıştır. Bölüm ve menü bağlantısı ilk kayıtla birlikte kendiliğinden açılır.
+#   {"id": "kisa-ad", "tarih": "2026-12-23", "tur": TURLER'den biri,
+#    "kapak": "dosya.jpg",       (çizgi roman, kitap, anime: kartta ve sayfada kapak)
+#    "film": "tt0405094",        (yalnız film: afiş, ad ve yönetmen Sinema sayfasının verisinden gelir)
+#    "gorsel": "dosya.png",      (infografikte zorunlu. İki dilde ayrı görsel gerekiyorsa tr ve en içine yazılır)
+#    "tr": {"baslik": "", "alt_baslik": "Art Spiegelman, 1991", "metin": "karttaki kısa tanıtım", "kaynak": "", "alt": "görselin sözlü karşılığı",
+#           "kunye": [["Yazan ve Çizen", "Art Spiegelman"], ...]}, "en": {aynı alanlar}}
+# Kendi sayfası: ayrac_yazi/KISA-AD.tr.md ve ayrac_yazi/KISA-AD.en.md. Dosya varsa kart /ayrac/KISA-AD/ sayfasını açar.
+# Yazı içinde görsel: ![sözlü karşılığı](dosya.jpg "altyazı"). Bütün görseller assets/ayrac/ içinde durur.
 # Dili olmayan kayıt o dilin sayfasında görünmez. Metinde Markdown kullanılabilir. En yeni kayıt en üstte durur.
-import os, json, shutil, datetime
+import os, re, json, shutil, datetime
 BURA = os.path.dirname(os.path.abspath(__file__))
-TURLER = ("soz", "sinema", "infografik", "not")
+TURLER = ("cizgiroman", "kitap", "film", "anime", "soz", "infografik", "not")
 DIL = {
  "tr": ("ayrac", "Ayraç",
-        "Ayraç, sonra dönmek istediğimiz sayfayı unutmamak için kitabın arasına konur. Ben de dönüp yeniden bakmak istediğim sözleri, film notlarını, infografikleri ve kısa yazıları burada ayırıyorum.",
-        "Mete Han Arıtürk'ün dönüp yeniden bakmak için ayırdığı sözler, film notları, infografikler ve kısa yazılar."),
+        "Ayraç, sonra dönmek istediğimiz sayfayı unutmamak için kitabın arasına konur. Ben de dönüp yeniden bakmak istediğim çizgi romanları, kitapları, filmleri, sözleri ve infografikleri burada ayırıyorum.",
+        "Mete Han Arıtürk'ün dönüp yeniden bakmak için ayırdığı çizgi romanlar, kitaplar, filmler, animeler, sözler ve infografikler."),
  "en": ("bookmark", "Bookmark",
-        "We slip a bookmark into a book so that we can find our way back to a page. This is where I keep the quotes, film notes, infographics and short pieces I want to come back to.",
-        "Quotes, film notes, infographics and short pieces that Mete Han Arıtürk has set aside to come back to."),
+        "We slip a bookmark into a book so that we can find our way back to a page. This is where I keep the comics, books, films, quotes and infographics I want to come back to.",
+        "Comics, books, films, anime, quotes and infographics that Mete Han Arıtürk has set aside to come back to."),
 }
 j = lambda x: json.dumps(x, ensure_ascii=False)
 
@@ -28,11 +32,14 @@ def denetle(site, veri):
         assert k["tur"] in TURLER, f"Ayraç: {ad} türü tanınmıyor"
         datetime.date.fromisoformat(k["tarih"])
         assert "tr" in k or "en" in k, f"Ayraç: {ad} için metin yok"
+        assert not k.get("kapak") or os.path.exists(os.path.join(site, "assets/ayrac", k["kapak"])), f"Ayraç: {k.get('kapak')} assets/ayrac içinde yok"
+        assert re.fullmatch(r"[a-z0-9-]+", ad), f"Ayraç: {ad} yalnız küçük harf, rakam ve tire içerebilir"
         if k.get("film"): assert k["film"] in filmler, f"Ayraç: {k['film']} Sinema seçkisinde yok"
         for dil in DIL:
             if dil not in k: continue
             assert k["tur"] == "infografik" or k[dil].get("metin"), f"Ayraç: {ad} ({dil}) metni boş"
             assert k["tur"] != "soz" or k[dil].get("kaynak"), f"Ayraç: {ad} ({dil}) sözün kaynağı yok"
+            assert k.get("film") or k["tur"] in ("soz", "not") or k[dil].get("baslik"), f"Ayraç: {ad} ({dil}) başlığı yok"
             gorsel = k[dil].get("gorsel") or k.get("gorsel")
             assert gorsel or k["tur"] != "infografik", f"Ayraç: {ad} ({dil}) görseli yok"
             if gorsel:
@@ -43,13 +50,35 @@ def yaz(site):
     veri = json.load(open(os.path.join(BURA, "ayrac_veri.json"), encoding="utf-8"))
     denetle(site, veri)
     veri.sort(key=lambda k: k["tarih"], reverse=True)
+    filmler = json.load(open(os.path.join(site, "data/sinema/filmler.json"), encoding="utf-8"))
+    duzeltme = json.load(open(os.path.join(site, "data/sinema/duzeltmeler.json"), encoding="utf-8"))
+    def dosya(yol, alan, govde=""):
+        os.makedirs(os.path.dirname(yol), exist_ok=True)
+        open(yol, "w", encoding="utf-8").write("---\n" + "\n".join(f"{a}: {j(b)}" for a, b in alan.items()) + "\n---\n" + govde)
+    sayfa = 0
     for dil, (bolum, ad, giris, tanim) in DIL.items():
         K = os.path.join(site, "content", dil, bolum)
         shutil.rmtree(K, ignore_errors=True)
-        parca = [{a: k[a] for a in ("id", "tur", "gorsel", "film") if k.get(a)} | k[dil] for k in veri if dil in k]
-        if not parca: continue  # boş sayfa yayımlanmaz, menüye de girmez
-        os.makedirs(K)
-        alan = dict(title=ad, type="ayrac", translationKey="ayrac", description=tanim, show_date=False, reading_time=False, share=False,
-                    menus=dict(main=dict(name=ad, weight=38)), giris=giris, parcalar=parca)  # menüde Sinema ile Özgeçmiş arasında
-        open(os.path.join(K, "index.md"), "w", encoding="utf-8").write("---\n" + "\n".join(f"{a}: {j(b)}" for a, b in alan.items()) + "\n---\n")
-    print("Ayraç:", len(veri), "parça")
+        ortak = dict(type="ayrac", show_date=False, reading_time=False, share=False)
+        parcalar = []
+        for k in veri:
+            if dil not in k: continue
+            p = {a: k[a] for a in ("id", "tur", "kapak", "gorsel", "film") if k.get(a)}
+            if k.get("film"):
+                f, d = filmler[k["film"]], duzeltme.get(k["film"], {})
+                p["baslik"] = d.get("tr") or d.get("ad") or f["ad"] if dil == "tr" else d.get("en") or f.get("en") or f["ad"]
+                p["alt_baslik"] = ", ".join(d.get("yonetmen") or f["yonetmen"]) + f", {f['yil']}"
+            p |= k[dil]
+            yazi = os.path.join(BURA, "ayrac_yazi", f"{k['id']}.{dil}.md")
+            if os.path.exists(yazi):
+                assert p.get("baslik"), f"Ayraç: {k['id']} ({dil}) sayfasının başlığı yok"
+                duz = " ".join(re.sub(r"\[([^\]]*)\]\([^)]*\)|[*_`]", r"\1", p.get("metin", "")).split())
+                if len(duz) > 158: duz = duz[:158].rsplit(" ", 1)[0].rstrip(",;:") + "…"
+                dosya(f"{K}/{k['id']}/index.md", dict(title=p["baslik"], **ortak, translationKey="ayrac-" + k["id"], description=duz, parca=p),
+                      "\n" + open(yazi, encoding="utf-8").read().strip() + "\n")
+                p = p | dict(sayfa=True); sayfa += 1
+            parcalar.append({a: b for a, b in p.items() if a != "kunye"})
+        if not parcalar: continue  # boş bölüm yayımlanmaz, menüye de girmez
+        # menüde Sinema ile Özgeçmiş arasında
+        dosya(f"{K}/_index.md", dict(title=ad, **ortak, translationKey="ayrac", outputs=["HTML"], description=tanim, menus=dict(main=dict(name=ad, weight=38)), giris=giris, parcalar=parcalar))
+    print("Ayraç:", len(veri), "parça,", sayfa, "yazı sayfası")

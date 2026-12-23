@@ -6,6 +6,38 @@
 - Model önerisi iki yönlüdür. Büyük yapısal değişiklik, yeni bir sistem (ör. ders notları), üretici betiklerde kapsamlı iş ya da iki denemede çözülmeyen hata gelirse başlamadan önce Opus’a geçmeyi öner. Güçlü model açıkken iş basitse (görünüm, sıralama, simge, metin düzeltme) Sonnet’in yeteceğini söyle. Uygun model açıksa bir şey söyleme.
 - Biyografi yalnız `_uretici/biyografi.md` dosyasındaki Türkçe ve İngilizce metindir; sitede, akademik profillerde ve istenen her yerde sözcüğü değiştirilmeden bu kullanılır. Metin değişirse `data/tr/authors/me.yaml` ve `data/authors/me.yaml` da güncellenir.
 
+## Çalışma ve yayın
+
+- `main`'e gönderilen her şey yayına çıkar. Her iş güncel `main`'den açılan kendi dalında yapılır, derlenip denetlenir, sonra `main`'e gönderilir ve canlıda doğrulanır. Göndermeden önce `main`'deki yeni değişiklikler alınır.
+- `claude/quirky-euler-16xt4x` ve `sinema-394` dalları artık kullanılmaz.
+- Görünümü değiştiren işlerde yayından önce ekran görüntüsü gösterilir. Büyük işlerden önce sorulur.
+- Depo herkese açıktır. Gizli bağlantı ya da anahtar eklenmez.
+- Yeni afiş ya da dosya yayından hemen sonra kısa süre 404 verebilir. Bir iki dakika sonra yeniden denetle.
+
+## Üretim zinciri
+
+Üretilen sayfalar elle değiştirilmez. `_uretici` içindeki betik ya da veri değiştirilir, sonra zincirin tamamı bu sırayla depo kökünde çalıştırılır:
+
+```sh
+rm -rf _uretici/__pycache__; for x in gen iletisim dersler atiflar arsiv cv_detay ceviri meta; do python3 -I _uretici/$x.py $PWD; done
+```
+
+- `gen` bütün `content` klasörünü silip yeniden kurar. `arsiv` adımı atlanırsa Açık Arşiv sayfaları (`/acikarsiv/`, `/en/openarchive/`) silinmiş kalır.
+- CV PDF'leri yalnız tarih yüzünden değiştiyse `git checkout static/cv` çalıştır.
+- Sinema sayfası bu zincirin dışındadır.
+
+## Tasarım ve içerik
+
+- Tasarım korunur: koyu lacivert, tırnaklı başlık, açık/koyu mod, 1024 piksel içerik genişliği.
+- Başlıklarda kelimelerin baş harfleri büyüktür, İngilizcede Title Case kullanılır.
+- Atıf düğmesi yalnız APA 7 künyesini gösterir. DOI etiketi "DOI" kalır.
+- E-posta adresi sitede yalnız görsel olarak yer alır.
+- Mete'nin gönderdiği fotoğraf ve PDF'lerin izinleri kendisindedir, telif konusu açılmaz.
+- Akademik Faaliyetler'de görselli etkinlik kartları en sonda, tezler hemen üstünde durur.
+- Ders notları sistemi Mete açana kadar bekler. O istemeden etkinleştirilmez.
+
 ## Sinema / Cinema
 
 Bu sayfada çalışmadan önce [SİNEMA bakım kılavuzunu](_uretici/SINEMA.md) oku ve `python3 _uretici/sinema_guncelle.py` çalıştır. Özetler ve elle düzeltilmiş adlar IMDb kimliği üzerinden korunur. Tam kişisel döküm depoya konmaz.
+
+Seçkide 393 film var (23 Aralık 2026), hepsinin iki dilde özeti ve afişi sitede. Yeni film eklenince kılavuzdaki adımlar izlenir, eksik afişleri `python3 -I _uretici/sinema_afis.py` indirir. Sayfanın bakımı Claude'dadır.
