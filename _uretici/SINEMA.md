@@ -22,10 +22,14 @@
 | [ozet_tr.json](../data/sinema/ozet_tr.json), [ozet_en.json](../data/sinema/ozet_en.json) | IMDb kimliğiyle iki dilde eşleşen özgün taslaklar. Yazarın bunları tek tek okuduğuna dair kayıt yok. |
 | [arsiv.json](../data/sinema/arsiv.json) | Tüm arşivin yalnızca sayısal toplamları, kişisel oy ve genel puan verisinin ayrı tarihleri. |
 
+## Tüm oyların dağılımı
+
+İlk halkaya tıklanınca gösterilen sayılar `arsiv.json` içindeki `puanlar` alanından okunur. Her puan için bir sayı vardır. Seçkiye girmeyen eserler dahildir. Toplam tüm oyların sayısına eşit olmalı. CSV verildiğinde kontrol betiği hesaplamayı bütün satırlarda, film filtresinden önce yapar. Çubuklar en yüksek sayıya göre ölçeklenir. Kişisel dökümü depoya atma.
+
 ## Güncelleme
 
 1. Özel IMDb CSV dosyasını depo dışında sakla. `python3 -I _uretici/sinema_guncelle.py "/özel/dizin/ratings.csv"` yalnızca farkları gösterir. Eşleşme anahtarı `Const`. Seçki için `Movie`, en az 8 ve türler arasında `Animation` bulunmaması gerekir. Film olarak kayıtlı belgeseller dahil. Diziler, bölümler, kısa filmler ve TV filmleri seçkiye girmez.
-2. Seçkinin kimlikleri ve toplam oy sayısı aynıysa puan değişikliklerini `--puanlari-uygula` ile işle. Betik yalnızca `filmler.json` içindeki puanları değiştirir. Aynı döküm bir daha verildiğinde tekrar yazmaz. Yeni veya düşen kimlikler varsa yazmadan durur. Yeni kayıtlara aynı şemada künye ve düzeltme kaydı ekle. Çıkan filmin düzenlenmiş ad ve özetlerini özel arşive al, yayımlanan dosyaları birlikte güncelle. Ham döküm, tarihçe veya oturum verisi depoya girmez.
+2. Seçkinin kimlikleri ve toplam oy sayısı aynıysa puan değişikliklerini `--puanlari-uygula` ile işle. Betik `filmler.json` içindeki değişen puanları ve `arsiv.json` içindeki 1–10 dağılımını günceller. Aynı döküm bir daha verildiğinde tekrar yazmaz. Yeni veya düşen kimlikler varsa yazmadan durur. Yeni kayıtlara aynı şemada künye ve düzeltme kaydı ekle. Çıkan filmin düzenlenmiş ad ve özetlerini özel arşive al, yayımlanan dosyaları birlikte güncelle. Ham döküm, tarihçe veya oturum verisi depoya girmez.
 3. `arsiv.json` içindeki toplamları ve oy tarihini kontrol et. `imdbSira` tüm seçkide genel IMDb puanına göre sıralamadır. Sıra verisi yenilenirse `veriTarihi` alanını da güncelle. Yerel gösterim adları taslaktır. Film adlarında özgün yazımı koru.
 4. `python3 -I _uretici/sinema_guncelle.py --eksikler` eksik özetleri ve Türkçe adları güncel kimlik ve adlarıyla listeler. Her iki özet dosyasında yalnızca gerçekten metni bulunan aynı kimlikler olmalı. Boş metin ekleme. Kontrol betiği yinelenen ve sahipsiz kimlikleri reddeder.
 5. Bu sayfa için site genelindeki üreticiyi çalıştırma. İki giriş dosyası doğrudan Hugo tarafından okunuyor. Genel üretici `content/` ve `static/uploads/` dizinlerini temizlediği için bu sayfaları oraya taşıma. Aynı girişleri bu dizinlere kopyalama. Sayfa değişikliğinde Markdown içindeki `lastmod` değerlerini güncelle. Sinema, diğer sayfaların üretim sırasına bağımlı değil.

@@ -30,7 +30,7 @@ def secim(dosya):
         alanlar = {"Const", "Title Type", "Your Rating", "Genres"}
         eksik = alanlar.difference(okuyucu.fieldnames or [])
         kontrol(not eksik, f"Eksik CSV alanları {sorted(eksik)}")
-        alinan, tumu = {}, set()
+        alinan, tumu, dagilim = {}, set(), Counter()
         for satir in okuyucu:
             kimlik = satir["Const"].strip()
             kontrol(re.fullmatch(r"tt[0-9]+", kimlik) and kimlik not in tumu,
@@ -38,6 +38,7 @@ def secim(dosya):
             tumu.add(kimlik)
             puan = int(satir["Your Rating"])
             kontrol(1 <= puan <= 10, f"Geçersiz puan {kimlik}")
+            dagilim[str(puan)] += 1
             if satir["Title Type"].strip() != "Movie" or puan < 8:
                 continue
             turler = {tur.strip() for tur in satir["Genres"].split(",")}
@@ -45,7 +46,7 @@ def secim(dosya):
             if "Animation" not in turler:
                 alinan[kimlik] = puan
     kontrol(tumu, "Boş döküm")
-    return alinan, len(tumu)
+    return alinan, len(tumu), {str(i): dagilim[str(i)] for i in range(1, 11)}
 
 
 def main():
@@ -82,11 +83,17 @@ def main():
     for kod in tr:
         kontrol(tr[kod].strip() and en[kod].strip(), f"Eksik özet {kod}")
     toplam = sum(arsiv["oylar"].values())
+    dagilim = arsiv["puanlar"]
+    kontrol(set(dagilim) == {str(i) for i in range(1, 11)} and
+            all(type(n) is int and n >= 0 for n in dagilim.values()) and
+            sum(dagilim.values()) == toplam, "Puan dağılımı eksik veya hatalı")
     print(f"{len(puanlar)} film · {len(tr)} iki dilli özet · {toplam} oy")
     print("Dağılım", dict(sorted(Counter(puanlar.values()).items(), reverse=True)))
     if not args.csv:
         return 0
-    yeni, adet = secim(args.csv)
+    yeni, adet, guncel = secim(args.csv)
+    if guncel != dagilim:
+        print("Yeni dağılım", guncel)
     fark = sorted(k for k in puanlar.keys() | yeni.keys() if puanlar.get(k) != yeni.get(k))
     for kod in fark:
         print(f"{kod}   {puanlar.get(kod, '–')} → {yeni.get(kod, '–')}")
@@ -104,8 +111,15 @@ def main():
             gecici.write_text("{\n" + ",\n".join(satirlar) + "\n}\n", encoding="utf-8")
             gecici.replace(hedef)
             print(f"{len(fark)} puan güncellendi. Döküm tarihini arsiv.json içinde kontrol edin.")
+        if guncel != dagilim:
+            arsiv["puanlar"] = guncel
+            hedef = DATA / "arsiv.json"
+            gecici = hedef.with_suffix(".tmp")
+            gecici.write_text(json.dumps(arsiv, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+            gecici.replace(hedef)
+            print("Puan dağılımı güncellendi. Döküm tarihini kontrol edin.")
         return 0
-    return 1 if fark or toplam != adet else 0
+    return 1 if fark or toplam != adet or guncel != dagilim else 0
 
 
 if __name__ == "__main__":

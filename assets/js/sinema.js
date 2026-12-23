@@ -188,6 +188,60 @@
       ')'
     );
   }
+  function ratingBreakdown(panel, legend) {
+    const scores = Array.from({ length: 10 }, (_, i) => archive.puanlar[i + 1]);
+    const peak = Math.max(...scores);
+    const section = span('', 'ratingLayout', 'div');
+    const intro = span('', 'ratingOverview', 'div');
+    intro.append(
+      panel.querySelector('h2'),
+      legend,
+      span(
+        t(
+          'Burada IMDb’de puan verdiğim ' +
+            fmt(total(scores)) +
+            ' eserin tamamı yer alıyor. Diğer eserler arasında kısa filmler, dizi bölümleri, televizyon filmleri ve oyunlar da var.',
+          'These figures cover all ' +
+            fmt(total(scores)) +
+            ' titles I’ve rated on IMDb. Other titles include shorts, individual episodes, TV films and games.',
+        ),
+        '',
+        'p',
+      ),
+      span(
+        t(
+          'Aşağıdaki seçkide ise animasyonlar hariç, 8 ve üzeri puan verdiğim ' +
+            fmt(films.length) +
+            ' film var.',
+          'The collection below features ' +
+            fmt(films.length) +
+            ' films I’ve rated 8 or higher, excluding animation.',
+        ),
+        '',
+        'p',
+      ),
+    );
+    const rows = span('', 'ratingRows', 'ul');
+    const title = span(t('Puan dağılımı', 'Rating distribution'), '', 'h3');
+    title.id = 'ratingTitle';
+    rows.setAttribute('aria-labelledby', title.id);
+    scores.forEach((count, i) => {
+      const row = span('', count === peak ? 'mostRated' : '', 'li');
+      const track = span('', 'ratingTrack');
+      track.setAttribute('aria-hidden', 'true');
+      const bar = span('', 'ratingFill');
+      bar.style.width = (peak ? (count * 100) / peak : 0) + '%';
+      track.append(bar);
+      const score = i + 1 + t(' puan', '/10');
+      const titles = fmt(count) + t(' eser', count === 1 ? ' title' : ' titles');
+      row.append(span(score, 'ratingLabel'), track, span(titles, 'ratingCount'));
+      rows.append(row);
+    });
+    const chart = span('', 'ratingChart', 'div');
+    chart.append(title, rows);
+    section.append(intro, chart);
+    panel.replaceChildren(section);
+  }
   function displayStats() {
     const headings = [
       t('IMDb’deki oylarım', 'My IMDb ratings'),
@@ -196,8 +250,8 @@
     ];
     const brief = [
       [
-        fmt(types[0]) + t(' film', ' films'),
-        fmt(types[1]) + t(' dizi ve mini dizi', ' series and miniseries'),
+        fmt(types[0]) + t(' film · ', ' films · ') + fmt(types[1]) + t(' dizi', ' series'),
+        t('Puan dağılımı', 'Rating distribution'),
       ],
       topGenres.slice(0, 2).map(([g, n]) => genreLabel(g) + ' · ' + n + t(' film', ' films')),
       directors.slice(0, 2).map(([d, n]) => d + ' · ' + n + t(' film', ' films')),
@@ -249,25 +303,7 @@
     }
     panel.replaceChildren(span(headingsLong[expanded], '', 'h2'));
     if (expanded === 0) {
-      panel.append(
-        legend,
-        para(
-          t(
-            'Bu sayılar IMDb’deki bütün oylarımı kapsıyor. Diğer yapımlar arasında kısa filmler, dizi bölümleri, televizyon filmleri ve oyunlar da var.',
-            'These figures cover everything I’ve rated on IMDb. Other titles include shorts, individual episodes, TV films and games.',
-          ),
-        ),
-        para(
-          t(
-            'Aşağıdaki seçkide 8 ve üzeri puan verdiğim ' +
-              films.length +
-              ' film yer alıyor. Animasyonları bu seçkinin dışında tuttum.',
-            'The collection below includes ' +
-              films.length +
-              ' films I’ve rated 8 or higher, excluding animation.',
-          ),
-        ),
-      );
+      ratingBreakdown(panel, legend);
       return;
     }
     if (expanded === 1)
