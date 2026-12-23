@@ -1,4 +1,4 @@
-Bir virüs düşünün. Vücudunuza girdiği andan itibaren son derece mutlu oluyorsunuz ve artık topluluk için var oluyorsunuz. Pluribus'ta uzaydan gelen böyle bir virüs büyük bir hızla bütün dünyayı ele geçiriyor. Herkes mutlu, herkes tek bir topluluk hâlinde yaşıyor, herkes birbirinin acısını hissedebiliyor. Bir avuç insan hariç. Başrol karakterimiz Carol da onlardan biri ve bu düzeni bozmak istiyor.
+Bir virüs düşünün. Vücudunuza girdiği andan itibaren son derece mutlu oluyorsunuz ve artık topluluk için var oluyorsunuz. Pluribus'ta uzaydan gelen böyle bir virüs bütün dünyayı ele geçiriyor. Bu da bir pandemi ama bir mutluluk pandemisi. Ortada gerçekten bulaşıcı bir hastalık var, insanlara inanılmaz bir hızla yayılıyor ama yaydığı şey mutluluk. Herkes mutlu, herkes tek bir topluluk hâlinde yaşıyor, herkes birbirinin acısını hissedebiliyor. Bir avuç insan hariç. Başrol karakterimiz Carol da onlardan biri ve bu düzeni bozmak istiyor.
 
 ![Sarı ceketli Carol gece vakti önde, arkasında kıpırdamadan duran insanlar](pluribus-1-salgin-gecesi.jpg "Carol, salgının başladığı gece (1. bölüm).")
 

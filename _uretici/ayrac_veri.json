@@ -1,5 +1,69 @@
 [
  {
+  "id": "disco-elysium",
+  "tarih": "2026-12-23",
+  "tur": "oyun",
+  "kapak": "disco-elysium-kapak.jpg",
+  "tr": {
+   "baslik": "Disco Elysium",
+   "alt_baslik": "ZA/UM, 2019",
+   "metin": "Hafızasını yitirmiş bir dedektif bir cinayeti çözmeye çalışıyor. Bu arada ne düşündüğüne de siz karar veriyorsunuz.",
+   "kunye": [
+    [
+     "Geliştiren",
+     "ZA/UM"
+    ],
+    [
+     "Yazan ve Tasarlayan",
+     "Robert Kurvitz ve ekibi"
+    ],
+    [
+     "İlk Çıkış",
+     "15 Ekim 2019 (genişletilmiş sürümü The Final Cut, 2021)"
+    ],
+    [
+     "Platform",
+     "Windows, macOS, PlayStation, Xbox, Nintendo Switch, Android"
+    ],
+    [
+     "Dil",
+     "İngilizce seslendirme, Türkçe metin desteği"
+    ],
+    [
+     "Ödül",
+     "The Game Awards 2019'da dört, BAFTA 2020'de üç ödül"
+    ]
+   ]
+  },
+  "en": {
+   "baslik": "Disco Elysium",
+   "alt_baslik": "ZA/UM, 2019",
+   "metin": "A detective who has lost his memory is trying to solve a murder. What goes on in his head is up to you.",
+   "kunye": [
+    [
+     "Developed by",
+     "ZA/UM"
+    ],
+    [
+     "Written and Designed by",
+     "Robert Kurvitz and his team"
+    ],
+    [
+     "First Released",
+     "15 October 2019 (expanded edition, The Final Cut, 2021)"
+    ],
+    [
+     "Platforms",
+     "Windows, macOS, PlayStation, Xbox, Nintendo Switch, Android"
+    ],
+    [
+     "Awards",
+     "Four at The Game Awards 2019 and three BAFTAs in 2020"
+    ]
+   ]
+  }
+ },
+ {
   "id": "pluribus",
   "tarih": "2026-12-23",
   "tur": "dizi",
