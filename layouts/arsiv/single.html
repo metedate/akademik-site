@@ -1,27 +1,28 @@
 {{ define "main" }}
-{{/* Açık Arşiv: yayınlarıma atıf yapan bir tezin sayfası. Veri _uretici/arsiv.py'den gelir. Site aramasına girmez (data-pagefind-body yok) */}}
-{{ $e := .Params.eser }}
+{{/* Açık Arşiv: yayınlarıma atıf yapan bir tezin sayfası (TR/EN). Veri _uretici/arsiv.py'den gelir. Site aramasına girmez (data-pagefind-body yok) */}}
+{{ $e := .Params.eser }}{{ $tr := eq .Lang "tr" }}
 <div class="mx-auto flex max-w-screen-xl">
   <article class="w-full break-words flex min-h-[calc(100vh-var(--navbar-height))] min-w-0 justify-center pb-8">
     <main id="icerik" class="arsiv w-full min-w-0 max-w-6xl px-6 pt-4 md:px-12">
-      <p class="arsiv-ust"><a href="/arsiv/">Açık Arşiv</a></p>
+      <p class="arsiv-ust"><a href="{{ .Parent.RelPermalink }}">{{ .Parent.Title }}</a></p>
       <h1>{{ .Title }}</h1>
+      {{ if not $tr }}<p class="arsiv-en" lang="tr">{{ $e.baslik }}</p>{{ end }}
       <p class="arsiv-yazar">{{ .Params.yazar }}</p>
+      {{ if $tr }}
       <p class="arsiv-kunye">{{ $e.tur }}, {{ $e.kurum }}, {{ $e.birim }}, {{ $e.yil }}<br>YÖK Tez No. {{ $e.yok }}</p>
       <p><a class="arsiv-pdf" href="{{ .Params.pdf }}">Tam Metin (PDF, {{ .Params.boy }})</a></p>
-      <section aria-labelledby="ozet"><h2 id="ozet">Özet</h2>
-        {{ range $e.ozet }}<p>{{ . }}</p>{{ end }}
-        <p><b>Anahtar Kelimeler:</b> {{ $e.anahtar }}</p>
+      {{ partial "arsiv-ozet.html" (dict "e" $e "dil" "tr" "ad" false) }}
+      {{ partial "arsiv-ozet.html" (dict "e" $e "dil" "en" "ad" true) }}
+      {{ else }}
+      <p class="arsiv-kunye">{{ $e.tur_en }}, {{ $e.kurum_en }}, {{ $e.birim_en }}, {{ $e.yil }}<br>Council of Higher Education (YÖK) Thesis No. {{ $e.yok }}</p>
+      <p><a class="arsiv-pdf" href="{{ .Params.pdf }}">Full Text in Turkish (PDF, {{ .Params.boy }})</a></p>
+      {{ partial "arsiv-ozet.html" (dict "e" $e "dil" "en" "ad" false) }}
+      {{ partial "arsiv-ozet.html" (dict "e" $e "dil" "tr" "ad" false) }}
+      {{ end }}
+      <section aria-labelledby="atif"><h2 id="atif">{{ if $tr }}Atıf Yapılan Çalışma{{ else }}Cited Work{{ end }}</h2>
+        <ul>{{ range $e.atif }}{{ $s := . }}{{ with site.GetPage (printf "/%s/%s" (cond $tr "yayinlar" "publications") $s) }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a> (Mete Han Arıtürk, {{ .Date.Year }})</li>{{ else }}{{ errorf "Açık Arşiv: %s yayını yok" $s }}{{ end }}{{ end }}</ul>
       </section>
-      <section aria-labelledby="abstract" lang="en"><h2 id="abstract">Abstract</h2>
-        <p class="arsiv-en">{{ $e.en }}</p>
-        {{ range $e.abstract }}<p>{{ . }}</p>{{ end }}
-        <p><b>Keywords:</b> {{ $e.keywords }}</p>
-      </section>
-      <section aria-labelledby="atif"><h2 id="atif">Atıf Yapılan Çalışma</h2>
-        <ul>{{ range $e.atif }}{{ with site.GetPage (printf "/yayinlar/%s" .) }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a> (Mete Han Arıtürk, {{ .Date.Year }})</li>{{ else }}{{ errorf "Açık Arşiv: %s yayını yok" . }}{{ end }}{{ end }}</ul>
-      </section>
-      <p class="arsiv-not">Hak sahibinin talebi hâlinde bu çalışma siteden kaldırılır. Bunun için <a href="/iletisim/">iletişim sayfasından</a> yazmanız yeterlidir.</p>
+      <p class="arsiv-not">{{ if $tr }}Hak sahibinin talebi hâlinde bu çalışma siteden kaldırılır. Bunun için <a href="/iletisim/">iletişim sayfasından</a> yazmanız yeterlidir.{{ else }}This work will be removed from the site if the rights holder asks. To request this, please write to me through the <a href="/en/contact/">contact page</a>.{{ end }}</p>
     </main>
   </article>
 </div>

@@ -1,0 +1,13 @@
+{{- /* Açık Arşiv: tezin kendi özeti. e: eser, dil: tr/en, ad: İngilizce başlık da yazılsın mı */ -}}
+{{- if eq .dil "tr" }}
+      <section aria-labelledby="ozet" lang="tr"><h2 id="ozet">Özet</h2>
+        {{ range .e.ozet }}<p>{{ . }}</p>{{ end }}
+        <p><b>Anahtar Kelimeler:</b> {{ .e.anahtar }}</p>
+      </section>
+{{- else }}
+      <section aria-labelledby="abstract" lang="en"><h2 id="abstract">Abstract</h2>
+        {{ if .ad }}<p class="arsiv-en">{{ .e.en }}</p>{{ end }}
+        {{ range .e.abstract }}<p>{{ . }}</p>{{ end }}
+        <p><b>Keywords:</b> {{ .e.keywords }}</p>
+      </section>
+{{- end }}

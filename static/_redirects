@@ -64,3 +64,5 @@
 /yayin/human-emancipation-technology-abstract.pdf /en/publications/human-emancipation-technology-abstract/human-emancipation-technology-abstract.pdf 301
 /yayin/doktora-tezi-honneth.pdf /yayinlar/doktora-tezi-honneth/doktora-tezi-honneth.pdf 301
 /yayin/yuksek-lisans-tezi-machiavelli.pdf /yayinlar/yuksek-lisans-tezi-machiavelli/yuksek-lisans-tezi-machiavelli.pdf 301
+/arsiv/* /acikarsiv/:splat 301
+/arsiv /acikarsiv/ 301
