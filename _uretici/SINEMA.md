@@ -6,7 +6,7 @@
 
 İlk sürümden sonra süreye göre sıralama kaldırıldı. Açılışta Karışık seçilir. Diğer seçenekler Özgün ad (A–Z), En yeni, En eski ve IMDb ortalaması. Filmin süresi ayrıntıda kalır. Kişisel puana göre sıralama yok.
 
-Seçkideki 393 filmin 110’unda hem Türkçe hem İngilizce özgün özet bulunuyor. 10 puanlı 19 ve 9 puanlı 71 filmin tamamı hazır. 8 puanlı 303 filmin 20’sinde özet var, 283’ünde eksik. Sayıları yeniden hesaplarken IMDb kimliklerini karşılaştır. Özetlerde iki kısa cümleyle filmin başlangıcını ve ana çatışmayı anlat. Sonunu açıklama. Kişisel yorumları özetlerden ayrı tut.
+Seçkideki 393 filmin tamamında Türkçe ve İngilizce özgün özet var. 19 film 10, 71 film 9, 303 film 8 puanlı. 23 Aralık 2026 itibarıyla iki dosyada toplam 786 metin bulunuyor. Sayıları yeniden hesaplarken IMDb kimliklerini karşılaştır. Özetlerde iki kısa cümleyle filmin başlangıcını ve ana çatışmayı anlat. Sonunu açıklama. Kişisel yorumları özetlerden ayrı tut.
 
 ## Nerede çalışılır?
 
@@ -38,13 +38,13 @@ Seçkideki 393 filmin 110’unda hem Türkçe hem İngilizce özgün özet bulun
 
 23 Aralık 2026 tarihli başlangıç denetiminde 2.218 eserden 394 film seçildi. 19 film 10, 72 film 9, 303 film 8 puan aldı. Bunlar ilk sürümün kontrol sayılarıdır. İstatistikleri arayüzde sabitleme. 21 tür ve 263 farklı yönetmen var. Bir film birden fazla türde sayılabilir ve birden fazla yönetmeni olabilir. Oyuncu verisi bu dökümde yer almıyor.
 
-- İlk 55 özet çiftine 23 Aralık’ta 9 puanlı 55 film daha eklendi. Önceki metinler korundu. Kalan 283 filmin ayrıntısında IMDb bağlantısı var. Özet yazmadan önce aynı adlı yapımlarda yılı ve IMDb kimliğini denetle. Afişlerin kullanım koşullarını ayrıca doğrula.
+- İlk 55 özet çiftine 23 Aralık’ta 9 puanlı 55 film daha eklendi. Ardından 8 puanlı 283 film için iki dilde 566 metin eklendi. Önceki 110 özet çifti korundu. Her filmde IMDb bağlantısı var. Kullanıcının 1bf02b8 sürümünde kesinleştirdiği iki giriş paragrafını koru. Özet yazmadan önce aynı adlı yapımlarda yılı ve IMDb kimliğini denetle. Afişlerin kullanım koşullarını ayrıca doğrula.
 - Afişler Cinemeta üzerinden dışarıdan yüklenir. Afiş yoksa başlık erişilebilir kalmalı. İzni doğrulanmış yerel kopya varsa `static/sinema/afis/tt….webp` konumuna kaydet ve `arsiv.json` içindeki isteğe bağlı `afisler` dizisine kimliği ekle. Kalıcı bir görsel kaynağına geçişte `assets/js/sinema.js` içindeki afiş adresini ve şablondaki kaynak satırını birlikte güncelle.
 - Puanlar kartlarda ve filtrelerde görünmez, film açıldığında gösterilir. JSON tarayıcıya gider, bu bir gizlilik mekanizması değildir.
 - Gelecekte kişisel incelemeler veya okumalar eklenirse kısa özetlerden ayrı tut ve IMDb kimliği ile bağla.
 
 
-- Güncellenen özel önizlemede 393 afiş gömülü. Herkese açık depoda görsel kopyası yok. Dış kaynak Cinemeta, images.metahub.space. Küçük ve orta boylar birbirinin yedeğidir. İki istek de sonuçsuz kalırsa başlık gösterilir. Herhangi bir anda 394 uzak URL’nin tamamının çalışacağı garanti edilemez.
+- Güncellenen özel önizlemede 393 afiş gömülü. Herkese açık depoda görsel kopyası yok. Dış kaynak Cinemeta, images.metahub.space. Küçük ve orta boylar birbirinin yedeğidir. İki istek de sonuçsuz kalırsa başlık gösterilir. Herhangi bir anda 393 uzak URL’nin tamamının çalışacağı garanti edilemez.
 - Türkçe adı boş olan ilk altı kimlik `tt4330758`, `tt1152758`, `tt11995650`, `tt37287335`, `tt0815241`, `tt0379593`. Bunların dışındaki yerel adların tümü tek tek denetlenmedi. Özetler IMDb metninin kopyası ya da çevirisi değildir. Film başlıkları için sayfa içi arama var, Pagefind'da tek tek film sayfaları oluşturulmaz.
 
 ## 23 Aralık teslim denetimi
