@@ -38,18 +38,45 @@
     {{ end }}
   </div>
 </main>
-{{ if and (gt (len $turler) 1) (gt (len .Params.parcalar) 3) }}
+{{/* Sinema sayfasındaki gibi sonsuz kaydırma: bütün kartlar HTML'de durur, ilk altısı görünür, aşağı indikçe altışar açılır. JavaScript kapalıysa hepsi görünür. Gizli kartın görseli inmez */}}
 <script>
 (() => {
-  const suz = document.querySelector('.ayrac-suz'), dugmeler = [...suz.querySelectorAll('button')];
-  suz.hidden = false;
-  suz.addEventListener('click', e => {
-    const d = e.target.closest('button');
-    if (!d) return;
-    dugmeler.forEach(b => b.setAttribute('aria-pressed', b === d));
-    document.querySelectorAll('.ayrac-parca').forEach(p => { p.hidden = !!d.dataset.tur && p.dataset.tur !== d.dataset.tur; });
-  });
+  const ADIM = 6, liste = document.querySelector('.ayrac-liste'), kartlar = [...liste.children], suz = document.querySelector('.ayrac-suz');
+  if (!('IntersectionObserver' in window)) return;
+  const durum = history.state?.ayrac || {};
+  let tur = durum.tur || '', acik = durum.acik || ADIM;
+  const son = document.createElement('div');
+  son.setAttribute('aria-hidden', 'true');
+  liste.after(son);
+  const uygun = () => kartlar.filter((k) => !tur || k.dataset.tur === tur);
+  const goster = () => {
+    const u = uygun(), gor = new Set(u.slice(0, acik));
+    kartlar.forEach((k) => { k.hidden = !gor.has(k); });
+    suz?.querySelectorAll('button').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.tur === tur)));
+    izle.unobserve(son);
+    if (acik < u.length) izle.observe(son);
+  };
+  /* Yazıdan geri dönünce aynı yerde kalmak için açılan kart sayısı ve tür saklanır */
+  const sakla = () => history.replaceState({ ...history.state, ayrac: { tur, acik } }, '');
+  const izle = new IntersectionObserver((g) => {
+    if (g.some((x) => x.isIntersecting)) { acik += ADIM; goster(); sakla(); }
+  }, { rootMargin: '500px 0px' });
+  /* #maus gibi bir adres henüz açılmamış bir kartı gösteriyorsa o karta kadar açılır */
+  const hedefeAc = () => {
+    const h = kartlar.findIndex((k) => k.id === decodeURIComponent(location.hash.slice(1)));
+    if (h < 0) return;
+    tur = ''; acik = Math.max(acik, h + 1); goster(); kartlar[h].scrollIntoView({ behavior: 'instant', block: 'center' });
+  };
+  if (suz) {
+    suz.hidden = false;
+    suz.addEventListener('click', (e) => {
+      const d = e.target.closest('button');
+      if (d) { tur = d.dataset.tur; acik = ADIM; goster(); sakla(); }
+    });
+  }
+  goster();
+  if (location.hash) hedefeAc();
+  addEventListener('hashchange', hedefeAc);
 })();
 </script>
-{{ end }}
 {{ end }}
