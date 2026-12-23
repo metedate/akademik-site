@@ -1,5 +1,38 @@
 [
  {
+  "id": "pluribus",
+  "tarih": "2026-12-23",
+  "tur": "dizi",
+  "kapak": "pluribus-afis.jpg",
+  "tr": {
+   "baslik": "Pluribus",
+   "alt_baslik": "Vince Gilligan, 2025",
+   "metin": "Uzaydan gelen bir virüs herkesi mutlu ediyor. Peki mutlu olmak istemeyen biri kalırsa?",
+   "kunye": [
+    [
+     "Yaratan",
+     "Vince Gilligan"
+    ],
+    [
+     "Başrol",
+     "Rhea Seehorn"
+    ],
+    [
+     "İlk Yayın",
+     "7 Kasım 2025, Apple TV"
+    ],
+    [
+     "Sezon",
+     "1 sezon, 9 bölüm (ikincisi çekiliyor)"
+    ],
+    [
+     "Ödül",
+     "Rhea Seehorn'a 2026 Altın Küre ve Emmy, dramada en iyi kadın oyuncu"
+    ]
+   ]
+  }
+ },
+ {
   "id": "maus",
   "tarih": "2026-12-23",
   "tur": "cizgiroman",

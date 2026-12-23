@@ -175,7 +175,7 @@ dialog.not-pencere::backdrop { background: rgba(2,8,23,.65); }
 .kareler { margin: 2.5rem 0 3rem; }
 .kareler h2 { margin: 0 0 1.25rem; font-size: 1.6rem; font-weight: 700; line-height: 1.3; }
 .kareler-satir { display: flex; gap: .75rem; margin-bottom: .75rem; }
-.kareler-satir a { flex: var(--o) 1 0; min-width: 0; display: block; aspect-ratio: var(--o); overflow: hidden; border-radius: .5rem; background: rgba(148,163,184,.15); cursor: zoom-in; }
+.kareler-satir a { flex: calc(var(--o) * 10) 1 0; min-width: 0; display: block; aspect-ratio: var(--o); overflow: hidden; border-radius: .5rem; background: rgba(148,163,184,.15); cursor: zoom-in; }
 .kareler-tek a { max-width: min(100%, var(--g), calc(var(--o) * 30rem)); }
 .kareler-satir img { width: 100%; height: 100%; margin: 0; object-fit: cover; transition: transform .5s ease; }
 .kareler-satir a:hover img { transform: scale(1.035); }
@@ -568,8 +568,23 @@ main.ayrac { max-width: 67rem; margin: 0 auto; padding: 2.5rem 1.5rem 3rem; --ka
 .ayrac-yazi blockquote p + p { margin-top: .6rem; }
 .ayrac-yazi :is(ul, ol) { padding-left: 1.4rem; list-style: disc; }
 .ayrac-yazi ol { list-style: decimal; }
-.ayrac-yazi figure { margin: 1.8rem 0; }
-.ayrac-yazi figure img { width: 100%; border: 1px solid var(--cizgi); height: auto; border-radius: .5rem; }
-.ayrac-yazi figcaption { margin-top: .6rem; font-size: .95rem; color: var(--soluk); }
+.ayrac-yazi p:has(> .ayrac-kare) { display: flex; gap: 1rem; margin: 1.8rem 0; }
+.ayrac-kare { display: block; position: relative; flex: calc(var(--o) * 10) 1 0; min-width: 0; overflow: hidden; border: 1px solid var(--cizgi); border-radius: .5rem; }
+.ayrac-yazi p:has(> .ayrac-sag) { float: right; width: 18.1rem; margin: .4rem 0 1.2rem 2rem; }
+.ayrac-yazi p:has(> .ayrac-kare:not(.ayrac-sag)) { clear: both; }
+.ayrac-kare img { display: block; width: 100%; height: auto; }
+.ayrac-kare:focus-visible { outline: 3px solid #60a5fa; outline-offset: 3px; }
+.ayrac-aciklama { position: absolute; inset: auto 0 0; padding: 2.6rem 1rem .8rem; background: linear-gradient(to top, rgba(11,23,48,.96) 0, rgba(11,23,48,.9) calc(100% - 2.6rem), transparent); color: #f1f5f9; font-size: .95rem; line-height: 1.5; opacity: 0; transition: opacity .2s ease; pointer-events: none; }
+.ayrac-kare:is(:hover, :focus) .ayrac-aciklama { opacity: 1; }
+@media (hover: none) { /* dokunmatik ekranda açıklaması olduğunu gösteren işaret */
+  .ayrac-kare[tabindex]::after { content: "i"; position: absolute; right: .6rem; bottom: .6rem; width: 1.7rem; height: 1.7rem; border-radius: 50%; background: rgba(11,23,48,.85); color: #fff; font: 700 1rem/1.7rem "Playfair Display", Georgia, serif; text-align: center; }
+  .ayrac-kare[tabindex]:focus::after { opacity: 0; }
+}
+@media (max-width: 760px) { .ayrac-yazi p:has(> .ayrac-kare) { flex-direction: column; } .ayrac-kare { flex: none; }
+  /* Yana yaslı görsel telefonda, yanında durduğu iki paragrafın altına iner */
+  .ayrac-yazi:has(.ayrac-sag) { display: flex; flex-direction: column; }
+  .ayrac-yazi p:has(> .ayrac-sag) { float: none; width: auto; margin: .6rem 0 1.8rem; }
+  .ayrac-yazi p:has(> .ayrac-sag) + p, .ayrac-yazi p:has(> .ayrac-sag) + p + p { order: -1; } }
+@media (prefers-reduced-motion: reduce) { .ayrac-aciklama { transition: none; } }
 @media (max-width: 760px) { .ayrac-iki { display: block; } .ayrac-iki aside { margin: 1.5rem 0 0; } .ayrac-iki aside img { width: 10rem; } .ayrac-yazi { font-size: 1.05rem; } }
 @media (max-width: 760px) { .ayrac-liste { columns: 1; } .ayrac-giris { font-size: 1.1rem; } .ayrac-parca { padding: 1.3rem 1.25rem 1.4rem; } .ayrac-parca blockquote { font-size: 1.25rem; } }
