@@ -260,3 +260,5 @@ date: 2026-12-20
 <ul class="cit-list">
 <li>Özçınar, Ş. (2015). Herbert Marcuse’nin Eleştirel Toplum Kuramında Özgürlük ve Devrimci Başkaldırı. In III. Uluslararası Felsefe Kongresi: Gelenek, demokrasi ve felsefe kongre bildiri kitabı. Uludağ Üniversitesi.<span class="w">Cites: <em><a href="/en/publications/teknoloji-caginda-rasyonalite/">Teknoloji Çağında Rasyonalite, Deneyim ve Bilgi: Sorunlar &amp; Eleştiriler</a></em></span><span class="ln"><a class="lnk" href="https://avesis.akdeniz.edu.tr/sahinozcinar" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>Source</a> · <a href="/atif/A124.pdf" target="_blank" rel="noopener">Citing Pages (PDF)</a></span></li>
 </ul>
+
+<p class="arsiv-baglanti"><a href="/en/openarchive/">Open Archive</a></p>

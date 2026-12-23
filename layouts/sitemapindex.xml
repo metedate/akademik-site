@@ -6,7 +6,7 @@
   {{- range . }}
   {{- $sayfalar := where (where .Pages "Permalink" "!=" "") "Params.private" "ne" true }}
   {{- with .GetPage (cond (eq .Language.Lang "tr") "/ders" "/course") }}{{ $sayfalar = $sayfalar | append .RegularPages }}{{ end }}
-  {{- if eq .Language.Lang "tr" }}{{ with .GetPage "/arsiv" }}{{ $sayfalar = $sayfalar | append .RegularPages }}{{ end }}{{ end }}
+  {{- with .GetPage (cond (eq .Language.Lang "tr") "/acikarsiv" "/openarchive") }}{{ $sayfalar = $sayfalar | append .RegularPages }}{{ end }}
   {{- range $sayfalar }}
   {{- if not .Sitemap.Disable }}
   <url>
