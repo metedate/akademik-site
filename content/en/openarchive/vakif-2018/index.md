@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-12-23
 title: "New Childhood and New Forms of Parenting over Social Change in Present Day Turkey"
 type: "arsiv"
 translationKey: "acikarsiv-vakif-2018"
