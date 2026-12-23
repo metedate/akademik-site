@@ -6,7 +6,7 @@
 
 İlk sürümden sonra süreye göre sıralama kaldırıldı. Açılışta Karışık seçilir. Diğer seçenekler Özgün ad (A–Z), En yeni, En eski ve IMDb ortalaması. Filmin süresi ayrıntıda kalır. Kişisel puana göre sıralama yok.
 
-İlk 55 çift özetin 19'u 10, 16'sı 9 ve 20'si 8 puanlı filmlere ait. Son oy düzenlemesinden sonra seçkide 393 film kaldı. 19 film 10, 71 film 9 ve 303 film 8 puanlı. 9 puanlı 55 ve 8 puanlı 283 film için toplam 338 çift özet eksik. Bir sonraki içerik kararında güncel veriyi yeniden say. Kısa olay özeti ve yazarın kişisel incelemesini ayrı tut.
+Seçkideki 393 filmin 110’unda hem Türkçe hem İngilizce özgün özet bulunuyor. 10 puanlı 19 ve 9 puanlı 71 filmin tamamı hazır. 8 puanlı 303 filmin 20’sinde özet var, 283’ünde eksik. Sayıları yeniden hesaplarken IMDb kimliklerini karşılaştır. Özetlerde iki kısa cümleyle filmin başlangıcını ve ana çatışmayı anlat. Sonunu açıklama. Kişisel yorumları özetlerden ayrı tut.
 
 ## Nerede çalışılır?
 
@@ -38,7 +38,7 @@
 
 23 Aralık 2026 tarihli başlangıç denetiminde 2.218 eserden 394 film seçildi. 19 film 10, 72 film 9, 303 film 8 puan aldı. Bunlar ilk sürümün kontrol sayılarıdır. İstatistikleri arayüzde sabitleme. 21 tür ve 263 farklı yönetmen var. Bir film birden fazla türde sayılabilir ve birden fazla yönetmeni olabilir. Oyuncu verisi bu dökümde yer almıyor.
 
-- İlk sürümde 55 filmde iki dilde özgün kısa özet var. Kalan 339 filmde IMDb bağlantısı bulunur. Öncelik eksik gösterim adlarını kontrol etmek, ardından özgün, sonu açıklamayan kısa özetleri tamamlamak. Üçüncü taraf metinleri ve afişler için kullanım koşullarını ayrıca doğrula.
+- İlk 55 özet çiftine 23 Aralık’ta 9 puanlı 55 film daha eklendi. Önceki metinler korundu. Kalan 283 filmin ayrıntısında IMDb bağlantısı var. Özet yazmadan önce aynı adlı yapımlarda yılı ve IMDb kimliğini denetle. Afişlerin kullanım koşullarını ayrıca doğrula.
 - Afişler Cinemeta üzerinden dışarıdan yüklenir. Afiş yoksa başlık erişilebilir kalmalı. İzni doğrulanmış yerel kopya varsa `static/sinema/afis/tt….webp` konumuna kaydet ve `arsiv.json` içindeki isteğe bağlı `afisler` dizisine kimliği ekle. Kalıcı bir görsel kaynağına geçişte `assets/js/sinema.js` içindeki afiş adresini ve şablondaki kaynak satırını birlikte güncelle.
 - Puanlar kartlarda ve filtrelerde görünmez, film açıldığında gösterilir. JSON tarayıcıya gider, bu bir gizlilik mekanizması değildir.
 - Gelecekte kişisel incelemeler veya okumalar eklenirse kısa özetlerden ayrı tut ve IMDb kimliği ile bağla.
