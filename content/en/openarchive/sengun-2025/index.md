@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-12-23
 title: "Paul Ricoeur’s Analysis of “Action” from a Phenomenological Perspective in His Hermeneutical View"
 type: "arsiv"
 translationKey: "acikarsiv-sengun-2025"
