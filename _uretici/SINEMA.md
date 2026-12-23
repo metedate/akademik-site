@@ -6,7 +6,7 @@
 
 İlk sürümden sonra süreye göre sıralama kaldırıldı. Açılışta Karışık seçilir. Diğer seçenekler Özgün ad (A–Z), En yeni, En eski ve IMDb ortalaması. Filmin süresi ayrıntıda kalır. Kişisel puana göre sıralama yok.
 
-İlk 55 çift özetin 19'u 10, 16'sı 9 ve 20'si 8 puanlı filmlere ait. Kalanlar 9 puanlı 56 ve 8 puanlı 283 film. Bir sonraki içerik kararında güncel veriyi yeniden say. Kısa olay özeti ve yazarın kişisel incelemesini ayrı tut.
+İlk 55 çift özetin 19'u 10, 16'sı 9 ve 20'si 8 puanlı filmlere ait. Son oy düzenlemesinden sonra seçkide 393 film kaldı. 19 film 10, 71 film 9 ve 303 film 8 puanlı. 9 puanlı 55 ve 8 puanlı 283 film için toplam 338 çift özet eksik. Bir sonraki içerik kararında güncel veriyi yeniden say. Kısa olay özeti ve yazarın kişisel incelemesini ayrı tut.
 
 ## Nerede çalışılır?
 
@@ -40,14 +40,14 @@
 - Gelecekte kişisel incelemeler veya okumalar eklenirse kısa özetlerden ayrı tut ve IMDb kimliği ile bağla.
 
 
-- 23 Aralık özel önizlemesinde 394 afiş gömülü. Herkese açık depoda görsel kopyası yok. Dış kaynak Cinemeta, images.metahub.space. Küçük ve orta boylar birbirinin yedeğidir. İki istek de sonuçsuz kalırsa başlık gösterilir. Herhangi bir anda 394 uzak URL’nin tamamının çalışacağı garanti edilemez.
+- Güncellenen özel önizlemede 393 afiş gömülü. Herkese açık depoda görsel kopyası yok. Dış kaynak Cinemeta, images.metahub.space. Küçük ve orta boylar birbirinin yedeğidir. İki istek de sonuçsuz kalırsa başlık gösterilir. Herhangi bir anda 394 uzak URL’nin tamamının çalışacağı garanti edilemez.
 - Türkçe adı boş olan ilk altı kimlik `tt4330758`, `tt1152758`, `tt11995650`, `tt37287335`, `tt0815241`, `tt0379593`. Bunların dışındaki yerel adların tümü tek tek denetlenmedi. Özetler IMDb metninin kopyası ya da çevirisi değildir. Film başlıkları için sayfa içi arama var, Pagefind'da tek tek film sayfaları oluşturulmaz.
 
 ## 23 Aralık teslim denetimi
 
 - Hugo Extended 0.162.0 ve Pagefind ile üretim derlemesi geçti. Önceden var olan `.Site.Languages` uyarısı sürüyor. Ayrı dizinden derlemede content altında Sinema sayfası olmadan önceki 171 HTML yolunun tamamı korundu. İki ana sayfa ve iki Sinema çıktısı ilk tasarımdakiyle bayt düzeyinde eşleşti. Genel betikler değiştirilmedi.
 - Özel 03.08 dökümünde seçki farkı sıfır. İki kez aynı dosya, tek puan değişikliği, geri alma ve bir filmin eşiğin altına düşmesi sınandı. Değişiklikler yalnızca geçici kopyada yapıldı.
-- Derlenmiş sayfalarda iki dil için DOM testleri geçti. 30 karttan 394 benzersiz filme ilerleme, yeniden karışma, arama, ilk sürümdeki sıralama seçenekleri, tür filtresi, puan, dil değiştirme, bağlantı, afiş hatası ve kapatınca odağın geri dönüşü sınandı. Chrome kontrollerinde 1440 px ekranda 1024 px içerik ve beş afiş, 1024 px ekranda 976 px içerik ve beş afiş, 390 px ekranda 342 px içerik ve iki afiş ölçüldü. Sayfada ve menüde yatay taşma yoktu. Enter ile Sin City açıldı, Türkçe ve İngilizcede 8/10 gösterildi, Escape odağı aynı filme döndürdü. Ekran görüntüleri özel teslimde tutuldu. Açık tema ve bütün uzak afişlerin tek tek çevrimiçi denetimi bu aşamada yapılmadı.
+- Derlenmiş sayfalarda iki dil için DOM testleri geçti. 30 karttan 393 benzersiz filme ilerleme, yeniden karışma, arama, beş sıralama seçeneği, tür filtresi, puan, dil değiştirme, bağlantı, afiş hatası ve kapatınca odağın geri dönüşü sınandı. Chrome kontrollerinde 1440 px ekranda 1024 px içerik ve beş afiş, 1024 px ekranda 976 px içerik ve beş afiş, 390 px ekranda 342 px içerik ve iki afiş ölçüldü. Sayfada ve menüde yatay taşma yoktu. Enter ile Sin City açıldı, Türkçe ve İngilizcede 8/10 gösterildi, Escape odağı aynı filme döndürdü. Ekran görüntüleri özel teslimde tutuldu. Açık tema ve bütün uzak afişlerin tek tek çevrimiçi denetimi bu aşamada yapılmadı.
 
 ## Derleme ve kabul denetimi
 
