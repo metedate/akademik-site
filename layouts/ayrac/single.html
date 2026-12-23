@@ -1,0 +1,56 @@
+{{ define "main" }}
+{{/* Ayraç: kısa sözler, film notları, infografikler, küçük yazılar. Veri _uretici/ayrac.py'den gelir */}}
+{{ $tr := eq .Lang "tr" }}
+{{ $adlar := cond $tr (dict "soz" "Söz" "sinema" "Sinema" "infografik" "İnfografik" "not" "Not") (dict "soz" "Quote" "sinema" "Cinema" "infografik" "Infographic" "not" "Note") }}
+{{ $cogul := cond $tr (dict "soz" "Sözler" "sinema" "Sinema" "infografik" "İnfografikler" "not" "Notlar") (dict "soz" "Quotes" "sinema" "Cinema" "infografik" "Infographics" "not" "Notes") }}
+{{ $turler := slice }}{{ range .Params.parcalar }}{{ $turler = $turler | append .tur }}{{ end }}{{ $turler = uniq $turler }}
+{{ $sinema := hugo.Data.sinema }}
+<main id="icerik" class="ayrac w-full min-w-0" data-pagefind-body>
+  <h1>{{ .Title }}</h1>
+  <p class="ayrac-giris">{{ .Params.giris }}</p>
+  {{ if gt (len $turler) 1 }}
+  <div class="ayrac-suz" role="group" aria-label="{{ if $tr }}Türe göre göster{{ else }}Show by type{{ end }}" data-pagefind-ignore hidden>
+    <button type="button" data-tur="" aria-pressed="true">{{ if $tr }}Hepsi{{ else }}All{{ end }}</button>
+    {{ range slice "soz" "sinema" "infografik" "not" }}{{ if in $turler . }}<button type="button" data-tur="{{ . }}" aria-pressed="false">{{ index $cogul . }}</button>{{ end }}{{ end }}
+  </div>
+  {{ end }}
+  <div class="ayrac-liste">
+    {{ range .Params.parcalar }}
+    {{ $p := . }}
+    <article class="ayrac-parca ayrac-{{ .tur }}" id="{{ .id }}" data-tur="{{ .tur }}">
+      <p class="ayrac-tur">{{ index $adlar .tur }}</p>
+      {{ with .film }}
+        {{ $f := index $sinema.filmler . }}{{ $d := index $sinema.duzeltmeler . | default dict }}
+        {{ $ad := cond $tr ($d.tr | default $d.ad | default $f.ad) ($d.en | default $f.en | default $f.ad) }}
+        <a class="ayrac-film" href="{{ if $tr }}/sinema/{{ else }}/en/cinema/{{ end }}?film={{ . }}">
+          <img src="/sinema/afis/{{ . }}.webp" alt="" width="400" height="600" loading="lazy">
+          <span><strong>{{ $ad }}</strong><small>{{ delimit ($d.yonetmen | default $f.yonetmen) ", " }}, {{ $f.yil }}</small></span>
+        </a>
+      {{ end }}
+      {{ with .baslik }}<h2>{{ . }}</h2>{{ end }}
+      {{ with .gorsel }}
+        {{ $g := resources.Get (printf "ayrac/%s" .) }}
+        {{ $k := $g }}{{ if gt $g.Width 1100 }}{{ $k = $g.Resize "1100x webp q85" }}{{ end }}
+        <a class="ayrac-gorsel" href="{{ $g.RelPermalink }}" target="_blank" rel="noopener"><img src="{{ $k.RelPermalink }}" width="{{ $k.Width }}" height="{{ $k.Height }}" alt="{{ $p.alt }}" loading="lazy"></a>
+      {{ end }}
+      {{ with .metin }}{{ if eq $p.tur "soz" }}<blockquote>{{ . | $.RenderString (dict "display" "block") }}</blockquote>{{ else }}<div class="ayrac-metin">{{ . | $.RenderString (dict "display" "block") }}</div>{{ end }}{{ end }}
+      {{ with .kaynak }}<p class="ayrac-kaynak">{{ . | $.RenderString }}</p>{{ end }}
+    </article>
+    {{ end }}
+  </div>
+</main>
+{{ if gt (len $turler) 1 }}
+<script>
+(() => {
+  const suz = document.querySelector('.ayrac-suz'), dugmeler = [...suz.querySelectorAll('button')];
+  suz.hidden = false;
+  suz.addEventListener('click', e => {
+    const d = e.target.closest('button');
+    if (!d) return;
+    dugmeler.forEach(b => b.setAttribute('aria-pressed', b === d));
+    document.querySelectorAll('.ayrac-parca').forEach(p => { p.hidden = !!d.dataset.tur && p.dataset.tur !== d.dataset.tur; });
+  });
+})();
+</script>
+{{ end }}
+{{ end }}

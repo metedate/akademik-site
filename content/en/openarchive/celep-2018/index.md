@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-12-23
 title: "An Analysis of the Relationship between Politics and Morality in the Context of Niccolò Machiavelli"
 type: "arsiv"
 translationKey: "acikarsiv-celep-2018"

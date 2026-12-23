@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-12-23
 title: "Helikopter Ebeveynlerin Proje Çocuk Yetiştirmeleri Üzerine Nitel Bir Çalışma"
 type: "arsiv"
 translationKey: "acikarsiv-acar-2025"

@@ -32,3 +32,7 @@ for dil, (bolum, ad, tanim) in DIL.items():
                             ["citation_dissertation_institution", m["kurum"]], ["citation_pdf_url", URL + pdf]]
         yaz(f"{K}/{k}/index.md", a)
 print(len(V), "eser")
+# Ayraç sayfası da burada üretilir (veri: ayrac_veri.json)
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import ayrac
+ayrac.yaz(SITE)

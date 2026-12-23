@@ -16,6 +16,7 @@ Hugo modülleri `_vendor/` klasöründe hazır durur, derleme için Go gerekmez.
 - Biyografi, deneyim, eğitim: `data/authors/me.yaml` (İngilizce), `data/tr/authors/me.yaml` (Türkçe)
 - Atıflar sayfası: `python3 -I _uretici/atiflar.py .` (veri: `_uretici/atiflar_veri.py`, kaynak Atıf Takibi > 01 Tüm Atıflar). `gen.py` içeriği yeniden ürettiğinde bunu da çalıştır.
 - Açık Arşiv (`/acikarsiv/`, İngilizcesi `/en/openarchive/`): `python3 -I _uretici/arsiv.py .` (veri: `_uretici/arsiv_veri.json`, PDF'ler: `static/acikarsiv/KISA-AD/KISA-AD.pdf`). Yayınlara atıf yapan tezlerin, yazarı tam metin için yazılı izin verenlerin sayfaları. Bağlantısı yalnız Atıflar ve Citations sayfalarının altındadır. Ana sayfaya, menüye, aramaya ve RSS'e girmez.
+- Ayraç (`/ayrac/`, İngilizcesi `/en/bookmark/`): veri `_uretici/ayrac_veri.json`, görseller `assets/ayrac/`, alanlar `_uretici/ayrac.py` başında yazılı. `arsiv.py` çalışınca üretilir. Liste boşken sayfa ve menü bağlantısı yayımlanmaz.
 - Dersler sayfası: `python3 -I _uretici/dersler.py .`
 - Atıf sayıları: `content/*/_index.md` içindeki stats bölümü
 
