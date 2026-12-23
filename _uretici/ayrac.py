@@ -16,9 +16,11 @@ TURLER = ("cizgiroman", "kitap", "film", "dizi", "anime", "oyun", "soz", "infogr
 DIL = {
  "tr": ("ayrac", "Ayraç",
         "Ayraç, sonra dönmek istediğimiz sayfayı unutmamak için kitabın arasına konur. Ben de dönüp yeniden bakmak istediğim çizgi romanları, kitapları, filmleri, dizileri, oyunları ve sözleri burada ayırıyorum.",
+        "Bu yazıları sohbet eder gibi anlatıyorum, Claude da yazıya döküyor. Akademik metinler değil, bir arkadaşa verilen tavsiyeler gibi okuyabilirsiniz.",
         "Mete Han Arıtürk'ün dönüp yeniden bakmak için ayırdığı çizgi romanlar, kitaplar, filmler, diziler, animeler, oyunlar ve sözler."),
  "en": ("bookmark", "Bookmark",
         "A bookmark goes between the pages so that we don't lose a place we want to come back to. This is where I keep the comics, books, films, series, games and quotations I want to return to.",
+        "I talk these pieces through as if I were chatting, and Claude turns them into text. They are not academic writing, just the sort of recommendations I would give a friend.",
         "Comics, books, films, series, anime, games and quotations that Mete Han Arıtürk has set aside to come back to."),
 }
 j = lambda x: json.dumps(x, ensure_ascii=False)
@@ -73,7 +75,7 @@ def yaz(site):
         os.makedirs(os.path.dirname(yol), exist_ok=True)
         open(yol, "w", encoding="utf-8").write("---\n" + "\n".join(f"{a}: {j(b)}" for a, b in alan.items()) + "\n---\n" + govde)
     sayfa = 0
-    for dil, (bolum, ad, giris, tanim) in DIL.items():
+    for dil, (bolum, ad, giris, notu, tanim) in DIL.items():
         K = os.path.join(site, "content", dil, bolum)
         shutil.rmtree(K, ignore_errors=True)
         ortak = dict(type="ayrac", show_date=False, reading_time=False, share=False)
@@ -98,5 +100,5 @@ def yaz(site):
             parcalar.append({a: b for a, b in p.items() if a not in ("kunye", "kart_kapak")})
         if not parcalar: continue  # boş bölüm yayımlanmaz, menüye de girmez
         # menüde Sinema ile Özgeçmiş arasında
-        dosya(f"{K}/_index.md", dict(title=ad, **ortak, translationKey="ayrac", outputs=["HTML"], description=tanim, menus=dict(main=dict(name=ad, weight=38)), giris=giris, parcalar=karistir(parcalar)))
+        dosya(f"{K}/_index.md", dict(title=ad, **ortak, translationKey="ayrac", outputs=["HTML"], description=tanim, menus=dict(main=dict(name=ad, weight=38)), giris=giris, notu=notu, parcalar=karistir(parcalar)))
     print("Ayraç:", len(veri), "parça,", sayfa, "yazı sayfası")

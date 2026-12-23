@@ -7,6 +7,7 @@
 <main id="icerik" class="ayrac w-full min-w-0" data-pagefind-body>
   <h1>{{ .Title }}</h1>
   <p class="ayrac-giris">{{ .Params.giris }}</p>
+  <p class="ayrac-notu">{{ .Params.notu }}</p>
   {{ if and (gt (len $turler) 1) (gt (len .Params.parcalar) 3) }}
   <div class="ayrac-suz" role="group" aria-label="{{ if $tr }}Türe göre göster{{ else }}Show by type{{ end }}" data-pagefind-ignore hidden>
     <button type="button" data-tur="" aria-pressed="true">{{ if $tr }}Hepsi{{ else }}All{{ end }}</button>
