@@ -525,8 +525,10 @@ main.ayrac { max-width: 67rem; margin: 0 auto; padding: 2.5rem 1.5rem 3rem; --ka
 .ayrac-suz button[aria-pressed="true"] { background: #13264a; border-color: #13264a; color: #fff; }
 .dark .ayrac-suz button[aria-pressed="true"] { background: #e2e8f0; border-color: #e2e8f0; color: #0f172a; }
 .ayrac :is(a, button):focus-visible { outline: 3px solid #60a5fa; outline-offset: 3px; }
-.ayrac-liste { columns: 2; column-gap: 1.5rem; }
-.ayrac-parca { position: relative; break-inside: avoid; margin: 0 0 1.5rem; padding: 1.5rem 1.6rem 1.6rem; border: 1px solid var(--cizgi); border-radius: 1rem; background: var(--kart); color: var(--yazi); line-height: 1.65; scroll-margin-top: 6rem; }
+/* Kartlar eşit boyda: kısa metinde boşluk alta, "Yazıyı Oku" en alta iner. İnfografik uzun olduğu için o varken yalnız aynı sıradakiler eşitlenir */
+.ayrac-liste { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; }
+.ayrac-liste:not(:has(.ayrac-gorsel)) { grid-auto-rows: 1fr; }
+.ayrac-parca { position: relative; display: flex; flex-direction: column; padding: 1.5rem 1.6rem 1.6rem; border: 1px solid var(--cizgi); border-radius: 1rem; background: var(--kart); color: var(--yazi); line-height: 1.65; scroll-margin-top: 6rem; }
 .ayrac-parca::after { content: ""; position: absolute; top: -1px; right: 1.5rem; width: 1.3rem; height: 2.7rem; background: #c2410c; clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 78%, 0 100%); }
 .ayrac-tur { margin: 0 3rem 1rem 0; font-size: .9rem; font-weight: 600; color: var(--soluk); }
 .ayrac-parca h2 { margin: 0 0 .7rem; font-size: 1.4rem; font-weight: 700; line-height: 1.3; color: var(--koyu); }
@@ -538,11 +540,11 @@ main.ayrac { max-width: 67rem; margin: 0 auto; padding: 2.5rem 1.5rem 3rem; --ka
 .ayrac-gorsel { display: block; margin: 0 0 1rem; cursor: zoom-in; }
 .ayrac-gorsel img { width: 100%; height: auto; border-radius: .5rem; }
 .ayrac-eser { display: flex; align-items: center; gap: 1.1rem; margin: 0 0 1.1rem; }
-.ayrac-eser img { flex: none; width: 5.5rem; height: auto; border-radius: .4rem; }
+.ayrac-eser img { flex: none; width: 5.5rem; height: auto; aspect-ratio: 7 / 10; object-fit: cover; border-radius: .4rem; }
 .ayrac-parca .ayrac-eser h2 { margin: 0; }
 .ayrac-eser p { margin: .3rem 0 0; font-size: .95rem; color: var(--soluk); }
 .ayrac-parca h2 a:hover { text-decoration: underline; text-underline-offset: .15em; }
-.ayrac-devam { margin: 1rem 0 0; }
+.ayrac-devam { margin: auto 0 0; padding-top: 1rem; }
 :is(.ayrac-devam, .ayrac-geri, .ayrac-yazi, .ayrac-iki aside) a { color: var(--color-primary-700); font-weight: 600; }
 .dark :is(.ayrac-devam, .ayrac-geri, .ayrac-yazi, .ayrac-iki aside) a { color: var(--color-primary-300); }
 :is(.ayrac-devam, .ayrac-geri, .ayrac-iki aside) a:hover, .ayrac-yazi a { text-decoration: underline; text-underline-offset: .2em; }
@@ -562,6 +564,8 @@ main.ayrac { max-width: 67rem; margin: 0 auto; padding: 2.5rem 1.5rem 3rem; --ka
 .ayrac-iki dd { margin: .1rem 0 0; font-weight: 600; line-height: 1.45; color: var(--koyu); }
 .ayrac-yazi { margin-top: 1.75rem; font-size: 1.12rem; line-height: 1.8; }
 .ayrac-yazi > * { margin: 0 0 1.2rem; }
+.ayrac-yazi > p { hyphens: none; -webkit-hyphens: none; }
+@media (min-width: 640px) { .ayrac-yazi > p { text-align: justify; hyphens: auto; -webkit-hyphens: auto; } .ayrac-aciklama { text-align: left; } }
 .ayrac-yazi h2 { margin: 2.2rem 0 .8rem; font-size: 1.55rem; font-weight: 700; line-height: 1.3; color: var(--koyu); }
 .ayrac-yazi blockquote { margin: 1.8rem 0; padding: 0 0 0 1.6rem; border: 0; font-style: normal; position: relative; font-family: "Playfair Display", Georgia, serif; font-size: 1.35rem; line-height: 1.55; color: var(--koyu); }
 .ayrac-yazi blockquote::before { content: ""; position: absolute; left: 0; top: .35rem; width: .7rem; height: 1.6rem; background: #c2410c; clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 78%, 0 100%); }
@@ -587,4 +591,4 @@ main.ayrac { max-width: 67rem; margin: 0 auto; padding: 2.5rem 1.5rem 3rem; --ka
   .ayrac-yazi p:has(> .ayrac-sag) + p, .ayrac-yazi p:has(> .ayrac-sag) + p + p { order: -1; } }
 @media (prefers-reduced-motion: reduce) { .ayrac-aciklama { transition: none; } }
 @media (max-width: 760px) { .ayrac-iki { display: block; } .ayrac-iki aside { margin: 1.5rem 0 0; } .ayrac-iki aside img { width: 10rem; } .ayrac-yazi { font-size: 1.05rem; } }
-@media (max-width: 760px) { .ayrac-liste { columns: 1; } .ayrac-giris { font-size: 1.1rem; } .ayrac-parca { padding: 1.3rem 1.25rem 1.4rem; } .ayrac-parca blockquote { font-size: 1.25rem; } }
+@media (max-width: 760px) { .ayrac-liste { grid-template-columns: minmax(0, 1fr); } .ayrac-giris { font-size: 1.1rem; } .ayrac-parca { padding: 1.3rem 1.25rem 1.4rem; } .ayrac-parca blockquote { font-size: 1.25rem; } }
