@@ -1,5 +1,71 @@
 [
  {
+  "id": "i-play-rocky",
+  "tarih": "2026-12-23",
+  "tur": "film",
+  "kapak": "i-play-rocky-afis.jpg",
+  "film": "tt11995650",
+  "tr": {
+   "baslik": "I Play Rocky",
+   "metin": "Cebinde parası olmayan bir oyuncu bir senaryo yazıyor ve başrolü kimseye vermiyor. Rocky'nin nasıl çekildiğini anlatan bir film.",
+   "kunye": [
+    [
+     "Yönetmen",
+     "Peter Farrelly"
+    ],
+    [
+     "Senaryo",
+     "Peter Gamble"
+    ],
+    [
+     "Başrol",
+     "Anthony Ippolito (Sylvester Stallone)"
+    ],
+    [
+     "Türkiye'de Gösterim",
+     "20 Kasım 2026, Ben, Rocky adıyla"
+    ],
+    [
+     "Süre",
+     "128 dakika"
+    ],
+    [
+     "Ödül",
+     "National Board of Review'dan Anthony Ippolito'ya çıkış yapan oyuncu ödülü, 2026"
+    ]
+   ]
+  },
+  "en": {
+   "metin": "An actor with no money writes a script and won't let anyone else play the lead. A film about how Rocky came to be made.",
+   "kunye": [
+    [
+     "Directed by",
+     "Peter Farrelly"
+    ],
+    [
+     "Written by",
+     "Peter Gamble"
+    ],
+    [
+     "Starring",
+     "Anthony Ippolito (as Sylvester Stallone)"
+    ],
+    [
+     "First Shown",
+     "Toronto International Film Festival, 12 September 2026"
+    ],
+    [
+     "Running Time",
+     "128 minutes"
+    ],
+    [
+     "Award",
+     "National Board of Review, Breakthrough Performance for Anthony Ippolito, 2026"
+    ]
+   ]
+  }
+ },
+ {
   "id": "disco-elysium",
   "tarih": "2026-12-23",
   "tur": "oyun",
