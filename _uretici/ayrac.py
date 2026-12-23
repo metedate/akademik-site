@@ -6,6 +6,8 @@
 #    "gorsel": "dosya.png",      (infografikte zorunlu. İki dilde ayrı görsel gerekiyorsa tr ve en içine yazılır)
 #    "tr": {"baslik": "", "alt_baslik": "Art Spiegelman, 1991", "metin": "karttaki kısa tanıtım", "kaynak": "", "alt": "görselin sözlü karşılığı",
 #           "kunye": [["Yazan ve Çizen", "Art Spiegelman"], ...]}, "en": {aynı alanlar}}
+# Söz kartı: "tur": "soz" kaydında tr ve en içine "baslik" ve "sozler": [["söz", "kişi", "eser ve yeri"], ...] yazılır, birbiriyle ilişkili 5-10 söz.
+#   Kartın tamamı saman kâğıdıdır, tıklayınca sıradaki söz gelir. Metin, kaynak ve kendi sayfası olmaz. Yalnız metinde yeri doğrulanmış söz konur.
 # Kendi sayfası: ayrac_yazi/KISA-AD.tr.md ve ayrac_yazi/KISA-AD.en.md. Dosya varsa kart /ayrac/KISA-AD/ sayfasını açar.
 # Yazı içinde görsel: ![sözlü karşılığı](dosya.jpg "üzerine gelince çıkan açıklama"). Art arda iki satırdaki görseller yan yana durur. Dar görselde genişlik piksel olarak eklenir: dosya.jpg#400. Yazının ilk satırına konan dosya.jpg#sag, ilk iki paragrafın sağında durur. Bütün görseller assets/ayrac/ içinde durur.
 # Karttaki tanıtım ("metin") üç satırı geçmesin, yaklaşık 150 karakter. Bütün kartlar en uzununa göre boylanır.
@@ -41,6 +43,10 @@ def denetle(site, veri):
         if k.get("film"): assert k["film"] in filmler, f"Ayraç: {k['film']} Sinema seçkisinde yok"
         for dil in DIL:
             if dil not in k: continue
+            if k[dil].get("sozler"):
+                assert k["tur"] == "soz" and k[dil].get("baslik"), f"Ayraç: {ad} ({dil}) söz kartının türü soz olmalı, başlığı bulunmalı"
+                assert len(k[dil]["sozler"]) > 1 and all(len(s) == 3 and all(s) for s in k[dil]["sozler"]), f"Ayraç: {ad} ({dil}) her sözde söz, kişi ve yer bulunmalı"
+                continue
             assert k["tur"] == "infografik" or k[dil].get("metin"), f"Ayraç: {ad} ({dil}) metni boş"
             assert k["tur"] != "soz" or k[dil].get("kaynak"), f"Ayraç: {ad} ({dil}) sözün kaynağı yok"
             assert k.get("film") or k["tur"] in ("soz", "not") or k[dil].get("baslik"), f"Ayraç: {ad} ({dil}) başlığı yok"

@@ -1,5 +1,120 @@
 [
  {
+  "id": "kendine-hukmetmek",
+  "tarih": "2026-12-23",
+  "tur": "soz",
+  "tr": {
+   "baslik": "Kendine Hükmetmek",
+   "sozler": [
+    [
+     "Kendine hükmetmek, hükümranlıkların en büyüğüdür.",
+     "Seneca",
+     "Ahlak Mektupları, 113.31"
+    ],
+    [
+     "Başkalarını yenen kuvvetlidir, kendini yenen ise gerçekten güçlüdür.",
+     "Laozi",
+     "Daodejing, 33"
+    ],
+    [
+     "İnsanın kendini yenmesi, bütün zaferlerin ilki ve en iyisidir.",
+     "Platon",
+     "Yasalar, 626e (Kleinias'ın sözü)"
+    ],
+    [
+     "İnsan dik durmalı, dik tutulmamalı.",
+     "Marcus Aurelius",
+     "Kendime Düşünceler, 3.5"
+    ],
+    [
+     "Bacağımı zincirlersin ama irademi Zeus bile yenemez.",
+     "Epiktetos",
+     "Söylevler, 1.1.23"
+    ],
+    [
+     "En güçlü insan, kendine sahip olandır.",
+     "Seneca",
+     "Ahlak Mektupları, 90.34"
+    ],
+    [
+     "Doğru değilse yapma, gerçek değilse söyleme.",
+     "Marcus Aurelius",
+     "Kendime Düşünceler, 12.17"
+    ],
+    [
+     "Hizmet etmemiş kişi, övgüye değer bir efendi de olamaz.",
+     "Platon",
+     "Yasalar, 762e"
+    ],
+    [
+     "Yenilmez olan kimdir? İradesi dışındaki hiçbir şeyin sarsamadığı kişi.",
+     "Epiktetos",
+     "Söylevler, 1.18.21"
+    ],
+    [
+     "Tutkulardan arınmış zihin bir kaledir. İnsanın sığınabileceği daha sağlam bir yer yoktur.",
+     "Marcus Aurelius",
+     "Kendime Düşünceler, 8.48"
+    ]
+   ]
+  },
+  "en": {
+   "baslik": "Mastering Yourself",
+   "sozler": [
+    [
+     "To command yourself is the greatest command of all.",
+     "Seneca",
+     "Moral Letters, 113.31"
+    ],
+    [
+     "Whoever overcomes others has force; whoever overcomes himself is strong.",
+     "Laozi",
+     "Daodejing, 33"
+    ],
+    [
+     "Of all victories, the first and best is victory over oneself.",
+     "Plato",
+     "Laws, 626e (spoken by Clinias)"
+    ],
+    [
+     "One should stand upright, not be held upright.",
+     "Marcus Aurelius",
+     "Meditations, 3.5"
+    ],
+    [
+     "You can chain my leg, but not even Zeus can conquer my will.",
+     "Epictetus",
+     "Discourses, 1.1.23"
+    ],
+    [
+     "The most powerful person is the one who has himself in his own power.",
+     "Seneca",
+     "Moral Letters, 90.34"
+    ],
+    [
+     "If it is not right, do not do it. If it is not true, do not say it.",
+     "Marcus Aurelius",
+     "Meditations, 12.17"
+    ],
+    [
+     "No one who has not served will ever make a master worthy of praise.",
+     "Plato",
+     "Laws, 762e"
+    ],
+    [
+     "Who is invincible? The one whom nothing outside his own will can shake.",
+     "Epictetus",
+     "Discourses, 1.18.21"
+    ],
+    [
+     "A mind free of passions is a citadel. There is no stronger place to retreat to.",
+     "Marcus Aurelius",
+     "Meditations, 8.48"
+    ]
+   ]
+  }
+ },
+ {
   "id": "algernona-cicekler",
   "tarih": "2026-12-23",
   "tur": "kitap",
