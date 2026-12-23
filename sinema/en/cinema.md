@@ -9,4 +9,4 @@ reading_time: false
 share: false
 ---
 
-Sometimes what stays with me after a film is a single scene. Sometimes it’s a question I’m still asking myself years later. Here are the films I’ve rated 8 or higher on IMDb. They appear in a different order each time you open this page.
+Films often come up in my classes. This page is a rather long answer to my students’ question, ‘Could you recommend a film?’ I’ve put together a list of the films I’ve rated 8 or above on IMDb and left the order to chance.

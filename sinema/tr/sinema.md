@@ -9,4 +9,4 @@ reading_time: false
 share: false
 ---
 
-Kimi filmlerden bir sahne kalıyor aklımda, kimilerinden yıllar sonra hâlâ kendime sorduğum bir soru. IMDb’de 8 ve üzeri puan verdiğim filmleri burada bir araya getirdim. Sayfayı her açtığınızda filmlerin sırası değişir.
+Derslerde söz sık sık filmlere geliyor. Bu sayfa da öğrencilerimin “Hocam, bir film önerir misiniz?” sorusuna biraz uzun bir cevap. IMDb’de 8 ve üzeri puan verdiğim filmleri burada topladım, sıralamayı da tesadüfe bıraktım.
