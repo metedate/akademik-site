@@ -36,7 +36,8 @@
 
 {{ $scr.Set "superuser_slug" $superuser_slug }}{{/* Set superuser globally for author rendering. */}}
 
-{{ with $superuser_name }}<meta name="author" content="{{ . }}" />{{ end }}
+{{/* Yerel: Açık Arşiv sayfalarında yazar, tezin kendi yazarıdır */}}
+{{ with .Params.yazar | default $superuser_name }}<meta name="author" content="{{ . }}" />{{ end }}
 
   {{/* Generate page description. */}}
   {{ $desc := "" }}

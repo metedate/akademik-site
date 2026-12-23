@@ -496,3 +496,20 @@ main#icerik.max-w-6xl { max-width: 67rem; padding-left: 1.5rem; padding-right: 1
 .serit-kucukler img { display: block; width: 100%; height: auto; margin: 0; }
 /* Ana sayfa biyografisi: paragraflar arasında boşluk yok */
 .bio-text p { margin-top: 0 !important; margin-bottom: 0 !important; }
+
+/* Açık Arşiv (layouts/arsiv) ve Atıflar sayfasının altındaki bağlantısı */
+.arsiv { line-height: 1.75; }
+.arsiv h1 { font-size: 1.9rem; line-height: 1.3; font-weight: 700; margin: .5rem 0 1rem; }
+.arsiv h2 { font-size: 1.3rem; font-weight: 700; margin: 2rem 0 .6rem; }
+.arsiv p { margin: 0 0 1rem; max-width: 52rem; }
+.arsiv ul { list-style: disc; padding-left: 1.25rem; max-width: 52rem; }
+.arsiv li { margin: 0 0 .9rem; }
+.arsiv a { color: var(--color-primary-700); text-decoration: underline; text-underline-offset: .2em; }
+.dark .arsiv a { color: var(--color-primary-300); }
+.arsiv .arsiv-yazar { font-size: 1.2rem; font-weight: 600; margin-bottom: .35rem; }
+.arsiv .arsiv-en { font-style: italic; }
+.arsiv .arsiv-ust, .arsiv .arsiv-not { font-size: .9rem; }
+.arsiv .arsiv-not { margin-top: 2.5rem; padding-top: 1rem; border-top: 1px solid rgba(148,163,184,.3); }
+.arsiv a.arsiv-pdf { display: inline-block; padding: .5rem 1.1rem; border-radius: .5rem; background: #10182b; color: #e5e7eb; font-weight: 600; text-decoration: none; }
+.dark .arsiv a.arsiv-pdf { background: #e5e7eb; color: #10182b; }
+.arsiv-baglanti { font-size: .9rem; margin-top: 2.5rem; }

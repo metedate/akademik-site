@@ -1,11 +1,12 @@
 {{- /* Yerel: iki dilin bütün sayfaları tek haritada. Dil başına harita (/tr/sitemap.xml), _redirects içindeki /tr/* kuralı yüzünden açılamıyordu.
-      Ders sayfaları genel listede yoktur (list: local), kendi bölümünden eklenir. lastmod: sayfanın gerçekten değiştiği gün (_uretici/tarih.py). */ -}}
+      Ders ve Açık Arşiv sayfaları genel listede yoktur (list: local), kendi bölümlerinden eklenir. lastmod: sayfanın gerçekten değiştiği gün (_uretici/tarih.py). */ -}}
 {{ printf "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\"?>" | safeHTML }}
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   {{- range . }}
   {{- $sayfalar := where (where .Pages "Permalink" "!=" "") "Params.private" "ne" true }}
   {{- with .GetPage (cond (eq .Language.Lang "tr") "/ders" "/course") }}{{ $sayfalar = $sayfalar | append .RegularPages }}{{ end }}
+  {{- if eq .Language.Lang "tr" }}{{ with .GetPage "/arsiv" }}{{ $sayfalar = $sayfalar | append .RegularPages }}{{ end }}{{ end }}
   {{- range $sayfalar }}
   {{- if not .Sitemap.Disable }}
   <url>
