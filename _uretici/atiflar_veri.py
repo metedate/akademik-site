@@ -1,4 +1,4 @@
-# Kaynak: Atıf Takibi > 01 Tüm Atıflar (A, B, C sütunları), 20.12.2026 itibarıyla. Satır başına bir atıf.
+# Kaynak: Atıf Takibi > 01 Tüm Atıflar (A, B, C sütunları), 23.12.2026 itibarıyla. Satır başına bir atıf.
 W = {
  "ayd": "Aydınlanma",
  "mef": "Burjuva Kültürü ve Faşist Sanatın Eleştirisi: Herbert Marcuse’de Kültürün Olumlayıcı Karakteri ve Istvan Szabo’nun Mefisto’su",
@@ -108,6 +108,7 @@ R = [
 ("2022","tek","Özkan, S. (2022). Doğa-kültür karşıtlığı ve Lüzumsuz Adam’da Mansur Bey’in dönüşümü. Kültür Araştırmaları Dergisi, (15), 218–239. https://doi.org/10.46250/kulturder.1198787"),
 ("2022","tek","Uygun, B. (2022). Charles Taylor ve Axel Honneth’te özneler-arası tanınma tartışmaları [Doktora tezi, Mimar Sinan Güzel Sanatlar Üniversitesi]. https://acikerisim.msgsu.edu.tr/xmlui/handle/20.500.14124/5521"),
 ("2022","tek","Kılıç, C. (2022). Endüstri 4.0’ın işgücü ve istihdam ile ilişkisi: Seçilmiş ülkeler üzerine niteliksel bir analiz [Doktora tezi, Süleyman Demirel Üniversitesi]."),
+("2022","tek","Şahin, D. (2022). Hedonizmden tüketim toplumuna, kinizmden minimalizme. Psikeart, (80), 10–15."),
 ("2021","cf","Çebi, E., & Sarıköse, M. (2021). Toplumsal cinsiyet bağlamında annelerin gözünden kız çocuğu: Mersin ili örneği. Avrasya Uluslararası Araştırmalar Dergisi, 9(27), 192–213. https://doi.org/10.33692/avrasyad.950766"),
 ("2021","cf","İnce, G. (2021). İnsan hakları perspektifinden çocuk işçiliği [Yüksek lisans tezi, Maltepe Üniversitesi]. https://openaccess.maltepe.edu.tr/server/api/core/bitstreams/3dae3e0e-c734-4f70-8fd2-f8435bee2f07/content"),
 ("2021","ihe","Liu, F. (2021). Сравнительно-сопоставительный анализ применения технологий электронного обучения в китайской и российской системах профессионального образования (на примере обучения иностранным языкам бакалавров) [Doktora tezi, Northern (Arctic) Federal University]. https://hub.sfedu.ru/diss/show/1287269/"),
