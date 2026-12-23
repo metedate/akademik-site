@@ -1,5 +1,77 @@
 [
  {
+  "id": "vinland-saga",
+  "tarih": "2026-12-23",
+  "tur": "anime",
+  "kapak": "vinland-saga-afis.jpg",
+  "tr": {
+   "baslik": "Vinland Saga",
+   "alt_baslik": "Shūhei Yabuta, 2019",
+   "metin": "Bir çocuk, babasını öldüren adamı öldürebilmek için onun yanında savaşıyor. Peki bu şiddet döngüsü nasıl kırılır?",
+   "kunye": [
+    [
+     "Yönetmen",
+     "Shūhei Yabuta"
+    ],
+    [
+     "Senaryo",
+     "Hiroshi Seko"
+    ],
+    [
+     "Uyarlandığı Eser",
+     "Makoto Yukimura'nın aynı adlı mangası (2005-2025, 29 cilt)"
+    ],
+    [
+     "Stüdyo",
+     "Wit Studio (1. sezon), MAPPA (2. sezon)"
+    ],
+    [
+     "İlk Yayın",
+     "8 Temmuz 2019, NHK"
+    ],
+    [
+     "Sezon",
+     "2 sezon, 48 bölüm (2019 ve 2023)"
+    ],
+    [
+     "Dil",
+     "Japonca, Netflix'te Türkçe altyazı"
+    ]
+   ]
+  },
+  "en": {
+   "baslik": "Vinland Saga",
+   "alt_baslik": "Shūhei Yabuta, 2019",
+   "metin": "A boy fights alongside the man who killed his father, so that one day he can kill him. But how do you break a cycle of violence like that?",
+   "kunye": [
+    [
+     "Directed by",
+     "Shūhei Yabuta"
+    ],
+    [
+     "Written by",
+     "Hiroshi Seko"
+    ],
+    [
+     "Based on",
+     "The manga by Makoto Yukimura (2005–2025, 29 volumes)"
+    ],
+    [
+     "Studios",
+     "Wit Studio (series one), MAPPA (series two)"
+    ],
+    [
+     "First Shown",
+     "8 July 2019, NHK"
+    ],
+    [
+     "Episodes",
+     "Two series, 48 episodes (2019 and 2023)"
+    ]
+   ]
+  }
+ },
+ {
   "id": "ghost-in-the-shell",
   "tarih": "2026-12-23",
   "tur": "anime",

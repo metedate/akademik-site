@@ -17,13 +17,13 @@
     {{ range .Params.parcalar }}
     {{ $p := . }}
     <article class="ayrac-parca" id="{{ .id }}" data-tur="{{ .tur }}">
-      <p class="ayrac-tur">{{ index $adlar .tur }}</p>
+      {{ if not (or .kapak .film) }}<p class="ayrac-tur">{{ index $adlar .tur }}</p>{{ end }}
       {{/* Kart, varsa kendi sayfasını, yoksa filmi Sinema sayfasında açar */}}
       {{ $adres := "" }}{{ if .sayfa }}{{ $adres = printf "%s%s/" $.RelPermalink .id }}{{ else if .film }}{{ $adres = printf "%s?film=%s" (cond $tr "/sinema/" "/en/cinema/") .film }}{{ end }}
       {{ if or .kapak .film }}
         <div class="ayrac-eser">
-          {{ partial "ayrac-kapak.html" (dict "p" . "en" 200) }}
-          <div><h2>{{ if $adres }}<a href="{{ $adres }}">{{ .baslik }}</a>{{ else }}{{ .baslik }}{{ end }}</h2>{{ with .alt_baslik }}<p>{{ . }}</p>{{ end }}</div>
+          {{ partial "ayrac-kapak.html" (dict "p" . "en" 360) }}
+          <div><p class="ayrac-tur">{{ index $adlar .tur }}</p><h2>{{ if $adres }}<a href="{{ $adres }}">{{ .baslik }}</a>{{ else }}{{ .baslik }}{{ end }}</h2>{{ with .alt_baslik }}<p>{{ . }}</p>{{ end }}</div>
         </div>
       {{ else if .baslik }}<h2>{{ if $adres }}<a href="{{ $adres }}">{{ .baslik }}</a>{{ else }}{{ .baslik }}{{ end }}</h2>{{ end }}
       {{ with .gorsel }}

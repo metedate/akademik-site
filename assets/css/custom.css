@@ -540,10 +540,12 @@ main.ayrac { max-width: 67rem; margin: 0 auto; padding: 2.5rem 1.5rem 3rem; --ka
 .dark .ayrac-parca :is(.ayrac-metin, .ayrac-kaynak) a { color: var(--color-primary-300); }
 .ayrac-gorsel { display: block; margin: 0 0 1rem; cursor: zoom-in; }
 .ayrac-gorsel img { width: 100%; height: auto; border-radius: .5rem; }
-.ayrac-eser { display: flex; align-items: center; gap: 1.1rem; margin: 0 0 1.1rem; }
-.ayrac-eser img { flex: none; width: 5.5rem; height: auto; aspect-ratio: 7 / 10; object-fit: cover; border-radius: .4rem; }
+/* Tür, afişin sağında ve üst kenarıyla aynı hizada */
+.ayrac-eser { display: flex; align-items: flex-start; gap: 1.3rem; margin: 0 0 1.1rem; }
+.ayrac-eser img { flex: none; width: 8rem; height: auto; aspect-ratio: 7 / 10; object-fit: cover; border-radius: .4rem; }
 .ayrac-parca .ayrac-eser h2 { margin: 0; }
 .ayrac-eser p { margin: .3rem 0 0; font-size: .95rem; color: var(--soluk); }
+.ayrac-eser p.ayrac-tur { margin: 0 2.5rem 1.4rem 0; font-size: .9rem; line-height: 1; }
 .ayrac-parca h2 a:hover { text-decoration: underline; text-underline-offset: .15em; }
 .ayrac-devam { margin: auto 0 0; padding-top: 1rem; }
 :is(.ayrac-devam, .ayrac-geri, .ayrac-yazi, .ayrac-iki aside) a { color: var(--color-primary-700); font-weight: 600; }
