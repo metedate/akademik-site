@@ -607,3 +607,28 @@ main.ayrac { max-width: 67rem; margin: 0 auto; padding: 2.5rem 1.5rem 3rem; --ka
 @media (prefers-reduced-motion: reduce) { .ayrac-aciklama { transition: none; } }
 @media (max-width: 760px) { .ayrac-iki { display: block; } .ayrac-iki aside { margin: 1.5rem 0 0; } .ayrac-iki aside img { width: 10rem; } .ayrac-yazi { font-size: 1.05rem; } }
 @media (max-width: 760px) { .ayrac-liste { grid-template-columns: minmax(0, 1fr); } .ayrac-giris { font-size: 1.1rem; } .ayrac-parca { padding: 1.3rem 1.25rem 1.4rem; } .ayrac-parca blockquote { font-size: 1.25rem; } }
+/* Ayraç söz kartı: kartın tamamı saman kâğıdı, yazı daktilo. Tıklayınca sıradaki söze geçer, bir yere gitmez */
+@font-face { font-family: "Special Elite"; font-display: swap; src: url("/yazitipi/special-elite-latin-ext.woff2") format("woff2"); unicode-range: U+0100-02BA, U+1E00-1E9F, U+2020; }
+@font-face { font-family: "Special Elite"; font-display: swap; src: url("/yazitipi/special-elite-latin.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+2000-201F, U+2021-206F; }
+.ayrac-parca.soz-kart { --kagit: #eedcaa; --murekkep: #2f2614; --silik: #5f4b26; isolation: isolate; padding: 1.5rem 1.6rem 1.1rem; border-color: #d3bd83; background: var(--kagit); color: var(--murekkep); }
+.dark .ayrac-parca.soz-kart { --kagit: #dfca95; border-color: #bda669; }
+.soz-kart::before { content: ""; position: absolute; inset: 0; z-index: -1; border-radius: inherit; background:
+  radial-gradient(120% 110% at 50% 45%, transparent 62%, rgba(133,95,28,.24)),
+  url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='320'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.5 .62' numOctaves='3' seed='7' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .42 0 0 0 0 .29 0 0 0 0 .08 0 0 0 .5 -.16'/%3E%3C/filter%3E%3Crect width='320' height='320' filter='url(%23n)'/%3E%3C/svg%3E"); }
+.soz-kart.soz-hazir { cursor: pointer; touch-action: pan-y; }
+.soz-kart ol { flex: 1; display: grid; gap: 1.5rem; margin: 0; padding: 0; list-style: none; }
+.soz-kart li { display: flex; flex-direction: column; justify-content: center; font-family: "Special Elite", "Courier New", monospace; }
+.soz-kart blockquote { margin: 0; padding-right: 1.9rem; font-family: inherit; font-size: 1.36rem; line-height: 1.55; color: inherit; text-wrap: pretty; }
+.soz-kart li p { margin: 1.1rem 0 0; font-size: 1rem; line-height: 1.45; color: var(--silik); }
+/* JavaScript varken sözler üst üste durur, kart en uzun söze göre boylanır ve söz değişince oynamaz */
+.ayrac-liste:has(.soz-kart:not(.soz-hazir)) { grid-auto-rows: auto; }
+.soz-hazir ol { gap: 0; }
+.soz-hazir li { grid-area: 1 / 1; visibility: hidden; opacity: 0; }
+.soz-hazir li.soz-acik { visibility: visible; opacity: 1; transition: opacity .3s ease; }
+.soz-alt { display: flex; justify-content: flex-end; align-items: center; gap: .5rem; margin: .5rem -.5rem 0 0; font-family: "Special Elite", "Courier New", monospace; font-size: 1rem; color: var(--silik); }
+.soz-alt button { display: grid; place-items: center; width: 2.75rem; height: 2.75rem; border-radius: 50%; color: var(--murekkep); cursor: pointer; }
+.soz-alt svg { width: 1.4rem; height: 1.4rem; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; transition: transform .15s ease; }
+.soz-kart:hover .soz-alt svg { transform: translateX(.2rem); }
+.ayrac .soz-alt button:focus-visible { outline-color: #1d4ed8; outline-offset: 0; }
+@media (max-width: 760px) { .ayrac-parca.soz-kart blockquote { font-size: 1.22rem; } }
+@media (prefers-reduced-motion: reduce) { .soz-kart * { transition: none !important; } }
