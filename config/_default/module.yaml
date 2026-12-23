@@ -27,3 +27,25 @@ mounts:
     target: layouts
   - source: assets
     target: assets
+
+  # Sinema girişleri genel içerik üreticisinden bağımsız kalır.
+  - source: content/tr
+    target: content
+    sites:
+      matrix:
+        languages: [tr]
+  - source: content/en
+    target: content
+    sites:
+      matrix:
+        languages: [en]
+  - source: sinema/tr
+    target: content
+    sites:
+      matrix:
+        languages: [tr]
+  - source: sinema/en
+    target: content
+    sites:
+      matrix:
+        languages: [en]

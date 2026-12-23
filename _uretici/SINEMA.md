@@ -1,0 +1,67 @@
+# Sinema / Cinema · Devir ve bakım
+
+Önce `git status --short`, `git log -1 --oneline -- .` ve `python3 -I _uretici/sinema_guncelle.py` çalıştır. Son commit için [dal geçmişi](https://github.com/metedate/akademik-site/commits/sinema-394/) ve [yayın dalını](https://github.com/metedate/akademik-site/commits/main/) karşılaştır. İlk taban 7bcf6a1, geliştirme dalı `sinema-394`. Yayın dalı `main` ve canlı alan adı [metehanariturk.com](https://metehanariturk.com/). Bir değişikliği önce kendi dalında denetle. Bu sayfa için kullanıcı testlerden sonra doğrudan yayını onayladı.
+
+## Nerede çalışılır?
+
+| Dosya | İşlev |
+| --- | --- |
+| [sinema/tr/sinema.md](../sinema/tr/sinema.md) ve [sinema/en/cinema.md](../sinema/en/cinema.md) | Giriş, açıklama, güncelleme günü, sayfa türü ve ortak `translationKey: sinema`. |
+| [module.yaml](../config/_default/module.yaml) | Mevcut content/tr ve content/en yanında sinema/tr ve sinema/en dizinlerini Hugo içeriği olarak bağlar. Ana üreticinin temizlediği dizinlerin dışında kalırlar. |
+| [menus.tr.yaml](../config/_default/menus.tr.yaml) ve [menus.en.yaml](../config/_default/menus.en.yaml) | Ana menüde Dersler ile Özgeçmiş arasında, ağırlık 37. |
+| [single.html](../layouts/sinema/single.html) | İki dilde tek Hugo şablonu. Ortak başlık ve altbilgi. JSON derlemede gömülür. JavaScript kapalıysa film adları IMDb bağlantısı olarak kalır. |
+| [sinema.css](../assets/css/sinema.css) ve [sinema.js](../assets/js/sinema.js) | Yalnızca bu sayfada yüklenir. Kartlar, klavye, sıralama, arama, filtreler, istatistikler, iki dilli pencere ve adres çubuğunda `?film=tt…`. |
+| [filmler.json](../data/sinema/filmler.json) | IMDb kimliğine bağlı seçki verisi. Kaynak isim, yıl, uzunluk, tür, yönetmen, kişisel puan ve IMDb sıra bilgisi. |
+| [duzeltmeler.json](../data/sinema/duzeltmeler.json) | Her film için elle düzenlenen `tr`, `turkceFilm` ve gerektiğinde `ad`, `en`, `yonetmen`, `tur`. Bu alanlar arayüzde önceliklidir. |
+| [ozet_tr.json](../data/sinema/ozet_tr.json), [ozet_en.json](../data/sinema/ozet_en.json) | IMDb kimliğiyle iki dilde eşleşen özgün taslaklar. Yazarın bunları tek tek okuduğuna dair kayıt yok. |
+| [arsiv.json](../data/sinema/arsiv.json) | Tüm arşivin yalnızca sayısal toplamları, kişisel oy ve genel puan verisinin ayrı tarihleri. |
+
+## Güncelleme
+
+1. Özel IMDb CSV dosyasını depo dışında sakla. `python3 -I _uretici/sinema_guncelle.py "/özel/dizin/ratings.csv"` yalnızca farkları gösterir. Eşleşme anahtarı `Const`. Seçki için `Movie`, en az 8 ve türler arasında `Animation` bulunmaması gerekir. Film olarak kayıtlı belgeseller dahil. Diziler, bölümler, kısa filmler ve TV filmleri seçkiye girmez.
+2. Seçkinin kimlikleri ve toplam oy sayısı aynıysa puan değişikliklerini `--puanlari-uygula` ile işle. Betik yalnızca `filmler.json` içindeki puanları değiştirir. Aynı döküm bir daha verildiğinde tekrar yazmaz. Yeni veya düşen kimlikler varsa yazmadan durur. Yeni kayıtlara aynı şemada künye ve düzeltme kaydı ekle. Çıkan filmin düzenlenmiş ad ve özetlerini özel arşive al, yayımlanan dosyaları birlikte güncelle. Ham döküm, tarihçe veya oturum verisi depoya girmez.
+3. `arsiv.json` içindeki toplamları ve oy tarihini kontrol et. `imdbSira` tüm seçkide genel IMDb puanına göre sıralamadır. Sıra verisi yenilenirse `veriTarihi` alanını da güncelle. Yerel gösterim adları taslaktır. Film adlarında özgün yazımı koru.
+4. `python3 -I _uretici/sinema_guncelle.py --eksikler` eksik özetleri ve Türkçe adları güncel kimlik ve adlarıyla listeler. Her iki özet dosyasında yalnızca gerçekten metni bulunan aynı kimlikler olmalı. Boş metin ekleme. Kontrol betiği yinelenen ve sahipsiz kimlikleri reddeder.
+5. Bu sayfa için site genelindeki üreticiyi çalıştırma. İki giriş dosyası doğrudan Hugo tarafından okunuyor. Genel üretici `content/` ve `static/uploads/` dizinlerini temizlediği için bu sayfaları oraya taşıma. Aynı girişleri bu dizinlere kopyalama. Sayfa değişikliğinde Markdown içindeki `lastmod` değerlerini güncelle. Sinema, diğer sayfaların üretim sırasına bağımlı değil.
+
+## İlk yayın ve kalan işler
+
+23 Aralık 2026 tarihli başlangıç denetiminde 2.218 eserden 394 film seçildi. 19 film 10, 72 film 9, 303 film 8 puan aldı. Bunlar ilk sürümün kontrol sayılarıdır. İstatistikleri arayüzde sabitleme. 21 tür ve 263 farklı yönetmen var. Bir film birden fazla türde sayılabilir ve birden fazla yönetmeni olabilir. Oyuncu verisi bu dökümde yer almıyor.
+
+- İlk sürümde 55 filmde iki dilde özgün kısa özet var. Kalan 339 filmde IMDb bağlantısı bulunur. Öncelik eksik gösterim adlarını kontrol etmek, ardından özgün, sonu açıklamayan kısa özetleri tamamlamak. Üçüncü taraf metinleri ve afişler için kullanım koşullarını ayrıca doğrula.
+- Afişler Cinemeta üzerinden dışarıdan yüklenir. Afiş yoksa başlık erişilebilir kalmalı. İzni doğrulanmış yerel kopya varsa `static/sinema/afis/tt….webp` konumuna kaydet ve `arsiv.json` içindeki isteğe bağlı `afisler` dizisine kimliği ekle. Kalıcı bir görsel kaynağına geçişte `assets/js/sinema.js` içindeki afiş adresini ve şablondaki kaynak satırını birlikte güncelle.
+- Puanlar kartlarda ve filtrelerde görünmez, film açıldığında gösterilir. JSON tarayıcıya gider, bu bir gizlilik mekanizması değildir.
+- Gelecekte kişisel incelemeler veya okumalar eklenirse kısa özetlerden ayrı tut ve IMDb kimliği ile bağla.
+
+
+- 23 Aralık özel önizlemesinde 394 afiş gömülü. Herkese açık depoda görsel kopyası yok. Dış kaynak Cinemeta, images.metahub.space. Küçük ve orta boylar birbirinin yedeğidir. İki istek de sonuçsuz kalırsa başlık gösterilir. Herhangi bir anda 394 uzak URL’nin tamamının çalışacağı garanti edilemez.
+- Türkçe adı boş olan ilk altı kimlik `tt4330758`, `tt1152758`, `tt11995650`, `tt37287335`, `tt0815241`, `tt0379593`. Bunların dışındaki yerel adların tümü tek tek denetlenmedi. Özetler IMDb metninin kopyası ya da çevirisi değildir. Film başlıkları için sayfa içi arama var, Pagefind'da tek tek film sayfaları oluşturulmaz.
+
+## 23 Aralık teslim denetimi
+
+- Hugo Extended 0.162.0 ve Pagefind ile üretim derlemesi geçti. Önceden var olan `.Site.Languages` uyarısı sürüyor. Ayrı dizinden derlemede content altında Sinema sayfası olmadan önceki 171 HTML yolunun tamamı korundu. İki ana sayfa ve iki Sinema çıktısı ilk tasarımdakiyle bayt düzeyinde eşleşti. Genel betikler değiştirilmedi.
+- Özel 03.08 dökümünde seçki farkı sıfır. İki kez aynı dosya, tek puan değişikliği, geri alma ve bir filmin eşiğin altına düşmesi sınandı. Değişiklikler yalnızca geçici kopyada yapıldı.
+- Derlenmiş sayfalarda iki dil için DOM testleri geçti. 30 karttan 394 benzersiz filme ilerleme, yeniden karışma, arama, yedi sıralama seçeneği, tür filtresi, puan, dil değiştirme, bağlantı, afiş hatası ve kapatınca odağın geri dönüşü sınandı. Chrome kontrollerinde 1440 px ekranda 1024 px içerik ve beş afiş, 1024 px ekranda 976 px içerik ve beş afiş, 390 px ekranda 342 px içerik ve iki afiş ölçüldü. Sayfada ve menüde yatay taşma yoktu. Enter ile Sin City açıldı, Türkçe ve İngilizcede 8/10 gösterildi, Escape odağı aynı filme döndürdü. Ekran görüntüleri özel teslimde tutuldu. Açık tema ve bütün uzak afişlerin tek tek çevrimiçi denetimi bu aşamada yapılmadı.
+
+## Derleme ve kabul denetimi
+
+Node 22, Hugo Extended 0.162.0 ve Python 3 ile depo kökünde çalış.
+
+```sh
+python3 _uretici/sinema_guncelle.py
+npm ci
+hugo --gc --minify
+./node_modules/.bin/pagefind --site public
+python3 -m http.server 8080 --bind 127.0.0.1 --directory public
+```
+
+- [Türkçe](https://metehanariturk.com/sinema/) ve [İngilizce](https://metehanariturk.com/en/cinema/) ana menüsünü, dil bağlantılarını ve açık/koyu temayı kontrol et. Yerelde aynı yolları 8080 portunda aç.
+- 1024 piksel içerik alanında beş, telefonda iki afiş yan yana görünmeli. İlk grup 30 film. Sayfa yenilenince sıra değişmeli. Kaydırma, ayrıntıyı kapatma ve aramayı temizleme aynı ziyarette sırayı bozmamalı. Tüm filmler tekrarsız yüklenmeli.
+- “Başkalarının Hayatı”, “baskalarinin hayati”, “The Lives of Others”, “Günah Şehri” ve yönetmen adıyla ara. Arama ve sıralamayı birlikte dene. Film ayrıntısında doğru ikinci başlığı, dil geçişini ve IMDb bağlantısını kontrol et.
+- Klavyeyle ayrıntıyı aç, Escape ile kapat ve odağın karta döndüğünü kontrol et. İstatistikleri açıp kapat. Ağdan afiş gelmediğinde satır düzeni korunmalı.
+- Her teslimde dalı, son commit’i, testleri, gerçek yayın durumunu ve kalan işleri belirt. Sayfanın veri kaynağı Git deposudur. Tek dosyalık özel önizlemeden üretim sayfasını yeniden oluşturma.
+
+
+## Yeni oturuma başlangıç
+
+> metedate/akademik-site deposunda önce CLAUDE.md ve _uretici/SINEMA.md dosyalarını oku. main ile sinema-394 geçmişini karşılaştır. Güncel dosyalarla python3 -I _uretici/sinema_guncelle.py --eksikler çalıştır. En son yayımlanmış sürümü, eksikleri ve kullanıcı talebini doğrula. Özgün başlıkları, kişisel puanların yalnız ayrıntıda görünmesini, 1024 pikselde beş sütunu, her açılışta karışan sırayı ve iki dili koru. Ham CSV’yi ve doğrulanmamış afiş kopyalarını depoya koyma. Girişleri sinema/tr ve sinema/en altında tut. Başka sayfalara dokunmadan sonucu denetle.

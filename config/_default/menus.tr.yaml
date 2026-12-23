@@ -3,6 +3,7 @@ main:
   - {name: Akademik Faaliyetler, identifier: akademik, url: yayinlar/, weight: 20}
   - {name: Atıflar, url: atiflar/, weight: 25}
   - {name: Dersler, url: dersler/, weight: 35}
+  - {name: Sinema, url: sinema/, weight: 37}
   - {name: Özgeçmiş, url: ozgecmis/, weight: 40}
   - {name: İletişim, url: iletisim/, weight: 50}
   # Açılır menü: sayfanın bölümleri
