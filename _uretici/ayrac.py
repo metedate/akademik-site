@@ -16,11 +16,11 @@ TURLER = ("cizgiroman", "kitap", "film", "dizi", "anime", "oyun", "soz", "infogr
 DIL = {
  "tr": ("ayrac", "Ayraç",
         "Ayraç, sonra dönmek istediğimiz sayfayı unutmamak için kitabın arasına konur. Ben de dönüp yeniden bakmak istediğim çizgi romanları, kitapları, filmleri, dizileri, oyunları ve sözleri burada ayırıyorum.",
-        "Bu yazıları sohbet eder gibi anlatıyorum, Claude da yazıya döküyor. Akademik metinler değil, bir arkadaşa verilen tavsiyeler gibi okuyabilirsiniz.",
+        "Bu yazıları sohbet havasında yazıyorum. Akademik metin değil, bir arkadaşa tavsiye gibi okuyun.",
         "Mete Han Arıtürk'ün dönüp yeniden bakmak için ayırdığı çizgi romanlar, kitaplar, filmler, diziler, animeler, oyunlar ve sözler."),
  "en": ("bookmark", "Bookmark",
         "A bookmark goes between the pages so that we don't lose a place we want to come back to. This is where I keep the comics, books, films, series, games and quotations I want to return to.",
-        "I talk these pieces through as if I were chatting, and Claude turns them into text. They are not academic writing, just the sort of recommendations I would give a friend.",
+        "I write these pieces in a casual, conversational way. They are not academic writing, just recommendations as I would give them to a friend.",
         "Comics, books, films, series, anime, games and quotations that Mete Han Arıtürk has set aside to come back to."),
 }
 j = lambda x: json.dumps(x, ensure_ascii=False)
