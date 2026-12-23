@@ -570,7 +570,7 @@ main.ayrac { max-width: 67rem; margin: 0 auto; padding: 2.5rem 1.5rem 3rem; --ka
 .ayrac-yazi ol { list-style: decimal; }
 .ayrac-yazi p:has(> .ayrac-kare) { display: flex; gap: 1rem; margin: 1.8rem 0; }
 .ayrac-kare { display: block; position: relative; flex: calc(var(--o) * 10) 1 0; min-width: 0; overflow: hidden; border: 1px solid var(--cizgi); border-radius: .5rem; }
-.ayrac-yazi p:has(> .ayrac-sag) { float: right; width: 18.1rem; margin: .4rem 0 1.2rem 2rem; }
+.ayrac-yazi p:has(> .ayrac-sag) { float: right; width: 18.1rem; margin: .4rem 0 1.8rem 2rem; }
 .ayrac-yazi p:has(> .ayrac-kare:not(.ayrac-sag)) { clear: both; }
 .ayrac-kare img { display: block; width: 100%; height: auto; }
 .ayrac-kare:focus-visible { outline: 3px solid #60a5fa; outline-offset: 3px; }
