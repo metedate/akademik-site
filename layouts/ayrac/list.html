@@ -32,9 +32,13 @@
         {{ $k := $g }}{{ if gt $g.Width 1100 }}{{ $k = $g.Resize "1100x webp q85" }}{{ end }}
         <a class="ayrac-gorsel" href="{{ $g.RelPermalink }}" target="_blank" rel="noopener"><img src="{{ $k.RelPermalink }}" width="{{ $k.Width }}" height="{{ $k.Height }}" alt="{{ $p.alt }}" loading="lazy"></a>
       {{ end }}
-      {{ with .metin }}{{ if eq $p.tur "soz" }}<blockquote>{{ . | $.RenderString (dict "display" "block") }}</blockquote>{{ else }}<div class="ayrac-metin">{{ . | $.RenderString (dict "display" "block") }}</div>{{ end }}{{ end }}
+      {{/* Yazısı olan kartta ok, metnin son satırının sağında durur. Bağlantı başlıktadır ve bütün kartı kaplar */}}
+      {{ with .metin }}
+        {{ $m := . | $.RenderString (dict "display" "block") }}
+        {{ if $p.sayfa }}{{ $m = replaceRE `([^\s<>]+)</p>\s*$` `<span class="ayrac-devam">$1</span></p>` $m | safeHTML }}{{ end }}
+        {{ if eq $p.tur "soz" }}<blockquote>{{ $m }}</blockquote>{{ else }}<div class="ayrac-metin">{{ $m }}</div>{{ end }}
+      {{ end }}
       {{ with .kaynak }}<p class="ayrac-kaynak">{{ . | $.RenderString }}</p>{{ end }}
-      {{ if .sayfa }}<p class="ayrac-devam"><a href="{{ $adres }}" aria-label="{{ .baslik }}: {{ if $tr }}yazıyı oku{{ else }}read more{{ end }}">{{ if $tr }}Yazıyı Oku{{ else }}Read More{{ end }}</a></p>{{ end }}
     </article>
     {{ end }}
   </div>

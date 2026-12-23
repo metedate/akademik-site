@@ -6,8 +6,8 @@ show_date: false
 reading_time: false
 share: false
 translationKey: "ayrac-maus"
-description: "A son draws the story of his father, who survived Auschwitz. But the real question begins after the camp."
-parca: {"id": "maus", "tur": "cizgiroman", "kapak": "maus-kapak.jpg", "baslik": "Maus: A Survivor's Tale", "alt_baslik": "Art Spiegelman, 1991", "metin": "A son draws the story of his father, who survived Auschwitz. But the real question begins after the camp.", "kunye": [["Written and Drawn by", "Art Spiegelman"], ["First Serialised", "Raw magazine, 1980–1991"], ["First Editions", "Pantheon Books, New York, in two volumes, 1986 and 1991"], ["Complete Edition", "The Complete Maus, Pantheon Books, 1996"], ["UK Edition", "Penguin Books, 2003, 296 pages"], ["Award", "Special Pulitzer Prize, 1992"], ["Panels Shown", "Turkish edition, İletişim Yayınları, 2012"]]}
+description: "A son draws the story of his father, who survived Auschwitz. The Jews are mice and the Germans are cats, but the real question begins after the camp."
+parca: {"id": "maus", "tur": "cizgiroman", "kapak": "maus-kapak.jpg", "baslik": "Maus: A Survivor's Tale", "alt_baslik": "Art Spiegelman, 1991", "metin": "A son draws the story of his father, who survived Auschwitz. The Jews are mice and the Germans are cats, but the real question begins after the camp.", "kunye": [["Written and Drawn by", "Art Spiegelman"], ["First Serialised", "Raw magazine, 1980–1991"], ["First Editions", "Pantheon Books, New York, in two volumes, 1986 and 1991"], ["Complete Edition", "The Complete Maus, Pantheon Books, 1996"], ["UK Edition", "Penguin Books, 2003, 296 pages"], ["Award", "Special Pulitzer Prize, 1992"], ["Panels Shown", "Turkish edition, İletişim Yayınları, 2012"]]}
 ---
 
 ![Vladek and Anja walking towards a crossroads in the shape of a swastika](maus-2-yol-ayrimi.jpg#sag "Vladek and Anja have nowhere to go, and the roads ahead of them form a swastika.")
