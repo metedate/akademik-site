@@ -1,0 +1,1272 @@
+/* Çerçevenin 67rem genişliğinde iki yandaki 1,5rem iç boşluktan sonra 64rem kalır. */
+main.sinema {
+  margin: 0 auto;
+  padding-top: 2.5rem;
+  padding-bottom: 2rem;
+  min-width: 0;
+  color: var(--fg);
+  --serif: 'Playfair Display', Georgia, serif;
+  --bg: #fff;
+  --fg: #10182a;
+  --copy: #374151;
+  --sub: #526078;
+  --line: #d7dfe9;
+  --accent: #1e5e96;
+  --tint: #edf3f8;
+  --box: #fafbfd;
+}
+.dark main.sinema {
+  --bg: #0f172a;
+  --fg: #f1f5f9;
+  --copy: #cbd5e1;
+  --sub: #a4b4ca;
+  --line: #334155;
+  --accent: #93c5fd;
+  --tint: #1e293b;
+  --box: #141f35;
+}
+html:has(.sinema dialog[open]) {
+  overflow: hidden;
+}
+.sinema * {
+  box-sizing: border-box;
+}
+.sinema [hidden] {
+  display: none !important;
+}
+.sinema a,
+.sinema button {
+  color: inherit;
+  cursor: pointer;
+  text-decoration: none;
+  transition:
+    color 0.2s,
+    background-color 0.2s;
+}
+.sinema button,
+.sinema input {
+  font: inherit;
+  padding: 0;
+  margin: 0;
+  border: 0;
+  background: none;
+}
+.sinema input {
+  color: inherit;
+}
+.sinema button {
+  appearance: none;
+}
+.sinema a:hover,
+.sinema button:hover {
+  color: var(--accent);
+}
+.sinema :focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+}
+.sinema .icon,
+.sinema .lookup {
+  display: flex;
+  align-items: center;
+}
+.sinema .icon svg,
+.sinema .lookup svg {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.85;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  width: 21px;
+  height: 21px;
+  display: block;
+}
+.sinema .icon {
+  justify-content: center;
+  min-width: 36px;
+  height: 40px;
+}
+.sinema h1,
+.sinema h2,
+.sinema strong {
+  font-family: var(--serif);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+  margin: 0;
+}
+.sinema h1 {
+  font-size: 45.6px;
+}
+.sinema .lead {
+  font-size: 20px;
+  line-height: 1.65;
+  color: var(--copy);
+  margin: 10px 0 26px;
+}
+.sinema .pic img {
+  transition: transform 0.35s ease;
+}
+.sinema .archive {
+  margin-top: 36px;
+}
+
+.sinema .lookup {
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  padding: 0 10px;
+  gap: 9px;
+  height: 39px;
+  width: 245px;
+  color: var(--sub);
+  margin-bottom: 9px;
+}
+.sinema .lookup input {
+  min-width: 0;
+  flex: 1;
+  outline: none;
+  color: var(--fg);
+  font-size: 16px;
+  appearance: none;
+}
+.sinema .lookup input::-webkit-search-cancel-button {
+  display: none;
+}
+.sinema .lookup input::placeholder {
+  color: var(--sub);
+  opacity: 1;
+}
+.sinema .lookup:focus-within {
+  border-color: var(--accent);
+}
+.sinema .lookup svg {
+  width: 18px;
+  height: 18px;
+}
+.sinema #clear {
+  min-width: 22px;
+  height: 30px;
+}
+.sinema #info {
+  color: var(--copy);
+}
+.sinema #info:not(:empty) {
+  margin: 0 0 20px;
+}
+.sinema #grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 32px 20px;
+}
+.sinema .film {
+  display: block;
+  text-align: left;
+  align-self: start;
+  width: 100%;
+  line-height: 1.28;
+  min-width: 0;
+}
+.sinema .pic {
+  display: block;
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 2/3;
+  border-radius: 7px;
+  background: var(--tint);
+  box-shadow: 0 3px 10px #0002;
+}
+.sinema .pic img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.sinema .name {
+  display: block;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.25;
+  margin-top: 11px;
+  overflow-wrap: anywhere;
+}
+.sinema .year {
+  display: block;
+  font-size: 15px;
+  color: var(--sub);
+  margin-top: 4px;
+  line-height: 1.32;
+}
+.sinema #more {
+  display: block;
+  margin: 38px auto 0;
+  font-size: 17px;
+  color: var(--accent);
+  padding: 8px 22px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+}
+.sinema #more:hover,
+.sinema .icon:hover {
+  background: var(--tint);
+  border-radius: 6px;
+}
+.sinema dialog {
+  border: 0;
+  background: var(--bg);
+  color: var(--fg);
+  padding: 0;
+  border-radius: 12px;
+  width: min(770px, 94vw);
+  max-height: 90dvh;
+  box-shadow: 0 14px 66px #0005;
+}
+.sinema dialog::backdrop {
+  background: rgba(1, 5, 16, 0.8);
+  backdrop-filter: blur(4px);
+}
+.sinema .details {
+  display: grid;
+  grid-template-columns: 35% 1fr;
+  align-items: center;
+  position: relative;
+}
+.sinema #dismiss {
+  position: absolute;
+  right: 10px;
+  top: 10px;
+  z-index: 1;
+  background: var(--tint);
+  border-radius: 50%;
+  width: 35px;
+  height: 35px;
+  color: var(--copy);
+}
+.sinema .aside {
+  width: 100%;
+  align-self: start;
+}
+.sinema #cover {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.sinema .copy {
+  padding: 35px 36px 32px 32px;
+  min-width: 0;
+}
+.sinema h2 {
+  font-size: 32px;
+  line-height: 1.2;
+  margin: 7px 0 4px;
+  overflow-wrap: anywhere;
+}
+.sinema #meta {
+  color: var(--accent);
+  font-weight: 600;
+  font-size: 16px;
+  padding-right: 18px;
+}
+.sinema #alt,
+.sinema #genre {
+  color: var(--sub);
+  font-size: 16px;
+}
+.sinema #director {
+  margin: 14px 0 0;
+  font-size: 17px;
+}
+.sinema #note {
+  border-top: 1px solid var(--line);
+  margin: 18px 0 0;
+  padding: 16px 0 0;
+}
+.sinema #note h3 {
+  font: 700 21px/1.35 var(--serif);
+  margin: 0 0 10px;
+}
+.sinema #note p {
+  line-height: 1.53;
+  margin: 0;
+  color: var(--copy);
+  font-size: 17px;
+}
+.sinema .out {
+  margin-top: 19px;
+}
+.sinema .copy a {
+  color: var(--accent);
+  font-weight: 600;
+}
+.sinema .copy a:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.sinema #note a {
+  display: inline-block;
+  margin-top: 10px;
+}
+@media (hover: hover) {
+  .sinema .film:hover img {
+    transform: scale(1.045);
+  }
+}
+@media (max-width: 1023px) {
+  .sinema #grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  .sinema .lookup {
+    width: 222px;
+  }
+}
+@media (max-width: 800px) {
+  .sinema #grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 26px 16px;
+  }
+}
+@media (max-width: 710px) {
+  .sinema h1 {
+    font-size: 37px;
+  }
+  .sinema .lead {
+    font-size: 18px;
+    line-height: 1.45;
+    margin: 9px 0 20px;
+  }
+  .sinema .archive {
+    margin-top: 23px;
+  }
+  .sinema .lookup {
+    width: 100%;
+    height: 42px;
+    margin: 0;
+  }
+  .sinema .details {
+    display: block;
+  }
+  .sinema .aside {
+    float: left;
+    width: 110px;
+    margin: 24px 18px 14px 20px;
+  }
+  .sinema .copy {
+    padding: 29px 20px 24px;
+  }
+  .sinema #cover {
+    border-radius: 5px;
+  }
+  .sinema #meta {
+    font-size: 14px;
+    line-height: 1.35;
+    padding-right: 25px;
+  }
+  .sinema h2 {
+    font-size: 25px;
+  }
+  .sinema #director {
+    font-size: 16px;
+    line-height: 1.35;
+  }
+  .sinema #genre,
+  .sinema #alt {
+    font-size: 15px;
+    line-height: 1.35;
+    margin-top: 6px;
+  }
+  .sinema #note,
+  .sinema .out {
+    clear: both;
+  }
+  .sinema .out {
+    padding-top: 5px;
+  }
+}
+@media (max-width: 550px) {
+  .sinema #grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px 14px;
+  }
+  .sinema .name {
+    font-size: 17px;
+    margin-top: 9px;
+  }
+  .sinema .year {
+    font-size: 14px;
+  }
+}
+@media (max-width: 380px) {
+  .sinema .aside {
+    width: 86px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .sinema * {
+    transition: none !important;
+  }
+}
+
+@media (min-width: 711px) {
+  .sinema .aside {
+    align-self: center;
+    padding: 24px 0 24px 24px;
+  }
+  .sinema #cover {
+    border-radius: 6px;
+    box-shadow: 0 4px 14px #0003;
+  }
+  .sinema .copy {
+    padding: 34px 35px 34px 27px;
+  }
+}
+@media (min-width: 1024px) and (max-height: 800px) {
+  .sinema .lead {
+    margin: 6px 0 20px;
+  }
+  .sinema .archive {
+    margin-top: 25px;
+  }
+}
+@media (max-width: 710px) {
+  .sinema #meta {
+    white-space: normal;
+    text-wrap: balance;
+  }
+  .sinema #note {
+    clear: both;
+  }
+  .sinema #dismiss {
+    width: 32px;
+    min-width: 32px;
+    height: 32px;
+  }
+}
+.sinema .lookup {
+  width: 282px;
+}
+.sinema .archive {
+  margin-top: 25px;
+}
+.sinema #alt {
+  font-style: italic;
+  font-size: 19px;
+  line-height: 1.3;
+  margin-top: 8px;
+  color: var(--copy);
+}
+.sinema #director {
+  line-height: 1.35;
+  color: var(--sub);
+}
+.sinema #meta {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+  color: var(--sub);
+  font-weight: 400;
+  margin: 0 8px 12px 0;
+  line-height: 1.4;
+}
+.sinema #meta b {
+  font-weight: 600;
+  color: var(--accent);
+  white-space: nowrap;
+}
+.sinema .out,
+.sinema #switch,
+.sinema #imdb {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+.sinema #imdb {
+  border-radius: 6px;
+  background: var(--tint);
+  padding: 8px 16px;
+}
+.sinema #imdb:hover {
+  color: var(--fg);
+  text-decoration: none;
+}
+.sinema .out {
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.sinema #switch {
+  font-size: 16px;
+  color: var(--copy);
+  padding: 8px 5px;
+}
+.sinema #switch:hover {
+  color: var(--accent);
+}
+.sinema #switch svg {
+  width: 17px;
+  height: 17px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.6;
+}
+.sinema .pic.blank,
+.sinema .aside.blank {
+  aspect-ratio: 2/3;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  background: linear-gradient(143deg, var(--tint), var(--box));
+  padding: 10px;
+  color: var(--sub);
+  font: 700 20px/1.3 var(--serif);
+  overflow-wrap: anywhere;
+}
+.sinema .pic.blank::after,
+.sinema .aside.blank::after {
+  content: attr(data-name);
+}
+@media (max-width: 800px) {
+  .sinema .lookup {
+    width: 246px;
+  }
+}
+@media (max-width: 710px) {
+  .sinema .lookup {
+    width: 100%;
+  }
+  .sinema .aside {
+    margin: 23px 15px 20px 18px;
+    width: min(26%, 110px);
+  }
+  .sinema .copy {
+    padding: 22px 18px;
+  }
+  .sinema #meta {
+    display: block;
+    margin-bottom: 9px;
+  }
+  .sinema #meta b {
+    display: block;
+    margin-top: 4px;
+  }
+  .sinema #alt {
+    font-size: 17px;
+  }
+  .sinema #note p {
+    font-size: 16px;
+  }
+  .sinema #note,
+  .sinema #imdb,
+  .sinema #switch {
+    clear: both;
+  }
+  .sinema h2 {
+    font-size: 24px;
+  }
+  .sinema #director {
+    margin: 10px 0 0;
+  }
+  .sinema .out {
+    padding-top: 8px;
+  }
+  .sinema #imdb {
+    padding: 8px 12px;
+  }
+}
+@media (max-width: 365px) {
+  .sinema #grid {
+    gap: 18px 12px;
+  }
+  .sinema .copy {
+    padding: 20px 15px;
+  }
+  .sinema #imdb {
+    font-size: 15px;
+  }
+}
+
+.sinema .intro {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 280px;
+  align-items: end;
+  gap: 36px;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 25px;
+  margin-bottom: 28px;
+}
+.sinema .intro .lead {
+  font-size: 19px;
+  max-width: 695px;
+  margin: 14px 0 0;
+  line-height: 1.6;
+  text-wrap: pretty;
+}
+.sinema .intro .lookup {
+  width: 100%;
+  margin: 0 0 4px;
+  height: 43px;
+}
+.sinema .archive {
+  margin-top: 0;
+}
+.sinema #more.auto:not(:focus) {
+  width: 100%;
+  height: 1px;
+  opacity: 0;
+  pointer-events: none;
+  padding: 0;
+  margin: 0;
+  border: none;
+  overflow: hidden;
+}
+@media (max-width: 900px) {
+  .sinema .intro {
+    grid-template-columns: 1fr;
+    gap: 22px;
+    padding-bottom: 20px;
+    margin-bottom: 24px;
+  }
+  .sinema .intro .lookup {
+    margin: 0;
+  }
+  .sinema .intro .lead {
+    max-width: none;
+  }
+}
+@media (max-width: 710px) {
+  .sinema .intro .lead {
+    font-size: 18px;
+    line-height: 1.5;
+    margin-top: 12px;
+  }
+  .sinema .intro {
+    padding-bottom: 0;
+    border: 0;
+    gap: 18px;
+    margin-bottom: 22px;
+  }
+}
+.sinema .intro {
+  margin-bottom: 0;
+  padding: 0 0 21px;
+  border: 0;
+  align-items: center;
+}
+.sinema .intro .lead {
+  margin: 0;
+  max-width: 740px;
+  line-height: 1.5;
+}
+.sinema .intro .lookup {
+  margin: 0;
+}
+.sinema .titleLine {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+.sinema #metricSwitch {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 15px;
+  color: var(--sub);
+  min-height: 40px;
+}
+.sinema #metricSwitch:hover {
+  color: var(--accent);
+}
+.sinema #metricSwitch svg {
+  width: 17px;
+  height: 17px;
+  stroke-width: 1.75;
+  stroke: currentColor;
+  fill: none;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+.sinema #summaryStats {
+  border-top: 1px solid var(--line);
+  margin: 0;
+}
+.sinema #metrics {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0;
+  margin: 21px 0;
+}
+.sinema .metric {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  text-align: left;
+  min-width: 0;
+  justify-content: center;
+  position: relative;
+  line-height: 1.3;
+  padding: 2px 10px;
+}
+.sinema .metric + .metric {
+  border-left: 1px solid var(--line);
+}
+.sinema .ring {
+  position: relative;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  width: 84px;
+  height: 84px;
+  flex: none;
+  isolation: isolate;
+  transition: transform 0.2s ease;
+}
+.sinema .ring:before {
+  content: '';
+  position: absolute;
+  inset: 9px;
+  background: var(--bg);
+  border-radius: 50%;
+  z-index: -1;
+}
+.sinema .ring b {
+  font-weight: 600;
+  color: var(--fg);
+  font-size: 23px;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.04em;
+  line-height: 1;
+}
+.sinema .metric:first-child .ring b {
+  font-size: 19px;
+}
+.sinema .statCopy {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  color: var(--sub);
+  font-size: 15px;
+}
+.sinema .statCopy b {
+  color: var(--fg);
+  font-weight: 600;
+  line-height: 1.3;
+  font-size: 18px;
+  margin-bottom: 3px;
+}
+.sinema .statCopy b:after {
+  content: '';
+  border: solid currentColor;
+  border-width: 0 1.5px 1.5px 0;
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  transform: rotate(45deg);
+  margin: 0 0 4px 10px;
+  color: var(--sub);
+}
+.sinema .metric[aria-expanded='true'] .statCopy b:after {
+  transform: rotate(225deg);
+  margin-bottom: 0;
+}
+.sinema .metric:hover .statCopy b,
+.sinema .metric[aria-expanded='true'] .statCopy b {
+  color: var(--accent);
+}
+.sinema .metric:hover .ring {
+  transform: scale(1.035);
+}
+.sinema #drill {
+  position: relative;
+  border-top: 1px solid var(--line);
+  padding: 19px 0 23px;
+}
+.sinema #drill h2 {
+  font-size: 23px;
+  letter-spacing: -0.014em;
+  margin: 0 32px 8px 0;
+}
+.sinema #drill p {
+  font-size: 16px;
+  line-height: 1.45;
+  color: var(--copy);
+  margin: 7px 0;
+}
+.sinema #drillClose {
+  position: absolute;
+  right: 0;
+  top: 10px;
+}
+.sinema #drillClose svg {
+  width: 18px;
+  height: 18px;
+}
+.sinema .keys {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px 22px;
+  margin: 14px 0;
+  font-size: 15px;
+}
+.sinema .keys span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.sinema .keys i {
+  display: inline-block;
+  height: 10px;
+  width: 10px;
+  border-radius: 3px;
+  background: var(--key);
+  flex-shrink: 0;
+}
+.sinema .keys b {
+  font-weight: 600;
+  color: var(--fg);
+  font-variant-numeric: tabular-nums;
+}
+.sinema .subChoices {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0 20px;
+  margin-top: 12px;
+}
+.sinema .subChoices.directors {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.sinema .subChoices button {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--line);
+  gap: 10px;
+  padding: 9px 4px;
+  min-height: 42px;
+  line-height: 1.25;
+  text-align: left;
+  font-size: 16px;
+}
+.sinema .subChoices button b {
+  font-weight: 600;
+  font-size: 15px;
+  color: var(--accent);
+  font-variant-numeric: tabular-nums;
+}
+.sinema .subChoices button:hover {
+  background: var(--tint);
+  border-radius: 5px;
+}
+.sinema #applied {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-bottom: 18px;
+}
+.sinema #removeFilter {
+  display: inline-flex;
+  gap: 10px;
+  align-items: center;
+  border-radius: 8px;
+  min-height: 38px;
+  background: var(--tint);
+  color: var(--accent);
+  padding: 3px 12px;
+  font-size: 16px;
+  line-height: 1.35;
+}
+.sinema #removeFilter svg {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  width: 15px;
+  height: 15px;
+}
+.sinema #info:not(:empty) {
+  margin-bottom: 0;
+}
+.sinema #info {
+  color: var(--sub);
+}
+.sinema .archive {
+  margin: 0;
+  border-top: 1px solid var(--line);
+  padding-top: 25px;
+}
+@media (max-width: 1040px) {
+  .sinema .metric {
+    gap: 13px;
+  }
+  .sinema .ring {
+    width: 74px;
+    height: 74px;
+  }
+  .sinema .ring:before {
+    inset: 8px;
+  }
+  .sinema .statCopy {
+    font-size: 14px;
+  }
+  .sinema .statCopy b {
+    font-size: 17px;
+  }
+  .sinema .metric:first-child .ring b {
+    font-size: 18px;
+  }
+}
+@media (max-width: 900px) {
+  .sinema .intro {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 16px;
+  }
+  .sinema .metric {
+    padding: 0 7px;
+    gap: 10px;
+  }
+  .sinema .statCopy b {
+    font-size: 16px;
+  }
+  .sinema .subChoices {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .sinema .statCopy {
+    font-size: 13px;
+  }
+  .sinema .statCopy b:after {
+    margin-left: 6px;
+  }
+  .sinema .ring {
+    width: 66px;
+    height: 66px;
+  }
+  .sinema .ring:before {
+    inset: 7px;
+  }
+  .sinema .ring b {
+    font-size: 20px;
+  }
+  .sinema .metric:first-child .ring b {
+    font-size: 16px;
+  }
+}
+@media (max-width: 760px) {
+  .sinema .metric {
+    flex-direction: column;
+    gap: 9px;
+    justify-content: start;
+    align-items: center;
+    text-align: center;
+  }
+  .sinema .statCopy span {
+    display: none;
+  }
+  .sinema .statCopy b {
+    font-size: 15px;
+    margin-bottom: 0;
+  }
+  .sinema .statCopy b:after {
+    width: 5px;
+    height: 5px;
+    margin: 0 0 3px 6px;
+  }
+  .sinema .metric + .metric {
+    border: 0;
+  }
+  .sinema .subChoices.directors,
+  .sinema .subChoices {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .sinema #metrics {
+    margin: 16px 0;
+    gap: 3px;
+  }
+  .sinema .archive {
+    padding-top: 19px;
+  }
+  .sinema #metricSwitch {
+    font-size: 14px;
+    gap: 6px;
+  }
+  .sinema .titleLine {
+    margin-bottom: 10px;
+  }
+  .sinema .intro {
+    padding-bottom: 19px;
+  }
+  .sinema .intro .lead {
+    font-size: 17.5px;
+  }
+  .sinema .keys {
+    gap: 6px 14px;
+  }
+  .sinema #drill h2 {
+    font-size: 21px;
+  }
+}
+@media (max-width: 470px) {
+  .sinema .metric {
+    padding: 0;
+  }
+  .sinema .statCopy b {
+    font-size: 14px;
+  }
+  .sinema .statCopy b:after {
+    display: none;
+  }
+  .sinema .subChoices {
+    gap: 0 15px;
+  }
+  .sinema .subChoices button {
+    font-size: 15px;
+  }
+  .sinema .subChoices.directors {
+    grid-template-columns: 1fr;
+  }
+  .sinema .intro .lead {
+    line-height: 1.45;
+  }
+  .sinema .titleLine h1 {
+    font-size: 35px;
+  }
+  .sinema .ring {
+    width: 64px;
+    height: 64px;
+  }
+  .sinema .metric:first-child .ring b {
+    font-size: 16px;
+  }
+  .sinema .statCopy {
+    text-wrap: balance;
+  }
+  .sinema #metricSwitch {
+    font-size: 13.5px;
+  }
+}
+@media (max-width: 355px) {
+  .sinema .statCopy b {
+    font-size: 13px;
+  }
+  .sinema .titleLine h1 {
+    font-size: 32px;
+  }
+  .sinema #metricSwitch svg {
+    display: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .sinema .metric:hover .ring {
+    transform: none;
+  }
+}
+.sinema #applied {
+  scroll-margin-top: 18px;
+}
+.sinema .intro {
+  scroll-margin-top: 10px;
+}
+.sinema .intro {
+  grid-template-columns: minmax(0, 1fr) 401px;
+  gap: 28px;
+  align-items: end;
+}
+.sinema .searchSort {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 166px;
+  gap: 10px;
+  margin-bottom: 4px;
+  align-items: center;
+}
+.sinema .sortControl {
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  color: var(--copy);
+  height: 43px;
+}
+.sinema .sortControl:focus-within {
+  border-color: var(--accent);
+  outline: 1px solid var(--accent);
+}
+.sinema .sortControl svg {
+  position: absolute;
+  left: 10px;
+  pointer-events: none;
+  stroke: currentColor;
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.8;
+  width: 17px;
+  height: 17px;
+}
+.sinema .sortControl svg:last-child {
+  width: 13px;
+  height: 13px;
+  left: auto;
+  right: 9px;
+}
+.sinema #order {
+  cursor: pointer;
+  appearance: none;
+  font: inherit;
+  font-size: 15.5px;
+  line-height: 1.4;
+  color: inherit;
+  width: 100%;
+  height: 100%;
+  background: none;
+  outline: none;
+  border: 0;
+  padding: 0 23px 0 34px;
+  border-radius: 6px;
+}
+.sinema #order option {
+  color: var(--fg);
+  background: var(--bg);
+}
+.sinema .intro .lookup {
+  width: 100%;
+  min-width: 0;
+  gap: 7px;
+  padding: 0 9px;
+}
+.sinema .intro .lookup input {
+  font-size: 15.5px;
+}
+.sinema #orderNote {
+  margin: 0 0 18px;
+  color: var(--sub);
+  font-size: 15px;
+}
+.sinema #meta small {
+  color: var(--sub);
+  font-size: 15px;
+  white-space: nowrap;
+}
+.sinema #summaryStats {
+  scroll-margin-top: 12px;
+}
+@media (max-width: 991px) {
+  .sinema .intro {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  .sinema .intro .lead {
+    max-width: none;
+  }
+  .sinema .searchSort {
+    width: 100%;
+    grid-template-columns: minmax(0, 1fr) 186px;
+    margin: 0;
+  }
+}
+@media (max-width: 600px) {
+  .sinema #order,
+  .sinema .intro .lookup input {
+    font-size: 16px;
+  }
+  .sinema .searchSort {
+    grid-template-columns: minmax(0, 1fr) 152px;
+    gap: 8px;
+  }
+  .sinema #order {
+    padding: 0 21px 0 10px;
+  }
+  .sinema .sortControl svg:first-child {
+    display: none;
+  }
+  .sinema .sortControl svg:last-child {
+    right: 7px;
+  }
+  .sinema .intro .lookup {
+    gap: 6px;
+  }
+  .sinema .intro .lookup input {
+    letter-spacing: -0.015em;
+  }
+}
+@media (max-width: 374px) {
+  .sinema .searchSort {
+    grid-template-columns: minmax(0, 1fr) 143px;
+    gap: 7px;
+  }
+  .sinema #order {
+    padding: 0 18px 0 7px;
+    font-size: 15px;
+  }
+  .sinema .intro .lookup {
+    padding: 0 7px;
+  }
+}
+@media (max-width: 320px) {
+  .sinema .searchSort {
+    grid-template-columns: 1fr;
+  }
+  .sinema .sortControl svg:first-child {
+    display: block;
+  }
+  .sinema #order {
+    padding-left: 34px;
+  }
+}
+.sinema dialog {
+  margin: auto;
+}
+.sinema .poster-source {
+  margin: 2rem 0 0;
+  font-size: 0.875rem;
+  color: var(--sub);
+  text-align: right;
+}
+.sinema .poster-source a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.sinema #meta b,
+.sinema .ring b,
+.sinema .statCopy b {
+  font-family: inherit;
+}
+.sinema .aside img {
+  max-width: 100%;
+}
+.sinema .ring {
+  flex-shrink: 0;
+}
+.sinema .searchSort {
+  width: 100%;
+}
+.sinema [hidden] {
+  display: none !important;
+}
+.sinema .subChoices button {
+  background: none;
+}
+.sinema .film img {
+  margin: 0;
+  max-width: 100%;
+}
+@media (min-width: 1024px) {
+  .sinema #grid {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    column-gap: 20px;
+  }
+}
+@media (max-width: 710px) {
+  main.sinema {
+    padding-top: 1.5rem;
+  }
+  .sinema .intro .lead {
+    margin-top: 0;
+  }
+  .sinema #metrics {
+    gap: 0;
+  }
+  .sinema .metric b {
+    overflow-wrap: anywhere;
+  }
+}

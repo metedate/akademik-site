@@ -1,0 +1,67 @@
+{{ define "main" }}
+{{ $tr := eq .Lang "tr" }}
+{{ $style := resources.Get "css/sinema.css" | resources.Minify | resources.Fingerprint }}
+{{ $js := resources.Get "js/sinema.js" | resources.Minify | resources.Fingerprint }}
+{{ $cinema := hugo.Data.sinema }}
+<link rel="stylesheet" href="{{ $style.RelPermalink }}" integrity="{{ $style.Data.Integrity }}">
+<main id="icerik" class="sinema w-full max-w-6xl" lang="{{ .Lang }}" data-cinema>
+<svg hidden xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="display:none"><defs>
+<symbol id="cin-search" viewBox="0 0 24 24"><circle cx="10.7" cy="10.7" r="7.2"/><path d="m16 16 5 5"/></symbol>
+<symbol id="cin-close" viewBox="0 0 24 24"><path d="M6 6l12 12M6 18 18 6"/></symbol>
+
+
+<symbol id="cin-world" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4" ry="9.5"/><path d="M2.5 12h19M4 7q8-3 16 0M4 17q8 3 16 0"/></symbol>
+
+</defs></svg>
+<div class="titleLine"><h1 data-pagefind-meta="title" data-pagefind-body>{{ .Title }}</h1><button id="metricSwitch" aria-controls="summaryStats" aria-expanded="true"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M10 3a9 9 0 1 0 11 11H10z"/><path d="M14 2v8h8a9 9 0 0 0-8-8z"/></svg><span>{{ if $tr }}İstatistikleri gizle{{ else }}Hide statistics{{ end }}</span></button></div>
+<div class="intro"><div>
+<p class="lead" data-pagefind-body>{{ .Plain | strings.TrimSpace }}</p></div>
+<div class="searchSort"><div class="lookup">
+<label for="q"><svg aria-hidden="true"><use href="#cin-search"/></svg></label>
+<input type="search" id="q" autocomplete="off" spellcheck="false">
+<button id="clear" class="icon" hidden><svg><use href="#cin-close"/></svg></button>
+</div>
+<div class="sortControl">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h11M4 18h6"/></svg>
+<select id="order" aria-label="{{ if $tr }}Filmleri sırala{{ else }}Sort films{{ end }}"></select>
+<svg viewBox="0 0 16 16" aria-hidden="true"><path d="m3 6 5 5 5-5"/></svg>
+</div>
+</div></div>
+<section id="summaryStats" aria-label="{{ if $tr }}Sinema istatistikleri{{ else }}Cinema statistics{{ end }}">
+<div id="metrics">
+<button class="metric" aria-expanded="false" aria-controls="drill"></button>
+<button class="metric" aria-expanded="false" aria-controls="drill"></button>
+<button class="metric" aria-expanded="false" aria-controls="drill"></button>
+</div>
+<div id="drill" hidden><button id="drillClose" class="icon" aria-label="Kapat"><svg aria-hidden="true"><use href="#cin-close"/></svg></button><div id="breakdown"></div></div>
+</section>
+<section class="archive" data-pagefind-ignore>
+<div id="orderNote" role="status" hidden></div>
+<div id="applied" hidden><button type="button" id="removeFilter" hidden><span></span><svg aria-hidden="true"><use href="#cin-close"/></svg></button><div id="info" aria-live="polite" role="status"></div></div>
+<div id="grid"></div>
+<button id="more" aria-controls="grid" hidden></button>
+</section><dialog data-pagefind-ignore aria-labelledby="title" aria-describedby="summary">
+<div class="details">
+<button id="dismiss" aria-label="Kapat" class="icon" autofocus><svg><use href="#cin-close"/></svg></button>
+<div class="aside"><img id="cover" alt="" referrerpolicy="no-referrer"></div>
+<div class="copy">
+<div id="meta"></div>
+<h2 id="title"></h2><div id="alt"></div>
+<p id="director"></p>
+<div id="note"><p id="summary"></p></div>
+<div class="out"><a id="imdb" target="_blank" rel="noopener noreferrer"></a>
+<button id="switch" type="button"><svg aria-hidden="true"><use href="#cin-world"/></svg><span>English</span></button></div>
+</div></div>
+</dialog>
+<p class="poster-source">{{ if $tr }}Afişler{{ else }}Posters{{ end }} · <a href="https://www.stremio.com/" target="_blank" rel="noreferrer">Cinemeta</a></p>
+<noscript data-pagefind-ignore>
+  <ul>
+  {{ range $id, $film := $cinema.filmler }}
+  <li><a href="https://www.imdb.com/title/{{ $id }}/">{{ (index $cinema.duzeltmeler $id).ad | default $film.ad }} ({{ .yil }})</a></li>
+  {{ end }}
+  </ul>
+</noscript>
+<script type="application/json" id="films">{{ $cinema | jsonify | safeJS }}</script>
+<script defer src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}"></script>
+</main>
+{{ end }}

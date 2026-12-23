@@ -3,6 +3,7 @@ main:
   - {name: Academic Work, identifier: akademik, url: publications/, weight: 20}
   - {name: Citations, url: citations/, weight: 25}
   - {name: Courses, url: courses/, weight: 35}
+  - {name: Cinema, url: cinema/, weight: 37}
   - {name: CV, url: cv/, weight: 40}
   - {name: Contact, url: contact/, weight: 50}
   # Açılır menü: sayfanın bölümleri
