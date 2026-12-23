@@ -22,4 +22,6 @@ Put like that, it sounds like a show about philosophy, but it is really science 
 
 ![Zosia smiling beside a stern-faced Carol](pluribus-3-gulumseyenler.jpg "Zosia is smiling. Carol is not (episode 2).")
 
+Rhea Seehorn, who plays Carol, was already incredible in Better Call Saul. I think she is a hugely talented actor, and she more than does justice to the role here.
+
 Whether you like science fiction, philosophy or drama, this is one to watch. I have been waiting quite a while for the second series myself.
