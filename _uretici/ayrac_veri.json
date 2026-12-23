@@ -1,5 +1,110 @@
 [
  {
+  "id": "ofke",
+  "tarih": "2026-12-23",
+  "tur": "soz",
+  "tr": {
+   "baslik": "Öfke",
+   "sozler": [
+    [
+     "Öfkenin en büyük ilacı ertelemektir.",
+     "Seneca",
+     "Öfke Üzerine, 2.29.1"
+    ],
+    [
+     "Öfkelerimizin ve üzüntülerimizin getirdikleri, bizi öfkelendirip üzen şeylerin kendisinden çok daha ağırdır.",
+     "Marcus Aurelius",
+     "Kendime Düşünceler, 11.18"
+    ],
+    [
+     "İyi savaşan öfkelenmez.",
+     "Laozi",
+     "Daodejing, 68"
+    ],
+    [
+     "Biri seni kışkırttığında bil ki seni kışkırtan kendi yargındır.",
+     "Epiktetos",
+     "El Kitabı, 20"
+    ],
+    [
+     "Öç almanın en iyi yolu, karşındakine benzememektir.",
+     "Marcus Aurelius",
+     "Kendime Düşünceler, 6.6"
+    ],
+    [
+     "Zihnini önüne gelene teslim ediyorsun, sana sövdüğünde allak bullak oluyor. Bundan utanmıyor musun?",
+     "Epiktetos",
+     "El Kitabı, 28"
+    ],
+    [
+     "Her gaddarlık zayıflıktan doğar.",
+     "Seneca",
+     "Mutlu Yaşam Üzerine, 3.4"
+    ],
+    [
+     "Öfkelenmek mertlik değildir. Yumuşak huyluluk daha insanca olduğu gibi daha mertçedir de.",
+     "Marcus Aurelius",
+     "Kendime Düşünceler, 11.18"
+    ],
+    [
+     "Zihin tutkulardan ne kadar uzaksa güce o kadar yakındır.",
+     "Marcus Aurelius",
+     "Kendime Düşünceler, 11.18"
+    ]
+   ]
+  },
+  "en": {
+   "baslik": "Anger",
+   "sozler": [
+    [
+     "The greatest remedy for anger is delay.",
+     "Seneca",
+     "On Anger, 2.29.1"
+    ],
+    [
+     "What our anger and grief bring on is far harder to bear than the things we are angry and grieved about.",
+     "Marcus Aurelius",
+     "Meditations, 11.18"
+    ],
+    [
+     "The good fighter does not get angry.",
+     "Laozi",
+     "Daodejing, 68"
+    ],
+    [
+     "When someone provokes you, know that it is your own judgement that has provoked you.",
+     "Epictetus",
+     "Handbook, 20"
+    ],
+    [
+     "The best way to take revenge is not to become like them.",
+     "Marcus Aurelius",
+     "Meditations, 6.6"
+    ],
+    [
+     "You hand your mind over to anyone who comes along, to be upset and confused if he insults you. Are you not ashamed of that?",
+     "Epictetus",
+     "Handbook, 28"
+    ],
+    [
+     "All savagery comes from weakness.",
+     "Seneca",
+     "On the Happy Life, 3.4"
+    ],
+    [
+     "There is nothing manly about rage. Gentleness is more human, and so more manly too.",
+     "Marcus Aurelius",
+     "Meditations, 11.18"
+    ],
+    [
+     "The closer a mind is to freedom from passion, the closer it is to strength.",
+     "Marcus Aurelius",
+     "Meditations, 11.18"
+    ]
+   ]
+  }
+ },
+ {
   "id": "kendine-hukmetmek",
   "tarih": "2026-12-23",
   "tur": "soz",
