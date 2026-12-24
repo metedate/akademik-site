@@ -628,7 +628,9 @@ main.ayrac { max-width: 67rem; margin: 0 auto; padding: 2.5rem 1.5rem 3rem; --ka
 .soz-alt { display: flex; justify-content: flex-end; align-items: center; gap: .5rem; margin: .5rem -.5rem 0 0; font-family: "Special Elite", "Courier New", monospace; font-size: 1rem; color: var(--silik); }
 .soz-alt button { display: grid; place-items: center; width: 2.75rem; height: 2.75rem; border-radius: 50%; color: var(--murekkep); cursor: pointer; }
 .soz-alt svg { width: 1.4rem; height: 1.4rem; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; transition: transform .15s ease; }
-.soz-kart:hover .soz-alt svg { transform: translateX(.2rem); }
+.soz-alt button:hover svg { transform: translateX(.2rem); }
+.soz-alt .soz-geri:hover svg { transform: translateX(-.2rem); }
+.soz-alt span { white-space: nowrap; }
 .ayrac .soz-alt button:focus-visible { outline-color: #1d4ed8; outline-offset: 0; }
 @media (max-width: 760px) { .ayrac-parca.soz-kart blockquote { font-size: 1.22rem; } }
 @media (prefers-reduced-motion: reduce) { .soz-kart * { transition: none !important; } }
