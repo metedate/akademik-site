@@ -18,7 +18,7 @@ A mosaic of about 150 square metres has just been found there. According to the 
 
 When you hear the word school you think of a classroom, but the mosaic was found in a banqueting hall. In those days people lay down to eat and drink at dinners like these, and this hall had room for 24 of them. The excavations have also turned up a wrestling ground, a covered running track 200 metres long, an area where the lessons are thought to have been held, and four bronze writing styluses. Did Alexander ever use one of them? We can't know that, of course.
 
-![A nymph with an outstretched arm in the corner of the mosaic, with flowers and a geometric border beside her and a person in red sitting on it](aristoteles-okulu-2-peri.jpg "One of the half-woman, half-flower nymphs in the corners, and the double meander pattern that runs around the flowers.")
+![A nymph with an outstretched arm in the corner of the mosaic, with flowers and a geometric border beside her](aristoteles-okulu-2-kose.jpg "One of the half-woman, half-flower nymphs in the corners, and the double meander pattern that runs around the flowers.")
 
 So how do we know that this really is the school where Aristotle taught? Angeliki Kottaridi, the archaeologist in charge of the excavation, seems sure of it. Some historians who are not part of the excavation also say that the finds support the idea. But none of the reports I looked at mentions an inscription with Aristotle's name on it. We know about Mieza from Plutarch, and he was writing more than four hundred years later. He says that Philip gave Aristotle and Alexander the temple of the Nymphs at Mieza as a place to study. Even in Plutarch's own day, visitors were still being shown the stone seats where Aristotle used to sit.
 
