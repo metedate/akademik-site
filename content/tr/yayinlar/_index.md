@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-12-23
 description: "Mete Han Arıtürk'ün akademik faaliyetleri: makaleler, kitap çalışmaları, bildiriler, konuşmalar, editörlük, çeviriler, hakemlikler, yönetilen tezler, görevler ve tezler."
 translationKey: yayinlar
 title: "Akademik Faaliyetler"

@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-12-23
 title: "Maus: A Survivor's Tale"
 type: "ayrac"
 show_date: false

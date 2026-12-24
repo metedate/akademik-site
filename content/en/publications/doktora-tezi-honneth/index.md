@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-12-22
 description: "This study investigates to what extent Axel Honneth’s philosophy, shaped by the theory of recognition, and the method of normative reconstruction he…"
 translationKey: yayin-doktora-tezi-honneth
 title: "Eleştirel Teori'de Normatif ve Metodolojik Arayışlar: Axel Honneth ve Tanınma Tartışmaları"

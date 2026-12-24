@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-12-22
 description: "David Mitchell’in Bulut Atlası altı öyküyü iç içe geçirir. Her biri ayrı bir türde yazılmış öyküler 1850’de Chatham Adaları’nda başlar, kıyamet sonrası bir…"
 translationKey: yayin-bulut-atlasi
 title: "Bulut Atlası'nda Bengi Dönüş ve Güç İstenci: Yinelenen Yaşamlar, Yinelenen Zamanlar"

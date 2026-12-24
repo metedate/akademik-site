@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-12-22
 description: "Beginning his career in Austria after World War II with his writings on empiricism and scientific method, Feyerabend had initially written compatibly with…"
 translationKey: yayin-feyerabend-demokratiklesme
 title: "Bilimsel Çoğulculuğun Politik Yansımaları: Feyerabend'in Bilim Anlayışında Araştırmanın Demokratikleşmesi"

@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-12-22
 description: "This study examines the theory of recognition and the method of normative reconstruction developed by Axel Honneth, a leading figure of the third generation…"
 translationKey: yayin-honneth-taninma-ugruna-mucadele
 title: "Axel Honneth, Eleştirel Teori ve Tanınma Uğruna Mücadele"

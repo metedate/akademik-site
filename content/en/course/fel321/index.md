@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-12-22
 title: "Utopias and Dystopias in Philosophy"
 description: "FEL321 (SD307) Utopias and Dystopias in Philosophy: syllabus, readings and lecture notes for the course taught by Mete Han Arıtürk at Afyon Kocatepe University."
 translationKey: ders-fel321

@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-12-22
 description: "Bu çalışma, Axel Honneth’in tanınma kuramına temel teşkil eden Hegel’in tanınma ve öznelerarasılık üzerine görüşlerinin zaman içinde değişip değişmediğini…"
 translationKey: yayin-hegelian-roots-honneth
 title: "Hegelian Roots of Axel Honneth's Theory of Recognition"

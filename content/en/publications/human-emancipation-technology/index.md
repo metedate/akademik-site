@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-12-22
 description: "In the paper “The ‘Bubbling Up’ of Subterranean Politics in Europe”, which was published in 2013 in the Journal of Civil Society, Mary Kaldor and Sabine…"
 translationKey: yayin-human-emancipation-technology
 title: "Is Human Emancipation through Technology Possible?"

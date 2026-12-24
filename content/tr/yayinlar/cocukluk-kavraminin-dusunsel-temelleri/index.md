@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-12-22
 description: "Çocuk her çağda vardı ama çocukluktan ne anlaşıldığı çağdan çağa değişti. Üniversite öğrencileri için yazılan bu ders kitabı bölümü, çocukluk kavramının…"
 translationKey: yayin-cocukluk-kavraminin-dusunsel-temelleri
 title: "Çocukluk Kavramının Düşünsel Temelleri"

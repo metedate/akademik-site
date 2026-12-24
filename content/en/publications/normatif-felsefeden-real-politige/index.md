@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-12-22
 description: "Nearly five hundred years have passed since the death of Niccolò Machiavelli, and the debate on his works has not died down. The chapter follows two…"
 translationKey: yayin-normatif-felsefeden-real-politige
 title: "Normatif Felsefeden Real-Politiğe: Machiavelli"

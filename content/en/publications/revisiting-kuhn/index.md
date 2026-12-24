@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-12-22
 description: "Thomas Kuhn’s theory of science has influenced many areas outside the philosophy of science, and debates on perspectivism, relativism and multiculturalism…"
 translationKey: yayin-revisiting-kuhn
 title: "Revisiting Kuhn's Theory of Science: Perspectivism, Relativism and Multiculturalism"

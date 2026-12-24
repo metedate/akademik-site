@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-12-22
 description: "This study aims to analyze Michel Foucault’s investigation into the intricate relationship between subjectivity, truth, and the practice of ‘care of the…"
 translationKey: yayin-foucault-kendilik-kaygisi
 title: "Öznenin Yorumbilgisi Işığında Foucault'da Özne, Hakikat ve Kendilik Kaygısı: \"Kendini Tanı\"dan \"Kendinle İlgilen\"e"

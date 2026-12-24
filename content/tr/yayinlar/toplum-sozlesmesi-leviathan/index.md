@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-12-22
 description: "Toplum Sözleşmesi teorisinin kökenlerindeki bazı fikirler Antik Çağ’a, özellikle Sofistlere ve Epikuros’a kadar takip edilebilir. Ancak teorinin tam…"
 translationKey: yayin-toplum-sozlesmesi-leviathan
 title: "Toplum Sözleşmesi Teorisinin Dünü ve Bugünü: Leviathan'dan Minimal Devlete Meşruiyet Arayışı"

@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-12-23
 title: "Paul Ricoeur Hermeneutik Görüşünde Fenomonolojik Açıdan “Eylem”in Analizi"
 type: "arsiv"
 translationKey: "acikarsiv-sengun-2025"

@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-12-22
 title: "Çocukluk Felsefesi ve P4C"
 description: "Küçük çocuklarla felsefe yapılabilir mi? Çocukluk kavramı ve çocuklarla felsefe (P4C) üzerine kısa bir giriş, yayınlar, atölyeler ve öğretmen eğitimi."
 translationKey: konu-p4c

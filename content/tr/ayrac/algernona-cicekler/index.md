@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-12-24
 title: "Algernon'a Çiçekler"
 type: "ayrac"
 show_date: false

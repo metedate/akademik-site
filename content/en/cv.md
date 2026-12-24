@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-12-22
 description: "CV of Mete Han Arıtürk: education, academic positions, supervised theses, teaching, conference papers and talks. Available as a PDF."
 translationKey: ozgecmis
 title: "CV"

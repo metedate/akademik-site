@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-12-23
 title: "The Effect of Sustainable Human Resource Management and Communication Ethics in Organizations on Citizenship Behavior: A Research"
 type: "arsiv"
 translationKey: "acikarsiv-efeoglu-2024"

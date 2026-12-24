@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-12-22
 description: "Humanity keeps trying to overcome environmental problems with solutions that look temporary or permanent, but these efforts fall short as long as the…"
 translationKey: yayin-ekofeminist-teori
 title: "Ekofeminist Teori ve Ekolojik Dönüşüm: Kadın ve Doğa İlişkisi"

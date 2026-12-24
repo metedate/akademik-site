@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-12-22
 description: "Bu çalışma Jürgen Habermas ve Hans-Georg Gadamer’in hermeneutik perspektiflerini sosyo-politik bir bağlamda karşılaştırmayı amaçlamaktadır. Eleştirel bir…"
 translationKey: yayin-habermas-gadamer
 title: "Eleştirel Bir Hermeneutik Teoriye Doğru: Habermas-Gadamer Tartışmasının Yeniden Değerlendirilmesi"

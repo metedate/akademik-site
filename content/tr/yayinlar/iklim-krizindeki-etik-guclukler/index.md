@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-12-22
 description: "Bu çalışma iklim krizini ele almakta ve sadece eylemin aciliyetini değil, aynı zamanda bununla ilişkili etik ve sosyal karmaşıklıkları da incelemektedir. İlk…"
 translationKey: yayin-iklim-krizindeki-etik-guclukler
 title: "İklim Krizindeki Etik Güçlükler: Thomas Pogge'nin Perspektifi ve Küresel İş Birliğinin Önündeki Güçlükler"

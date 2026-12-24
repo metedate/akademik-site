@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-12-22
 description: "Felsefe ile makine etiği arasında karmaşık ve çok yönlü bir bağ vardır. Etiğin ve ahlakın ne olduğu, neyin doğru neyin kötü sayılacağı felsefede uzun…"
 translationKey: yayin-machine-ethics-utilitarianism
 title: "Machine Ethics and Utilitarianism: Social and Philosophical Implications of Artificial Intelligence"

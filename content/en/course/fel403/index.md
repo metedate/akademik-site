@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-12-22
 title: "Graduation Project I"
 description: "FEL403 Graduation Project I: the Department of Philosophy writing guide, assessment criteria and lecture notes."
 translationKey: ders-fel403

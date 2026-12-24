@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-12-23
 title: "Maus: Hayatta Kalanın Öyküsü"
 type: "ayrac"
 show_date: false

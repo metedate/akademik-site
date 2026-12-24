@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-12-22
 description: "Mary Kaldor ile Sabine Selchow’un 2013’te Journal of Civil Society’de yayımlanan “‘Bubbling Up’ of Subterranean Politics in Europe” başlıklı makalesi…"
 translationKey: yayin-human-emancipation-technology-abstract
 title: "Is Human Emancipation through Technology Possible?"

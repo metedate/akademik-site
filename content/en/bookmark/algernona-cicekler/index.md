@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-12-24
 title: "Flowers for Algernon"
 type: "ayrac"
 show_date: false

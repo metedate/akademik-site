@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-12-22
 description: "The three entries written for the second edition of KLÜ Felsefe Ansiklopedisi (KLÜ Encyclopedia of Philosophy) deal with three stages of modern social and…"
 translationKey: yayin-klu-ansiklopedi-maddeleri
 title: "Entries in KLÜ Felsefe Ansiklopedisi: \"Aydınlanma\", \"Berlin, Isaiah\", \"Frankfurt Okulu\""

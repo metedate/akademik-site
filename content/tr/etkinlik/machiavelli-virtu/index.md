@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-12-22
 title: "Machiavelli'de Virtù Kavramı"
 description: "Machiavelli'nin virtù sözcüğünü tek bir karşılıkla çevirmek güçtür. Latince vir (erkek) sözcüğünden gelen virtù, onun metinlerinde ahlaki erdem, siyasal…"
 translationKey: etkinlik-machiavelli-virtu

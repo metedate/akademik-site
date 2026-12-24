@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-12-22
 description: "The relationship between politics and virtue has always played a central role in political theory, and whenever this topic is taken up, Machiavelli is among…"
 translationKey: yayin-yuksek-lisans-tezi-machiavelli
 title: "Siyaset, Erdem ve Özgürlük İlişkisi Bağlamında Niccolò Machiavelli"

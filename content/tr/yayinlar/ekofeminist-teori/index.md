@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-12-22
 description: "İnsanlık çevre sorunlarını geçici ya da kalıcı görünen çözümlerle aşmaya çalışıyor ama ortak zihniyet dönüşmedikçe bu çabalar yetersiz kalıyor. Ekofeminizm…"
 translationKey: yayin-ekofeminist-teori
 title: "Ekofeminist Teori ve Ekolojik Dönüşüm: Kadın ve Doğa İlişkisi"

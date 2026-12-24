@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-12-22
 description: "Some of the ideas behind social contract theory can be traced back to Antiquity, especially to the Sophists and Epicurus. The theory in its full form…"
 translationKey: yayin-toplum-sozlesmesi-leviathan
 title: "Toplum Sözleşmesi Teorisinin Dünü ve Bugünü: Leviathan'dan Minimal Devlete Meşruiyet Arayışı"

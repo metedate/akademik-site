@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-12-22
 title: "Joel Feinberg'in Nowheresville'i Üzerinden Bir Adalet Tartışması"
 description: "Joel Feinberg bir düşünce deneyi önerir. İnsanların iyiliksever olduğu, görevlerini de yerine getirdiği ama hiç kimsenin hak sahibi olmadığı bir yer hayal…"
 translationKey: etkinlik-nowheresville-adalet
