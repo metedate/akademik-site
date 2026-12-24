@@ -40,4 +40,4 @@ rm -rf _uretici/__pycache__; for x in gen iletisim dersler atiflar arsiv cv_deta
 
 Bu sayfada çalışmadan önce [SİNEMA bakım kılavuzunu](_uretici/SINEMA.md) oku ve `python3 _uretici/sinema_guncelle.py` çalıştır. Özetler ve elle düzeltilmiş adlar IMDb kimliği üzerinden korunur. Tam kişisel döküm depoya konmaz.
 
-Seçkide 393 film var (23 Aralık 2026), hepsinin iki dilde özeti ve afişi sitede. Yeni film eklenince kılavuzdaki adımlar izlenir, eksik afişleri `python3 -I _uretici/sinema_afis.py` indirir. Sayfanın bakımı Claude'dadır.
+Seçkide 394 film var (24 Aralık 2026), hepsinin iki dilde özeti ve afişi sitede. Yeni film eklenince kılavuzdaki adımlar izlenir, eksik afişleri `python3 -I _uretici/sinema_afis.py` indirir. Sayfanın bakımı Claude'dadır.

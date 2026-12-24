@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-23
+lastmod: 2026-12-24
 description: "A personal selection of films rated 8 or higher on IMDb by Mete Han Arıtürk. Explore by title, director, genre or year."
 translationKey: sinema
 title: Cinema
