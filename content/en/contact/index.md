@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-23
+lastmod: 2026-12-24
 show_date: false
 reading_time: false
 share: false
@@ -88,14 +88,14 @@ Messages sent with this form go directly to my university email address <span cl
 - Wednesday 12:00–13:00
 - Thursday 12:00–13:00
 
-You are welcome to visit my office (Room 209) at these times. For another time, please write to me by e-mail first.
+You are welcome to visit my office (Room 227) at these times. For another time, please write to me by e-mail first.
 
 ## Address
 
 Department of Philosophy  
 Faculty of Science and Letters  
 Afyon Kocatepe University  
-Education Building 2, Room 209  
+Education Building 2, Room 227  
 Ahmet Necdet Sezer Campus, Gazlıgöl Yolu  
 03200 Afyonkarahisar, Türkiye
 
