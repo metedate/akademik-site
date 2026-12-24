@@ -1,5 +1,275 @@
 [
  {
+  "id": "ilk-cumleler",
+  "tarih": "2026-12-24",
+  "tur": "soz",
+  "tr": {
+   "baslik": "Ünlü Kitapların İlk Cümleleri",
+   "gorsel_kaynak": "Kaynak: Scribendi",
+   "sozler": [
+    [
+     "Pırıl pırıl, soğuk bir nisan günüydü; saatler on üçü vuruyordu.",
+     "George Orwell",
+     "Bin Dokuz Yüz Seksen Dört, 1949",
+     {
+      "gorsel": "ilk-cumle-1984.png",
+      "zemin": "#a92f32",
+      "yazi": "#ffffff",
+      "ceviren": "Çeviren: Celâl Üster, Can Yayınları"
+     }
+    ],
+    [
+     "Topraktaki bir oyukta bir hobbit yaşardı.",
+     "J. R. R. Tolkien",
+     "Hobbit, 1937",
+     {
+      "gorsel": "ilk-cumle-hobbit.png",
+      "zemin": "#7d5230",
+      "yazi": "#ffffff",
+      "ceviren": "Çeviren: Gamze Sarı, İthaki Yayınları"
+     }
+    ],
+    [
+     "Bütün mutlu aileler birbirine benzer, her mutsuz ailenin mutsuzluğu kendine göredir.",
+     "Lev Tolstoy",
+     "Anna Karenina, 1877",
+     {
+      "gorsel": "ilk-cumle-anna-karenina.png",
+      "zemin": "#eeeae1",
+      "yazi": "#33291f",
+      "ceviren": "Çeviren: Ayşe Hacıhasanoğlu, İş Bankası Kültür Yayınları"
+     }
+    ],
+    [
+     "Yakmak bir zevkti.",
+     "Ray Bradbury",
+     "Fahrenheit 451, 1953",
+     {
+      "gorsel": "ilk-cumle-fahrenheit-451.png",
+      "zemin": "#54393a",
+      "yazi": "#ffffff",
+      "ceviren": "Çeviren: Zerrin Kayalıoğlu ve Korkut Kayalıoğlu, İthaki Yayınları"
+     }
+    ],
+    [
+     "Hâli vakti yerinde bekâr bir erkeğin tek eksiğinin bir eş olduğu, herkesçe bilinen bir gerçektir.",
+     "Jane Austen",
+     "Gurur ve Önyargı, 1813",
+     {
+      "gorsel": "ilk-cumle-gurur-ve-onyargi.png",
+      "zemin": "#274962",
+      "yazi": "#ffffff",
+      "ceviren": "Çeviren: Işıl Önder, İletişim Yayınları"
+     }
+    ],
+    [
+     "Biri dışında, bütün çocuklar büyür.",
+     "J. M. Barrie",
+     "Peter Pan, 1911",
+     {
+      "gorsel": "ilk-cumle-peter-pan.png",
+      "zemin": "#5fa84f",
+      "yazi": "#0d1f0a",
+      "ceviren": "Çeviren: Derya Atakan, Bordo Siyah"
+     }
+    ],
+    [
+     "İlk görüşte aşktı bu.",
+     "Joseph Heller",
+     "Madde 22, 1961",
+     {
+      "gorsel": "ilk-cumle-madde-22.png",
+      "zemin": "#4d5642",
+      "yazi": "#ffffff",
+      "ceviren": "Çeviren: Niran Elçi, İthaki Yayınları"
+     }
+    ],
+    [
+     "Toy çağımda bir öğüt vermişti babam, hala küpedir kulağıma.",
+     "F. Scott Fitzgerald",
+     "Muhteşem Gatsby, 1925",
+     {
+      "gorsel": "ilk-cumle-gatsby.png",
+      "zemin": "#2c3135",
+      "yazi": "#ffffff",
+      "ceviren": "Çeviren: Can Yücel, Bilge Kültür Sanat"
+     }
+    ],
+    [
+     "Zamanların en iyisiydi, zamanların en kötüsüydü…",
+     "Charles Dickens",
+     "İki Şehrin Hikâyesi, 1859",
+     {
+      "gorsel": "ilk-cumle-iki-sehrin-hikayesi.png",
+      "zemin": "#1a4f8f",
+      "yazi": "#ffffff",
+      "ceviren": "Çeviren: Meram Arvas, Can Yayınları"
+     }
+    ],
+    [
+     "Privet Drive dört numarada oturan Mr ve Mrs Dursley, son derece normal olduklarını söylemekten gurur duyarlardı, sağ olun efendim.",
+     "J. K. Rowling",
+     "Harry Potter ve Felsefe Taşı, 1997",
+     {
+      "gorsel": "ilk-cumle-harry-potter.png",
+      "zemin": "#8b111c",
+      "yazi": "#ffffff",
+      "ceviren": "Çeviren: Ülkü Tamer, Yapı Kredi Yayınları"
+     }
+    ],
+    [
+     "Hızla ölmekte olan bir gezegende yalnız, sıska ve oldukça yaşlı iki beyaz adamın karşılaşmasının hikayesi bu.",
+     "Kurt Vonnegut",
+     "Şampiyonların Kahvaltısı, 1973",
+     {
+      "gorsel": "ilk-cumle-sampiyonlarin-kahvaltisi.png",
+      "zemin": "#5a2c35",
+      "yazi": "#ffffff",
+      "ceviren": "Çeviren: Cem Akaş, Can Yayınları"
+     }
+    ],
+    [
+     "Bir zamanlar isimleri Peter, Susan, Edmund ve Lucy olan dört çocuk vardı.",
+     "C. S. Lewis",
+     "Aslan, Cadı ve Dolap, 1950",
+     {
+      "gorsel": "ilk-cumle-narnia.png",
+      "zemin": "#e8c994",
+      "yazi": "#35220f",
+      "ceviren": "Çeviren: Müfit Balabanlar, Doğan Egmont"
+     }
+    ]
+   ]
+  },
+  "en": {
+   "baslik": "First Lines of Famous Books",
+   "gorsel_kaynak": "Source: Scribendi",
+   "sozler": [
+    [
+     "It was a bright cold day in April, and the clocks were striking thirteen.",
+     "George Orwell",
+     "Nineteen Eighty-Four, 1949",
+     {
+      "gorsel": "ilk-cumle-1984.png",
+      "zemin": "#a92f32",
+      "yazi": "#ffffff"
+     }
+    ],
+    [
+     "In a hole in the ground there lived a hobbit.",
+     "J. R. R. Tolkien",
+     "The Hobbit, 1937",
+     {
+      "gorsel": "ilk-cumle-hobbit.png",
+      "zemin": "#7d5230",
+      "yazi": "#ffffff"
+     }
+    ],
+    [
+     "Happy families are all alike; every unhappy family is unhappy in its own way.",
+     "Lev Tolstoy",
+     "Anna Karenina, 1877",
+     {
+      "gorsel": "ilk-cumle-anna-karenina.png",
+      "zemin": "#eeeae1",
+      "yazi": "#33291f",
+      "ceviren": "Translated by Constance Garnett"
+     }
+    ],
+    [
+     "It was a pleasure to burn.",
+     "Ray Bradbury",
+     "Fahrenheit 451, 1953",
+     {
+      "gorsel": "ilk-cumle-fahrenheit-451.png",
+      "zemin": "#54393a",
+      "yazi": "#ffffff"
+     }
+    ],
+    [
+     "It is a truth universally acknowledged, that a single man in possession of a good fortune, must be in want of a wife.",
+     "Jane Austen",
+     "Pride and Prejudice, 1813",
+     {
+      "gorsel": "ilk-cumle-gurur-ve-onyargi.png",
+      "zemin": "#274962",
+      "yazi": "#ffffff"
+     }
+    ],
+    [
+     "All children, except one, grow up.",
+     "J. M. Barrie",
+     "Peter and Wendy, 1911",
+     {
+      "gorsel": "ilk-cumle-peter-pan.png",
+      "zemin": "#5fa84f",
+      "yazi": "#0d1f0a"
+     }
+    ],
+    [
+     "It was love at first sight.",
+     "Joseph Heller",
+     "Catch-22, 1961",
+     {
+      "gorsel": "ilk-cumle-madde-22.png",
+      "zemin": "#4d5642",
+      "yazi": "#ffffff"
+     }
+    ],
+    [
+     "In my younger and more vulnerable years my father gave me some advice that I’ve been turning over in my mind ever since.",
+     "F. Scott Fitzgerald",
+     "The Great Gatsby, 1925",
+     {
+      "gorsel": "ilk-cumle-gatsby.png",
+      "zemin": "#2c3135",
+      "yazi": "#ffffff"
+     }
+    ],
+    [
+     "It was the best of times, it was the worst of times…",
+     "Charles Dickens",
+     "A Tale of Two Cities, 1859",
+     {
+      "gorsel": "ilk-cumle-iki-sehrin-hikayesi.png",
+      "zemin": "#1a4f8f",
+      "yazi": "#ffffff"
+     }
+    ],
+    [
+     "Mr and Mrs Dursley, of number four, Privet Drive, were proud to say that they were perfectly normal, thank you very much.",
+     "J. K. Rowling",
+     "Harry Potter and the Philosopher’s Stone, 1997",
+     {
+      "gorsel": "ilk-cumle-harry-potter.png",
+      "zemin": "#8b111c",
+      "yazi": "#ffffff"
+     }
+    ],
+    [
+     "This is a tale of a meeting of two lonesome, skinny, fairly old white men on a planet which was dying fast.",
+     "Kurt Vonnegut",
+     "Breakfast of Champions, 1973",
+     {
+      "gorsel": "ilk-cumle-sampiyonlarin-kahvaltisi.png",
+      "zemin": "#5a2c35",
+      "yazi": "#ffffff"
+     }
+    ],
+    [
+     "Once there were four children whose names were Peter, Susan, Edmund and Lucy.",
+     "C. S. Lewis",
+     "The Lion, the Witch and the Wardrobe, 1950",
+     {
+      "gorsel": "ilk-cumle-narnia.png",
+      "zemin": "#e8c994",
+      "yazi": "#35220f"
+     }
+    ]
+   ]
+  }
+ },
+ {
   "id": "aristoteles-okulu",
   "tarih": "2026-12-24",
   "tur": "not",
