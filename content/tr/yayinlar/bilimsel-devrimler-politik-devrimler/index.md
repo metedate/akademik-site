@@ -1,5 +1,4 @@
 ---
-lastmod: 2026-12-22
 description: "Bu bildiri, bilimsel ve politik değişimlerin kökleri ile kesişim noktaları üzerine felsefi bir tartışma sunmayı hedeflemektedir. Bu bağlamda, devrim…"
 translationKey: yayin-bilimsel-devrimler-politik-devrimler
 title: "Bilimsel Devrimleri Politik Devrimlerin Gölgesinde Yeniden Düşünmek"

@@ -1,5 +1,4 @@
 ---
-lastmod: 2026-12-22
 description: "The philosophy of childhood is a new field, and it has to determine its relation both to philosophy for children and to the other disciplines that study the…"
 translationKey: yayin-cocukluk-felsefesi
 title: "Çocukluk Felsefesi"

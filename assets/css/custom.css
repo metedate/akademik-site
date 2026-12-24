@@ -573,6 +573,9 @@ main.ayrac { max-width: 67rem; margin: 0 auto; padding: 2.5rem 1.5rem 3rem; --ka
 .ayrac-sayfa .ayrac-tur { margin: 0 0 .5rem; }
 .ayrac-alt { margin: .6rem 0 0; font-size: 1.2rem; color: var(--soluk); }
 .ayrac-iki aside img { width: 100%; height: auto; border-radius: .5rem; box-shadow: 0 12px 30px -10px rgba(2,6,23,.45); }
+.ayrac-kapak { box-shadow: 0 12px 30px -10px rgba(2,6,23,.45); }
+.ayrac-iki aside .ayrac-kapak img { border-radius: 0; box-shadow: none; }
+@media (max-width: 760px) { .ayrac-kapak { width: 10rem; } .ayrac-kapak .ayrac-aciklama { font-size: .82rem; padding: 2rem .7rem .6rem; } }
 .ayrac-iki aside dl { margin: 1.25rem 0 1rem; }
 .ayrac-iki aside dl div { padding: .7rem 0; border-bottom: 1px solid var(--cizgi); }
 .ayrac-iki dt { font-size: .88rem; color: var(--soluk); }

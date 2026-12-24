@@ -1,5 +1,4 @@
 ---
-lastmod: 2026-12-22
 title: "Öznelerarasılık Bağlamında Axel Honneth'in Tanınma Kuramı"
 description: "İnsan kendisi olmayı tek başına öğrenmez. Axel Honneth'e göre kişi sevgi ilişkilerinde kendine güven, haklar alanında kendine saygı, dayanışma içinde de…"
 translationKey: etkinlik-oznelerarasilik-honneth

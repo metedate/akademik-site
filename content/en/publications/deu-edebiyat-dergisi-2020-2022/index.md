@@ -1,5 +1,4 @@
 ---
-lastmod: 2026-12-22
 description: "The Dokuz Eylül University Journal of Humanities is the peer-reviewed journal of the Faculty of Letters and appears twice a year. It publishes articles from…"
 translationKey: yayin-deu-edebiyat-dergisi-2020-2022
 title: "Dokuz Eylül University Journal of Humanities (Vols. 7–9, 2020–2022)"

@@ -1,5 +1,4 @@
 ---
-lastmod: 2026-12-22
 description: "John Rawls’un öğrencisi Thomas Pogge, hocasının adalet kuramını küresel ölçekte yeniden düşünen filozoflardan biridir. Bölüm önce Rawls’un kuramını Bir…"
 translationKey: yayin-pogge-rawls
 title: "Pogge'nin Rawls'u: Adaletin İzinde"

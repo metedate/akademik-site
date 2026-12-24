@@ -1,5 +1,4 @@
 ---
-lastmod: 2026-12-22
 description: "İbn Haldun’un politik vizyonu Hobbes ve Locke’un toplum sözleşmesi kuramlarıyla karşılaştırıldığında ne görülür? Bölüm bu soruyu Jaan Islam’ın 2016 tarihli…"
 translationKey: yayin-ibn-haldun-toplum-sozlesmesi
 title: "İbn Haldun'un Politik Vizyonunu Toplum Sözleşmesi Kuramıyla Düşünmek"

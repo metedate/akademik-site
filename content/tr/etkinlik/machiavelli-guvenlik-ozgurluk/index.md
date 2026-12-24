@@ -1,5 +1,4 @@
 ---
-lastmod: 2026-12-22
 title: "Machiavelli'nin Politika Felsefesinde Güvenlik ve Özgürlük Dikotomisi"
 description: "Machiavelli iki yaşama biçimini birbirinden ayırır. Prenslikte güven içinde yaşanır (vivere sicuro), cumhuriyette ise özgür yaşanır (vivere libero). Konuşma…"
 translationKey: etkinlik-machiavelli-guvenlik-ozgurluk

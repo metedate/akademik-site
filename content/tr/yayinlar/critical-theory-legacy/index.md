@@ -1,5 +1,4 @@
 ---
-lastmod: 2026-12-22
 description: "Bu makale, Frankfurt Okulu ve Eleştirel Kuram’ın entelektüel mirasını, kökenlerini, geçirdiği dönüşümleri ve kuşaklararası diyalogları incelemektedir. Okulun…"
 translationKey: yayin-critical-theory-legacy
 title: "The Intellectual Legacy of Critical Theory: Origins, Transformations, and Intergenerational Dialogues"

@@ -2,6 +2,7 @@
 # Yeni parça: listeye bir kayıt ekle, zinciri çalıştır. Bölüm ve menü bağlantısı ilk kayıtla birlikte kendiliğinden açılır.
 #   {"id": "kisa-ad", "tarih": "2026-12-23", "tur": TURLER'den biri,
 #    "kapak": "dosya.jpg",       (çizgi roman, kitap, dizi, anime, oyun: kartta ve sayfada kapak. Kartta başka kapak isteniyorsa tr ya da en içine "kart_kapak")
+#                                Kapağın üzerine gelince çıkacak açıklama istenirse tr ve en içine "kapak_aciklama" yazılır
 #    "film": "tt0405094",        (yalnız film: afiş, ad ve yönetmen Sinema sayfasının verisinden gelir)
 #    "gorsel": "dosya.png",      (infografikte zorunlu. İki dilde ayrı görsel gerekiyorsa tr ve en içine yazılır)
 #    "tr": {"baslik": "", "alt_baslik": "Art Spiegelman, 1991", "metin": "karttaki kısa tanıtım", "kaynak": "", "alt": "görselin sözlü karşılığı",
@@ -107,7 +108,7 @@ def yaz(site):
                       "\n" + open(yazi, encoding="utf-8").read().strip() + "\n")
                 p = p | dict(sayfa=True); sayfa += 1
             if p.get("kart_kapak"): p = p | dict(kapak=p["kart_kapak"])
-            parcalar.append({a: b for a, b in p.items() if a not in ("kunye", "kart_kapak")})
+            parcalar.append({a: b for a, b in p.items() if a not in ("kunye", "kart_kapak", "kapak_aciklama")})
         if not parcalar: continue  # boş bölüm yayımlanmaz, menüye de girmez
         # menüde Sinema ile Özgeçmiş arasında
         dosya(f"{K}/_index.md", dict(title=ad, **ortak, translationKey="ayrac", outputs=["HTML"], description=tanim, menus=dict(main=dict(name=ad, weight=38)), giris=giris, notu=notu, parcalar=karistir(parcalar)))

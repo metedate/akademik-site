@@ -1,5 +1,4 @@
 ---
-lastmod: 2026-12-22
 title: "Axel Honneth and Recognition"
 description: "A short introduction to Axel Honneth's theory of recognition, with publications, talks and the doctoral dissertation of Mete Han Arıtürk."
 translationKey: konu-honneth

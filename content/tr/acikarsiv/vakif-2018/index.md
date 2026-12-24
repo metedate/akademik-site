@@ -1,5 +1,4 @@
 ---
-lastmod: 2026-12-23
 title: "Günümüz Türkiye’sinde Toplumsal Değişme Üzerinden Yeni Çocukluk ve Yeni Ebeveynlik Biçimleri"
 type: "arsiv"
 translationKey: "acikarsiv-vakif-2018"

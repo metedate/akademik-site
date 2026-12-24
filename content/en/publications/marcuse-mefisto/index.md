@@ -1,5 +1,4 @@
 ---
-lastmod: 2026-12-22
 description: "This study analyzes the evolution of bourgeois culture into a fascist conception of art through István Szabó’s film Mephisto, based on the theoretical…"
 translationKey: yayin-marcuse-mefisto
 title: "Burjuva Kültürü ve Faşist Sanatın Eleştirisi: Herbert Marcuse'de Kültürün Olumlayıcı Karakteri ve Istvan Szabo'nun Mefisto'su"

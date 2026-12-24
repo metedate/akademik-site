@@ -1,5 +1,4 @@
 ---
-lastmod: 2026-12-22
 title: "Axel Honneth's Theory of Recognition and Its Hegelian Origins"
 description: "Did Hegel give up the idea of recognition and intersubjectivity after the Phenomenology of Spirit? Habermas and the early Honneth answer yes and want to…"
 translationKey: etkinlik-honneth-hegelci-kokenler

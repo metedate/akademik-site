@@ -1,5 +1,4 @@
 ---
-lastmod: 2026-12-22
 title: "Artificial Intelligence, Ethics and the Task of Philosophy"
 description: "What should machines that make their own decisions do when they face a moral dilemma? Asimov's laws of robotics are not enough for this question, because…"
 translationKey: etkinlik-yapay-zeka-etik-felsefe

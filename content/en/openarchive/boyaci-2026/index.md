@@ -1,5 +1,4 @@
 ---
-lastmod: 2026-12-23
 title: "An Examination of Parenting Styles and Child Identity Development in the Context of Digitalisation"
 type: "arsiv"
 translationKey: "acikarsiv-boyaci-2026"

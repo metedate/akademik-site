@@ -1,5 +1,4 @@
 ---
-lastmod: 2026-12-22
 title: "Felsefede Ütopyalar ve Distopyalar"
 description: "FEL321 (SD307) Felsefede Ütopyalar ve Distopyalar: Afyon Kocatepe Üniversitesi Felsefe Bölümü'nde Mete Han Arıtürk'ün verdiği dersin izlencesi, kaynakları ve ders notları."
 translationKey: ders-fel321

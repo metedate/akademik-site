@@ -1,5 +1,4 @@
 ---
-lastmod: 2026-12-22
 description: "Debates on recognition continue today, as in the past, and have become more important, especially in politics. The theory of recognition has become a subject…"
 translationKey: yayin-honneth-taninma-kavrami-2018
 title: "Axel Honneth'in Toplum ve Politika Felsefesinde Tanınma Kavramı"

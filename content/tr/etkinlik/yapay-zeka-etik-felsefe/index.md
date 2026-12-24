@@ -1,5 +1,4 @@
 ---
-lastmod: 2026-12-22
 title: "Yapay Zekâ, Etik ve Felsefeye Düşen Görev"
 description: "Kendi kararını veren makineler ahlaki bir ikilemle karşılaştığında ne yapmalı? Asimov'un robot yasaları bu soruya yetmez, çünkü zararın kaçınılmaz olduğu…"
 translationKey: etkinlik-yapay-zeka-etik-felsefe

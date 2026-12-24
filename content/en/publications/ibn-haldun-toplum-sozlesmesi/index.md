@@ -1,5 +1,4 @@
 ---
-lastmod: 2026-12-22
 description: "What do we see when we compare Ibn Khaldun’s political vision with the social contract theories of Hobbes and Locke? The chapter takes up this question with…"
 translationKey: yayin-ibn-haldun-toplum-sozlesmesi
 title: "İbn Haldun'un Politik Vizyonunu Toplum Sözleşmesi Kuramıyla Düşünmek"

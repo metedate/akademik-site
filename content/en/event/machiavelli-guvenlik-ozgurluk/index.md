@@ -1,5 +1,4 @@
 ---
-lastmod: 2026-12-22
 title: "The Dichotomy of Security and Freedom in Machiavelli's Political Philosophy"
 description: "Machiavelli distinguishes two ways of living. In a principality people live in security (vivere sicuro), in a republic they live in freedom (vivere libero)…"
 translationKey: etkinlik-machiavelli-guvenlik-ozgurluk

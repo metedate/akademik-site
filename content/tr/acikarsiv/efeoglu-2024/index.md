@@ -1,5 +1,4 @@
 ---
-lastmod: 2026-12-23
 title: "Örgütlerde Sürdürülebilir İnsan Kaynakları Yönetimi ve İletişim Etiğinin Vatandaşlık Davranışı Üzerine Etkisi: Bir Araştırma"
 type: "arsiv"
 translationKey: "acikarsiv-efeoglu-2024"

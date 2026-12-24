@@ -1,5 +1,4 @@
 ---
-lastmod: 2026-12-22
 description: "Rönesans ve Reform hareketleriyle birlikte Avrupa’da teolojik temelli devlet tasarımının yerini insan merkezli ve seküler bir siyasal düşünüşe bırakması…"
 translationKey: yayin-lisans-tezi-devlet-toplum
 title: "Machiavelli, Locke, Hobbes ve Rousseau'nun Devlet ve Toplum Anlayışları Üzerine Karşılaştırmalı Bir İnceleme"

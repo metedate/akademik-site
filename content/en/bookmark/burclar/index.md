@@ -1,13 +1,12 @@
 ---
-lastmod: 2026-12-24
 title: "Why Do Horoscopes Always Sound Like Us?"
 type: "ayrac"
 show_date: false
 reading_time: false
 share: false
 translationKey: "ayrac-burclar"
-description: "39 students read their personality sketches, and most of them saw themselves in them. Then it turned out that every sheet said the same thing."
-parca: {"id": "burclar", "tur": "not", "kapak": "burclar-kapak.jpg", "baslik": "Why Do Horoscopes Always Sound Like Us?", "alt_baslik": "On the Forer Effect", "metin": "39 students read their personality sketches, and most of them saw themselves in them. Then it turned out that every sheet said the same thing."}
+description: "Horoscopes don't often tell you that you are very lazy or very stingy. Psychologists have done some very interesting experiments on this."
+parca: {"id": "burclar", "tur": "not", "kapak": "burclar-kapak.jpg", "baslik": "Why Do Horoscopes Always Sound Like Us?", "alt_baslik": "On the Forer Effect", "metin": "Horoscopes don't often tell you that you are very lazy or very stingy. Psychologists have done some very interesting experiments on this.", "kapak_aciklama": "The twelve signs of the zodiac in a woodcut from the 16th century."}
 ---
 
 Newspapers used to have horoscope columns. We never took them very seriously or paid them much attention. But lately there is something I have been noticing, especially among our students: interest in star signs, and belief in them, seems to have grown a great deal. It has even turned into an industry. There are people who tell fortunes, people who read birth charts, people who predict the future from star signs, and people who run their lives by all this.
@@ -15,6 +14,8 @@ Newspapers used to have horoscope columns. We never took them very seriously or 
 When you look at horoscopes, they don't usually say that you are very lazy, a very bad person, very grumpy or very stingy. They say, "You are a very good person, but because of that others take advantage of you." They say, "You trust people too much." They say, "You may be getting good news soon."
 
 Or think of it this way. There are about 8.3 billion people in the world. Divide them among twelve signs and each sign gets around 690 million. So hundreds of millions of people are expected to have the same character and the same personality just because they were born under the same sign. That already sounds unbelievable.
+
+![Black-and-white woodcut pictures of the twelve signs from Aries to Pisces](burclar-4-on-iki-burc.jpg "The twelve signs of the zodiac in a woodcut from the 16th century.")
 
 When you say, "No, I'm not like that," they ask for your rising sign. If that doesn't fit either, they ask for the hour you were born, then the minute, almost the second, and it all becomes impossible to untangle. In the end the stars are always right. This is where what Popper called pseudo-science comes to mind. For him, something can only be scientific if it is falsifiable, which means there has to be a chance of it turning out wrong. That is also the difference between astronomy and astrology. According to Popper, astrologers keep their readings so vague that they can hardly ever be wrong. He calls this a soothsayer's trick.
 

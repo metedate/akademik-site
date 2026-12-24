@@ -1,5 +1,4 @@
 ---
-lastmod: 2026-12-22
 description: "Freud’un Uygarlığın Huzursuzluğu’nda ileri sürdüğü temel tez, siyaset felsefesi ve psikanalitik kuram açısından yeniden okunabilir. Freud’a göre bireyin…"
 translationKey: yayin-eros-thanatos-state
 title: "Eros, Thanatos, and the State: The Inevitable Tragedy of Political Life"

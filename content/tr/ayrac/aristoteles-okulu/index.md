@@ -1,5 +1,4 @@
 ---
-lastmod: 2026-12-24
 title: "Aristoteles'in İskender'e Ders Verdiği Okul"
 type: "ayrac"
 show_date: false

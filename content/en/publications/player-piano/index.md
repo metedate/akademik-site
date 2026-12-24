@@ -1,5 +1,4 @@
 ---
-lastmod: 2026-12-22
 description: "This article examines the state of extreme mechanization in modern industrial societies, which leads to a strict separation of the various spheres of life…"
 translationKey: yayin-player-piano
 title: "Technological a priori and Communicative Action in Kurt Vonnegut's Player Piano"

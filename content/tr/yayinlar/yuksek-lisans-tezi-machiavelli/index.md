@@ -1,5 +1,4 @@
 ---
-lastmod: 2026-12-22
 description: "Siyaset ve erdem arasındaki ilişki, siyaset teorisine yönelik araştırmalarda her zaman merkezi bir rol oynamıştır ve ne zaman bu konu bir soruşturma konusu…"
 translationKey: yayin-yuksek-lisans-tezi-machiavelli
 title: "Siyaset, Erdem ve Özgürlük İlişkisi Bağlamında Niccolò Machiavelli"

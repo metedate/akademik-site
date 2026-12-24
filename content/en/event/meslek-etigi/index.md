@@ -1,5 +1,4 @@
 ---
-lastmod: 2026-12-22
 title: "Professional Ethics"
 description: "This seminar for the staff of the State Hydraulic Works began with the question of what makes a job a profession, and it distinguished business ethics, work…"
 translationKey: etkinlik-meslek-etigi

@@ -1,5 +1,4 @@
 ---
-lastmod: 2026-12-22
 title: "Text Reading and Comprehension I"
 description: "SD207 Text Reading and Comprehension I: syllabus, readings and lecture notes for the course taught by Mete Han Arıtürk at Afyon Kocatepe University."
 translationKey: ders-sd207

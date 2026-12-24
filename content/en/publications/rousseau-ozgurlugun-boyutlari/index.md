@@ -1,5 +1,4 @@
 ---
-lastmod: 2026-12-22
 description: "Jean-Jacques Rousseau’s views on the relationship between freedom, politics and art hold a distinctive and seemingly contradictory place in Enlightenment…"
 translationKey: yayin-rousseau-ozgurlugun-boyutlari
 title: "Jean-Jacques Rousseau'da Özgürlüğün Politik ve Estetik Boyutları"

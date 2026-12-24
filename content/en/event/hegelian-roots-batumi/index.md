@@ -1,5 +1,4 @@
 ---
-lastmod: 2026-12-22
 title: "Hegelian Roots of Axel Honneth's Theory of Recognition"
 description: "Axel Honneth bases his theory of recognition on Hegel's writings from the Jena period. The talk dealt with these roots and with Honneth's effort to bring…"
 translationKey: etkinlik-hegelian-roots-batumi

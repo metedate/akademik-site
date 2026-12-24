@@ -1,5 +1,4 @@
 ---
-lastmod: 2026-12-22
 title: "Axel Honneth ve Tanınma"
 description: "Axel Honneth'in tanınma kuramına kısa bir giriş, Mete Han Arıtürk'ün bu konudaki yayınları, konuşmaları ve doktora tezi."
 translationKey: konu-honneth

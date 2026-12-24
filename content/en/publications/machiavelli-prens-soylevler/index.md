@@ -1,5 +1,4 @@
 ---
-lastmod: 2026-12-22
 description: "Niccolò Machiavelli, considered one of the founders of modern political philosophy, remains one of the most debated thinkers even more than five hundred…"
 translationKey: yayin-machiavelli-prens-soylevler
 title: "Machiavelli'yi Yeniden Değerlendirmek: Prens ve Söylevler Ekseninde Siyaset, Ahlak ve Erdem"

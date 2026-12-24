@@ -1,5 +1,4 @@
 ---
-lastmod: 2026-12-22
 description: "Bu çalışma, Herbert Marcuse’nin “Kültürün Olumlayıcı Karakteri” makalesindeki kuramsal çerçeveyi temel alarak, burjuva kültürünün faşist sanat anlayışına…"
 translationKey: yayin-marcuse-mefisto
 title: "Burjuva Kültürü ve Faşist Sanatın Eleştirisi: Herbert Marcuse'de Kültürün Olumlayıcı Karakteri ve Istvan Szabo'nun Mefisto'su"

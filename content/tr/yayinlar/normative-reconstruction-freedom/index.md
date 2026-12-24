@@ -1,5 +1,4 @@
 ---
-lastmod: 2026-12-22
 description: "Hegel’in ortaya koyduğu ve Axel Honneth’in geliştirdiği tanınma ilkesi, devlet içinde özgürlüğün gerçekleşmesinin kilit koşuludur. Hegel’in ‘etik yaşam’…"
 translationKey: yayin-normative-reconstruction-freedom
 title: "The Normative Reconstruction of Freedom: Honneth's Dialogue with Hegel on the Ethical State"

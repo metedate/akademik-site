@@ -1,5 +1,4 @@
 ---
-lastmod: 2026-12-22
 title: "Social Media in the Context of the Relationship between Democracy and Technology"
 description: "Teknoloji özgürlükle bağdaşır mı? Heidegger'e göre insanı yeryüzünün efendisi sayan çerçeveleme (Gestell) modern teknolojinin özündedir ve onu hiçbir insan…"
 translationKey: etkinlik-social-media-democracy-technology

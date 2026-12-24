@@ -1,5 +1,4 @@
 ---
-lastmod: 2026-12-23
 show_date: false
 reading_time: false
 share: false

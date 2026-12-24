@@ -1,5 +1,4 @@
 ---
-lastmod: 2026-12-22
 title: "From Absolute Other to Tragic Precursor: The Dialectic of Conatus and Recognition in Honneth's Reading of Hobbes"
 description: "In The Struggle for Recognition, Axel Honneth places Hobbes directly opposite the idea of recognition. In this reading, the human being in Hobbes is an…"
 translationKey: etkinlik-mutlak-otekiden-trajik-oncuye

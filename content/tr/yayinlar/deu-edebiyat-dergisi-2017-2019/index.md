@@ -1,5 +1,4 @@
 ---
-lastmod: 2026-12-22
 description: "Dokuz Eylül Üniversitesi Edebiyat Fakültesi Dergisi, fakültenin yılda iki sayı çıkan hakemli dergisidir. İnsan bilimlerinin farklı alanlarından makaleler…"
 translationKey: yayin-deu-edebiyat-dergisi-2017-2019
 title: "Dokuz Eylül Üniversitesi Edebiyat Fakültesi Dergisi (Cilt 4–6, 2017–2019)"

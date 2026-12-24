@@ -1,5 +1,4 @@
 ---
-lastmod: 2026-12-22
 description: "II. Dünya Savaşı sonrası Avusturya’sında ampirizm ve bilimsel yöntem üzerine yazmaya başlayan Feyerabend, önceleri mantıksal pozitivizmle uyum gösterse de…"
 translationKey: yayin-feyerabend-demokratiklesme
 title: "Bilimsel Çoğulculuğun Politik Yansımaları: Feyerabend'in Bilim Anlayışında Araştırmanın Demokratikleşmesi"

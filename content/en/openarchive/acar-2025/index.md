@@ -1,5 +1,4 @@
 ---
-lastmod: 2026-12-23
 title: "A Qualitative Study on Helicopter Parents Raising Project Children"
 type: "arsiv"
 translationKey: "acikarsiv-acar-2025"

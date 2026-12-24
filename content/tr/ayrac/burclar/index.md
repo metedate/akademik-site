@@ -1,13 +1,12 @@
 ---
-lastmod: 2026-12-24
 title: "Burçlar Neden Hep Bizi Anlatır?"
 type: "ayrac"
 show_date: false
 reading_time: false
 share: false
 translationKey: "ayrac-burclar"
-description: "39 öğrenci kişilik analizini okudu ve çoğu kendini buldu. Sonra kâğıtların hepsinde aynı şeyin yazdığı ortaya çıktı."
-parca: {"id": "burclar", "tur": "not", "kapak": "burclar-kapak.jpg", "baslik": "Burçlar Neden Hep Bizi Anlatır?", "alt_baslik": "Forer Etkisi Üzerine", "metin": "39 öğrenci kişilik analizini okudu ve çoğu kendini buldu. Sonra kâğıtların hepsinde aynı şeyin yazdığı ortaya çıktı."}
+description: "Burçlarda çok tembelsiniz, çok cimrisiniz gibi şeyler pek yazmaz. Psikolojide bununla ilgili yapılmış çok ilginç deneyler var."
+parca: {"id": "burclar", "tur": "not", "kapak": "burclar-kapak.jpg", "baslik": "Burçlar Neden Hep Bizi Anlatır?", "alt_baslik": "Forer Etkisi Üzerine", "metin": "Burçlarda çok tembelsiniz, çok cimrisiniz gibi şeyler pek yazmaz. Psikolojide bununla ilgili yapılmış çok ilginç deneyler var.", "kapak_aciklama": "On iki burcu gösteren, 16. yüzyıldan kalma bir ahşap baskı."}
 ---
 
 Eskiden gazetelerde burç köşeleri olurdu. Çok da ciddiye almaz, ilgilenmezdik. Ama son zamanlarda özellikle öğrencilerimizde gözlediğim bir şey var, burçlara ilgi ve inanç sanki çok daha fazla artmış durumda. Hatta iş bir sektöre dönmüş. Fal bakanlar, yıldız haritası bakanlar, burçlardan gelecek tahmini yapanlar, hayatını buna göre yönlendiren insanlar var.
@@ -15,6 +14,8 @@ Eskiden gazetelerde burç köşeleri olurdu. Çok da ciddiye almaz, ilgilenmezdi
 Burçlara baktığımızda genellikle çok tembelsiniz, çok kötü birisiniz, çok huysuzsunuz, çok cimrisiniz gibi şeyler yazmaz. "Çok iyi birisiniz ama bu yüzden başkaları sizi kullanıyor" yazar, "İnsanlara fazla güveniyorsunuz" yazar, "Yakında güzel haberler alabilirsiniz" yazar.
 
 Bir de şöyle düşünelim. Dünyada yaklaşık 8,3 milyar insan var. Bunu 12 burca böldüğümüzde her burca 690 milyon civarı insan düşüyor. Yani yüz milyonlarca insanın sırf aynı burçta doğdu diye aynı karaktere, aynı kişiliğe sahip olması bekleniyor. Bu zaten kulağa inanılmaz geliyor.
+
+![Koç'tan Balık'a on iki burcun siyah beyaz ahşap baskı resimleri](burclar-4-on-iki-burc.jpg "On iki burcu gösteren, 16. yüzyıldan kalma bir ahşap baskı.")
 
 "Hayır, ben öyle biri değilim" dediğinizde bu sefer yükselen burcunuz soruluyor. O da uymazsa doğduğunuz saat soruluyor, dakika soruluyor, neredeyse saniyesi soruluyor ve iş içinden çıkılmaz bir hâle geliyor. Sonunda burçlar her zaman haklı çıkıyor. Popper'ın sahte bilim dediği şey de burada aklımıza geliyor. Ona göre bir şeyin bilimsel olabilmesi için yanlışlanabilir olması, yani yanlış çıkma ihtimalinin bulunması lazım. Astronomi ile astroloji arasındaki fark da bu. Popper'a göre astrologlar yorumlarını o kadar muğlak tutuyor ki yanlış çıkmaları neredeyse imkânsız. Buna da falcı numarası diyor.
 

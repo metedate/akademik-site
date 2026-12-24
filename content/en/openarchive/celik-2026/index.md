@@ -1,5 +1,4 @@
 ---
-lastmod: 2026-12-23
 title: "Two Approaches to the State’s Concern for Survival: Māwardī and Machiavelli"
 type: "arsiv"
 translationKey: "acikarsiv-celik-2026"

@@ -1,5 +1,4 @@
 ---
-lastmod: 2026-12-22
 title: "Felsefede Yeni Yaklaşımlar"
 description: "Dokuz Eylül Üniversitesi Kariyer Planlama ve Mezunlarla İlişkiler Koordinatörlüğü'nün çevrimiçi buluşmasında öğrenciler ve mezunlarla günümüz felsefesindeki…"
 translationKey: etkinlik-felsefede-yeni-yaklasimlar

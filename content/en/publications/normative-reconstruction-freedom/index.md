@@ -1,5 +1,4 @@
 ---
-lastmod: 2026-12-22
 description: "The principle of recognition, as elucidated by Hegel and further developed by Axel Honneth, serves as a linchpin in the realization of freedom within the…"
 translationKey: yayin-normative-reconstruction-freedom
 title: "The Normative Reconstruction of Freedom: Honneth's Dialogue with Hegel on the Ethical State"

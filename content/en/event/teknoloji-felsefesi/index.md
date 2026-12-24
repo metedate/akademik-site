@@ -1,5 +1,4 @@
 ---
-lastmod: 2026-12-22
 title: "Philosophy of Technology: Basic Problems and Debates"
 description: "Thinking about technology goes back to the concept of technē in Democritus, Plato and Aristotle, but the philosophy of technology became a separate field in…"
 translationKey: etkinlik-teknoloji-felsefesi

@@ -1,5 +1,4 @@
 ---
-lastmod: 2026-12-22
 description: "Antikçağ’dan modern dönemlere değin kadınların mevcut durumlarının iyileştirilmesine dair çalışmaların sayısının oldukça yetersiz kaldığını söylemek yanlış…"
 translationKey: yayin-platon-kadin
 title: "Platon'un Toplum İdeali İçerisinde Kadının Yeri"
