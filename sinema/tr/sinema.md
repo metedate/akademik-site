@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-23
+lastmod: 2026-12-24
 description: "Mete Han Arıtürk’ün IMDb’de 8 ve üzeri puan verdiği filmlerden bir seçki. Film adı, yönetmen, tür ve yıl üzerinden keşfedin."
 translationKey: sinema
 title: Sinema

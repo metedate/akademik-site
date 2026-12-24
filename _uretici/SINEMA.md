@@ -6,7 +6,7 @@
 
 İlk sürümden sonra süreye göre sıralama kaldırıldı. Açılışta Karışık seçilir. Diğer seçenekler Özgün ad (A–Z), En yeni, En eski ve IMDb ortalaması. Filmin süresi ayrıntıda kalır. Kişisel puana göre sıralama yok.
 
-Seçkideki 393 filmin tamamında Türkçe ve İngilizce özgün özet var. 19 film 10, 71 film 9, 303 film 8 puanlı. 23 Aralık 2026 itibarıyla iki dosyada toplam 786 metin bulunuyor. Sayıları yeniden hesaplarken IMDb kimliklerini karşılaştır. Özetlerde iki kısa cümleyle filmin başlangıcını ve ana çatışmayı anlat. Sonunu açıklama. Kişisel yorumları özetlerden ayrı tut.
+Seçkideki 394 filmin tamamında Türkçe ve İngilizce özgün özet var. 19 film 10, 71 film 9, 304 film 8 puanlı. 24 Aralık 2026 itibarıyla iki dosyada toplam 788 metin bulunuyor. Son eklenen film Amélie (tt0211915), Mete puanını 8’e çıkardığı için CSV olmadan elle eklendi. Sayıları yeniden hesaplarken IMDb kimliklerini karşılaştır. Özetlerde iki kısa cümleyle filmin başlangıcını ve ana çatışmayı anlat. Sonunu açıklama. Kişisel yorumları özetlerden ayrı tut.
 
 ### 23 Aralık · Türkçe adlar ve aynı adlı filmler
 
