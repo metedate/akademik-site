@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-12-22
 title: "A Discussion of Justice through Joel Feinberg's Nowheresville"
 description: "Joel Feinberg proposes a thought experiment. Let us imagine a place where people are benevolent and do their duties but where nobody has rights. What is…"
 translationKey: etkinlik-nowheresville-adalet

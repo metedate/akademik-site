@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-12-22
 title: "Hegelian Roots of Axel Honneth's Theory of Recognition"
 description: "Axel Honneth tanınma kuramını Hegel'in Jena dönemindeki yazılarına dayandırır. Konuşma bu kökleri ve Honneth'in Hegel'i metafizikten arındırarak güncelleme…"
 translationKey: etkinlik-hegelian-roots-batumi

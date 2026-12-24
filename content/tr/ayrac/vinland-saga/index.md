@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-12-23
 title: "Vinland Saga"
 type: "ayrac"
 show_date: false

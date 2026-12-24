@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-12-22
 description: "This study analyzes Alexis de Tocqueville’s understanding of democracy and education through his seminal work, Democracy in America. Tocqueville emphasizes…"
 translationKey: yayin-tocqueville-demokrasi-egitim
 title: "Alexis de Tocqueville'in Demokrasi ve Eğitim Anlayışı: Eşitlik ve Özgürlük Arasında Bir Denge Arayışı"

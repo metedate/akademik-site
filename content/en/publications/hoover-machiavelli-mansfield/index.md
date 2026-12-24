@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-12-22
 description: "The Hoover Institution, founded by Herbert Hoover in 1919 and attached to Stanford University, is one of the think tanks that try to steer politics in the…"
 translationKey: yayin-hoover-machiavelli-mansfield
 title: "Hoover Enstitüsünü Niccolò Machiavelli ve Harvey Mansfield Üzerinden Okumak"

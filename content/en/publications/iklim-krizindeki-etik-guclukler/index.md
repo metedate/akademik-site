@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-12-22
 description: "This article explores the climate crisis, examining not only the urgency of action but also the ethical and social complexities associated with it. The first…"
 translationKey: yayin-iklim-krizindeki-etik-guclukler
 title: "İklim Krizindeki Etik Güçlükler: Thomas Pogge'nin Perspektifi ve Küresel İş Birliğinin Önündeki Güçlükler"

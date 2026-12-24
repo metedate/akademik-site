@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-12-22
 description: "This paper aims to present a philosophical discussion on the roots and intersections of scientific and political change. In this context, the concept of…"
 translationKey: yayin-bilimsel-devrimler-politik-devrimler
 title: "Bilimsel Devrimleri Politik Devrimlerin Gölgesinde Yeniden Düşünmek"

@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-12-22
 description: "This article examines the intellectual legacy of the Frankfurt School and Critical Theory, focusing on its origins, transformations, and intergenerational…"
 translationKey: yayin-critical-theory-legacy
 title: "The Intellectual Legacy of Critical Theory: Origins, Transformations, and Intergenerational Dialogues"

@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-12-22
 description: "Herbert Hoover’ın 1919’da kurduğu ve Stanford Üniversitesi’ne bağlı olan Hoover Enstitüsü, ABD siyasetine yön vermeye çalışan düşünce kuruluşlarından…"
 translationKey: yayin-hoover-machiavelli-mansfield
 title: "Hoover Enstitüsünü Niccolò Machiavelli ve Harvey Mansfield Üzerinden Okumak"

@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-12-23
 title: "Ghost in the Shell"
 type: "ayrac"
 show_date: false

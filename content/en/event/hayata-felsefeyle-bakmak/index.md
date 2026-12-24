@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-12-22
 title: "Looking at Life with Philosophy"
 description: "This talk for the students of TED Izmir College on World Philosophy Day began with a philosopher from the region of Izmir, Anaxagoras of Klazomenai. Before…"
 translationKey: etkinlik-hayata-felsefeyle-bakmak

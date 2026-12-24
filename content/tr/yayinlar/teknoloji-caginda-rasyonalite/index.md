@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-12-22
 description: "Bu çalışmada modern endüstri toplumlarında teknolojinin, bireylerin ve bir bütün olarak toplumun rasyonalitesini nasıl etkilediği ve bunun da ötesinde nasıl…"
 translationKey: yayin-teknoloji-caginda-rasyonalite
 title: "Teknoloji Çağında Rasyonalite, Deneyim ve Bilgi: Sorunlar & Eleştiriler"

@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-12-22
 description: "Bu çalışma, Karl Marx’ın “Yahudi Sorunu Üzerine” adlı metnini, Bruno Bauer’e karşı geliştirdiği argümanları siyasal özgürleşmenin doğasındaki sınırların daha…"
 translationKey: yayin-bauer-marx-emancipation
 title: "From Bauer's Critique to Marx's Vision: Redefining Emancipation in \"On the Jewish Question\""

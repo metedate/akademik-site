@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-12-22
 title: "New Approaches in Philosophy"
 description: "At this online meeting of the Career Planning and Alumni Relations Office of Dokuz Eylül University, students and graduates discussed new approaches in…"
 translationKey: etkinlik-felsefede-yeni-yaklasimlar

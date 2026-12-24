@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-12-24
 title: "The School Where Aristotle Taught Alexander"
 type: "ayrac"
 show_date: false

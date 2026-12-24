@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-12-22
 description: "This study explores Karl Marx’s “On the Jewish Question,” positioning his arguments against Bruno Bauer as a broader critique of political emancipation’s…"
 translationKey: yayin-bauer-marx-emancipation
 title: "From Bauer's Critique to Marx's Vision: Redefining Emancipation in \"On the Jewish Question\""

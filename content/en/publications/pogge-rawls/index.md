@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-12-22
 description: "Thomas Pogge, a student of John Rawls, is one of the philosophers who have rethought his teacher’s theory of justice on a global scale. The chapter first…"
 translationKey: yayin-pogge-rawls
 title: "Pogge'nin Rawls'u: Adaletin İzinde"

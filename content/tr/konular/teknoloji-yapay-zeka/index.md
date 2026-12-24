@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-12-22
 title: "Teknoloji Felsefesi ve Yapay Zekâ Etiği"
 description: "Teknoloji özgürleştirir mi, makine ahlaki karar verebilir mi? Kısa bir giriş ve Mete Han Arıtürk'ün bu konudaki yayınları ve konuşmaları."
 translationKey: konu-teknoloji

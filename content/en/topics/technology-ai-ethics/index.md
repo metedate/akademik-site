@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-12-22
 title: "Philosophy of Technology and AI Ethics"
 description: "Can technology set people free, and can a machine make moral decisions? A short introduction with publications and talks by Mete Han Arıtürk."
 translationKey: konu-teknoloji

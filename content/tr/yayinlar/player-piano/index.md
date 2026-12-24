@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-12-22
 description: "Bu makale, modern endüstri toplumlarında yaşantı sahalarını birbirinden keskince ayırarak nihayetinde insan unsurunu tamamen oyun dışına iten aşırı…"
 translationKey: yayin-player-piano
 title: "Technological a priori and Communicative Action in Kurt Vonnegut's Player Piano"

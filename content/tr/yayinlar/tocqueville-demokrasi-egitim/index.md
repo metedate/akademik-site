@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-12-22
 description: "Bu çalışma, Alexis de Tocqueville’in Amerika’da Demokrasi eseri üzerinden demokrasi ve eğitim anlayışını analiz etmektedir. Tocqueville, demokrasinin sadece…"
 translationKey: yayin-tocqueville-demokrasi-egitim
 title: "Alexis de Tocqueville'in Demokrasi ve Eğitim Anlayışı: Eşitlik ve Özgürlük Arasında Bir Denge Arayışı"

@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-12-22
 title: "Political Philosophy from Antiquity to the Present"
 description: "This online lecture at the University of the Third Age of Ege University followed the basic problems of political philosophy from Antiquity to the present…"
 translationKey: etkinlik-antikcagdan-gunumuze-politika-felsefesi

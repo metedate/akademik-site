@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-12-22
 description: "Bu makale, zorunlu göçü Eleştirel Teori merceğinden inceleyerek, kapitalist sistemin bu olguyu ve bunun sonucunda ortaya çıkan toplumsal eşitsizlikleri nasıl…"
 translationKey: yayin-elestirel-teori-zorunlu-goc
 title: "Eleştirel Teori ve Sosyal Eşitsizlikler: Zorunlu Göçün Kapitalizm Tarafından Derinleştirilmesi"

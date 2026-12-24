@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-12-22
 description: "This article examines the complex and dialectical relationship between art, freedom, and politics within Jean-Jacques Rousseau’s philosophical system. In his…"
 translationKey: yayin-rousseau-freedom-art
 title: "Political Freedom vs. Art: The Core Conflict in Rousseau's Social Theory"

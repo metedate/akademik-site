@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-12-24
 title: "Burçlar Neden Hep Bizi Anlatır?"
 type: "ayrac"
 show_date: false

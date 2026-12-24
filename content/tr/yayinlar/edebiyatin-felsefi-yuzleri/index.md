@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-12-22
 description: "Edebiyatın Felsefi Yüzleri, felsefe ile edebiyat arasındaki ilişkiyi on dokuz bölümde ele alan bir derlemedir. İlk bölümler bu ilişkinin kuramsal yanını…"
 translationKey: yayin-edebiyatin-felsefi-yuzleri
 title: "Edebiyatın Felsefi Yüzleri"

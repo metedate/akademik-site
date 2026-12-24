@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-12-22
 title: "Thinking Classrooms with P4C"
 description: "How does a philosophy session begin, run and end in a preschool classroom? This five-day in-service training for preschool teachers in Afyonkarahisar gave a…"
 translationKey: etkinlik-p4c-ile-dusunen-siniflar

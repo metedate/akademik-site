@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-12-22
 description: "Bu çalışma, yirmi birinci yüzyıl düşüncesindeki ‘ontolojik dönüş’ bağlamında ‘politik ontoloji’ ve ‘yeni ontoloji’ kavramları arasındaki karmaşık ve çok…"
 translationKey: yayin-politics-of-being
 title: "The Politics of Being, the Being of Politics: A Critical Analysis of Political Ontology and New Ontologies of Becoming"

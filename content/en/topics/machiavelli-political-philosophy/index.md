@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-12-22
 title: "Machiavelli and Political Philosophy"
 description: "Politics, morality and freedom in Machiavelli: a short introduction with publications and talks on political philosophy by Mete Han Arıtürk."
 translationKey: konu-machiavelli

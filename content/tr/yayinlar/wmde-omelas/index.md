@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-12-22
 description: "Yapay zekâ (YZ) sistemleri, etik sonuçları olan kararlara giderek daha fazla dâhil oluyor. Ahlaki yapay zekâ için önerilen yaklaşımlar arasında aşağıdan…"
 translationKey: yayin-wmde-omelas
 title: "Human-Weighted Ethical Pluralism in AI Decision Support: Introducing the Weighted Meta-Decision Engine (WMDE) through the Omelas Dilemma"

@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-12-22
 description: "It can safely be said that the number of studies on the improvement of the conditions of women from antiquity to modern times is quite insufficient. In this…"
 translationKey: yayin-platon-kadin
 title: "Platon'un Toplum İdeali İçerisinde Kadının Yeri"

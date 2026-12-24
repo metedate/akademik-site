@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-12-22
 description: "Bu çalışma, Eleştirel Teori’nin üçüncü kuşak temsilcilerinin önde gelen ismi Axel Honneth’in tanınma teorisini ve normatif rekonstrüksiyon yöntemini…"
 translationKey: yayin-honneth-taninma-ugruna-mucadele
 title: "Axel Honneth, Eleştirel Teori ve Tanınma Uğruna Mücadele"

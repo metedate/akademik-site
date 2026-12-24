@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-12-22
 description: "Bu çalışmada, Axel Honneth’in tanınma teorisiyle şekillenen felsefesi ve geliştirdiği normatif rekonstrüksiyon yönteminin, Eleştirel Teori’de uzunca bir…"
 translationKey: yayin-doktora-tezi-honneth
 title: "Eleştirel Teori'de Normatif ve Metodolojik Arayışlar: Axel Honneth ve Tanınma Tartışmaları"

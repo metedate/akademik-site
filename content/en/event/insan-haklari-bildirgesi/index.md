@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-12-22
 title: "The Philosophical Foundations of the Universal Declaration of Human Rights"
 description: "In this interactive philosophy workshop, prepared for Human Rights Day, sixth-grade students of Tevfik Fikret Schools in Izmir discussed the philosophical…"
 translationKey: etkinlik-insan-haklari-bildirgesi

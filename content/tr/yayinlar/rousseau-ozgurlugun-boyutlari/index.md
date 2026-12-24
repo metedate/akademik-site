@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-12-22
 description: "Jean-Jacques Rousseau’nun özgürlük, politika ve sanat arasındaki ilişkiye dair görüşleri, Aydınlanma düşüncesi içinde özgün ve görünüşte çelişkili bir…"
 translationKey: yayin-rousseau-ozgurlugun-boyutlari
 title: "Jean-Jacques Rousseau'da Özgürlüğün Politik ve Estetik Boyutları"

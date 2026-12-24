@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-12-22
 title: "Meslek Etiği"
 description: "DSİ 2. Bölge Müdürlüğü çalışanları için hazırlanan seminer, bir işi meslek yapan şeyin ne olduğu sorusuyla başladı ve iş etiği, çalışma etiği ile meslek…"
 translationKey: etkinlik-meslek-etigi

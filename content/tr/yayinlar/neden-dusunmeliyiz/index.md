@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-12-22
 description: "Küçük çocuklarla felsefe yapılabilir mi? Sara Stanley, Why Think? Philosophical Play from 3–11 (Bloomsbury, 2012) adlı kitabında bu soruya oyunla cevap…"
 translationKey: yayin-neden-dusunmeliyiz
 title: "Neden Düşünmeliyiz? 3 Yaştan 11 Yaşa Kadar Felsefi Oyunlar"

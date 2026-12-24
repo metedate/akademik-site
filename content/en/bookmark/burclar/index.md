@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-12-24
 title: "Why Do Horoscopes Always Sound Like Us?"
 type: "ayrac"
 show_date: false
