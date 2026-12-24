@@ -14,11 +14,11 @@ Büyük İskender'in hocasının Aristoteles olduğunu çoğumuz duymuşuzdur. P
 
 Geçtiğimiz günlerde burada yaklaşık 150 metrekarelik bir mozaik bulundu. Yunanistan Kültür Bakanlığı'nın 21 Aralık'ta yaptığı açıklamaya göre mozaik MÖ 4. yüzyılın ortalarından kalma, yani aşağı yukarı Aristoteles'le İskender'in zamanından. Küçük çakıl taşlarıyla zambaklar, güller, nergisler yapmışlar, köşelere de yarısı kadın yarısı çiçek olan dört peri yerleştirmişler. Şimdilik yarısı temizlenebilmiş, geri kalanı önümüzdeki kazı sezonunda ortaya çıkarılacak.
 
-![Çakıl taşlarından yapılmış mozaikte başında çiçek biçimli bir başlık bulunan, kollarını iki yana açmış peri](aristoteles-okulu-1-peri.jpg "Mozaiğin köşesindeki yarısı kadın yarısı çiçek perilerden biri.")
+![Çakıl taşlarından yapılmış mozaikte, başında çiçek biçimli bir başlık bulunan perinin yüzü](aristoteles-okulu-1-yuz.jpg "Mozaikteki perilerden birinin yüzü.")
 
 Okul deyince insanın aklına sınıf geliyor ama mozaiğin bulunduğu yer bir ziyafet salonu. O dönemde bu tür yemeklerde uzanarak yenip içilirdi, bu salonda da 24 kişilik yer varmış. Kazılarda ayrıca bir güreş alanı, 200 metrelik kapalı bir koşu yolu, derslerin yapıldığı düşünülen bir bölüm ve dört tane bronz yazı kalemi bulunmuş. O kalemlerden birini İskender kullanmış mıdır, bunu bilemiyoruz tabii.
 
-![Mozaiğin geniş bir bölümünde kıvrımlı dallar, çiçekler ve onları çevreleyen geometrik bordür](aristoteles-okulu-2-desen.jpg "Çiçekleri çevreleyen çift sıra meander deseni.")
+![Mozaiğin köşesinde kolunu uzatmış peri, yanında çiçekler ve geometrik bordür, üzerinde oturan kırmızı giysili biri](aristoteles-okulu-2-peri.jpg "Mozaiğin köşesindeki yarısı kadın yarısı çiçek perilerden biri ve çiçekleri çevreleyen çift sıra meander deseni.")
 
 Peki orasının gerçekten Aristoteles'in ders verdiği okul olduğunu nereden biliyoruz? Kazının başındaki arkeolog Angeliki Kottaridi bundan emin görünüyor. Kazıda çalışmayan bazı tarihçiler de bulunanların bunu desteklediğini söylüyor. Ama haberlere baktığımızda üzerinde Aristoteles'in adı geçen bir yazıttan falan bahsedilmiyor. Mieza'yı Plutarkhos'tan biliyoruz, o da bunları dört yüz yıldan fazla zaman geçtikten sonra yazmış. Onun anlattığına göre Philippos ders yapsınlar diye Aristoteles'le İskender'e Mieza'daki Periler Tapınağı'nı vermiş. Plutarkhos'un zamanında bile gelenlere Aristoteles'in oturduğu taş sıralar gösteriliyormuş.
 
