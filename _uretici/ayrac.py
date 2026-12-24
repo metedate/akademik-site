@@ -8,6 +8,7 @@
 #           "kunye": [["Yazan ve Çizen", "Art Spiegelman"], ...]}, "en": {aynı alanlar}}
 # Söz kartı: "tur": "soz" kaydında tr ve en içine "baslik" ve "sozler": [["söz", "kişi", "eser ve yeri"], ...] yazılır, birbiriyle ilişkili 5-10 söz.
 #   Kartın tamamı saman kâğıdıdır, tıklayınca sıradaki söz gelir. Metin, kaynak ve kendi sayfası olmaz. Yalnız metinde yeri doğrulanmış söz konur.
+#   Görselli söz kartı: her sözün sonuna {"gorsel": "dosya.png", "zemin": "#renk", "yazi": "#renk", "ceviren": "..."} eklenir, dile "gorsel_kaynak" yazılır (görselin üzerine gelince çıkar).
 # Kendi sayfası: ayrac_yazi/KISA-AD.tr.md ve ayrac_yazi/KISA-AD.en.md. Dosya varsa kart /ayrac/KISA-AD/ sayfasını açar.
 # Yazı içinde görsel: ![sözlü karşılığı](dosya.jpg "üzerine gelince çıkan açıklama"). Art arda iki satırdaki görseller yan yana durur. Dar görselde genişlik piksel olarak eklenir: dosya.jpg#400. Yazının ilk satırına konan dosya.jpg#sag, ilk iki paragrafın sağında durur. Bütün görseller assets/ayrac/ içinde durur.
 # Karttaki tanıtım ("metin") üç satırı geçmesin, yaklaşık 150 karakter. Bütün kartlar en uzununa göre boylanır.
@@ -45,7 +46,9 @@ def denetle(site, veri):
             if dil not in k: continue
             if k[dil].get("sozler"):
                 assert k["tur"] == "soz" and k[dil].get("baslik"), f"Ayraç: {ad} ({dil}) söz kartının türü soz olmalı, başlığı bulunmalı"
-                assert len(k[dil]["sozler"]) > 1 and all(len(s) == 3 and all(s) for s in k[dil]["sozler"]), f"Ayraç: {ad} ({dil}) her sözde söz, kişi ve yer bulunmalı"
+                assert len(k[dil]["sozler"]) > 1 and all(len(s) in (3, 4) and all(s) for s in k[dil]["sozler"]), f"Ayraç: {ad} ({dil}) her sözde söz, kişi ve yer bulunmalı"
+                for s in k[dil]["sozler"]:
+                    if len(s) == 4: assert os.path.exists(os.path.join(site, "assets/ayrac", s[3]["gorsel"])) and s[3].get("zemin") and s[3].get("yazi") and k[dil].get("gorsel_kaynak"), f"Ayraç: {ad} ({dil}) görselli sözün dosyası, renkleri ya da görsel kaynağı eksik"
                 continue
             assert k["tur"] == "infografik" or k[dil].get("metin"), f"Ayraç: {ad} ({dil}) metni boş"
             assert k["tur"] != "soz" or k[dil].get("kaynak"), f"Ayraç: {ad} ({dil}) sözün kaynağı yok"

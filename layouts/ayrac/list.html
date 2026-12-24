@@ -17,13 +17,13 @@
   <div class="ayrac-liste">
     {{ range .Params.parcalar }}
     {{ if .sozler }}{{/* Söz kartı: tıklayınca sıradaki söze geçer, bir yere gitmez. JavaScript kapalıysa sözler alt alta durur */}}
-    <article class="ayrac-parca soz-kart" id="{{ .id }}" data-tur="{{ .tur }}">
+    <article class="ayrac-parca soz-kart{{ if .gorsel_kaynak }} soz-gorselli{{ end }}" id="{{ .id }}" data-tur="{{ .tur }}">
       <h2 class="sr-only">{{ .baslik }}</h2>
       <ol>
-        {{ range .sozler }}<li><blockquote>{{ index . 0 | $.RenderString }}</blockquote><p>{{ index . 1 }}, {{ index . 2 | $.RenderString }}</p></li>
+        {{ $gk := .gorsel_kaynak }}{{ range .sozler }}{{ if gt (len .) 3 }}{{ $e := index . 3 }}{{ $g := resources.Get (printf "ayrac/%s" $e.gorsel) }}<li{{ if gt (strings.RuneCount (index . 0)) 95 }} class="soz-uzun"{{ end }} style="--zemin:{{ $e.zemin | safeCSS }};--yazi-rengi:{{ $e.yazi | safeCSS }}"><figure><img src="{{ $g.RelPermalink }}" width="{{ $g.Width }}" height="{{ $g.Height }}" alt=""><figcaption>{{ $gk }}</figcaption></figure><div><blockquote>{{ index . 0 | $.RenderString }}</blockquote><p>{{ index . 1 }}, {{ index . 2 | $.RenderString }}</p>{{ with $e.ceviren }}<p class="soz-ceviren">{{ . }}</p>{{ end }}</div></li>{{ else }}<li><blockquote>{{ index . 0 | $.RenderString }}</blockquote><p>{{ index . 1 }}, {{ index . 2 | $.RenderString }}</p></li>{{ end }}
         {{ end }}
       </ol>
-      <div class="soz-alt" data-pagefind-ignore hidden><span></span><button type="button" aria-label="{{ if $tr }}Sonraki söz{{ else }}Next quotation{{ end }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></button></div>
+      <div class="soz-alt" data-pagefind-ignore hidden>{{ if .gorsel_kaynak }}<strong>{{ .baslik }}</strong>{{ end }}<button type="button" class="soz-geri" aria-label="{{ if $tr }}Önceki söz{{ else }}Previous quotation{{ end }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m6 6-6-6 6-6"/></svg></button><span></span><button type="button" aria-label="{{ if $tr }}Sonraki söz{{ else }}Next quotation{{ end }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></button></div>
     </article>
     {{ continue }}{{ end }}
     {{ $p := . }}
@@ -95,20 +95,27 @@
 })();
 /* Söz kartı: tık, ok düğmesi, sağ/sol ok tuşu ve parmakla kaydırma. Sondan başa döner */
 document.querySelectorAll('.soz-kart').forEach((kart) => {
-  const sozler = [...kart.querySelectorAll('li')], alt = kart.querySelector('.soz-alt'), sayi = alt.querySelector('span'), dugme = alt.querySelector('button');
+  const sozler = [...kart.querySelectorAll('li')], alt = kart.querySelector('.soz-alt'), sayi = alt.querySelector('span'), dugmeler = alt.querySelectorAll('button');
   let i = 0, x = null, y = 0, kaydi = 0;
   const git = (n) => {
     i = (n + sozler.length) % sozler.length;
     sozler.forEach((s, k) => s.classList.toggle('soz-acik', k === i));
+    if (sozler[i].style.length) ['--zemin', '--yazi-rengi'].forEach((r) => kart.style.setProperty(r, sozler[i].style.getPropertyValue(r)));
+    kart.querySelectorAll('.soz-kaynak-acik').forEach((f) => f.classList.remove('soz-kaynak-acik'));
     sayi.textContent = `${i + 1} / ${sozler.length}`;
   };
   kart.classList.add('soz-hazir'); alt.hidden = false; git(0);
   kart.querySelector('ol').setAttribute('aria-live', 'polite');
-  kart.addEventListener('click', () => {
+  let dokunma = false;
+  kart.addEventListener('pointerdown', (e) => { dokunma = e.pointerType === 'touch'; });
+  kart.addEventListener('click', (e) => {
     if (Date.now() - kaydi < 500 || (!getSelection().isCollapsed && kart.contains(getSelection().anchorNode))) return;
-    git(i + 1);
+    /* Telefonda görsele dokununca kaynağı görünür, söz değişmez */
+    const sekil = dokunma && e.target.closest('figure');
+    if (sekil) { sekil.classList.toggle('soz-kaynak-acik'); return; }
+    git(i + (e.target.closest('.soz-geri') ? -1 : 1));
   });
-  dugme.addEventListener('keydown', (e) => {
+  alt.addEventListener('keydown', (e) => {
     const yon = { ArrowRight: 1, ArrowLeft: -1 }[e.key];
     if (yon) { e.preventDefault(); git(i + yon); }
   });
