@@ -2,7 +2,7 @@ Büyük İskender'in hocasının Aristoteles olduğunu çoğumuz duymuşuzdur. P
 
 Geçtiğimiz günlerde burada yaklaşık 150 metrekarelik bir mozaik bulundu. Yunanistan Kültür Bakanlığı'nın 21 Aralık'ta yaptığı açıklamaya göre mozaik MÖ 4. yüzyılın ortalarından kalma, yani aşağı yukarı Aristoteles'le İskender'in zamanından. Küçük çakıl taşlarıyla zambaklar, güller, nergisler yapmışlar, köşelere de yarısı kadın yarısı çiçek olan dört peri yerleştirmişler. Şimdilik yarısı temizlenebilmiş, geri kalanı önümüzdeki kazı sezonunda ortaya çıkarılacak.
 
-![Çakıl taşlarından yapılmış mozaikte, başında çiçek biçimli bir başlık bulunan perinin yüzü](aristoteles-okulu-1-yuz.jpg "Mozaikteki perilerden birinin yüzü.")
+![Çakıl taşlarından yapılmış mozaikte başında çiçek biçimli bir başlık bulunan, kollarını iki yana açmış peri](aristoteles-okulu-1-peri.jpg "Mozaiğin köşesindeki yarısı kadın yarısı çiçek perilerden biri.")
 
 Okul deyince insanın aklına sınıf geliyor ama mozaiğin bulunduğu yer bir ziyafet salonu. O dönemde bu tür yemeklerde uzanarak yenip içilirdi, bu salonda da 24 kişilik yer varmış. Kazılarda ayrıca bir güreş alanı, 200 metrelik kapalı bir koşu yolu, derslerin yapıldığı düşünülen bir bölüm ve dört tane bronz yazı kalemi bulunmuş. O kalemlerden birini İskender kullanmış mıdır, bunu bilemiyoruz tabii.
 
