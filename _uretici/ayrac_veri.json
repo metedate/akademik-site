@@ -1,5 +1,21 @@
 [
  {
+  "id": "burclar",
+  "tarih": "2026-12-24",
+  "tur": "not",
+  "kapak": "burclar-kapak.jpg",
+  "tr": {
+   "baslik": "Burçlar Neden Hep Bizi Anlatır?",
+   "alt_baslik": "Forer Etkisi Üzerine",
+   "metin": "39 öğrenci kişilik analizini okudu ve çoğu kendini buldu. Sonra kâğıtların hepsinde aynı şeyin yazdığı ortaya çıktı."
+  },
+  "en": {
+   "baslik": "Why Do Horoscopes Always Sound Like Us?",
+   "alt_baslik": "On the Forer Effect",
+   "metin": "39 students read their personality sketches, and most of them saw themselves in them. Then it turned out that every sheet said the same thing."
+  }
+ },
+ {
   "id": "ofke",
   "tarih": "2026-12-23",
   "tur": "soz",
