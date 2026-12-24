@@ -302,31 +302,16 @@
   }
  },
  {
-  "id": "ofke",
+  "id": "marcus-aurelius",
   "tarih": "2026-12-23",
   "tur": "soz",
   "tr": {
-   "baslik": "Öfke",
+   "baslik": "Marcus Aurelius",
    "sozler": [
     [
-     "Öfkenin en büyük ilacı ertelemektir.",
-     "Seneca",
-     "Öfke Üzerine, 2.29.1"
-    ],
-    [
-     "Öfkelerimizin ve üzüntülerimizin getirdikleri, bizi öfkelendirip üzen şeylerin kendisinden çok daha ağırdır.",
+     "Doğru değilse yapma, gerçek değilse söyleme.",
      "Marcus Aurelius",
-     "Kendime Düşünceler, 11.18"
-    ],
-    [
-     "İyi savaşan öfkelenmez.",
-     "Laozi",
-     "Daodejing, 68"
-    ],
-    [
-     "Biri seni kışkırttığında bil ki seni kışkırtan kendi yargındır.",
-     "Epiktetos",
-     "El Kitabı, 20"
+     "Kendime Düşünceler, 12.17"
     ],
     [
      "Öç almanın en iyi yolu, karşındakine benzememektir.",
@@ -334,19 +319,24 @@
      "Kendime Düşünceler, 6.6"
     ],
     [
-     "Zihnini önüne gelene teslim ediyorsun, sana sövdüğünde allak bullak oluyor. Bundan utanmıyor musun?",
-     "Epiktetos",
-     "El Kitabı, 28"
+     "Öfkelerimizin ve üzüntülerimizin getirdikleri, bizi öfkelendirip üzen şeylerin kendisinden çok daha ağırdır.",
+     "Marcus Aurelius",
+     "Kendime Düşünceler, 11.18"
     ],
     [
-     "Her gaddarlık zayıflıktan doğar.",
-     "Seneca",
-     "Mutlu Yaşam Üzerine, 3.4"
+     "İnsan dik durmalı, dik tutulmamalı.",
+     "Marcus Aurelius",
+     "Kendime Düşünceler, 3.5"
     ],
     [
      "Öfkelenmek mertlik değildir. Yumuşak huyluluk daha insanca olduğu gibi daha mertçedir de.",
      "Marcus Aurelius",
      "Kendime Düşünceler, 11.18"
+    ],
+    [
+     "Tutkulardan arınmış zihin bir kaledir. İnsanın sığınabileceği daha sağlam bir yer yoktur.",
+     "Marcus Aurelius",
+     "Kendime Düşünceler, 8.48"
     ],
     [
      "Zihin tutkulardan ne kadar uzaksa güce o kadar yakındır.",
@@ -356,27 +346,12 @@
    ]
   },
   "en": {
-   "baslik": "Anger",
+   "baslik": "Marcus Aurelius",
    "sozler": [
     [
-     "The greatest remedy for anger is delay.",
-     "Seneca",
-     "On Anger, 2.29.1"
-    ],
-    [
-     "What our anger and grief bring on is far harder to bear than the things we are angry and grieved about.",
+     "If it is not right, do not do it. If it is not true, do not say it.",
      "Marcus Aurelius",
-     "Meditations, 11.18"
-    ],
-    [
-     "The good fighter does not get angry.",
-     "Laozi",
-     "Daodejing, 68"
-    ],
-    [
-     "When someone provokes you, know that it is your own judgement that has provoked you.",
-     "Epictetus",
-     "Handbook, 20"
+     "Meditations, 12.17"
     ],
     [
      "The best way to take revenge is not to become like them.",
@@ -384,19 +359,24 @@
      "Meditations, 6.6"
     ],
     [
-     "You hand your mind over to anyone who comes along, to be upset and confused if he insults you. Are you not ashamed of that?",
-     "Epictetus",
-     "Handbook, 28"
+     "What our anger and grief bring on is far harder to bear than the things we are angry and grieved about.",
+     "Marcus Aurelius",
+     "Meditations, 11.18"
     ],
     [
-     "All savagery comes from weakness.",
-     "Seneca",
-     "On the Happy Life, 3.4"
+     "One should stand upright, not be held upright.",
+     "Marcus Aurelius",
+     "Meditations, 3.5"
     ],
     [
      "There is nothing manly about rage. Gentleness is more human, and so more manly too.",
      "Marcus Aurelius",
      "Meditations, 11.18"
+    ],
+    [
+     "A mind free of passions is a citadel. There is no stronger place to retreat to.",
+     "Marcus Aurelius",
+     "Meditations, 8.48"
     ],
     [
      "The closer a mind is to freedom from passion, the closer it is to strength.",
@@ -407,11 +387,11 @@
   }
  },
  {
-  "id": "kendine-hukmetmek",
+  "id": "seneca",
   "tarih": "2026-12-23",
   "tur": "soz",
   "tr": {
-   "baslik": "Kendine Hükmetmek",
+   "baslik": "Seneca",
    "sozler": [
     [
      "Kendine hükmetmek, hükümranlıkların en büyüğüdür.",
@@ -419,24 +399,49 @@
      "Ahlak Mektupları, 113.31"
     ],
     [
-     "Başkalarını yenen kuvvetlidir, kendini yenen ise gerçekten güçlüdür.",
-     "Laozi",
-     "Daodejing, 33"
+     "Öfkenin en büyük ilacı ertelemektir.",
+     "Seneca",
+     "Öfke Üzerine, 2.29.1"
     ],
     [
-     "İnsanın kendini yenmesi, bütün zaferlerin ilki ve en iyisidir.",
-     "Platon",
-     "Yasalar, 626e (Kleinias'ın sözü)"
+     "Vaktinden önce acı çeken, gereğinden fazla acı çeker.",
+     "Seneca",
+     "Ahlak Mektupları, 98.8"
     ],
     [
-     "İnsan dik durmalı, dik tutulmamalı.",
-     "Marcus Aurelius",
-     "Kendime Düşünceler, 3.5"
+     "Ateş altını sınar, felaket güçlü insanları.",
+     "Seneca",
+     "Tanrısal Öngörü Üzerine, 5.10"
     ],
     [
-     "Bacağımı zincirlersin ama irademi Zeus bile yenemez.",
-     "Epiktetos",
-     "Söylevler, 1.1.23"
+     "Her gaddarlık zayıflıktan doğar.",
+     "Seneca",
+     "Mutlu Yaşam Üzerine, 3.4"
+    ],
+    [
+     "Ölümden korkan, yaşayan bir insana yakışır hiçbir şey yapamaz.",
+     "Seneca",
+     "Ruh Dinginliği Üzerine, 11.6"
+    ],
+    [
+     "Rakibi olmayan erdem solar.",
+     "Seneca",
+     "Tanrısal Öngörü Üzerine, 2.4"
+    ],
+    [
+     "Ruh kendini zor günlere, işler yolundayken hazırlamalı.",
+     "Seneca",
+     "Ahlak Mektupları, 18.6"
+    ],
+    [
+     "Talih, kendine denk rakip olarak en yiğitleri arar.",
+     "Seneca",
+     "Tanrısal Öngörü Üzerine, 3.4"
+    ],
+    [
+     "Erdemi doğa vermez. İyi olmak bir sanattır.",
+     "Seneca",
+     "Ahlak Mektupları, 90.44"
     ],
     [
      "En güçlü insan, kendine sahip olandır.",
@@ -444,29 +449,14 @@
      "Ahlak Mektupları, 90.34"
     ],
     [
-     "Doğru değilse yapma, gerçek değilse söyleme.",
-     "Marcus Aurelius",
-     "Kendime Düşünceler, 12.17"
-    ],
-    [
-     "Hizmet etmemiş kişi, övgüye değer bir efendi de olamaz.",
-     "Platon",
-     "Yasalar, 762e"
-    ],
-    [
-     "Yenilmez olan kimdir? İradesi dışındaki hiçbir şeyin sarsamadığı kişi.",
-     "Epiktetos",
-     "Söylevler, 1.18.21"
-    ],
-    [
-     "Tutkulardan arınmış zihin bir kaledir. İnsanın sığınabileceği daha sağlam bir yer yoktur.",
-     "Marcus Aurelius",
-     "Kendime Düşünceler, 8.48"
+     "Yiğitlik tehlikeye can atar. Başına gelecekleri değil, varacağı yeri düşünür.",
+     "Seneca",
+     "Tanrısal Öngörü Üzerine, 4.4"
     ]
    ]
   },
   "en": {
-   "baslik": "Mastering Yourself",
+   "baslik": "Seneca",
    "sozler": [
     [
      "To command yourself is the greatest command of all.",
@@ -474,24 +464,49 @@
      "Moral Letters, 113.31"
     ],
     [
-     "Whoever overcomes others has force; whoever overcomes himself is strong.",
-     "Laozi",
-     "Daodejing, 33"
+     "The greatest remedy for anger is delay.",
+     "Seneca",
+     "On Anger, 2.29.1"
     ],
     [
-     "Of all victories, the first and best is victory over oneself.",
-     "Plato",
-     "Laws, 626e (spoken by Clinias)"
+     "Whoever suffers before it is necessary suffers more than is necessary.",
+     "Seneca",
+     "Moral Letters, 98.8"
     ],
     [
-     "One should stand upright, not be held upright.",
-     "Marcus Aurelius",
-     "Meditations, 3.5"
+     "Fire tests gold, misfortune tests the strong.",
+     "Seneca",
+     "On Providence, 5.10"
     ],
     [
-     "You can chain my leg, but not even Zeus can conquer my will.",
-     "Epictetus",
-     "Discourses, 1.1.23"
+     "All savagery comes from weakness.",
+     "Seneca",
+     "On the Happy Life, 3.4"
+    ],
+    [
+     "Whoever fears death will never do anything worthy of a living person.",
+     "Seneca",
+     "On the Tranquillity of Mind, 11.6"
+    ],
+    [
+     "Virtue withers without an opponent.",
+     "Seneca",
+     "On Providence, 2.4"
+    ],
+    [
+     "It is while all is safe that the mind should prepare itself for hard times.",
+     "Seneca",
+     "Moral Letters, 18.6"
+    ],
+    [
+     "Fortune looks for the bravest to match herself against.",
+     "Seneca",
+     "On Providence, 3.4"
+    ],
+    [
+     "Nature does not give us virtue. Becoming good is an art.",
+     "Seneca",
+     "Moral Letters, 90.44"
     ],
     [
      "The most powerful person is the one who has himself in his own power.",
@@ -499,24 +514,9 @@
      "Moral Letters, 90.34"
     ],
     [
-     "If it is not right, do not do it. If it is not true, do not say it.",
-     "Marcus Aurelius",
-     "Meditations, 12.17"
-    ],
-    [
-     "No one who has not served will ever make a master worthy of praise.",
-     "Plato",
-     "Laws, 762e"
-    ],
-    [
-     "Who is invincible? The one whom nothing outside his own will can shake.",
-     "Epictetus",
-     "Discourses, 1.18.21"
-    ],
-    [
-     "A mind free of passions is a citadel. There is no stronger place to retreat to.",
-     "Marcus Aurelius",
-     "Meditations, 8.48"
+     "Courage is eager for danger. It thinks of where it is heading, not of what it will suffer.",
+     "Seneca",
+     "On Providence, 4.4"
     ]
    ]
   }
