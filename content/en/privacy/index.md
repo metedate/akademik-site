@@ -16,7 +16,7 @@ This notice explains which personal data I process when you visit metehanariturk
 Mete Han Arıtürk  
 Afyon Kocatepe University  
 Ahmet Necdet Sezer Campus  
-Faculty of Science and Letters, Department of Philosophy, Room 227  
+Faculty of Science and Letters, Department of Philosophy, Office 227  
 Gazlıgöl Yolu, 03200 Afyonkarahisar, Türkiye
 
 ## Data Processed

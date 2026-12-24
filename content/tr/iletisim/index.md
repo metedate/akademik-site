@@ -88,13 +88,13 @@ Bu formla gönderdiğiniz mesaj doğrudan AKÜ e-posta <span class="eposta-kutu"
 - Çarşamba 12.00–13.00
 - Perşembe 12.00–13.00
 
-Bu saatlerde 227 numaralı odama gelebilirsiniz. Başka bir saatte görüşmek için önceden e-posta göndermeniz yeterlidir.
+Bu saatlerde 227 numaralı ofisime gelebilirsiniz. Başka bir saatte görüşmek için önceden e-posta göndermeniz yeterlidir.
 
 ## Adres
 
 Afyon Kocatepe Üniversitesi  
 Ahmet Necdet Sezer Kampüsü  
-Fen-Edebiyat Fakültesi, Felsefe Bölümü, Oda 227  
+Fen-Edebiyat Fakültesi, Felsefe Bölümü, Ofis 227  
 Gazlıgöl Yolu, 03200 Afyonkarahisar
 
 </div>

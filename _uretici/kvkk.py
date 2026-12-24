@@ -19,7 +19,7 @@ Bu metin, metehanariturk.com'u ziyaret ettiğinizde ya da sitedeki formları dol
 Mete Han Arıtürk  
 Afyon Kocatepe Üniversitesi  
 Ahmet Necdet Sezer Kampüsü  
-Fen-Edebiyat Fakültesi, Felsefe Bölümü, Oda 227  
+Fen-Edebiyat Fakültesi, Felsefe Bölümü, Ofis 227  
 Gazlıgöl Yolu, 03200 Afyonkarahisar
 
 ## İşlenen Veriler
@@ -80,7 +80,7 @@ This notice explains which personal data I process when you visit metehanariturk
 Mete Han Arıtürk  
 Afyon Kocatepe University  
 Ahmet Necdet Sezer Campus  
-Faculty of Science and Letters, Department of Philosophy, Room 227  
+Faculty of Science and Letters, Department of Philosophy, Office 227  
 Gazlıgöl Yolu, 03200 Afyonkarahisar, Türkiye
 
 ## Data Processed
