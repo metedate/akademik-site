@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-23
+lastmod: 2026-12-24
 show_date: false
 reading_time: false
 share: false
@@ -88,13 +88,13 @@ Bu formla gönderdiğiniz mesaj doğrudan AKÜ e-posta <span class="eposta-kutu"
 - Çarşamba 12.00–13.00
 - Perşembe 12.00–13.00
 
-Bu saatlerde 209 numaralı odama gelebilirsiniz. Başka bir saatte görüşmek için önceden e-posta göndermeniz yeterlidir.
+Bu saatlerde 227 numaralı odama gelebilirsiniz. Başka bir saatte görüşmek için önceden e-posta göndermeniz yeterlidir.
 
 ## Adres
 
 Afyon Kocatepe Üniversitesi  
 Fen-Edebiyat Fakültesi, Felsefe Bölümü  
-Ahmet Necdet Sezer Kampüsü, Eğitim Binası 2, Oda 209  
+Ahmet Necdet Sezer Kampüsü, Eğitim Binası 2, Oda 227  
 Gazlıgöl Yolu, 03200 Afyonkarahisar
 
 </div>

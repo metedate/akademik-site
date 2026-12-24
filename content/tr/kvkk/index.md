@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-22
+lastmod: 2026-12-24
 show_date: false
 reading_time: false
 share: false
@@ -15,7 +15,7 @@ Bu metin, metehanariturk.com'u ziyaret ettiğinizde ya da sitedeki formları dol
 
 Mete Han Arıtürk  
 Afyon Kocatepe Üniversitesi, Fen-Edebiyat Fakültesi, Felsefe Bölümü  
-Ahmet Necdet Sezer Kampüsü, Eğitim Binası 2, Oda 209  
+Ahmet Necdet Sezer Kampüsü, Eğitim Binası 2, Oda 227  
 Gazlıgöl Yolu, 03200 Afyonkarahisar
 
 ## İşlenen Veriler
