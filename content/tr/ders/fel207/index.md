@@ -1,5 +1,4 @@
 ---
-lastmod: 2026-12-22
 title: "Varlık Felsefesi"
 description: "FEL207 Varlık Felsefesi: Afyon Kocatepe Üniversitesi Felsefe Bölümü'nde Mete Han Arıtürk'ün verdiği dersin izlencesi, kaynakları ve ders notları."
 translationKey: ders-fel207

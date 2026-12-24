@@ -1,5 +1,4 @@
 ---
-lastmod: 2026-12-22
 description: "Niccolò Machiavelli’nin ölümünün üzerinden beş yüz yıla yakın zaman geçti ama eserleri üzerine tartışma dinmedi. Bölüm bu tartışmanın iki sorusunu izler.…"
 translationKey: yayin-normatif-felsefeden-real-politige
 title: "Normatif Felsefeden Real-Politiğe: Machiavelli"

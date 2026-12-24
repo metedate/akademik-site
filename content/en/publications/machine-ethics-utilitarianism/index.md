@@ -1,5 +1,4 @@
 ---
-lastmod: 2026-12-22
 description: "There is a complex and multifaceted connection between philosophy and machine ethics. Questions about ethics, morality and what constitutes right and wrong…"
 translationKey: yayin-machine-ethics-utilitarianism
 title: "Machine Ethics and Utilitarianism: Social and Philosophical Implications of Artificial Intelligence"

@@ -1,5 +1,4 @@
 ---
-lastmod: 2026-12-22
 description: "David Mitchell’s Cloud Atlas nests six stories within one another. Each is written in a different genre, and they run from the Chatham Islands in 1850 to a…"
 translationKey: yayin-bulut-atlasi
 title: "Bulut Atlası'nda Bengi Dönüş ve Güç İstenci: Yinelenen Yaşamlar, Yinelenen Zamanlar"

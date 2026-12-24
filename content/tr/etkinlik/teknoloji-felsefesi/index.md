@@ -1,5 +1,4 @@
 ---
-lastmod: 2026-12-22
 title: "Teknoloji Felsefesi: Temel Problemler ve Tartışmalar"
 description: "Teknoloji üzerine düşünmek Demokritos, Platon ve Aristoteles'in technē kavramına kadar gider ama teknoloji felsefesi ayrı bir alan olarak 19. yüzyılda, Ernst…"
 translationKey: etkinlik-teknoloji-felsefesi

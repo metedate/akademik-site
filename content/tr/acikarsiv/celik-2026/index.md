@@ -1,5 +1,4 @@
 ---
-lastmod: 2026-12-23
 title: "Devletin Varoluş Kaygısına İki Yaklaşım: Mâverdî ve Machiavelli"
 type: "arsiv"
 translationKey: "acikarsiv-celik-2026"

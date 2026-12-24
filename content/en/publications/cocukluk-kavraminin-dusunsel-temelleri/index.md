@@ -1,5 +1,4 @@
 ---
-lastmod: 2026-12-22
 description: "There have been children in every age, but what was understood by childhood changed from one age to the next. This textbook chapter, written for university…"
 translationKey: yayin-cocukluk-kavraminin-dusunsel-temelleri
 title: "Çocukluk Kavramının Düşünsel Temelleri"

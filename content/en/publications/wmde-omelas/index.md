@@ -1,5 +1,4 @@
 ---
-lastmod: 2026-12-22
 description: "Artificial intelligence (AI) systems are increasingly involved in decisions with ethical consequences. Existing approaches to Moral AI include bottom-up…"
 translationKey: yayin-wmde-omelas
 title: "Human-Weighted Ethical Pluralism in AI Decision Support: Introducing the Weighted Meta-Decision Engine (WMDE) through the Omelas Dilemma"

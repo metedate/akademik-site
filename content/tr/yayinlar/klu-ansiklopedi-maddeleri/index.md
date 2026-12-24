@@ -1,5 +1,4 @@
 ---
-lastmod: 2026-12-22
 description: "KLÜ Felsefe Ansiklopedisi’nin ikinci baskısı için yazılan üç madde, modern toplum ve siyaset düşüncesinin üç durağını anlatır. “Aydınlanma” maddesi Kant’ın…"
 translationKey: yayin-klu-ansiklopedi-maddeleri
 title: "KLÜ Felsefe Ansiklopedisi Maddeleri: \"Aydınlanma\", \"Berlin, Isaiah\", \"Frankfurt Okulu\""

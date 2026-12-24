@@ -1,5 +1,4 @@
 ---
-lastmod: 2026-12-23
 title: "Pluribus"
 type: "ayrac"
 show_date: false

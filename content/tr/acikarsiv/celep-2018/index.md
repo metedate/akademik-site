@@ -1,5 +1,4 @@
 ---
-lastmod: 2026-12-23
 title: "Niccolò Machiavelli Bağlamında Siyaset ve Ahlâk İlişkisinin İncelenmesi"
 type: "arsiv"
 translationKey: "acikarsiv-celep-2018"

@@ -1,5 +1,4 @@
 ---
-lastmod: 2026-12-22
 description: "Geçmişte olduğu gibi günümüzde de tanınma hususunda, özellikle politika alanında, tartışmalar önem ve önceliğini artırarak sürmektedir. Tanınma kuramı…"
 translationKey: yayin-honneth-taninma-kavrami-2018
 title: "Axel Honneth'in Toplum ve Politika Felsefesinde Tanınma Kavramı"

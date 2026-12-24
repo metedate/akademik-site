@@ -1,5 +1,4 @@
 ---
-lastmod: 2026-12-22
 description: "Edebiyatın Felsefi Yüzleri (The Philosophical Faces of Literature) is a collection of nineteen chapters on the relationship between philosophy and…"
 translationKey: yayin-edebiyatin-felsefi-yuzleri
 title: "Edebiyatın Felsefi Yüzleri"

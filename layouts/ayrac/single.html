@@ -10,7 +10,7 @@
       {{ with $p.alt_baslik }}<p class="ayrac-alt">{{ . }}</p>{{ end }}
     </header>
     {{ if or $kapak $p.kunye }}<aside>
-      {{ with $kapak }}{{ partial "ayrac-kapak.html" (dict "p" $p "en" 560) }}{{ end }}
+      {{ with $kapak }}{{ with $p.kapak_aciklama }}<span class="ayrac-kare ayrac-kapak" tabindex="0">{{ partial "ayrac-kapak.html" (dict "p" $p "en" 560) }}<span class="ayrac-aciklama">{{ . }}</span></span>{{ else }}{{ partial "ayrac-kapak.html" (dict "p" $p "en" 560) }}{{ end }}{{ end }}
       {{ with $p.kunye }}<dl>{{ range . }}<div><dt>{{ index . 0 }}</dt><dd>{{ index . 1 }}</dd></div>{{ end }}</dl>{{ end }}
       {{ with $p.film }}<p><a href="{{ if eq $.Lang "tr" }}/sinema/{{ else }}/en/cinema/{{ end }}?film={{ . }}">{{ if eq $.Lang "tr" }}Sinema Sayfasında Aç{{ else }}Open on the Cinema Page{{ end }}</a></p>{{ end }}
     </aside>{{ end }}

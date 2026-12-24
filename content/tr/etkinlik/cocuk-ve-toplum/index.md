@@ -1,5 +1,4 @@
 ---
-lastmod: 2026-12-22
 title: "Çocuk ve Toplum: Çocuk, Politika ve Hukuk"
 description: "Çocukluğun 100 Yılı Çalıştayı, ders kitaplarındaki çocuk ve çocukluk imgelerinin yüz yıl içinde nasıl değiştiğini inceleyen TÜBİTAK 1001 projesinin (SOBAG…"
 translationKey: etkinlik-cocuk-ve-toplum

@@ -1,5 +1,4 @@
 ---
-lastmod: 2026-12-22
 description: "Thomas Kuhn’un bilim kuramı bilim felsefesinin dışındaki birçok alanı etkiledi. Perspektivizm, rölativizm ve çokkültürlülük tartışmaları bunların…"
 translationKey: yayin-revisiting-kuhn
 title: "Revisiting Kuhn's Theory of Science: Perspectivism, Relativism and Multiculturalism"

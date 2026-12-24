@@ -1,5 +1,4 @@
 ---
-lastmod: 2026-12-22
 title: "Toplumsal Patolojiler ve Sayılmama Deneyimleri Işığında Tanınma"
 description: "Bir toplumun hasta olduğunu söylemek ne demektir? Axel Honneth'e göre toplum felsefesinin görevi toplumsal patolojileri teşhis etmektir, Eleştirel Teori ise…"
 translationKey: etkinlik-toplumsal-patolojiler-taninma

@@ -1,5 +1,4 @@
 ---
-lastmod: 2026-12-22
 description: "Bu çalışma, Michel Foucault’nun, temel olarak Öznenin Yorumbilgisi derslerinden hareketle, öznellik, hakikat ve ‘kendilik kaygısı’ (epimeleia heautou)…"
 translationKey: yayin-foucault-kendilik-kaygisi
 title: "Öznenin Yorumbilgisi Işığında Foucault'da Özne, Hakikat ve Kendilik Kaygısı: \"Kendini Tanı\"dan \"Kendinle İlgilen\"e"

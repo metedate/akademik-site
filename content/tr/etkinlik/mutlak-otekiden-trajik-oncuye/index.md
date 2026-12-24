@@ -1,5 +1,4 @@
 ---
-lastmod: 2026-12-22
 title: "Mutlak Ötekiden Trajik Öncüye: Honneth'in Hobbes Okumasında Conatus ve Tanınma Diyalektiği"
 description: "Axel Honneth, Tanınma Uğruna Mücadele'de Hobbes'u tanınma düşüncesinin tam karşısına koyar. Bu okumada Hobbes'un insanı kendini koruma çabasının (conatus)…"
 translationKey: etkinlik-mutlak-otekiden-trajik-oncuye

@@ -1,5 +1,4 @@
 ---
-lastmod: 2026-12-22
 title: "The Concept of Virtù in Machiavelli"
 description: "It is difficult to translate Machiavelli's word virtù by a single term. Virtù comes from the Latin vir (man), and in his texts it means moral virtue…"
 translationKey: etkinlik-machiavelli-virtu

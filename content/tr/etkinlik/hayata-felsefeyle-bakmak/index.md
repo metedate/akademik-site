@@ -1,5 +1,4 @@
 ---
-lastmod: 2026-12-22
 title: "Hayata Felsefeyle Bakmak"
 description: "Dünya Felsefe Günü'nde TED İzmir Koleji öğrencileriyle yapılan bu konuşma İzmirli bir filozofla, Klazomenaili Anaksagoras'la başladı. Felsefenin ne olduğuna…"
 translationKey: etkinlik-hayata-felsefeyle-bakmak

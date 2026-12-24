@@ -1,5 +1,4 @@
 ---
-lastmod: 2026-12-22
 description: "How human potential is imprisoned in contemporary capitalism is a central question for every social theory that claims to be critical. It can be made…"
 translationKey: yayin-teknoloji-caginda-rasyonalite
 title: "Teknoloji Çağında Rasyonalite, Deneyim ve Bilgi: Sorunlar & Eleştiriler"

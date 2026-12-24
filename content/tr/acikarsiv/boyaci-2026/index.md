@@ -1,5 +1,4 @@
 ---
-lastmod: 2026-12-23
 title: "Dijitalleşme Ekseninde Ebeveynlik Stilleri ve Çocuğun Kimlik Gelişimi Üzerine Bir İnceleme"
 type: "arsiv"
 translationKey: "acikarsiv-boyaci-2026"

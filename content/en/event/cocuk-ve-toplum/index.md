@@ -1,5 +1,4 @@
 ---
-lastmod: 2026-12-22
 title: "Child and Society: The Child, Politics and Law"
 description: "The Workshop on 100 Years of Childhood was part of a TÜBİTAK 1001 project (SOBAG 224K949) on how the images of the child and of childhood in textbooks have…"
 translationKey: etkinlik-cocuk-ve-toplum

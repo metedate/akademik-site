@@ -1,5 +1,4 @@
 ---
-lastmod: 2026-12-22
 description: "This article examines forced migration through the lens of Critical Theory, focusing on how the capitalist system exacerbates this phenomenon and the…"
 translationKey: yayin-elestirel-teori-zorunlu-goc
 title: "Eleştirel Teori ve Sosyal Eşitsizlikler: Zorunlu Göçün Kapitalizm Tarafından Derinleştirilmesi"

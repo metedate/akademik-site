@@ -1,5 +1,4 @@
 ---
-lastmod: 2026-12-22
 description: "Modern siyaset felsefesinin kurucularından kabul edilen Niccolò Machiavelli, Prens adlı eserinin yazılmasının üzerinden beş yüz yılı aşkın bir süre geçmesine…"
 translationKey: yayin-machiavelli-prens-soylevler
 title: "Machiavelli'yi Yeniden Değerlendirmek: Prens ve Söylevler Ekseninde Siyaset, Ahlak ve Erdem"

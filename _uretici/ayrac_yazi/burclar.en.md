@@ -4,6 +4,8 @@ When you look at horoscopes, they don't usually say that you are very lazy, a ve
 
 Or think of it this way. There are about 8.3 billion people in the world. Divide them among twelve signs and each sign gets around 690 million. So hundreds of millions of people are expected to have the same character and the same personality just because they were born under the same sign. That already sounds unbelievable.
 
+![Black-and-white woodcut pictures of the twelve signs from Aries to Pisces](burclar-4-on-iki-burc.jpg "The twelve signs of the zodiac in a woodcut from the 16th century.")
+
 When you say, "No, I'm not like that," they ask for your rising sign. If that doesn't fit either, they ask for the hour you were born, then the minute, almost the second, and it all becomes impossible to untangle. In the end the stars are always right. This is where what Popper called pseudo-science comes to mind. For him, something can only be scientific if it is falsifiable, which means there has to be a chance of it turning out wrong. That is also the difference between astronomy and astrology. According to Popper, astrologers keep their readings so vague that they can hardly ever be wrong. He calls this a soothsayer's trick.
 
 Did you know that psychologists have done some very interesting experiments on this? Before we get to them, have a read of this.

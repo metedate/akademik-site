@@ -1,5 +1,4 @@
 ---
-lastmod: 2026-12-22
 description: "Çocukluk felsefesi yeni bir alandır ve hem çocuklarla yapılan felsefeyle hem de çocuğu inceleyen öteki disiplinlerle ilişkisini belirlemesi gerekir. Bölüm…"
 translationKey: yayin-cocukluk-felsefesi
 title: "Çocukluk Felsefesi"

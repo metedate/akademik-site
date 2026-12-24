@@ -1,5 +1,4 @@
 ---
-lastmod: 2026-12-22
 title: "Bir Masalla Düşünmek: Omelas'ı Bırakıp Gidenler"
 description: "Ursula K. Le Guin'in öyküsünde Omelas mutlu bir şehirdir ama bu mutluluk tek bir çocuğun karanlık bir odada acı çekmesine bağlıdır. Şehirde yaşayan herkes…"
 translationKey: etkinlik-omelas

@@ -1,5 +1,4 @@
 ---
-lastmod: 2026-12-22
 description: "This study attempts to understand whether there were changes over time in Hegel’s opinions on the idea of recognition, which were the basis of Axel Honneth’s…"
 translationKey: yayin-hegelian-roots-honneth
 title: "Hegelian Roots of Axel Honneth's Theory of Recognition"

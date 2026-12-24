@@ -1,5 +1,4 @@
 ---
-lastmod: 2026-12-22
 title: "Machiavelli ve Siyaset Felsefesi"
 description: "Machiavelli'de siyaset, ahlak ve özgürlük: kısa bir giriş ve Mete Han Arıtürk'ün siyaset felsefesi üzerine yayınları ve konuşmaları."
 translationKey: konu-machiavelli

@@ -1,5 +1,4 @@
 ---
-lastmod: 2026-12-22
 description: "Mete Han Arıtürk'ün özgeçmişi: eğitim, akademik görevler, yönetilen tezler, verilen dersler, bildiriler ve konuşmalar. PDF olarak indirilebilir."
 translationKey: ozgecmis
 title: "Özgeçmiş"

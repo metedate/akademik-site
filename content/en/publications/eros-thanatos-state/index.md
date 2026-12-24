@@ -1,5 +1,4 @@
 ---
-lastmod: 2026-12-22
 description: "This paper re-evaluates the fundamental thesis put forward by Sigmund Freud in his work Civilisation and Its Discontents, focusing on political philosophy…"
 translationKey: yayin-eros-thanatos-state
 title: "Eros, Thanatos, and the State: The Inevitable Tragedy of Political Life"

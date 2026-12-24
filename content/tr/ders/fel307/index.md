@@ -1,5 +1,4 @@
 ---
-lastmod: 2026-12-22
 title: "Felsefe Semineri I"
 description: "FEL307 Felsefe Semineri I: Felsefe Bölümü yazım kılavuzu, değerlendirme ölçütleri ve ders notları."
 translationKey: ders-fel307
