@@ -42,10 +42,9 @@
         {{ $k := $g }}{{ if gt $g.Width 1100 }}{{ $k = $g.Resize "1100x webp q85" }}{{ end }}
         <a class="ayrac-gorsel" href="{{ $g.RelPermalink }}" target="_blank" rel="noopener"><img src="{{ $k.RelPermalink }}" width="{{ $k.Width }}" height="{{ $k.Height }}" alt="{{ $p.alt }}" loading="lazy"></a>
       {{ end }}
-      {{/* Yazısı olan kartta ok, metnin son satırının sağında durur. Bağlantı başlıktadır ve bütün kartı kaplar */}}
+      {{/* Yazısı olan kartın bağlantısı başlıktadır ve bütün kartı kaplar */}}
       {{ with .metin }}
         {{ $m := . | $.RenderString (dict "display" "block") }}
-        {{ if $p.sayfa }}{{ $m = replaceRE `([^\s<>]+)</p>\s*$` `<span class="ayrac-devam">$1</span></p>` $m | safeHTML }}{{ end }}
         {{ if eq $p.tur "soz" }}<blockquote>{{ $m }}</blockquote>{{ else }}<div class="ayrac-metin">{{ $m }}</div>{{ end }}
       {{ end }}
       {{ with .kaynak }}<p class="ayrac-kaynak">{{ . | $.RenderString }}</p>{{ end }}
