@@ -93,8 +93,8 @@ Bu saatlerde 227 numaralı odama gelebilirsiniz. Başka bir saatte görüşmek i
 ## Adres
 
 Afyon Kocatepe Üniversitesi  
-Fen-Edebiyat Fakültesi, Felsefe Bölümü  
-Ahmet Necdet Sezer Kampüsü, Eğitim Binası 2, Oda 227  
+Ahmet Necdet Sezer Kampüsü  
+Fen-Edebiyat Fakültesi, Felsefe Bölümü, Oda 227  
 Gazlıgöl Yolu, 03200 Afyonkarahisar
 
 </div>
