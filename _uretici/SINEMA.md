@@ -16,7 +16,7 @@ The Yes Men (tt0379593, 2003) belgeselinin Gezici Festival programındaki adı E
 
 ### 24 Aralık · Görünmeyen Türkçe adlar
 
-Türkçe ad özgün adla aynıysa sayfa ikinci satırı göstermez. Böyle 50 film Beyazperde, Sinemalar.com ve Netflix Türkiye kayıtlarıyla karşılaştırıldı. Türkiye'de Türkçe adla gösterilen üçü düzeltildi (Savaştan Sonra, Muhteşem Marty, El Camino: Bir Breaking Bad Filmi). Evlilik Hikâyesi, İrlandalı ve Yükselen Ay Krallığı yalnız Sinemalar.com'da geçer, resmî gösterim adı özgün addır. Kalan 44 film Türkiye'de özgün adıyla gösterildi, bunlara ad uydurma. Diğer filmlerin Türkçe adları bu turda denetlenmedi.
+Türkçe ad özgün adla aynıysa sayfa ikinci satırı göstermez. Böyle 50 film Beyazperde, Sinemalar.com ve Netflix Türkiye kayıtlarıyla karşılaştırıldı. Türkiye'de Türkçe adla gösterilen üçü düzeltildi (Savaştan Sonra, Muhteşem Marty, El Camino: Bir Breaking Bad Filmi). Evlilik Hikâyesi, İrlandalı ve Yükselen Ay Krallığı yalnız Sinemalar.com'da geçer, resmî gösterim adı özgün addır. İkinci taramada (Box Office Türkiye, Sinematürk, TürkçeAltyazı) V for Vendetta’nın gösterim adı V ile gayriresmî Inisherin’in Ölüm Perileri eklendi. Kalan 42 filmin Türkçe adı bulunamadı, bunlara ad uydurma. Diğer filmlerin Türkçe adları bu turda denetlenmedi.
 
 ## Nerede çalışılır?
 
