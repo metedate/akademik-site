@@ -1,5 +1,16 @@
 [
  {
+  "id": "aristoteles-okulu",
+  "tarih": "2026-12-24",
+  "tur": "not",
+  "kapak": "aristoteles-okulu-kapak.jpg",
+  "tr": {
+   "baslik": "Aristoteles'in İskender'e Ders Verdiği Okul",
+   "alt_baslik": "Mieza Mozaiği Üzerine",
+   "metin": "Yunanistan'da, Aristoteles'in Büyük İskender'e ders verdiği söylenen yerde kocaman bir mozaik bulundu. Peki orası gerçekten o okul mu?"
+  }
+ },
+ {
   "id": "burclar",
   "tarih": "2026-12-24",
   "tur": "not",
