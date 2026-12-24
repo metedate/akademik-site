@@ -14,9 +14,10 @@ This notice explains which personal data I process when you visit metehanariturk
 ## Data Controller
 
 Mete Han Arıtürk  
-Department of Philosophy, Faculty of Science and Letters, Afyon Kocatepe University  
-Education Building 2, Room 227, Ahmet Necdet Sezer Campus, Gazlıgöl Yolu  
-03200 Afyonkarahisar, Türkiye
+Afyon Kocatepe University  
+Ahmet Necdet Sezer Campus  
+Faculty of Science and Letters, Department of Philosophy, Room 227  
+Gazlıgöl Yolu, 03200 Afyonkarahisar, Türkiye
 
 ## Data Processed
 

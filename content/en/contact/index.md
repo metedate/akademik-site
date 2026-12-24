@@ -92,12 +92,10 @@ You are welcome to visit my office (Room 227) at these times. For another time, 
 
 ## Address
 
-Department of Philosophy  
-Faculty of Science and Letters  
 Afyon Kocatepe University  
-Education Building 2, Room 227  
-Ahmet Necdet Sezer Campus, Gazlıgöl Yolu  
-03200 Afyonkarahisar, Türkiye
+Ahmet Necdet Sezer Campus  
+Faculty of Science and Letters, Department of Philosophy, Room 227  
+Gazlıgöl Yolu, 03200 Afyonkarahisar, Türkiye
 
 </div>
 

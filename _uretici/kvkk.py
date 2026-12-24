@@ -17,8 +17,9 @@ Bu metin, metehanariturk.com'u ziyaret ettiğinizde ya da sitedeki formları dol
 ## Veri Sorumlusu
 
 Mete Han Arıtürk  
-Afyon Kocatepe Üniversitesi, Fen-Edebiyat Fakültesi, Felsefe Bölümü  
-Ahmet Necdet Sezer Kampüsü, Eğitim Binası 2, Oda 227  
+Afyon Kocatepe Üniversitesi  
+Ahmet Necdet Sezer Kampüsü  
+Fen-Edebiyat Fakültesi, Felsefe Bölümü, Oda 227  
 Gazlıgöl Yolu, 03200 Afyonkarahisar
 
 ## İşlenen Veriler
@@ -77,9 +78,10 @@ This notice explains which personal data I process when you visit metehanariturk
 ## Data Controller
 
 Mete Han Arıtürk  
-Department of Philosophy, Faculty of Science and Letters, Afyon Kocatepe University  
-Education Building 2, Room 227, Ahmet Necdet Sezer Campus, Gazlıgöl Yolu  
-03200 Afyonkarahisar, Türkiye
+Afyon Kocatepe University  
+Ahmet Necdet Sezer Campus  
+Faculty of Science and Letters, Department of Philosophy, Room 227  
+Gazlıgöl Yolu, 03200 Afyonkarahisar, Türkiye
 
 ## Data Processed
 
