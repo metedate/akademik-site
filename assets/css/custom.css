@@ -628,7 +628,7 @@ main.ayrac { max-width: 67rem; margin: 0 auto; padding: 2.5rem 1.5rem 3rem; --ka
 .soz-alt button:hover svg { transform: translateX(.2rem); }
 .soz-alt .soz-geri:hover svg { transform: translateX(-.2rem); }
 /* Görselli söz kartı: kart, o anki kitabın rengini alır. Görselin üzerine gelince (telefonda dokununca) kaynağı çıkar */
-.ayrac-parca.soz-gorselli { padding-top: 1.6rem; background: var(--zemin); border-color: transparent; color: var(--yazi-rengi); transition: background-color .3s ease; --murekkep: var(--yazi-rengi); --silik: var(--yazi-rengi); }
+.ayrac-parca.soz-gorselli { padding-top: 1.3rem; background: var(--zemin); border-color: transparent; color: var(--yazi-rengi); transition: background-color .3s ease; --murekkep: var(--yazi-rengi); --silik: var(--yazi-rengi); }
 .dark .ayrac-parca.soz-gorselli { border-color: rgba(255,255,255,.14); }
 .soz-gorselli::before { content: none; }
 .soz-gorselli li { display: grid; grid-template-columns: 38% minmax(0, 1fr); gap: 1.4rem; align-items: center; font-family: inherit; }
@@ -641,7 +641,7 @@ main.ayrac { max-width: 67rem; margin: 0 auto; padding: 2.5rem 1.5rem 3rem; --ka
 .soz-gorselli li p { margin-top: .8rem; font-size: .95rem; }
 .soz-gorselli li .soz-ceviren { margin-top: .25rem; font-size: .85rem; }
 .soz-gorselli .soz-alt { font-family: inherit; }
-.soz-gorselli .soz-alt strong { margin-right: auto; font-size: .9rem; font-weight: 600; }
+.ayrac-parca.soz-gorselli .soz-ad { margin: 0 0 .9rem; padding-right: 3.2rem; font-family: "Source Sans 3", sans-serif; font-size: 1.05rem; line-height: 1.35; font-weight: 700; color: inherit; }
 .ayrac .soz-gorselli .soz-alt button:focus-visible { outline-color: currentColor; }
 .soz-gorselli .soz-alt span { white-space: nowrap; }
 .ayrac-parca.soz-gorselli .soz-uzun blockquote { font-size: 1.05rem; }

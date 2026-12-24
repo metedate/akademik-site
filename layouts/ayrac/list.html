@@ -18,12 +18,12 @@
     {{ range .Params.parcalar }}
     {{ if .sozler }}{{/* Söz kartı: tıklayınca sıradaki söze geçer, bir yere gitmez. JavaScript kapalıysa sözler alt alta durur */}}
     <article class="ayrac-parca soz-kart{{ if .gorsel_kaynak }} soz-gorselli{{ end }}" id="{{ .id }}" data-tur="{{ .tur }}">
-      <h2 class="sr-only">{{ .baslik }}</h2>
+      <h2 class="{{ if .gorsel_kaynak }}soz-ad{{ else }}sr-only{{ end }}">{{ .baslik }}</h2>
       <ol>
         {{ $gk := .gorsel_kaynak }}{{ range .sozler }}{{ if gt (len .) 3 }}{{ $e := index . 3 }}{{ $g := resources.Get (printf "ayrac/%s" $e.gorsel) }}<li{{ if gt (strings.RuneCount (index . 0)) 95 }} class="soz-uzun"{{ end }} style="--zemin:{{ $e.zemin | safeCSS }};--yazi-rengi:{{ $e.yazi | safeCSS }}"><figure><img src="{{ $g.RelPermalink }}" width="{{ $g.Width }}" height="{{ $g.Height }}" alt=""><figcaption>{{ $gk }}</figcaption></figure><div><blockquote>{{ index . 0 | $.RenderString }}</blockquote><p>{{ index . 1 }}, {{ index . 2 | $.RenderString }}</p>{{ with $e.ceviren }}<p class="soz-ceviren">{{ . }}</p>{{ end }}</div></li>{{ else }}<li><blockquote>{{ index . 0 | $.RenderString }}</blockquote><p>{{ index . 1 }}, {{ index . 2 | $.RenderString }}</p></li>{{ end }}
         {{ end }}
       </ol>
-      <div class="soz-alt" data-pagefind-ignore hidden>{{ if .gorsel_kaynak }}<strong>{{ .baslik }}</strong>{{ end }}<button type="button" class="soz-geri" aria-label="{{ if $tr }}Önceki söz{{ else }}Previous quotation{{ end }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m6 6-6-6 6-6"/></svg></button><span></span><button type="button" aria-label="{{ if $tr }}Sonraki söz{{ else }}Next quotation{{ end }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></button></div>
+      <div class="soz-alt" data-pagefind-ignore hidden><button type="button" class="soz-geri" aria-label="{{ if $tr }}Önceki söz{{ else }}Previous quotation{{ end }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m6 6-6-6 6-6"/></svg></button><span></span><button type="button" aria-label="{{ if $tr }}Sonraki söz{{ else }}Next quotation{{ end }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></button></div>
     </article>
     {{ continue }}{{ end }}
     {{ $p := . }}

@@ -4,7 +4,7 @@
   "tarih": "2026-12-24",
   "tur": "soz",
   "tr": {
-   "baslik": "Ünlü Kitapların İlk Cümleleri",
+   "baslik": "Ünlü Kitapların İlk Satırları",
    "gorsel_kaynak": "Kaynak: Scribendi",
    "sozler": [
     [
@@ -107,17 +107,6 @@
      }
     ],
     [
-     "Privet Drive dört numarada oturan Mr ve Mrs Dursley, son derece normal olduklarını söylemekten gurur duyarlardı, sağ olun efendim.",
-     "J. K. Rowling",
-     "Harry Potter ve Felsefe Taşı, 1997",
-     {
-      "gorsel": "ilk-cumle-harry-potter.png",
-      "zemin": "#8b111c",
-      "yazi": "#ffffff",
-      "ceviren": "Çeviren: Ülkü Tamer, Yapı Kredi Yayınları"
-     }
-    ],
-    [
      "Hızla ölmekte olan bir gezegende yalnız, sıska ve oldukça yaşlı iki beyaz adamın karşılaşmasının hikayesi bu.",
      "Kurt Vonnegut",
      "Şampiyonların Kahvaltısı, 1973",
@@ -142,7 +131,7 @@
    ]
   },
   "en": {
-   "baslik": "First Lines of Famous Books",
+   "baslik": "Opening Lines of Famous Books",
    "gorsel_kaynak": "Source: Scribendi",
    "sozler": [
     [
@@ -233,16 +222,6 @@
      {
       "gorsel": "ilk-cumle-iki-sehrin-hikayesi.png",
       "zemin": "#1a4f8f",
-      "yazi": "#ffffff"
-     }
-    ],
-    [
-     "Mr and Mrs Dursley, of number four, Privet Drive, were proud to say that they were perfectly normal, thank you very much.",
-     "J. K. Rowling",
-     "Harry Potter and the Philosopher’s Stone, 1997",
-     {
-      "gorsel": "ilk-cumle-harry-potter.png",
-      "zemin": "#8b111c",
       "yazi": "#ffffff"
      }
     ],
