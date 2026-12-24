@@ -7,7 +7,7 @@ reading_time: false
 share: false
 translationKey: "ayrac-algernona-cicekler"
 description: "After an operation, Charlie grows cleverer by the day. But does it make him any happier?"
-parca: {"id": "algernona-cicekler", "tur": "kitap", "kapak": "algernona-cicekler-kapak-en.jpg", "baslik": "Flowers for Algernon", "alt_baslik": "Daniel Keyes, 1966", "metin": "After an operation, Charlie grows cleverer by the day. But does it make him any happier?", "kunye": [["Written by", "Daniel Keyes"], ["First Published", "As a short story in 1959, as a novel in 1966 (Harcourt, Brace & World)"], ["UK Edition", "Gollancz, SF Masterworks, 2000, 224 pages"], ["Awards", "Hugo Award for the story, 1960; Nebula Award for the novel, 1966"]]}
+parca: {"id": "algernona-cicekler", "tur": "kitap", "kapak": "algernona-cicekler-kapak-en.jpg", "baslik": "Flowers for Algernon", "alt_baslik": "Daniel Keyes, 1966", "metin": "After an operation, Charlie grows cleverer by the day. But does it make him any happier?", "kunye": [["Written by", "Daniel Keyes"], ["First Published", "As a short story in 1959, as a novel in 1966 (Harcourt, Brace & World)"], ["US Edition", "Harcourt, Harvest Books, 2004, 311 pages"], ["Awards", "Hugo Award for the story, 1960; Nebula Award for the novel, 1966"]]}
 ---
 
 Charlie Gordon is 32 and has a learning disability. He works in a bakery, goes to reading and writing classes in the evenings, and wants more than anything to be clever. One day he is offered an experimental operation that will raise his intelligence. A mouse called Algernon has already had it, and he is clever enough to beat Charlie in the maze tests.
