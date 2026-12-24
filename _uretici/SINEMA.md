@@ -14,6 +14,10 @@ Kara Şahin Düştü, Ridley Scott’ın 2001 tarihli filmidir (tt0265086, 144 d
 
 The Yes Men (tt0379593, 2003) belgeselinin Gezici Festival programındaki adı Evet Efendim. Jim Carrey’nin oynadığı Yes Man (tt1068680, 2008) ayrı bir filmdir. Türkçe adlar düzenlenirken yalnızca duzeltmeler.json kullanılır. Yeni bir döküm elle girilen adları değiştirmemeli.
 
+### 24 Aralık · Görünmeyen Türkçe adlar
+
+Türkçe ad özgün adla aynıysa sayfa ikinci satırı göstermez. Böyle 51 film Beyazperde, Sinemalar.com ve Netflix Türkiye kayıtlarıyla karşılaştırıldı. Türkiye'de Türkçe adla gösterilen üçü düzeltildi (Savaştan Sonra, Muhteşem Marty, El Camino: Bir Breaking Bad Filmi). Evlilik Hikâyesi, İrlandalı ve Yükselen Ay Krallığı yalnız Sinemalar.com'da geçer, resmî gösterim adı özgün addır. Kalan 45 film Türkiye'de özgün adıyla gösterildi, bunlara ad uydurma. Diğer filmlerin Türkçe adları bu turda denetlenmedi.
+
 ## Nerede çalışılır?
 
 | Dosya | İşlev |
