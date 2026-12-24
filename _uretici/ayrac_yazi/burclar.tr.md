@@ -4,6 +4,8 @@ Burçlara baktığımızda genellikle çok tembelsiniz, çok kötü birisiniz, �
 
 Bir de şöyle düşünelim. Dünyada yaklaşık 8,3 milyar insan var. Bunu 12 burca böldüğümüzde her burca 690 milyon civarı insan düşüyor. Yani yüz milyonlarca insanın sırf aynı burçta doğdu diye aynı karaktere, aynı kişiliğe sahip olması bekleniyor. Bu zaten kulağa inanılmaz geliyor.
 
+![Koç'tan Balık'a on iki burcun siyah beyaz ahşap baskı resimleri](burclar-4-on-iki-burc.jpg "On iki burcu gösteren, 16. yüzyıldan kalma bir ahşap baskı.")
+
 "Hayır, ben öyle biri değilim" dediğinizde bu sefer yükselen burcunuz soruluyor. O da uymazsa doğduğunuz saat soruluyor, dakika soruluyor, neredeyse saniyesi soruluyor ve iş içinden çıkılmaz bir hâle geliyor. Sonunda burçlar her zaman haklı çıkıyor. Popper'ın sahte bilim dediği şey de burada aklımıza geliyor. Ona göre bir şeyin bilimsel olabilmesi için yanlışlanabilir olması, yani yanlış çıkma ihtimalinin bulunması lazım. Astronomi ile astroloji arasındaki fark da bu. Popper'a göre astrologlar yorumlarını o kadar muğlak tutuyor ki yanlış çıkmaları neredeyse imkânsız. Buna da falcı numarası diyor.
 
 Peki bununla ilgili psikoloji alanında çok ilginç deneyler yapıldığını biliyor muydunuz? Onlara geçmeden önce şunu bir okuyun.
