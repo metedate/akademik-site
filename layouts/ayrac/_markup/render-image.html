@@ -1,7 +1,21 @@
 {{- /* Ayraç yazılarındaki görseller assets/ayrac/ içinden gelir. Tırnak içindeki açıklama görselin üzerine gelince, dokununca ya da odaklanınca görünür.
-      # sonrası en büyük genişliktir (piksel), #sag yazının başındaki görseli ilk iki paragrafın sağına yaslar. Aynı paragraftaki görseller yan yana, eşit yükseklikte durur */ -}}
+      Oran sabittir: yatay görsel 3:2, dikey görsel 2:3, film, dizi ve anime sahnesi 16:9. Fazlası ortadan kırpılır.
+      # sonrası virgülle ayrılır: sayı en büyük genişliktir (piksel). sag yazının başındaki görseli ilk iki paragrafın sağına yaslar. ust alttan kırpar.
+      sigdir=renk (ör. sigdir=ffffff) görseli kesmeden o zemin rengindeki çerçeveye sığdırır, yazılı görsel ve çizimler için.
+      Aynı paragraftaki iki görsel yan yana, üç ve fazlası ikişerli durur */ -}}
 {{- $d := split .Destination "#" -}}{{- $r := resources.Get (printf "ayrac/%s" (index $d 0)) -}}
 {{- if not $r }}{{ errorf "Ayraç: %s assets/ayrac içinde yok" .Destination }}{{ end -}}
-{{- $k := $r.Resize (printf "%dx webp q85" (math.Min $r.Width 1400 | int)) -}}
-{{- $sag := and (gt (len $d) 1) (eq (index $d 1) "sag") -}}
-<span class="ayrac-kare{{ if $sag }} ayrac-sag{{ end }}"{{ with .Title }} tabindex="0"{{ end }} style="--o: {{ div (float $k.Width) $k.Height }}{{ if and (gt (len $d) 1) (not $sag) }}; max-width: {{ index $d 1 | int }}px{{ end }}"><img src="{{ $k.RelPermalink }}" width="{{ $k.Width }}" height="{{ $k.Height }}" alt="{{ .Text }}" loading="lazy">{{ with .Title }}<span class="ayrac-aciklama">{{ . }}</span>{{ end }}</span>
+{{- $sag := false }}{{ $en := 0 }}{{ $yer := "Center" }}{{ $zemin := "" -}}
+{{- if gt (len $d) 1 }}{{ range split (index $d 1) "," -}}
+  {{- if eq . "sag" }}{{ $sag = true }}{{ else if eq . "ust" }}{{ $yer = "Top" }}{{ else if hasPrefix . "sigdir=" }}{{ $zemin = strings.TrimPrefix "sigdir=" . }}{{ else }}{{ $en = int . }}{{ end -}}
+{{- end }}{{ end -}}
+{{- $o := div 2.0 3 -}}
+{{- if ge $r.Width $r.Height }}{{ $o = cond (in (slice "film" "dizi" "anime") .Page.Params.parca.tur) (div 16.0 9) 1.5 }}{{ end -}}
+{{- $k := $r -}}
+{{- if $zemin -}}
+  {{- $k = $r.Resize (printf "%dx webp q85" (math.Min $r.Width 1400 | int)) -}}
+{{- else -}}
+  {{- $w := math.Min 1400 (math.Min $r.Width (mul $r.Height $o)) -}}
+  {{- $k = $r.Fill (printf "%dx%d %s webp q85" (math.Round $w | int) (math.Round (div $w $o) | int) $yer) -}}
+{{- end -}}
+<span class="ayrac-kare{{ if $sag }} ayrac-sag{{ end }}{{ if $zemin }} ayrac-sigan{{ end }}"{{ with .Title }} tabindex="0"{{ end }} style="--o: {{ $o }}{{ with $zemin }}; --zemin: #{{ . }}{{ end }}{{ with $en }}; max-width: {{ . }}px{{ end }}"><img src="{{ $k.RelPermalink }}" width="{{ $k.Width }}" height="{{ $k.Height }}" alt="{{ .Text }}" loading="lazy">{{ with .Title }}<span class="ayrac-aciklama">{{ . }}</span>{{ end }}</span>

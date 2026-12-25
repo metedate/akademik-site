@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-23
+lastmod: 2026-12-25
 title: "Pluribus"
 type: "ayrac"
 show_date: false
@@ -16,7 +16,7 @@ Imagine a virus. From the moment it enters your body you are blissfully happy, a
 
 Philosophy has been thinking about happiness for centuries. One of the great questions of antiquity was how we might attain eudaimonia, or happiness. In the Nicomachean Ethics, Aristotle says that we always want happiness for its own sake and never as a means to something else. In Pluribus almost everyone has got there. The happy ones want Carol to join them, and Carol wants everyone back the way they were.
 
-![Carol in the middle of the crowd that surrounds her](pluribus-2-carol-ve-topluluk.jpg "Carol in the middle of the crowd (episode 4).")
+![Carol in the middle of the crowd that surrounds her](pluribus-2-carol-ve-topluluk.jpg#ust "Carol in the middle of the crowd (episode 4).")
 
 Put like that, it sounds like a show about philosophy, but it is really science fiction. It comes from Vince Gilligan, who gave us the legendary Breaking Bad and Better Call Saul. This time he is trying something a little different, and once again he has made something very good. Every episode leaves you thinking about happiness.
 

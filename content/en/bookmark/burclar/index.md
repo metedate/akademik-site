@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-24
+lastmod: 2026-12-25
 title: "Why Do Horoscopes Always Sound Like Us?"
 type: "ayrac"
 show_date: false
@@ -32,12 +32,12 @@ The psychologist Bertram Forer gives a test to the 39 students in his class. A w
 
 When we think a reading was written just for us, it gets even easier to believe. In an experiment published in 1974, the psychologist C. R. Snyder has 63 people read the same horoscope. The first group is told that it is a general one that fits everybody, and they give it an average of 3.24 out of 5. The second group is told that it was based on the year and month they were born, and the score goes up to 3.76. For the third group the day comes into it as well, and it reaches 4.38. They all read the same text. That also helps to explain why rising signs and birth times make the whole thing so convincing.
 
-![Three groups get the same text. Those told it fits everybody give it 3.24, those who think it is based on year and month 3.76, and those who think it is based on the exact day 4.38](burclar-2-ayni-yazi-en.png "The only thing that changed in Snyder's experiment was what the text was said to be based on.")
+![Three groups get the same text. Those told it fits everybody give it 3.24, those who think it is based on year and month 3.76, and those who think it is based on the exact day 4.38](burclar-2-ayni-yazi-en.png#sigdir=f7f3e8 "The only thing that changed in Snyder's experiment was what the text was said to be based on.")
 
 Richard Dawkins tries out a small version of this in his 2007 documentary. He has 20 people picked at random read the horoscope for Capricorn as if it were for their own sign. As many of them say it fits as say it doesn't.
 
 So can astrologers really tell what someone is like from a birth chart? The physicist Shawn Carlson tested that too, and the results came out in Nature in 1985. The astrologers are given a birth chart along with three personality profiles, and they have to work out which profile belongs to the chart. They were expected to get at least half of them right, but they manage only a third. Drawing lots would have given much the same result.
 
-![Black-and-white portraits of Karl Popper, Bertram Forer, C. R. Snyder and Richard Dawkins side by side](burclar-3-dusunurler-ve-bilim-insanlari.jpg "Left to right: Karl Popper, Bertram Forer, C. R. Snyder and Richard Dawkins.")
+![Black-and-white portraits of Karl Popper, Bertram Forer, C. R. Snyder and Richard Dawkins](burclar-3-dusunurler-ve-bilim-insanlari.jpg "Karl Popper, Bertram Forer, C. R. Snyder and Richard Dawkins.")
 
 To go back to Forer, when he finally tells the class that he gave everyone the same sheet, they start laughing. At least a third of the students ask for a copy, to try it out on their friends.
