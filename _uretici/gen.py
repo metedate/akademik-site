@@ -273,7 +273,7 @@ T = {
    alan="Çalışma Alanları",
    stats_title="Atıflar", stats_text="Sayılar Aralık 2026 itibarıyladır.",
    s1="Toplam Atıf", s2="h-indeksi", s3="i10-indeksi", s4="Atıf Alan Çalışma",
-   featured="Seçilmiş Çalışmalar", haber="Güncel", all_pubs="Tüm Yayınlar",
+   haber="Öne Çıkan Çalışmalar", all_pubs="Tüm Yayınlar",
    contact="İletişim", visit="Adres", connect="Bağlantılar",
    addr=["Afyon Kocatepe Üniversitesi", "Ahmet Necdet Sezer Kampüsü", "Fen-Edebiyat Fakültesi, Felsefe Bölümü, Ofis 227", "Gazlıgöl Yolu, 03200 Afyonkarahisar"],
    pubs_title="Akademik Faaliyetler", sec=dict(makale="Makaleler", bolum="Kitap Çalışmaları", editorluk="Editörlük", ceviri="Çeviriler", bildiri="Bildiriler", tez="Tezler"),
@@ -286,7 +286,7 @@ T = {
    alan="Research Areas",
    stats_title="Citations", stats_text="Figures as of December 2026.",
    s1="Total Citations", s2="h-index", s3="i10-index", s4="Cited Works",
-   featured="Selected Works", haber="Latest", all_pubs="All Publications",
+   haber="Featured Work", all_pubs="All Publications",
    contact="Contact", visit="Address", connect="Profiles",
    addr=["Afyon Kocatepe University", "Ahmet Necdet Sezer Campus", "Faculty of Science and Letters, Department of Philosophy, Office 227", "Gazlıgöl Yolu, 03200 Afyonkarahisar, Türkiye"],
    pubs_title="Academic Work", sec=dict(makale="Journal Articles", bolum="Book Chapters and Encyclopedia Entries", editorluk="Editorial Work", ceviri="Translations", bildiri="Conference Papers", tez="Theses"),
@@ -303,14 +303,8 @@ def liste(items):
 def konusmalar(lang, not_):
     css = "<style>#diger-konusmalar ul{list-style:none!important;padding-left:0!important}#diger-konusmalar li{padding-left:0!important}#diger-konusmalar li::marker{content:none}</style>"
     return css + "\n\n" + ((not_ + "\n\n") if not_ else "") + "\n".join(etkinlik.liste(lang))
-def secilmis(lang, t):
-    # İlk yazarı olduğum çalışmalar önce, her öbekte yeniden eskiye
-    sec = sorted((p for p in PUBS if p.get("featured")), key=lambda p: p["date"], reverse=True)
-    sec.sort(key=lambda p: p["authors"][0] != ME)
-    on = f"/{'en/' if lang == 'en' else ''}{t['pubs_slug']}/"
-    li = "".join(f'<li><span class="secme-yil">{p["date"][:4]}</span><span class="secme-ad"><a href="{on}{p["slug"]}/">{html.escape(p.get("title_" + lang, p.get("title")))}</a>'
-                 f'<em>{html.escape((p.get("book_en") if lang == "en" else None) or p.get("venue") or p["book"])}</em></span></li>' for p in sec)
-    return f'<ul class="secme">{li}</ul>\n<p class="secme-tum"><a href="{on}">{html.escape(t["all_pubs"])} →</a></p>'
+def tum_yayinlar(lang, t):
+    return f'<p class="secme-tum"><a href="/{"en/" if lang == "en" else ""}{t["pubs_slug"]}/">{html.escape(t["all_pubs"])} →</a></p>'
 def md_block(id_, title, text, kartlar=None):
     kart = f"      kartlar: {json.dumps(kartlar, ensure_ascii=False)}\n" if kartlar else ""
     ind = "".join("        " + l + "\n" if l else "\n" for l in text.splitlines())
@@ -364,7 +358,7 @@ sections:
       avatar:
         size: medium
         shape: circle
-{md_block("secilmis", t["featured"], secilmis(lang, t))}  - block: atif-ozeti
+  - block: atif-ozeti
     id: citations
     content:
       title: {q(t['stats_title'])}
@@ -387,7 +381,7 @@ sections:
     id: egitim
     content:
       username: me
-{md_block("guncel", t["haber"], "", haber.kartlar(lang))}---
+{md_block("guncel", t["haber"], tum_yayinlar(lang, t), haber.kartlar(lang))}---
 """)
     # Yayınlar sayfası
     blocks = ""

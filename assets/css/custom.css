@@ -283,19 +283,10 @@ html:not(.dark) .text-secondary-600 { color: var(--color-secondary-700); }
 .etkinlik-ozet h2 { margin: 0 0 .8rem; font-size: 1.45rem; font-weight: 700; }
 .etkinlik-ozet p { margin: 0 0 1rem; font-size: 1.05rem; line-height: 1.75; }
 /* Ana sayfa bölüm başlıkları ortada, liste sütunuyla aynı eksende */
-:is(#secilmis,#guncel) > .max-w-prose { max-width: 67rem !important; align-items: center !important; padding-top: 3rem; }
-:is(#secilmis,#guncel) > .max-w-prose > h2 { text-align: center; width: 100%; margin-bottom: 0; }
-#secilmis > .max-w-prose > h2 { margin-bottom: 1.25rem; }
-#secilmis .prose { width: 100%; max-width: 48rem !important; margin: 0 auto; font-size: 1rem; }
-#secilmis ul.secme { list-style: none; margin: 0; padding: 0; }
-#secilmis .secme li { display: grid; grid-template-columns: 3.5rem minmax(0, 1fr); gap: 1.25rem; margin: 0; padding: .9rem 0; border-bottom: 1px solid rgba(148,163,184,.3); text-align: left; }
-#secilmis .secme li:last-child { border-bottom: 0; }
-.secme-yil { font-variant-numeric: tabular-nums; opacity: .8; }
-.secme-ad { display: flex; flex-direction: column; gap: .2rem; }
-#secilmis .secme a { font-weight: 700; text-decoration: none; }
-#secilmis .secme a:hover, #secilmis .secme a:focus-visible { text-decoration: underline; }
-.secme-ad em { opacity: .8; font-size: .92rem; }
-#secilmis .secme-tum { text-align: center !important; margin-top: 1.25rem; }
+#guncel > .max-w-prose { max-width: 67rem !important; align-items: center !important; padding-top: 3rem; }
+#guncel > .max-w-prose > h2 { text-align: center; width: 100%; margin-bottom: 0; }
+#guncel .prose { width: 100%; max-width: 48rem !important; margin: 0 auto; font-size: 1rem; }
+#guncel .secme-tum { text-align: center !important; margin: .5rem 0 0; }
 /* Akademik Faaliyetler: fotoğraflı etkinlik kartları */
 .etk-kartlar { list-style: none; margin: 0 auto 1rem; padding: 0; width: 100%; max-width: 100%; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem; }
 .etk-kartlar li { display: flex; }
@@ -318,6 +309,13 @@ html:not(.dark) .text-secondary-600 { color: var(--color-secondary-700); }
 /* Konu sayfaları (layouts/konu/single.html) ve ana sayfadaki bağlantısı */
 .konu-bag svg { flex: none; width: 1.25rem; height: 1.25rem; color: var(--color-primary-600); }
 .dark .konu-bag svg { color: var(--color-primary-400); }
+/* Telefonda ana sayfadaki menü düğmeleri: iki sütun, tek kalan ilk madde tam satır */
+.mobil-menu { display: none; }
+@media (max-width: 767px) {
+  .mobil-menu { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .65rem; width: 100%; }
+  .mobil-menu a { display: flex; align-items: center; justify-content: center; gap: .5rem; min-height: 2.9rem; padding: .5rem .75rem; border-radius: 999px; }
+  .mobil-menu a:first-child:nth-last-child(odd) { grid-column: 1 / -1; }
+}
 .konu-bag:hover, .konu-bag:focus-visible { text-decoration: underline; text-underline-offset: 3px; }
 .konu-bant { display: flex; gap: 2.5rem; align-items: center; justify-content: space-between; margin: 1rem 0 0; padding: 2.75rem 3rem; border-radius: 1.25rem; color: #f1f5f9; position: relative; overflow: hidden;
   background: radial-gradient(120% 140% at 0% 0%, #1e3a6e 0%, #13264a 45%, #0b1730 100%); box-shadow: 0 20px 50px -20px rgba(2,6,23,.6); }

@@ -346,6 +346,8 @@
           {{ if gt (len $links) $ilk }}</details>{{ end }}
         </div>
         {{ end }}
+        {{/* Yerel: telefonda menü düğmeleri */}}
+        {{ if $page.IsHome }}{{ partial "mobil-menu.html" . }}{{ end }}
       </div>
 
       {{/* Right Column: Flexible span */}}
