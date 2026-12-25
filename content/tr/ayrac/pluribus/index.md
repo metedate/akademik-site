@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-23
+lastmod: 2026-12-25
 title: "Pluribus"
 type: "ayrac"
 show_date: false
@@ -16,7 +16,7 @@ Bir virüs düşünün. Vücudunuza girdiği andan itibaren son derece mutlu olu
 
 Felsefe mutluluğun üzerinde yüzyıllardır duruyor. Antik Çağ'ın en önemli sorularından biri eudaimonia'ya, yani mutluluğa nasıl ulaşabileceğimizdi. Aristoteles Nikomakhos'a Etik'te mutluluğu hep kendisi için istediğimizi, hiçbir zaman başka bir şeye araç olsun diye istemediğimizi söyler. Dizide neredeyse herkes bu amaca ulaşmış durumda. Mutlu olanlar Carol'ın da aralarına katılmasını istiyor, Carol ise herkesin eski hâline dönmesini.
 
-![Carol, çevresini saran kalabalığın ortasında](pluribus-2-carol-ve-topluluk.jpg "Carol kalabalığın ortasında (4. bölüm).")
+![Carol, çevresini saran kalabalığın ortasında](pluribus-2-carol-ve-topluluk.jpg#ust "Carol kalabalığın ortasında (4. bölüm).")
 
 Böyle anlatınca felsefe dizisi gibi oldu ama aslında bir bilim kurgu. Breaking Bad ve Better Call Saul gibi efsanevi işlere imza atmış Vince Gilligan'ın elinden çıkma. Bu sefer biraz daha farklı bir şey deniyor ve yine çok iyi bir şey ortaya çıkarmayı başarıyor. Her bölümü insanı mutluluk üzerine düşündürüyor.
 

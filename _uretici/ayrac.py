@@ -11,8 +11,12 @@
 #   Kartın tamamı saman kâğıdıdır, tıklayınca sıradaki söz gelir. Metin, kaynak ve kendi sayfası olmaz. Yalnız metinde yeri doğrulanmış söz konur.
 #   Görselli söz kartı: her sözün sonuna {"gorsel": "dosya.png", "zemin": "#renk", "yazi": "#renk", "ceviren": "..."} eklenir, dile "gorsel_kaynak" yazılır (görselin üzerine gelince çıkar). Söz birkaç cümle olabilir, 330 karakteri geçmesin. Kart boyu sabittir (3:2, telefonda 4:5), sığmayan söz kısaltılır. Çeviri bize aitse Türkçe baskısı varsa Türkçe adı, yoksa özgün adı, "ceviren" alanına da yalnız özgün yayınevi yazılır. Görseli biz çizdiysek "cizim": true eklenir, kaynak yazısı çıkmaz.
 # Kendi sayfası: ayrac_yazi/KISA-AD.tr.md ve ayrac_yazi/KISA-AD.en.md. Dosya varsa kart /ayrac/KISA-AD/ sayfasını açar.
-# Yazı içinde görsel: ![sözlü karşılığı](dosya.jpg "üzerine gelince çıkan açıklama"). Art arda iki satırdaki görseller yan yana durur. Dar görselde genişlik piksel olarak eklenir: dosya.jpg#400. Yazının ilk satırına konan dosya.jpg#sag, ilk iki paragrafın sağında durur. Bütün görseller assets/ayrac/ içinde durur.
-# Felsefe Mimleri: yeni mim için görsel (Türkçesi -tr, İngilizcesi -en) assets/ayrac içine konur, ayrac_yazi/felsefe-mimleri.*.md sonuna bir görsel satırı eklenir.
+# Yazı içinde görsel: ![sözlü karşılığı](dosya.jpg "üzerine gelince çıkan açıklama"). Bütün görseller assets/ayrac/ içinde durur.
+#   Oran sabittir, şablon kendisi uygular: yatay 3:2, dikey 2:3, film, dizi ve anime sahnesi 16:9. Fazlası ortadan kırpılır.
+#   dosya.jpg#560 en büyük genişlik (piksel), #ust alttan kırpar, #sigdir=ffffff kesmeden o zemin renginde çerçeveye sığdırır (kitap sayfası, çizgi roman, tablo, yazılı görsel).
+#   Birden çok ayar virgülle ayrılır: #560,sigdir=f9f5e9. Yazının ilk satırına konan dosya.jpg#sag, ilk iki paragrafın sağında durur.
+#   Art arda satırlardaki (arada boş satır yok) iki görsel yan yana, üç ve fazlası ikişerli dizilir.
+# Felsefe Mimleri: yeni mim için görsel (Türkçesi -tr, İngilizcesi -en) assets/ayrac içine konur, 3:2 hazırlanır, ayrac_yazi/felsefe-mimleri.*.md sonuna boş satır bırakmadan bir görsel satırı eklenir.
 # Karttaki tanıtım ("metin") üç satırı geçmesin, yaklaşık 150 karakter. Bütün kartlar en uzununa göre boylanır.
 # Dili olmayan kayıt o dilin sayfasında görünmez. Metinde Markdown kullanılabilir.
 # Sıra karışıktır: en yeni kayıt başta durur, sonra türler dönüşümlü gelir, her türün içinde yeni olan öndedir (karistir). Yeni kaydı listenin başına ekle.

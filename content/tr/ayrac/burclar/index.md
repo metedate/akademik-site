@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-24
+lastmod: 2026-12-25
 title: "Burçlar Neden Hep Bizi Anlatır?"
 type: "ayrac"
 show_date: false
@@ -32,12 +32,12 @@ Psikolog Bertram Forer dersindeki 39 öğrenciye bir test yapıyor. Bir hafta so
 
 Bir yorumun bize özel yazıldığını düşününce inanmamız daha da kolaylaşıyor. Psikolog C. R. Snyder 1974'te yayımlanan deneyinde 63 kişiye aynı burç yorumunu okutuyor. İlk gruba bunun herkese uyan genel bir yorum olduğu söyleniyor, onlar 5 üzerinden ortalama 3,24 veriyor. İkinci gruba doğdukları yıla ve aya göre hazırlandığı söyleniyor, puan 3,76'ya çıkıyor. Üçüncü grupta doğdukları gün de işin içine girince 4,38 oluyor. Hepsinin okuduğu yazı aynı. Yükselen burç, doğum saati derken işin neden bu kadar inandırıcı geldiği de biraz buradan anlaşılıyor.
 
-![Üç gruba da aynı yazı veriliyor. Genel bir yorum olduğunu duyanlar 3,24, yıla ve aya göre hazırlandığını sananlar 3,76, güne göre de hazırlandığını sananlar 4,38 puan veriyor](burclar-2-ayni-yazi-tr.png "Snyder'in deneyinde değişen tek şey, yazının neye göre hazırlandığıydı.")
+![Üç gruba da aynı yazı veriliyor. Genel bir yorum olduğunu duyanlar 3,24, yıla ve aya göre hazırlandığını sananlar 3,76, güne göre de hazırlandığını sananlar 4,38 puan veriyor](burclar-2-ayni-yazi-tr.png#sigdir=f7f3e8 "Snyder'in deneyinde değişen tek şey, yazının neye göre hazırlandığıydı.")
 
 Richard Dawkins de 2007'deki belgeselinde bunun küçük bir denemesini yapıyor. Rastgele seçilen 20 kişiye Oğlak burcunun yorumunu kendi burçlarının yorumuymuş gibi okutuyor. Bana uyuyor diyenlerle uymuyor diyenlerin sayısı eşit çıkıyor.
 
 Peki astrologlar doğum haritasına bakıp insanı gerçekten tanıyabiliyor mu? Fizikçi Shawn Carlson bunu da denemiş, sonuçlar 1985'te Nature dergisinde yayımlanmış. Astrologlara bir doğum haritası, yanında da üç kişilik profili veriliyor ve haritanın hangisine ait olduğunu bulmaları isteniyor. En az yarısını bilmeleri beklenirken ancak üçte birini biliyorlar. Kura çekseler de aşağı yukarı aynı sonuç çıkardı.
 
-![Karl Popper, Bertram Forer, C. R. Snyder ve Richard Dawkins'in yan yana siyah beyaz portreleri](burclar-3-dusunurler-ve-bilim-insanlari.jpg "Soldan sağa Karl Popper, Bertram Forer, C. R. Snyder ve Richard Dawkins.")
+![Karl Popper, Bertram Forer, C. R. Snyder ve Richard Dawkins'in siyah beyaz portreleri](burclar-3-dusunurler-ve-bilim-insanlari.jpg "Karl Popper, Bertram Forer, C. R. Snyder ve Richard Dawkins.")
 
 Forer'e dönersek, sonunda herkese aynı kâğıdı verdiğini söyleyince sınıf gülmeye başlıyor. Öğrencilerin en az üçte biri de arkadaşlarında denemek için kâğıdın bir kopyasını istiyor.

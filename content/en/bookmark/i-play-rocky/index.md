@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-23
+lastmod: 2026-12-25
 title: "I Play Rocky"
 type: "ayrac"
 show_date: false
@@ -12,7 +12,7 @@ parca: {"id": "i-play-rocky", "tur": "film", "kapak": "i-play-rocky-afis.jpg", "
 
 From the outside Rocky looks like a simple boxing film, but my generation grew up with it. Its music and its fight choreography had an incredible effect on everyone who saw it, and it became a cultural icon. The steps he runs up in Philadelphia are now known as the Rocky Steps, and his statue stands beside them. The film was made in 1976, and I only found out years later that Sylvester Stallone had written the script. I Play Rocky is about how that script became a film. It has the flavour of a documentary, and it draws you in.
 
-![Stallone in a woolly hat and tracksuit, kneeling to face his big dog, Butkus](i-play-rocky-1-butkus.jpg "Stallone and his dog, Butkus.")
+![Stallone in a woolly hat and tracksuit, kneeling to face his big dog, Butkus](i-play-rocky-1-butkus.jpg#ust "Stallone and his dog, Butkus.")
 
 From the outside, Stallone was taken for a meathead. An executive in the film calls him exactly that, and his father tells him he hasn't got the looks to be a film star. In real life, too, by his own account, his father was violent and his mother never really wanted him. He ran out of money, for a time he slept on the floor of Penn Station with his dog, and in the end he sold the dog as well.
 

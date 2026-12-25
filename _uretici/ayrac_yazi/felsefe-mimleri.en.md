@@ -5,9 +5,6 @@ The word itself goes back to the Ancient Greek *mīmēma* (μίμημα), "somet
 I have put a few of the philosophical ones below, and I'll be adding more.
 
 ![A drawing of Kant covering his face with his hand, with the words "I want to stop philosophizing but I Kant"](felsefe-mimleri-i-kant-en.jpg "The joke only works in English, where Kant sounds a lot like can't.")
-
 ![Above, a text saying that Kant never left Koenigsberg, never married, never changed his habits, and that his last words were "It's fine". Below, a portrait of Kant placed on the body of a cartoon character in a jumper with his hands in his pockets](felsefe-mimleri-kant-en.jpg "Kant on the body of Chill Guy, the internet's most relaxed character. In fact he did live outside Königsberg for a few years as a young private tutor.")
-
 ![A post by Sam WM: if you come across a passage you don't understand in a philosophy book the key is to underline it. That way, the next person who owns the book will think you not only understood it but thought it was important. That way you can pass on the anxiety](felsefe-mimleri-alti-cizili-en.jpg "A post by Sam WM.")
-
 ![Philomena Cunk talking among statues: Philosophy is basically thinking about thinking, which sounds like a waste of time because it is, although a philosopher might argue that that time they've wasted never existed in the first place](felsefe-mimleri-cunk-en.jpg "Philomena Cunk, the presenter who gets everything wrong, played by Diane Morgan.")

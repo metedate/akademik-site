@@ -5,7 +5,5 @@ Kelimenin kökeni Eski Yunancadaki *mīmēma* (μίμημα), yani "taklit edile
 Felsefeyle ilgili olanlardan birkaçını aşağıya koydum, yenilerini de ekleyeceğim.
 
 ![Üstte Kant'ın Königsberg'den hiç ayrılmadığını, hiç evlenmediğini, hiçbir alışkanlığını değiştirmediğini ve son sözünün "Böyle iyi" olduğunu anlatan bir yazı, altta kazaklı, elleri cebinde bir çizgi karakterin gövdesine yerleştirilmiş Kant portresi](felsefe-mimleri-kant-tr.jpg "Kant, internette rahatlığıyla bilinen Chill Guy karakterinin gövdesinde. Aslında gençliğinde özel ders verirken birkaç yıl Königsberg'in dışında yaşamıştı.")
-
 ![Sam WM'nin paylaşımı: Bir felsefe kitabında anlamadığınız bir yere denk gelirseniz yapmanız gereken şey altını çizmek. Böylece kitabın sonraki sahibi orayı anlamakla kalmayıp bir de önemli bulduğunuzu düşünür. Bu sayede kaygınızı ona devretmiş olursunuz](felsefe-mimleri-alti-cizili-tr.jpg "Sam WM'nin paylaşımı, İngilizceden çevrildi.")
-
 ![Philomena Cunk heykellerin arasında konuşuyor: Felsefe temelde düşünmek üzerine düşünmektir, bu da vakit kaybı gibi geliyor, çünkü öyle. Gerçi bir filozof, boşa harcadığı o vaktin aslında hiç var olmadığını öne sürebilir](felsefe-mimleri-cunk-tr.jpg "Diane Morgan'ın canlandırdığı, her şeyi yanlış anlayan sunucu Philomena Cunk.")
