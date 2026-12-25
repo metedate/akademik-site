@@ -25,8 +25,8 @@ def linkify(t):
     return re.sub(r'(https?://[^\s<]+?)(?=[.,]?(?:\s|$))', lambda m: f'<a href="{m.group(1)}" target="_blank" rel="noopener">{m.group(1)}</a>', t)
 LANGS = {"tr": ["Türkçe", "İngilizce", "Portekizce", "Endonezce", "Rusça"],
          "en": ["Turkish", "English", "Portuguese", "Indonesian", "Russian"]}
-TYPES = {"tr": ["Makale", "Yüksek Lisans Tezi", "Doktora Tezi", "Kitap ve Kitap Bölümü", "Bildiri", "Web Sitesi", "Diğer"],
-         "en": ["Articles", "Master's Theses", "PhD Theses", "Books and Chapters", "Conference Papers", "Websites", "Other"]}
+TYPES = {"tr": ["Makale", "Yüksek Lisans Tezi", "Doktora Tezi", "Kitap ve Kitap Bölümü", "Bildiri", "Web Sitesi", "Ön Baskı"],
+         "en": ["Articles", "Master's Theses", "PhD Theses", "Books and Chapters", "Conference Papers", "Websites", "Preprint"]}
 NITS = {"tr": ["SSCI / AHCI", "ESCI", "Scopus", "TR Dizin", "Doktora Tezi", "Yüksek Lisans Tezi", "Kitap ve Kitap Bölümü", "Diğer"],
         "en": ["SSCI / AHCI", "ESCI", "Scopus", "TR Dizin", "PhD Theses", "Master's Theses", "Books and Chapters", "Other"]}
 def sirala(adlar, sayilar):
