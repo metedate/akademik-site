@@ -106,6 +106,9 @@ education:
     year: "2005–2008"
     start: 2005-09-01
     end: 2008-07-15
+  - degree: Middle and High School
+    institution: Orhan Dengiz Anatolian High School, Uşak
+    end: "7 years"
 
 experience:
   - role: Associate Professor
