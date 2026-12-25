@@ -12,6 +12,7 @@
 #   Görselli söz kartı: her sözün sonuna {"gorsel": "dosya.png", "zemin": "#renk", "yazi": "#renk", "ceviren": "..."} eklenir, dile "gorsel_kaynak" yazılır (görselin üzerine gelince çıkar). Söz birkaç cümle olabilir, 330 karakteri geçmesin.
 # Kendi sayfası: ayrac_yazi/KISA-AD.tr.md ve ayrac_yazi/KISA-AD.en.md. Dosya varsa kart /ayrac/KISA-AD/ sayfasını açar.
 # Yazı içinde görsel: ![sözlü karşılığı](dosya.jpg "üzerine gelince çıkan açıklama"). Art arda iki satırdaki görseller yan yana durur. Dar görselde genişlik piksel olarak eklenir: dosya.jpg#400. Yazının ilk satırına konan dosya.jpg#sag, ilk iki paragrafın sağında durur. Bütün görseller assets/ayrac/ içinde durur.
+# Felsefe Mimleri: yeni mim için görsel (Türkçesi -tr, İngilizcesi -en) assets/ayrac içine konur, ayrac_yazi/felsefe-mimleri.*.md sonuna bir görsel satırı eklenir.
 # Karttaki tanıtım ("metin") üç satırı geçmesin, yaklaşık 150 karakter. Bütün kartlar en uzununa göre boylanır.
 # Dili olmayan kayıt o dilin sayfasında görünmez. Metinde Markdown kullanılabilir.
 # Sıra karışıktır: en yeni kayıt başta durur, sonra türler dönüşümlü gelir, her türün içinde yeni olan öndedir (karistir). Yeni kaydı listenin başına ekle.
