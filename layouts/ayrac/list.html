@@ -2,7 +2,15 @@
 {{/* Ayraç: kısa sözler, film notları, infografikler, küçük yazılar. Veri _uretici/ayrac.py'den gelir */}}
 {{ $tr := eq .Lang "tr" }}
 {{ $adlar := partial "ayrac-tur.html" . }}
-{{ $cogul := cond $tr (dict "cizgiroman" "Çizgi Romanlar" "kitap" "Kitaplar" "film" "Filmler" "dizi" "Diziler" "anime" "Animeler" "oyun" "Oyunlar" "soz" "Sözler" "infografik" "İnfografikler" "not" "Notlar") (dict "cizgiroman" "Graphic Novels" "kitap" "Books" "film" "Films" "dizi" "TV Series" "anime" "Anime" "oyun" "Video Games" "soz" "Quotations" "infografik" "Infographics" "not" "Notes") }}
+{{/* Süzgeç düğmeleri: bir düğme birden çok türü gösterebilir. Kartın üstünde yine kendi türü yazar */}}
+{{ $suzgec := slice
+  (dict "tur" (slice "kitap" "cizgiroman") "tr" "Kitaplar & Çizgi Romanlar" "en" "Books & Graphic Novels")
+  (dict "tur" (slice "film" "dizi") "tr" "Filmler & Diziler" "en" "Films & TV Series")
+  (dict "tur" (slice "anime") "tr" "Animeler" "en" "Anime")
+  (dict "tur" (slice "oyun") "tr" "Oyunlar" "en" "Video Games")
+  (dict "tur" (slice "soz") "tr" "Sözler" "en" "Quotations")
+  (dict "tur" (slice "infografik") "tr" "İnfografikler" "en" "Infographics")
+  (dict "tur" (slice "not") "tr" "Notlar" "en" "Notes") }}
 {{ $turler := slice }}{{ range .Params.parcalar }}{{ $turler = $turler | append .tur }}{{ end }}{{ $turler = uniq $turler }}
 <main id="icerik" class="ayrac w-full min-w-0" data-pagefind-body>
   <h1>{{ .Title }}</h1>
@@ -11,7 +19,7 @@
   {{ if and (gt (len $turler) 1) (gt (len .Params.parcalar) 3) }}
   <div class="ayrac-suz" role="group" aria-label="{{ if $tr }}Türe göre göster{{ else }}Show by type{{ end }}" data-pagefind-ignore hidden>
     <button type="button" data-tur="" aria-pressed="true">{{ if $tr }}Hepsi{{ else }}All{{ end }}</button>
-    {{ range slice "cizgiroman" "kitap" "film" "dizi" "anime" "oyun" "soz" "infografik" "not" }}{{ if in $turler . }}<button type="button" data-tur="{{ . }}" aria-pressed="false">{{ index $cogul . }}</button>{{ end }}{{ end }}
+    {{ range $suzgec }}{{ if intersect .tur $turler }}<button type="button" data-tur="{{ delimit .tur " " }}" aria-pressed="false">{{ index . $.Lang }}</button>{{ end }}{{ end }}
   </div>
   {{ end }}
   <div class="ayrac-liste">
@@ -62,7 +70,7 @@
   const son = document.createElement('div');
   son.setAttribute('aria-hidden', 'true');
   liste.after(son);
-  const uygun = () => kartlar.filter((k) => !tur || k.dataset.tur === tur);
+  const uygun = () => kartlar.filter((k) => !tur || tur.split(' ').includes(k.dataset.tur));
   const goster = () => {
     const u = uygun(), gor = new Set(u.slice(0, acik));
     kartlar.forEach((k) => { k.hidden = !gor.has(k); });
