@@ -1,0 +1,16 @@
+{{/* Konuşma videosu: data/video.yaml içinde sayfa adıyla kayıtlı videolar; kayıt yoksa çıktı yok. Video sitenin kendi oynatıcısında açılır.
+     Alanlar: dosya (MP4 adresi), kapak (assets/etkinlik/video/ içindeki görsel), dikey (isteğe bağlı), tr, en (açıklama). */}}
+{{ $tr := eq .Lang "tr" }}
+{{ with index (site.Data.video | default dict) (path.Base .File.Dir) }}
+<section class="videolar" aria-labelledby="video-baslik" data-pagefind-ignore>
+  <h2 id="video-baslik">{{ if $tr }}Konuşma Videosu{{ else }}Video of the Talk{{ end }}</h2>
+  {{ range . }}
+  {{ $ad := cond $tr .tr .en }}
+  {{ $olcu := cond (eq .dikey true) "720x1280 webp q82" "1280x720 webp q82" }}
+  <figure class="video{{ if .dikey }} video-dikey{{ end }}">
+    <video controls playsinline preload="none"{{ with .kapak }}{{ with resources.Get (printf "etkinlik/video/%s" .) }} poster="{{ (.Fill $olcu).RelPermalink }}"{{ end }}{{ end }} aria-label="{{ $ad }}"><source src="{{ .dosya }}" type="video/mp4"></video>
+    <figcaption>{{ $ad }}</figcaption>
+  </figure>
+  {{ end }}
+</section>
+{{ end }}
