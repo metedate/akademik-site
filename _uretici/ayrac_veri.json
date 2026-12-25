@@ -8,7 +8,7 @@
    "gorsel_kaynak": "Kaynak: Scribendi",
    "sozler": [
     [
-     "Pırıl pırıl, soğuk bir nisan günüydü; saatler on üçü vuruyordu.",
+     "Pırıl pırıl, soğuk bir nisan günüydü; saatler on üçü vuruyordu. Dondurucu rüzgârdan korunmak için çenesini göğsüne gömmüş olan Winston Smith, bir toz burgacının da kendisiyle birlikte içeri dalmasını önleyecek kadar hızlı olmasa da, Zafer Konutları’nın cam kapılarından çabucak içeri süzüldü.",
      "George Orwell",
      "Bin Dokuz Yüz Seksen Dört, 1949",
      {
@@ -19,7 +19,7 @@
      }
     ],
     [
-     "Topraktaki bir oyukta bir hobbit yaşardı.",
+     "Topraktaki bir oyukta bir hobbit yaşardı. Solucan kuyruklarıyla ve sulu çamur kokusuyla dolu, iğrenç, pis, ıslak bir oyuk değil, oturacak veya yemek yiyecek bir yeri olmayan kuru, çıplak, kumlu bir oyuk da değil: Bir hobbit kovuğuydu ve bu da konfor demekti.",
      "J. R. R. Tolkien",
      "Hobbit, 1937",
      {
@@ -30,7 +30,7 @@
      }
     ],
     [
-     "Bütün mutlu aileler birbirine benzer, her mutsuz ailenin mutsuzluğu kendine göredir.",
+     "Bütün mutlu aileler birbirine benzer, her mutsuz ailenin mutsuzluğu kendine göredir. Oblonskiylerin evinde işler karışmıştı. Evin hanımı, eskiden evlerinde çalışan Fransız mürebbiyeyle kocasının ilişkisi olduğunu öğrenmiş ve artık onunla aynı evde yaşayamayacağını bildirmişti.",
      "Lev Tolstoy",
      "Anna Karenina, 1877",
      {
@@ -41,29 +41,29 @@
      }
     ],
     [
-     "Yakmak bir zevkti.",
+     "Yakmak bir zevkti. Bir şeylerin yendiğini görmek, karardığını ve değiştirildiğini görmek özel bir zevkti.",
      "Ray Bradbury",
      "Fahrenheit 451, 1953",
      {
       "gorsel": "ilk-cumle-fahrenheit-451.png",
       "zemin": "#54393a",
       "yazi": "#ffffff",
-      "ceviren": "Çeviren: Zerrin Kayalıoğlu ve Korkut Kayalıoğlu, İthaki Yayınları"
+      "ceviren": "Çeviren: Dost Körpe, İthaki Yayınları"
      }
     ],
     [
-     "Hâli vakti yerinde bekâr bir erkeğin tek eksiğinin bir eş olduğu, herkesçe bilinen bir gerçektir.",
+     "Dünyaca kabul edilmiş bir gerçektir, hali vakti yerinde olan her bekâr erkeğin mutlaka bir eşe ihtiyacı vardır. Böyle bir erkek yeni bir muhite ilk adımını atarken ne hissediyor, ne düşünüyor, kimse bilmez, ama bu gerçek civardaki ailelerin aklına öyle yerleşmiştir ki onu kızlarından birinin ya da diğerinin tapulu malı sayarlar.",
      "Jane Austen",
      "Gurur ve Önyargı, 1813",
      {
       "gorsel": "ilk-cumle-gurur-ve-onyargi.png",
       "zemin": "#274962",
       "yazi": "#ffffff",
-      "ceviren": "Çeviren: Işıl Önder, İletişim Yayınları"
+      "ceviren": "Çeviren: Hamdi Koç, İş Bankası Kültür Yayınları"
      }
     ],
     [
-     "Biri dışında, bütün çocuklar büyür.",
+     "Biri dışında, bütün çocuklar büyür. Büyüyeceklerini de çok geçmeden öğrenirler. Wendy de bunu şöyle öğrenmişti: İki yaşındayken bir gün bahçede oynuyordu, bir çiçek daha koparıp çiçekle birlikte annesine koştu.",
      "J. M. Barrie",
      "Peter Pan, 1911",
      {
@@ -85,7 +85,7 @@
      }
     ],
     [
-     "Toy çağımda bir öğüt vermişti babam, hala küpedir kulağıma.",
+     "Toy çağımda bir öğüt vermişti babam, hala küpedir kulağıma. “Ne zaman,” demişti “birini tenkide davranacak olsan, hatırdan çıkarma, herkes senin imkanlarınla gelmemiştir dünyaya!”",
      "F. Scott Fitzgerald",
      "Muhteşem Gatsby, 1925",
      {
@@ -96,18 +96,18 @@
      }
     ],
     [
-     "Zamanların en iyisiydi, zamanların en kötüsüydü…",
+     "Zamanların en iyisiydi… En kötüsü de. Akıl çağıydı, budalalık çağı da. İnanç çağıydı aynı zamanda, ama inkâr çağıydı da. Bir taraftan aydınlık, bir taraftan da karanlık bir mevsim yaşanıyordu. Umudun baharıydı, yeisin kışı…",
      "Charles Dickens",
      "İki Şehrin Hikâyesi, 1859",
      {
       "gorsel": "ilk-cumle-iki-sehrin-hikayesi.png",
       "zemin": "#1a4f8f",
       "yazi": "#ffffff",
-      "ceviren": "Çeviren: Meram Arvas, Can Yayınları"
+      "ceviren": "Çeviren: Mehmet Gökhan Topçu, Antik Kitap"
      }
     ],
     [
-     "Hızla ölmekte olan bir gezegende yalnız, sıska ve oldukça yaşlı iki beyaz adamın karşılaşmasının hikayesi bu.",
+     "Hızla ölmekte olan bir gezegende yalnız, sıska ve oldukça yaşlı iki beyaz adamın karşılaşmasının hikayesi bu. Bunlardan biri, Kilgore Trout adında bir bilimkurgu yazarıydı. O sıralarda bir hiçti ve hayatının bitmiş olduğunu düşünüyordu. Yanılıyordu.",
      "Kurt Vonnegut",
      "Şampiyonların Kahvaltısı, 1973",
      {
@@ -118,14 +118,14 @@
      }
     ],
     [
-     "Bir zamanlar isimleri Peter, Susan, Edmund ve Lucy olan dört çocuk vardı.",
+     "Bir zamanlar, isimleri Peter, Susan, Edmund ve Lucy olan dört çocuk vardı. Bu hikâye, savaş sırasında hava saldırıları yüzünden Londra’dan uzağa gönderildiklerinde, onların başına gelen bir şey hakkındadır.",
      "C. S. Lewis",
      "Aslan, Cadı ve Dolap, 1950",
      {
       "gorsel": "ilk-cumle-narnia.png",
       "zemin": "#e8c994",
       "yazi": "#35220f",
-      "ceviren": "Çeviren: Müfit Balabanlar, Doğan Egmont"
+      "ceviren": "Çeviren: Müfit Balabanlılar, Doğan Yayınları"
      }
     ]
    ]
@@ -135,7 +135,7 @@
    "gorsel_kaynak": "Source: Scribendi",
    "sozler": [
     [
-     "It was a bright cold day in April, and the clocks were striking thirteen.",
+     "It was a bright cold day in April, and the clocks were striking thirteen. Winston Smith, his chin nuzzled into his breast in an effort to escape the vile wind, slipped quickly through the glass doors of Victory Mansions, though not quickly enough to prevent a swirl of gritty dust from entering along with him.",
      "George Orwell",
      "Nineteen Eighty-Four, 1949",
      {
@@ -145,7 +145,7 @@
      }
     ],
     [
-     "In a hole in the ground there lived a hobbit.",
+     "In a hole in the ground there lived a hobbit. Not a nasty, dirty, wet hole, filled with the ends of worms and an oozy smell, nor yet a dry, bare, sandy hole with nothing in it to sit down on or to eat: it was a hobbit-hole, and that means comfort.",
      "J. R. R. Tolkien",
      "The Hobbit, 1937",
      {
@@ -155,7 +155,7 @@
      }
     ],
     [
-     "Happy families are all alike; every unhappy family is unhappy in its own way.",
+     "Happy families are all alike; every unhappy family is unhappy in its own way. Everything was in confusion in the Oblonskys’ house.",
      "Lev Tolstoy",
      "Anna Karenina, 1877",
      {
@@ -166,7 +166,7 @@
      }
     ],
     [
-     "It was a pleasure to burn.",
+     "It was a pleasure to burn. It was a special pleasure to see things eaten, to see things blackened and changed.",
      "Ray Bradbury",
      "Fahrenheit 451, 1953",
      {
@@ -176,7 +176,7 @@
      }
     ],
     [
-     "It is a truth universally acknowledged, that a single man in possession of a good fortune, must be in want of a wife.",
+     "It is a truth universally acknowledged, that a single man in possession of a good fortune, must be in want of a wife. However little known the feelings or views of such a man may be on his first entering a neighbourhood, this truth is so well fixed in the minds of the surrounding families, that he is considered as the rightful property of some one or other of their daughters.",
      "Jane Austen",
      "Pride and Prejudice, 1813",
      {
@@ -186,7 +186,7 @@
      }
     ],
     [
-     "All children, except one, grow up.",
+     "All children, except one, grow up. They soon know that they will grow up, and the way Wendy knew was this. One day when she was two years old she was playing in a garden, and she plucked another flower and ran with it to her mother.",
      "J. M. Barrie",
      "Peter and Wendy, 1911",
      {
@@ -196,7 +196,7 @@
      }
     ],
     [
-     "It was love at first sight.",
+     "It was love at first sight. The first time Yossarian saw the chaplain he fell madly in love with him.",
      "Joseph Heller",
      "Catch-22, 1961",
      {
@@ -206,7 +206,7 @@
      }
     ],
     [
-     "In my younger and more vulnerable years my father gave me some advice that I’ve been turning over in my mind ever since.",
+     "In my younger and more vulnerable years my father gave me some advice that I’ve been turning over in my mind ever since. “Whenever you feel like criticizing any one,” he told me, “just remember that all the people in this world haven’t had the advantages that you’ve had.”",
      "F. Scott Fitzgerald",
      "The Great Gatsby, 1925",
      {
@@ -216,7 +216,7 @@
      }
     ],
     [
-     "It was the best of times, it was the worst of times…",
+     "It was the best of times, it was the worst of times, it was the age of wisdom, it was the age of foolishness, it was the epoch of belief, it was the epoch of incredulity, it was the season of Light, it was the season of Darkness, it was the spring of hope, it was the winter of despair…",
      "Charles Dickens",
      "A Tale of Two Cities, 1859",
      {
@@ -226,7 +226,7 @@
      }
     ],
     [
-     "This is a tale of a meeting of two lonesome, skinny, fairly old white men on a planet which was dying fast.",
+     "This is a tale of a meeting of two lonesome, skinny, fairly old white men on a planet which was dying fast. One of them was a science-fiction writer named Kilgore Trout. He was a nobody at the time, and he supposed his life was over. He was mistaken.",
      "Kurt Vonnegut",
      "Breakfast of Champions, 1973",
      {
@@ -236,7 +236,7 @@
      }
     ],
     [
-     "Once there were four children whose names were Peter, Susan, Edmund and Lucy.",
+     "Once there were four children whose names were Peter, Susan, Edmund and Lucy. This story is about something that happened to them when they were sent away from London during the war because of the air-raids.",
      "C. S. Lewis",
      "The Lion, the Witch and the Wardrobe, 1950",
      {
