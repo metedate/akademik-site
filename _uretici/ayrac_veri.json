@@ -8,14 +8,14 @@
    "gorsel_kaynak": "Kaynak: Scribendi",
    "sozler": [
     [
-     "Alice, ırmağın kıyısında, ablasının yanı başında hiçbir şey yapmadan öylece oturmaktan sıkılmaya başlamıştı; ablasının okuduğu kitaba bir iki kez şöyle bir göz attı; ne ki kitapta ne bir resim vardı, ne de konuşma, ‘İçinde resim ve konuşma olmayan bir kitap, ne işe yarar ki,’ diye geçirdi aklından, Alice.",
+     "Alice nehrin kıyısında, ablasıyla birlikte yapacak hiçbir şey olmadan oturmaktan sıkılmaya başlamıştı: Bir iki kez uzanıp ablasının okuduğu kitaba göz attı, fakat kitapta hiç resim ve konuşma göremeyince, “İçinde resim ve konuşma olmayan bir kitap ne işe yarar ki?” diye düşündü.",
      "Lewis Carroll",
      "Alice Harikalar Diyarında, 1865",
      {
       "gorsel": "ilk-cumle-alice.png",
       "zemin": "#72bfdd",
       "yazi": "#1b1713",
-      "ceviren": "Çeviren: Kıymet Erzincan Kına, İthaki Yayınları"
+      "ceviren": "Çeviren: Sinan Ezber, İş Bankası Kültür Yayınları"
      }
     ],
     [
@@ -30,6 +30,17 @@
      }
     ],
     [
+     "James Bond, iki duble burbon yuvarlamış, Miami Havaalanı’nın çıkış terminalinde yaşam ve ölümü düşünüyordu. İnsan öldürmek mesleğinin gereğiydi. Nefret etmesine karşın, öldürmesi gerektiğinde bu işi bildiği gibi yapar, sonra unuturdu.",
+     "Ian Fleming",
+     "Altınparmak, 1959",
+     {
+      "gorsel": "ilk-cumle-altinparmak.png",
+      "zemin": "#4c3815",
+      "yazi": "#ffffff",
+      "ceviren": "Çeviren: Yakut Güneri, Tay Yayınları"
+     }
+    ],
+    [
      "Anlatacaklarımı gerçekten dinleyecekseniz, herhalde önce nerede doğduğumu, rezil çocukluğumun nasıl geçtiğini, ben doğmadan önce annemle babamın nasıl tanıştıklarını, tüm o David Copperfield zırvalıklarını filan da bilmek istersiniz, ama ben pek anlatmak istemiyorum.",
      "J. D. Salinger",
      "Çavdar Tarlasında Çocuklar, 1951",
@@ -41,7 +52,7 @@
      }
     ],
     [
-     "Galaksinin Batı Sarmal Kolu’nun bir ucunda, haritası bile çıkarılmamış ücra bir köşede, gözlerden uzak, küçük ve sarı bir güneş vardır. Bu güneşin yörüngesinde, kabaca yüz kırksekiz milyon kilometre uzağında, tamamıyla önemsiz ve mavi-yeşil renkli, küçük bir gezegen döner.",
+     "Galaksinin Batı Sarmal Kolu’nun bir ucunda, haritası bile çıkarılmamış ücra bir köşede, gözlerden uzak, küçük ve sarı bir güneş vardır. Bu güneşin yörüngesinde, kabaca yüz kırk sekiz milyon kilometre uzağında, tamamıyla önemsiz ve mavi-yeşil renkli, küçük bir gezegen döner.",
      "Douglas Adams",
      "Otostopçunun Galaksi Rehberi, 1979",
      {
@@ -74,6 +85,17 @@
      }
     ],
     [
+     "Kar Adamı şafaktan önce uyanıyor. Hareketsiz yatarak gelgitin gelişini, çeşitli engellere vuran dalgaların sesini dinliyor: Hışşş, hışşş, kalp atışı ritmi. Hâlâ uykuda olduğuna inanmayı öyle istiyor ki.",
+     "Margaret Atwood",
+     "Antilop ve Flurya, 2003",
+     {
+      "gorsel": "ilk-cumle-antilop.png",
+      "zemin": "#a4cfa2",
+      "yazi": "#1b1713",
+      "ceviren": "Çeviren: Dost Körpe, Doğan Kitap"
+     }
+    ],
+    [
      "Ufuktaki gemilerde, her adamın arzuları vardır. Bazıları için umutlar dalgalarla yanaşır. Diğerleri için ise, rüyalar sonsuza kadar ufukta yol alır, gözden hiç kaybolmadan seyredilir…",
      "Zora Neale Hurston",
      "Tanrıya Bakıyorlardı, 1937",
@@ -85,7 +107,7 @@
      }
     ],
     [
-     "Uyuşturucu tesir etmeye başladığında Barstow yakınlarında, çölün kıyısında bir yerlerdeydik.",
+     "İlaçlar etkisini göstermeye başladığında, çölün bir ucu olan Barstow’da bir yerlerdeydik. “Biraz başım dönüyor, sanırım sen kullanmalısın,” dediğimi hatırlar gibiyim. Ve sonra aniden etrafımızı korkunç bir gürültü sardı.",
      "Hunter S. Thompson",
      "Las Vegas’ta Korku ve Nefret, 1971",
      {
@@ -104,6 +126,17 @@
       "zemin": "#45989c",
       "yazi": "#1b1713",
       "ceviren": "Çeviren: Ayşegül Çetin, İletişim Yayınları"
+     }
+    ],
+    [
+     "Hikayenin buraya kadar olan kısmı: İşin başında Evren yaratıldı. Bu, pek çok kişiyi çok kızdırdı ve genellikle kötü bir adım olarak değerlendirildi.",
+     "Douglas Adams",
+     "Evrenin Sonundaki Restoran, 1980",
+     {
+      "gorsel": "ilk-cumle-restoran.png",
+      "zemin": "#262a40",
+      "yazi": "#ffffff",
+      "ceviren": "Çeviren: İrem Kutluk, Sarmal Yayınevi"
      }
     ],
     [
@@ -129,7 +162,7 @@
      }
     ],
     [
-     "Yedi fersahlık çizme ve görünmezlik pelerini gibi şeylerin sahiden var olduğu Ingary ülkesinde üç kız kardeşin en büyüğü olarak doğmak büyük talihsizliktir.",
+     "Yedi fersahlık çizme ve görünmezlik pelerini gibi şeylerin sahiden var olduğu Ingary ülkesinde üç kız kardeşin en büyüğü olarak doğmak büyük talihsizliktir. Üçünüz de kısmetinizi aramaya çıkarsanız, ilk olarak ve en kötü şekilde senin kaybedeceğini herkes bilir.",
      "Diana Wynne Jones",
      "Yürüyen Şato, 1986",
      {
@@ -162,6 +195,16 @@
      {
       "gorsel": "ilk-cumle-huckleberry-finn.png",
       "zemin": "#29313c",
+      "yazi": "#ffffff"
+     }
+    ],
+    [
+     "James Bond, with two double bourbons inside him, sat in the final departure lounge of Miami Airport and thought about life and death. It was part of his profession to kill people. He had never liked doing it and when he had to kill he did it as well as he knew how and forgot about it.",
+     "Ian Fleming",
+     "Goldfinger, 1959",
+     {
+      "gorsel": "ilk-cumle-altinparmak.png",
+      "zemin": "#4c3815",
       "yazi": "#ffffff"
      }
     ],
@@ -206,6 +249,16 @@
      }
     ],
     [
+     "Snowman wakes before dawn. He lies unmoving, listening to the tide coming in, wave after wave sloshing over the various barricades, wish-wash, wish-wash, the rhythm of heartbeat. He would so like to believe he is still asleep.",
+     "Margaret Atwood",
+     "Oryx and Crake, 2003",
+     {
+      "gorsel": "ilk-cumle-antilop.png",
+      "zemin": "#a4cfa2",
+      "yazi": "#1b1713"
+     }
+    ],
+    [
      "Ships at a distance have every man’s wish on board. For some they come in with the tide. For others they sail forever on the horizon, never out of sight…",
      "Zora Neale Hurston",
      "Their Eyes Were Watching God, 1937",
@@ -216,7 +269,7 @@
      }
     ],
     [
-     "We were somewhere around Barstow on the edge of the desert when the drugs began to take hold.",
+     "We were somewhere around Barstow on the edge of the desert when the drugs began to take hold. I remember saying something like “I feel a bit lightheaded; maybe you should drive…” And suddenly there was a terrible roar all around us…",
      "Hunter S. Thompson",
      "Fear and Loathing in Las Vegas, 1971",
      {
@@ -233,6 +286,16 @@
       "gorsel": "ilk-cumle-inci.png",
       "zemin": "#45989c",
       "yazi": "#1b1713"
+     }
+    ],
+    [
+     "The story so far: In the beginning the Universe was created. This has made a lot of people very angry and been widely regarded as a bad move.",
+     "Douglas Adams",
+     "The Restaurant at the End of the Universe, 1980",
+     {
+      "gorsel": "ilk-cumle-restoran.png",
+      "zemin": "#262a40",
+      "yazi": "#ffffff"
      }
     ],
     [
@@ -256,7 +319,7 @@
      }
     ],
     [
-     "In the land of Ingary, where such things as seven-league boots and cloaks of invisibility really exist, it is quite a misfortune to be born the eldest of three.",
+     "In the land of Ingary, where such things as seven-league boots and cloaks of invisibility really exist, it is quite a misfortune to be born the eldest of three. Everyone knows you are the one who will fail first, and worst, if the three of you set out to seek your fortunes.",
      "Diana Wynne Jones",
      "Howl’s Moving Castle, 1986",
      {
@@ -310,6 +373,17 @@
      }
     ],
     [
+     "Ağabeyim Jem on üç yaşındayken, kolu dirseğinden çok kötü kırılmıştı. İyileşip de bir daha asla futbol oynayamayacağı korkusu yatıştıktan sonra sakatlığını neredeyse unuttu. Sol kolu, sağından bir parça kısa kalmıştı.",
+     "Harper Lee",
+     "Bülbülü Öldürmek, 1960",
+     {
+      "gorsel": "ilk-cumle-bulbul.png",
+      "zemin": "#fcfae5",
+      "yazi": "#1b1713",
+      "ceviren": "Çeviren: Özay Süsoy, Altın Kitaplar"
+     }
+    ],
+    [
      "Yakmak bir zevkti. Bir şeylerin yendiğini görmek, karardığını ve değiştirildiğini görmek özel bir zevkti.",
      "Ray Bradbury",
      "Fahrenheit 451, 1953",
@@ -343,7 +417,18 @@
      }
     ],
     [
-     "İlk görüşte aşktı bu. Yossarian papazı görür görmez, ona çılgınlar gibi aşık oldu.",
+     "1866 yılına tuhaf bir olay, şüphesiz kimsenin unutmadığı, açıklanamamış ve açıklanamaz bir fenomen damgasını vurmuştu. Liman kentlerinde yaşayan insanları heyecanlandıran ve kıtaların iç bölgelerindeki nüfusun zihnini kızıştıran söylentilerden bahsetmesek bile, denizcilerin özellikle heyecanlanmış olduğu bir gerçekti.",
+     "Jules Verne",
+     "Denizler Altında Yirmi Bin Fersah, 1870",
+     {
+      "gorsel": "ilk-cumle-yirmi-bin-fersah.png",
+      "zemin": "#2c7965",
+      "yazi": "#ffffff",
+      "ceviren": "Çeviren: Berna Günen, İş Bankası Kültür Yayınları"
+     }
+    ],
+    [
+     "İlk görüşte aşktı. Yossarian papazı görür görmez, ona çılgınlar gibi âşık oldu. Yossarian hastanede yatıyordu. Karaciğerindeki ağrı, sarılık için beklenenden birazcık azdı. Hastalığın tam olarak sarılık olmaması doktorların kafasını karıştırıyordu.",
      "Joseph Heller",
      "Madde 22, 1961",
      {
@@ -354,14 +439,14 @@
      }
     ],
     [
-     "Toy çağımda bir öğüt vermişti babam, hala küpedir kulağıma. “Ne zaman,” demişti “birini tenkide davranacak olsan, hatırdan çıkarma, herkes senin imkanlarınla gelmemiştir dünyaya!”",
+     "Daha genç ve kırılgan olduğum yaşlarımda babamın verdiği bir öğüt, o günden beri aklımdan hiç çıkmaz. “Birisini eleştirmeye kalkıştığında,” dedi bana, “şu dünyada her insanın senin sahip bulunduğun ayrıcalıklara sahip olmadığını hiç aklından çıkarma.”",
      "F. Scott Fitzgerald",
      "Muhteşem Gatsby, 1925",
      {
       "gorsel": "ilk-cumle-gatsby.png",
       "zemin": "#2c3135",
       "yazi": "#ffffff",
-      "ceviren": "Çeviren: Can Yücel, Bilge Kültür Sanat"
+      "ceviren": "Çeviren: Fadime Kahya, İş Bankası Kültür Yayınları"
      }
     ],
     [
@@ -373,6 +458,17 @@
       "zemin": "#185ea1",
       "yazi": "#ffffff",
       "ceviren": "Çeviren: Mehmet Gökhan Topçu, Antik Kitap"
+     }
+    ],
+    [
+     "Hiç okumamış olmama rağmen bu benim hayatta en çok sevdiğim kitaptır. Böyle bir şey nasıl mümkün olabilir? Bunu açıklamak için elimden geleni yapacağım. Çocukluğumda kitaplara karşı en ufak bir ilgim yoktu.",
+     "William Goldman",
+     "Prenses Gelin, 1973",
+     {
+      "gorsel": "ilk-cumle-prenses.png",
+      "zemin": "#0e280b",
+      "yazi": "#ffffff",
+      "ceviren": "Çeviren: Feyza Harmanoğlu, Epsilon Yayınevi"
      }
     ],
     [
@@ -435,6 +531,16 @@
      }
     ],
     [
+     "When he was nearly thirteen, my brother Jem got his arm badly broken at the elbow. When it healed, and Jem’s fears of never being able to play football were assuaged, he was seldom self-conscious about his injury. His left arm was somewhat shorter than his right…",
+     "Harper Lee",
+     "To Kill a Mockingbird, 1960",
+     {
+      "gorsel": "ilk-cumle-bulbul.png",
+      "zemin": "#fcfae5",
+      "yazi": "#1b1713"
+     }
+    ],
+    [
      "It was a pleasure to burn. It was a special pleasure to see things eaten, to see things blackened and changed.",
      "Ray Bradbury",
      "Fahrenheit 451, 1953",
@@ -465,7 +571,17 @@
      }
     ],
     [
-     "It was love at first sight. The first time Yossarian saw the chaplain he fell madly in love with him.",
+     "The year 1866 was signalised by a remarkable incident, a mysterious and inexplicable phenomenon, which doubtless no one has yet forgotten. Not to mention rumours which agitated the maritime population and excited the public mind, even in the interior of continents, seafaring men were particularly excited.",
+     "Jules Verne",
+     "Twenty Thousand Leagues under the Sea, 1870",
+     {
+      "gorsel": "ilk-cumle-yirmi-bin-fersah.png",
+      "zemin": "#2c7965",
+      "yazi": "#ffffff"
+     }
+    ],
+    [
+     "It was love at first sight. The first time Yossarian saw the chaplain he fell madly in love with him. Yossarian was in the hospital with a pain in his liver that fell just short of being jaundice. The doctors were puzzled by the fact that it wasn’t quite jaundice.",
      "Joseph Heller",
      "Catch-22, 1961",
      {
@@ -491,6 +607,16 @@
      {
       "gorsel": "ilk-cumle-iki-sehrin-hikayesi.png",
       "zemin": "#185ea1",
+      "yazi": "#ffffff"
+     }
+    ],
+    [
+     "This is my favorite book in all the world, though I have never read it. How is such a thing possible? I’ll do my best to explain. As a child, I had simply no interest in books.",
+     "William Goldman",
+     "The Princess Bride, 1973",
+     {
+      "gorsel": "ilk-cumle-prenses.png",
+      "zemin": "#0e280b",
       "yazi": "#ffffff"
      }
     ],
