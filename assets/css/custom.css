@@ -631,24 +631,23 @@ main.ayrac { max-width: 67rem; margin: 0 auto; padding: 2.5rem 1.5rem 3rem; --ka
 .ayrac-parca.soz-gorselli { padding-top: 1.3rem; background: var(--zemin); border-color: transparent; color: var(--yazi-rengi); transition: background-color .3s ease; --murekkep: var(--yazi-rengi); --silik: var(--yazi-rengi); }
 .dark .ayrac-parca.soz-gorselli { border-color: rgba(255,255,255,.14); }
 .soz-gorselli::before { content: none; }
-.soz-gorselli li { display: grid; grid-template-columns: 38% minmax(0, 1fr); gap: 1.4rem; align-items: center; font-family: inherit; }
+.soz-gorselli li { display: grid; grid-template-columns: 38% minmax(0, 1fr); gap: 1.4rem; align-items: center; }
 .soz-gorselli:not(.soz-hazir) li { padding: 1rem; border-radius: .6rem; background: var(--zemin); color: var(--yazi-rengi); }
 .soz-gorselli figure { position: relative; justify-self: center; margin: 0; overflow: hidden; border-radius: .5rem; }
 .soz-gorselli figure img { display: block; width: auto; max-width: 100%; height: auto; max-height: 14.5rem; }
 .soz-gorselli figcaption { position: absolute; inset: auto 0 0; padding: .3rem .5rem; background: rgba(15,23,42,.88); color: #fff; font-size: .85rem; line-height: 1.35; text-align: center; opacity: 0; transition: opacity .2s ease; }
 .soz-gorselli figure:hover figcaption, .soz-gorselli .soz-kaynak-acik figcaption { opacity: 1; }
-.ayrac-parca.soz-gorselli blockquote { padding-right: 1.6rem; font-family: "Playfair Display", Georgia, serif; font-size: 1.22rem; line-height: 1.45; }
-.soz-gorselli li p { margin-top: .8rem; font-size: .95rem; }
-.soz-gorselli li .soz-ceviren { margin-top: .25rem; font-size: .85rem; }
-.soz-gorselli .soz-alt { font-family: inherit; }
+.ayrac-parca.soz-gorselli blockquote { padding-right: 1.6rem; font-size: 1.12rem; line-height: 1.5; }
+.soz-gorselli li p { margin-top: .8rem; font-size: .88rem; }
+.soz-gorselli li .soz-ceviren { margin-top: .25rem; font-size: .8rem; }
 .ayrac-parca.soz-gorselli .soz-ad { margin: 0 0 .9rem; padding-right: 3.2rem; font-family: "Source Sans 3", sans-serif; font-size: 1.05rem; line-height: 1.35; font-weight: 700; color: inherit; }
 .ayrac .soz-gorselli .soz-alt button:focus-visible { outline-color: currentColor; }
 .soz-gorselli .soz-alt span { white-space: nowrap; }
-.ayrac-parca.soz-gorselli .soz-uzun blockquote { font-size: 1.05rem; }
+.ayrac-parca.soz-gorselli .soz-uzun blockquote { font-size: 1rem; }
 .soz-gorselli .soz-paragraf { grid-template-columns: 27% minmax(0, 1fr); gap: 1.2rem; }
-.ayrac-parca.soz-gorselli .soz-paragraf blockquote { padding-right: 0; font-size: 1rem; line-height: 1.42; }
+.ayrac-parca.soz-gorselli .soz-paragraf blockquote { padding-right: 0; font-size: .88rem; line-height: 1.45; }
 .soz-gorselli .soz-paragraf p:not(.soz-ceviren) { margin-top: .6rem; }
-@media (max-width: 760px) { .soz-gorselli li { grid-template-columns: minmax(0, 1fr); align-content: center; gap: 1rem; } .soz-gorselli figure img { max-height: 10rem; } .ayrac-parca.soz-gorselli blockquote { padding-right: 0; font-size: 1.15rem; } .soz-gorselli .soz-paragraf { grid-template-columns: minmax(0, 1fr); gap: .8rem; } .soz-gorselli .soz-paragraf figure img { max-height: 7rem; } }
+@media (max-width: 760px) { .soz-gorselli li { grid-template-columns: minmax(0, 1fr); align-content: center; gap: 1rem; } .soz-gorselli figure img { max-height: 10rem; } .ayrac-parca.soz-gorselli blockquote { padding-right: 0; font-size: 1.05rem; } .soz-gorselli .soz-paragraf { grid-template-columns: minmax(0, 1fr); gap: .8rem; } .soz-gorselli .soz-paragraf figure img { max-height: 7rem; } }
 .ayrac .soz-alt button:focus-visible { outline-color: #1d4ed8; outline-offset: 0; }
 @media (max-width: 760px) { .ayrac-parca.soz-kart blockquote { font-size: 1.22rem; } }
 @media (prefers-reduced-motion: reduce) { .soz-kart * { transition: none !important; } }
