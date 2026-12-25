@@ -144,14 +144,14 @@ EGITIM = {
     "Lisans, Felsefe, Ankara Üniversitesi (2008–2012). Bitirme tezi: *Machiavelli, Locke, Hobbes ve Rousseau'nun Devlet ve Toplum Anlayışları Üzerine Karşılaştırmalı Bir İnceleme*. Danışman: Doç. Dr. Eyüp Ali Kılıçaslan",
     "İkinci Lisans, Çocuk Gelişimi, İstanbul Üniversitesi (2018–2022)",
     "Lisans, Ekonomi, Orta Doğu Teknik Üniversitesi (2005–2008, Tamamlanmadı)",
-    "Ortaokul ve Lise, Orhan Dengiz Anadolu Lisesi, Uşak (7 yıl)"]),
+    "Ortaokul ve Lise, Orhan Dengiz Anadolu Lisesi, Uşak (1997–2004)"]),
  "en": ("Education", [
     "PhD in Philosophy, Dokuz Eylül University (2015–2022). Dissertation: *Normative and Methodological Quest in the Critical Theory: Axel Honneth and the Debates on Recognition*. Advisor: Prof. Dr. Kubilay Aysevener",
     "MA in Philosophy, Dokuz Eylül University (2012–2015). Thesis: *Niccolò Machiavelli in the Context of Politics, Virtue and Liberty*. Advisor: Assoc. Prof. Kurtul Gülenç",
     "BA in Philosophy, Ankara University (2008–2012). BA thesis: *A Comparative Study of the Conceptions of State and Society in Machiavelli, Locke, Hobbes and Rousseau*. Advisor: Assoc. Prof. Eyüp Ali Kılıçaslan",
     "Second BA, Child Development, Istanbul University (2018–2022)",
     "BA, Economics, Middle East Technical University (2005–2008, Not Completed)",
-    "Middle and High School, Orhan Dengiz Anatolian High School, Uşak (7 years)"]),
+    "Middle and High School, Orhan Dengiz Anatolian High School, Uşak (1997–2004)"]),
 }
 YAYIN = {"tr": [("makale", "Makaleler"), ("bolum", "Kitap Bölümleri ve Ansiklopedi Maddeleri"), ("editorluk", "Kitap Editörlüğü"), ("ceviri", "Çeviriler")],
          "en": [("makale", "Journal Articles"), ("bolum", "Book Chapters and Encyclopedia Entries"), ("editorluk", "Edited Books"), ("ceviri", "Translations")]}
