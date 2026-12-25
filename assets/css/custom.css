@@ -283,19 +283,10 @@ html:not(.dark) .text-secondary-600 { color: var(--color-secondary-700); }
 .etkinlik-ozet h2 { margin: 0 0 .8rem; font-size: 1.45rem; font-weight: 700; }
 .etkinlik-ozet p { margin: 0 0 1rem; font-size: 1.05rem; line-height: 1.75; }
 /* Ana sayfa bölüm başlıkları ortada, liste sütunuyla aynı eksende */
-:is(#secilmis,#guncel) > .max-w-prose { max-width: 67rem !important; align-items: center !important; padding-top: 3rem; }
-:is(#secilmis,#guncel) > .max-w-prose > h2 { text-align: center; width: 100%; margin-bottom: 0; }
-#secilmis > .max-w-prose > h2 { margin-bottom: 1.25rem; }
-#secilmis .prose { width: 100%; max-width: 48rem !important; margin: 0 auto; font-size: 1rem; }
-#secilmis ul.secme { list-style: none; margin: 0; padding: 0; }
-#secilmis .secme li { display: grid; grid-template-columns: 3.5rem minmax(0, 1fr); gap: 1.25rem; margin: 0; padding: .9rem 0; border-bottom: 1px solid rgba(148,163,184,.3); text-align: left; }
-#secilmis .secme li:last-child { border-bottom: 0; }
-.secme-yil { font-variant-numeric: tabular-nums; opacity: .8; }
-.secme-ad { display: flex; flex-direction: column; gap: .2rem; }
-#secilmis .secme a { font-weight: 700; text-decoration: none; }
-#secilmis .secme a:hover, #secilmis .secme a:focus-visible { text-decoration: underline; }
-.secme-ad em { opacity: .8; font-size: .92rem; }
-#secilmis .secme-tum { text-align: center !important; margin-top: 1.25rem; }
+#guncel > .max-w-prose { max-width: 67rem !important; align-items: center !important; padding-top: 3rem; }
+#guncel > .max-w-prose > h2 { text-align: center; width: 100%; margin-bottom: 0; }
+#guncel .prose { width: 100%; max-width: 48rem !important; margin: 0 auto; font-size: 1rem; }
+#guncel .secme-tum { text-align: center !important; margin: .5rem 0 0; }
 /* Akademik Faaliyetler: fotoğraflı etkinlik kartları */
 .etk-kartlar { list-style: none; margin: 0 auto 1rem; padding: 0; width: 100%; max-width: 100%; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem; }
 .etk-kartlar li { display: flex; }
@@ -307,6 +298,21 @@ html:not(.dark) .text-secondary-600 { color: var(--color-secondary-700); }
 .etk-kartlar img.etk-kapak { object-fit: contain; padding: .9rem; background: linear-gradient(160deg, #1e3a6e, #0b1730); }
 #guncel > .max-w-prose > h2 { margin-bottom: 1.5rem; }
 #guncel { padding-bottom: 3rem !important; }
+.kart-son { width: 100%; height: 1px; }
+/* Öne Çıkanlar akışında araya giren Ayraç sırası */
+.etk-kartlar > .ayrac-sira { grid-column: 1 / -1; display: block; }
+.ayrac-sira > p { margin: .75rem 0; font-size: .92rem; font-weight: 600; color: var(--color-primary-700); }
+.dark .ayrac-sira > p { color: var(--color-primary-300); }
+.ayrac-sira .ayrac-liste { gap: 1.25rem; margin-bottom: .75rem; }
+.ayrac-sira .ayrac-parca a, .ayrac-sira .ayrac-parca a:hover { display: inline; border: 0; border-radius: 0; background: none; overflow: visible; box-shadow: none; transform: none; transition: none; }
+.ayrac-sira .ayrac-parca a::before { border-radius: 1rem; }
+/* Öne Çıkanlar: akademik kartlar dikey 2:3, görsel üstte sabit payda, metin karta uyar */
+#guncel .etk-kartlar > li:not(.ayrac-sira) { aspect-ratio: 2 / 3; min-height: 0; }
+#guncel .etk-kartlar > li > a { min-height: 0; }
+#guncel .etk-kartlar > li > a > :is(img, .etk-slayt) { flex: 0 1 56%; min-height: 0; }
+#guncel .etk-slayt img { height: 100%; }
+#guncel .etk-oklar { height: 56%; }
+#guncel .etk-metin { flex: 1 0 auto; } /* uzun künyede metin kesilmez, görsel biraz kısalır */
 .etk-metin { display: flex; flex-direction: column; gap: .4rem; padding: 1.1rem 1.25rem 1.3rem; font-size: .95rem; line-height: 1.5; color: #475569; }
 .dark .etk-metin { color: #cbd5e1; }
 .etk-metin strong { font-family: "Playfair Display", Georgia, serif; font-size: 1.12rem; line-height: 1.3; color: #0f172a; }
@@ -318,6 +324,13 @@ html:not(.dark) .text-secondary-600 { color: var(--color-secondary-700); }
 /* Konu sayfaları (layouts/konu/single.html) ve ana sayfadaki bağlantısı */
 .konu-bag svg { flex: none; width: 1.25rem; height: 1.25rem; color: var(--color-primary-600); }
 .dark .konu-bag svg { color: var(--color-primary-400); }
+/* Telefonda ana sayfadaki menü düğmeleri: iki sütun, tek kalan ilk madde tam satır */
+.mobil-menu { display: none; }
+@media (max-width: 767px) {
+  .mobil-menu { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .65rem; width: 100%; }
+  .mobil-menu a { display: flex; align-items: center; justify-content: center; gap: .5rem; min-height: 2.9rem; padding: .5rem .75rem; border-radius: 999px; }
+  .mobil-menu a:first-child:nth-last-child(odd) { grid-column: 1 / -1; }
+}
 .konu-bag:hover, .konu-bag:focus-visible { text-decoration: underline; text-underline-offset: 3px; }
 .konu-bant { display: flex; gap: 2.5rem; align-items: center; justify-content: space-between; margin: 1rem 0 0; padding: 2.75rem 3rem; border-radius: 1.25rem; color: #f1f5f9; position: relative; overflow: hidden;
   background: radial-gradient(120% 140% at 0% 0%, #1e3a6e 0%, #13264a 45%, #0b1730 100%); box-shadow: 0 20px 50px -20px rgba(2,6,23,.6); }
@@ -514,8 +527,9 @@ main#icerik.max-w-6xl { max-width: 67rem; padding-left: 1.5rem; padding-right: 1
 .dark .arsiv a.arsiv-pdf { background: #e5e7eb; color: #10182b; }
 .arsiv-baglanti { font-size: .9rem; margin-top: 2.5rem; }
 /* Ayraç (layouts/ayrac): kartların sağ üstünden sarkan kurdele, sayfanın adını taşır */
-main.ayrac { max-width: 67rem; margin: 0 auto; padding: 2.5rem 1.5rem 3rem; --kart: #fff; --cizgi: rgba(148,163,184,.4); --yazi: #334155; --soluk: #526078; --koyu: #0f172a; }
-.dark main.ayrac { --kart: rgba(30,41,59,.5); --cizgi: rgba(148,163,184,.3); --yazi: #cbd5e1; --soluk: #a4b4ca; --koyu: #f8fafc; }
+main.ayrac { max-width: 67rem; margin: 0 auto; padding: 2.5rem 1.5rem 3rem; }
+:is(main.ayrac, .ayrac-sira) { --kart: #fff; --cizgi: rgba(148,163,184,.4); --yazi: #334155; --soluk: #526078; --koyu: #0f172a; }
+.dark :is(main.ayrac, .ayrac-sira) { --kart: rgba(30,41,59,.5); --cizgi: rgba(148,163,184,.3); --yazi: #cbd5e1; --soluk: #a4b4ca; --koyu: #f8fafc; }
 .ayrac h1 { margin: 0; color: var(--koyu); font-size: clamp(2.1rem, 1.4rem + 2.2vw, 2.85rem); font-weight: 700; line-height: 1.15; }
 .ayrac-giris { margin: .8rem 0 .7rem; max-width: 48rem; text-wrap: pretty; font-size: 1.2rem; line-height: 1.65; color: var(--yazi); }
 .ayrac-notu { margin: 0 0 1.75rem; max-width: 48rem; text-wrap: pretty; font-size: 1rem; line-height: 1.6; color: var(--soluk); }

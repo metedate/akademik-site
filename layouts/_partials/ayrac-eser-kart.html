@@ -1,0 +1,8 @@
+{{/* Kapaklı ve kendi yazısı olan Ayraç parçasının kartı (ana sayfadaki akış). Girdi: p (parça), kok (Ayraç sayfasının adresi), tur (türün adı). Görünüm layouts/ayrac/list.html kartıyla aynıdır */}}
+<article class="ayrac-parca">
+  <div class="ayrac-eser">
+    {{ partial "ayrac-kapak.html" (dict "p" .p "en" 360) }}
+    <div><p class="ayrac-tur">{{ .tur }}</p><h2><a href="{{ .kok }}{{ .p.id }}/">{{ .p.baslik }}</a></h2>{{ with .p.alt_baslik }}<p>{{ . }}</p>{{ end }}</div>
+  </div>
+  {{ with .p.metin }}<div class="ayrac-metin">{{ . | page.RenderString (dict "display" "block") }}</div>{{ end }}
+</article>
