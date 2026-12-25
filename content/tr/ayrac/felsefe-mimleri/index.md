@@ -1,16 +1,16 @@
 ---
 lastmod: 2026-12-25
-title: "Felsefe Mimleri"
+title: "Felsefe “Mim”leri"
 type: "ayrac"
 show_date: false
 reading_time: false
 share: false
 translationKey: "ayrac-felsefe-mimleri"
-description: "Mim kelimesi nereden geliyor? Kısaca onu anlattım, altına da felsefeyle ilgili komik görseller koydum."
-parca: {"id": "felsefe-mimleri", "tur": "not", "baslik": "Felsefe Mimleri", "alt_baslik": "Mim Kelimesi Üzerine", "kart_kapak": "felsefe-mimleri-kapak.jpg", "metin": "Mim kelimesi nereden geliyor? Kısaca onu anlattım, altına da felsefeyle ilgili komik görseller koydum."}
+description: "“Mim” kelimesi nereden geliyor? Kısaca onu anlattım, altına da felsefeyle ilgili komik görseller koydum."
+parca: {"id": "felsefe-mimleri", "tur": "not", "baslik": "Felsefe “Mim”leri", "alt_baslik": "“Mim” Kelimesi Üzerine", "kart_kapak": "felsefe-mimleri-kapak.jpg", "metin": "“Mim” kelimesi nereden geliyor? Kısaca onu anlattım, altına da felsefeyle ilgili komik görseller koydum."}
 ---
 
-Mim dediğimiz şeye günlük hayatta çoğu zaman başka adlar veriyoruz. Yerine göre caps diyoruz, internet geyiği diyoruz, akım ya da espri şablonu diyoruz.
+“Mim” dediğimiz şeye günlük hayatta çoğu zaman başka adlar veriyoruz. Yerine göre caps diyoruz, internet geyiği diyoruz, akım ya da espri şablonu diyoruz. TDK'nin buna karşılık önerdiği bir kelime ise bildiğim kadarıyla henüz yok. Ben de “mim”i tırnak içinde yazıyorum. Hem tam yerleşmiş bir kullanım değil hem de Türkçede zaten olan “mimlemek” ile karışmasın.
 
 Kelimenin kökeni Eski Yunancadaki *mīmēma* (μίμημα), yani "taklit edilen şey". 1976'da Richard Dawkins buradan türetmiş. Genler nasıl nesilden nesile geçiyorsa fikirlerin, ezgilerin, modaların da insandan insana geçtiğini düşünüyor ve kültürün aktarılan bu birimine bir ad arıyormuş.
 

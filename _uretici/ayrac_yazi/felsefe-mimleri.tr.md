@@ -1,4 +1,4 @@
-Mim dediğimiz şeye günlük hayatta çoğu zaman başka adlar veriyoruz. Yerine göre caps diyoruz, internet geyiği diyoruz, akım ya da espri şablonu diyoruz.
+“Mim” dediğimiz şeye günlük hayatta çoğu zaman başka adlar veriyoruz. Yerine göre caps diyoruz, internet geyiği diyoruz, akım ya da espri şablonu diyoruz. TDK'nin buna karşılık önerdiği bir kelime ise bildiğim kadarıyla henüz yok. Ben de “mim”i tırnak içinde yazıyorum. Hem tam yerleşmiş bir kullanım değil hem de Türkçede zaten olan “mimlemek” ile karışmasın.
 
 Kelimenin kökeni Eski Yunancadaki *mīmēma* (μίμημα), yani "taklit edilen şey". 1976'da Richard Dawkins buradan türetmiş. Genler nasıl nesilden nesile geçiyorsa fikirlerin, ezgilerin, modaların da insandan insana geçtiğini düşünüyor ve kültürün aktarılan bu birimine bir ad arıyormuş.
 
