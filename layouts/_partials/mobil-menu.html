@@ -1,0 +1,7 @@
+{{/* Yalnız telefonda (768 pikselin altı) ana sayfada görünen menü düğmeleri. Maddeler menus.*.yaml ve Ayraç sayfasından gelir; simge adresin son parçasına göre seçilir */}}
+{{ $simge := dict "yayinlar" "document-text" "publications" "document-text" "atiflar" "chat-bubble-left-right" "citations" "chat-bubble-left-right" "dersler" "academic-cap" "courses" "academic-cap" "sinema" "film" "cinema" "film" "ayrac" "bookmark" "bookmark" "bookmark" "ozgecmis" "identification" "cv" "identification" "iletisim" "envelope" "contact" "envelope" }}
+<nav class="mobil-menu" aria-label="{{ if eq site.Language.Lang "tr" }}Site Bölümleri{{ else }}Site Sections{{ end }}">
+  {{ range site.Menus.main }}{{ if not (in (slice "/" "/en/") .URL) }}
+  <a href="{{ .URL | relLangURL }}" class="konu-bag bg-primary-50 dark:bg-gray-800 text-primary-800 dark:text-primary-200 text-base font-medium border border-primary-200/50 dark:border-primary-800/50">{{ with index $simge (path.Base .URL) }}{{ partial "functions/get_icon" (dict "name" . "attributes" "aria-hidden='true'") }}{{ end }}<span>{{ .Name }}</span></a>
+  {{ end }}{{ end }}
+</nav>
