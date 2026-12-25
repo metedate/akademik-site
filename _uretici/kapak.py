@@ -8,8 +8,8 @@ ILK = {"deu-edebiyat-dergisi-2017-2019", "deu-edebiyat-dergisi-2020-2022", "edeb
 SAYFA = {"normative-reconstruction-freedom": 2}  # katılım belgesi üçüncü sayfada
 # Bildirilerde katılım belgesinin yanında gösterilen kongre kitabı kapağı: PDF'teki sayfası (0'dan sayılır), çıktı assets/kongre-kitabi/<slug>.jpg
 # Gerçek afişi olan bildiriler (assets/afis/<slug>.jpg) burada yok. Mete (25 Aralık 2026) şu bildirilerde yalnız katılım belgesi istedi, eklenmez:
-# machine-ethics-utilitarianism, toplum-sozlesmesi-leviathan, eros-thanatos-state, honneth-taninma-ugruna-mucadele, machiavelli-prens-soylevler
-KITAP = {"bilimsel-devrimler-politik-devrimler": 4, "normative-reconstruction-freedom": 3, "honneth-taninma-kavrami-2018": 4}
+# machine-ethics-utilitarianism, toplum-sozlesmesi-leviathan, eros-thanatos-state, honneth-taninma-ugruna-mucadele, machiavelli-prens-soylevler, bilimsel-devrimler-politik-devrimler
+KITAP = {"normative-reconstruction-freedom": 3, "honneth-taninma-kavrami-2018": 4}
 YOK = {"platon-kadin", "pogge-rawls",  # kapak Drive ana klasördeki ayrı dosyadan elle eklendi
        "doktora-tezi-honneth", "yuksek-lisans-tezi-machiavelli", "lisans-tezi-devlet-toplum"}  # ciltli tez kapağının fotoğrafı (Mete'den)
 KIRP = {"normative-reconstruction-freedom": (.107, .069, .920, .937)}  # kitap kapağının çevresindeki beyaz boşluk (sayfa oranı: sol, üst, sağ, alt)
