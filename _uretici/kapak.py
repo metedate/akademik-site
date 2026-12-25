@@ -5,14 +5,23 @@ import os, sys, glob
 import fitz
 SITE = sys.argv[1]
 ILK = {"deu-edebiyat-dergisi-2017-2019", "deu-edebiyat-dergisi-2020-2022", "edebiyatin-felsefi-yuzleri"}  # kapak ilk sayfada
-SAYFA = {"normative-reconstruction-freedom": 3}  # kongre kitapçığının kapağı
+SAYFA = {"normative-reconstruction-freedom": 2}  # katılım belgesi üçüncü sayfada
+# Bildirilerde katılım belgesinin yanında gösterilen kongre kitabı kapağı: PDF'teki sayfası (0'dan sayılır), çıktı assets/kongre-kitabi/<slug>.jpg
+# Gerçek afişi olan bildiriler (assets/afis/<slug>.jpg) ve eros-thanatos-state (kapak kongre kitabından elle eklendi) burada yok.
+KITAP = {"bilimsel-devrimler-politik-devrimler": 4, "honneth-taninma-ugruna-mucadele": 5, "machiavelli-prens-soylevler": 5,
+         "toplum-sozlesmesi-leviathan": 3, "normative-reconstruction-freedom": 3, "machine-ethics-utilitarianism": 4, "honneth-taninma-kavrami-2018": 4}
 YOK = {"platon-kadin", "pogge-rawls",  # kapak Drive ana klasördeki ayrı dosyadan elle eklendi
        "doktora-tezi-honneth", "yuksek-lisans-tezi-machiavelli", "lisans-tezi-devlet-toplum"}  # ciltli tez kapağının fotoğrafı (Mete'den)
-os.makedirs(os.path.join(SITE, "assets/kapak"), exist_ok=True)
+KIRP = {"normative-reconstruction-freedom": (.105, .068, .892, .939)}  # kitap kapağının çevresindeki beyaz boşluk (sayfa oranı: sol, üst, sağ, alt)
+def kaydet(pg, klasor, s, en, kirp=(0, 0, 1, 1)):
+    w, h = pg.rect.width, pg.rect.height; alan = fitz.Rect(kirp[0] * w, kirp[1] * h, kirp[2] * w, kirp[3] * h)
+    z = en / alan.width
+    pg.get_pixmap(matrix=fitz.Matrix(z, z), clip=alan).save(os.path.join(SITE, "assets", klasor, s + ".jpg"), jpg_quality=85)
+for k in ("kapak", "kongre-kitabi"): os.makedirs(os.path.join(SITE, "assets", k), exist_ok=True)
 for f in sorted(glob.glob(os.path.join(SITE, "static/yayinlar/*/*.pdf")) + glob.glob(os.path.join(SITE, "static/en/publications/*/*.pdf"))):
     s = os.path.basename(f)[:-4]
     if s in YOK: continue
     d = fitz.open(f)
     pg = d[SAYFA[s]] if s in SAYFA else (d[0] if s in ILK else d[-1])
-    z = 400 / pg.rect.width
-    pg.get_pixmap(matrix=fitz.Matrix(z, z)).save(os.path.join(SITE, "assets/kapak", s + ".jpg"), jpg_quality=85)
+    kaydet(pg, "kapak", s, 400)
+    if s in KITAP: kaydet(d[KITAP[s]], "kongre-kitabi", s, 800, KIRP.get(s, (0, 0, 1, 1)))
