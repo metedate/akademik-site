@@ -305,8 +305,9 @@ def konusmalar(lang, not_):
     return css + "\n\n" + ((not_ + "\n\n") if not_ else "") + "\n".join(etkinlik.liste(lang))
 def tum_yayinlar(lang, t):
     return f'<p class="secme-tum"><a href="/{"en/" if lang == "en" else ""}{t["pubs_slug"]}/">{html.escape(t["all_pubs"])} →</a></p>'
-def md_block(id_, title, text, kartlar=None):
+def md_block(id_, title, text, kartlar=None, kalan=None):
     kart = f"      kartlar: {json.dumps(kartlar, ensure_ascii=False)}\n" if kartlar else ""
+    if kalan: kart += f"      kalan: {json.dumps(kalan, ensure_ascii=False)}\n"
     ind = "".join("        " + l + "\n" if l else "\n" for l in text.splitlines())
     return f"""  - block: markdown
     id: {id_}
@@ -381,7 +382,7 @@ sections:
           description: {q(t['s4'])}
           icon: hero/document-text
       link: {'atiflar/' if lang == 'tr' else 'citations/'}
-{md_block("guncel", t["haber"], tum_yayinlar(lang, t), haber.kartlar(lang))}---
+{md_block("guncel", t["haber"], tum_yayinlar(lang, t), haber.kartlar(lang), haber.kalan(lang))}---
 """)
     # Yayınlar sayfası
     blocks = ""
