@@ -3,10 +3,9 @@
 <div class="egitim">
   <h2 class="text-3xl font-bold text-gray-900 dark:text-white tracking-tight">{{ i18n "education" }}</h2>
   {{/* Kurum logoları: assets/media/kurum/ içinde. Süs öğesi (kurum adı yanında yazar), bu yüzden alt boş */}}
-  {{ $logo := dict "Dokuz Eylül Üniversitesi" "deu" "Dokuz Eylül University" "deu" "Ankara Üniversitesi" "ankara" "Ankara University" "ankara" "İstanbul Üniversitesi" "istanbul" "Istanbul University" "istanbul" "Orta Doğu Teknik Üniversitesi" "odtu" "Middle East Technical University" "odtu" }}
+  {{ $logo := dict "Dokuz Eylül Üniversitesi" "deu" "Dokuz Eylül University" "deu" "Ankara Üniversitesi" "ankara" "Ankara University" "ankara" "İstanbul Üniversitesi" "istanbul" "Istanbul University" "istanbul" "Orta Doğu Teknik Üniversitesi" "odtu" "Middle East Technical University" "odtu" "Orhan Dengiz Anadolu Lisesi, Uşak" "odal" "Orhan Dengiz Anatolian High School, Uşak" "odal" }}
   <ul>
-    {{/* Yılı yazılmayan kayıt (ortaokul ve lise) yalnız özgeçmişte görünür */}}
-    {{ range where $profile.education "year" "ne" nil }}
+    {{ range $profile.education }}
     <li>
       <span class="egitim-yil">{{ .year }}</span>
       <span class="egitim-logo egitim-logo-{{ index $logo .institution }}">{{ with index $logo .institution }}{{ with resources.Get (printf "media/kurum/%s.png" .) }}{{ $g := .Resize "x144 webp q90" }}<img src="{{ $g.RelPermalink }}" width="{{ div $g.Width 3 }}" height="48" alt="" loading="lazy">{{ end }}{{ end }}</span>
