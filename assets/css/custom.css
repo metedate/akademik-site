@@ -528,7 +528,9 @@ main.ayrac { max-width: 67rem; margin: 0 auto; padding: 2.5rem 1.5rem 3rem; --ka
 .ayrac :is(a, button):focus-visible { outline: 3px solid #60a5fa; outline-offset: 3px; }
 /* Kartlar eşit boyda: kısa metinde boşluk alta, "Yazıyı Oku" en alta iner. İnfografik uzun olduğu için o varken yalnız aynı sıradakiler eşitlenir */
 .ayrac-liste { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; }
-.ayrac-liste:not(:has(.ayrac-gorsel)) { grid-auto-rows: 1fr; }
+/* Kart boyu sabittir: geniş kartta 3:2, dar kartta (telefon, tablet) 4:5. Metin karta sığacak kadar yazılır, kart metne göre büyümez */
+.ayrac-parca:not(:has(.ayrac-gorsel)) { aspect-ratio: 3 / 2; min-height: 0; container-type: inline-size; }
+@media (max-width: 560px), (min-width: 761px) and (max-width: 1071px) { .ayrac-parca:not(:has(.ayrac-gorsel)) { aspect-ratio: 4 / 5; } }
 .ayrac-parca[hidden] { display: none; }
 .ayrac-parca { position: relative; display: flex; flex-direction: column; padding: 1.5rem 1.6rem 1.6rem; border: 1px solid var(--cizgi); border-radius: 1rem; background: var(--kart); color: var(--yazi); line-height: 1.65; scroll-margin-top: 6rem; }
 .ayrac-parca::after { content: ""; position: absolute; top: -1px; right: 1.5rem; width: 1.3rem; height: 2.7rem; background: #c2410c; clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 78%, 0 100%); }
@@ -613,12 +615,12 @@ main.ayrac { max-width: 67rem; margin: 0 auto; padding: 2.5rem 1.5rem 3rem; --ka
   radial-gradient(120% 110% at 50% 45%, transparent 62%, rgba(133,95,28,.24)),
   url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='320'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.5 .62' numOctaves='3' seed='7' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .42 0 0 0 0 .29 0 0 0 0 .08 0 0 0 .5 -.16'/%3E%3C/filter%3E%3Crect width='320' height='320' filter='url(%23n)'/%3E%3C/svg%3E"); }
 .soz-kart.soz-hazir { cursor: pointer; touch-action: pan-y; }
-.soz-kart ol { flex: 1; display: grid; gap: 1.5rem; margin: 0; padding: 0; list-style: none; }
+.soz-kart ol { flex: 1; min-height: 0; display: grid; gap: 1.5rem; margin: 0; padding: 0; list-style: none; }
 .soz-kart li { display: flex; flex-direction: column; justify-content: center; font-family: "Special Elite", "Courier New", monospace; }
 .soz-kart blockquote { margin: 0; padding-right: 1.9rem; font-family: inherit; font-size: 1.36rem; line-height: 1.55; color: inherit; text-wrap: pretty; }
 .soz-kart li p { margin: 1.1rem 0 0; font-size: 1rem; line-height: 1.45; color: var(--silik); }
-/* JavaScript varken sözler üst üste durur, kart en uzun söze göre boylanır ve söz değişince oynamaz */
-.ayrac-liste:has(.soz-kart:not(.soz-hazir)) { grid-auto-rows: auto; }
+/* JavaScript varken sözler üst üste durur, söz değişince kart oynamaz. JavaScript yoksa sözler alt alta dizilir ve kart uzar */
+.ayrac-parca.soz-kart:not(.soz-hazir) { aspect-ratio: auto; }
 .soz-hazir ol { gap: 0; }
 .soz-hazir li { grid-area: 1 / 1; visibility: hidden; opacity: 0; }
 .soz-hazir li.soz-acik { visibility: visible; opacity: 1; transition: opacity .3s ease; }
@@ -628,7 +630,7 @@ main.ayrac { max-width: 67rem; margin: 0 auto; padding: 2.5rem 1.5rem 3rem; --ka
 .soz-alt button:hover svg { transform: translateX(.2rem); }
 .soz-alt .soz-geri:hover svg { transform: translateX(-.2rem); }
 /* Görselli söz kartı: kart, o anki kitabın rengini alır. Görselin üzerine gelince (telefonda dokununca) kaynağı çıkar */
-.ayrac-parca.soz-gorselli { padding-top: 1.3rem; background: var(--zemin); border-color: transparent; color: var(--yazi-rengi); transition: background-color .3s ease; --murekkep: var(--yazi-rengi); --silik: var(--yazi-rengi); }
+.ayrac-parca.soz-gorselli { padding-block: 1.05rem .3rem; background: var(--zemin); border-color: transparent; color: var(--yazi-rengi); transition: background-color .3s ease; --murekkep: var(--yazi-rengi); --silik: var(--yazi-rengi); }
 .dark .ayrac-parca.soz-gorselli { border-color: rgba(255,255,255,.14); }
 .soz-gorselli::before { content: none; }
 .soz-gorselli li { display: grid; grid-template-columns: 38% minmax(0, 1fr); gap: 1.4rem; align-items: center; }
@@ -640,14 +642,30 @@ main.ayrac { max-width: 67rem; margin: 0 auto; padding: 2.5rem 1.5rem 3rem; --ka
 .ayrac-parca.soz-gorselli blockquote { padding-right: 1.6rem; font-size: 1.12rem; line-height: 1.5; }
 .soz-gorselli li p { margin-top: .8rem; font-size: .88rem; }
 .soz-gorselli li .soz-ceviren { margin-top: .25rem; font-size: .8rem; }
-.ayrac-parca.soz-gorselli .soz-ad { margin: 0 0 .9rem; padding-right: 3.2rem; font-family: "Source Sans 3", sans-serif; font-size: 1.05rem; line-height: 1.35; font-weight: 700; color: inherit; }
+.ayrac-parca.soz-gorselli .soz-ad { margin: 0 0 .3rem; padding-right: 3.2rem; font-family: "Source Sans 3", sans-serif; font-size: 1.05rem; line-height: 1.35; font-weight: 700; color: inherit; }
 .ayrac .soz-gorselli .soz-alt button:focus-visible { outline-color: currentColor; }
+.soz-gorselli .soz-alt { margin-top: 0; }
 .soz-gorselli .soz-alt span { white-space: nowrap; }
 .ayrac-parca.soz-gorselli .soz-uzun blockquote { font-size: 1rem; }
 .soz-gorselli .soz-paragraf { grid-template-columns: 27% minmax(0, 1fr); gap: 1.2rem; }
 .ayrac-parca.soz-gorselli .soz-paragraf blockquote { padding-right: 0; font-size: .88rem; line-height: 1.45; }
 .soz-gorselli .soz-paragraf p:not(.soz-ceviren) { margin-top: .6rem; }
-@media (max-width: 760px) { .soz-gorselli li { grid-template-columns: minmax(0, 1fr); align-content: center; gap: 1rem; } .soz-gorselli figure img { max-height: 10rem; } .ayrac-parca.soz-gorselli blockquote { padding-right: 0; font-size: 1.05rem; } .soz-gorselli .soz-paragraf { grid-template-columns: minmax(0, 1fr); gap: .8rem; } .soz-gorselli .soz-paragraf figure img { max-height: 7rem; } }
-.ayrac .soz-alt button:focus-visible { outline-color: #1d4ed8; outline-offset: 0; }
 @media (max-width: 760px) { .ayrac-parca.soz-kart blockquote { font-size: 1.22rem; } }
+/* Dar kartta yazı kartın eniyle birlikte küçülüp büyür, böylece aynı metin her telefonda sığar */
+@media (max-width: 560px), (min-width: 761px) and (max-width: 1071px) {
+  .ayrac-parca:not(.soz-kart) .ayrac-metin { font-size: min(1rem, 5.3cqi); line-height: 1.6; }
+  .ayrac-parca:not(.soz-kart) h2 { font-size: min(1.4rem, 7.4cqi); }
+  .ayrac-parca .ayrac-eser img { width: min(8rem, 42cqi); }
+  .ayrac-parca.soz-kart:not(.soz-gorselli) blockquote { font-size: min(1.22rem, 6.4cqi); }
+  .ayrac-parca.soz-gorselli .soz-ad { font-size: 5.6cqi; margin-bottom: 0; }
+  .soz-gorselli :is(li, .soz-paragraf) { grid-template-columns: minmax(0, 1fr); align-content: center; gap: 2.8cqi; }
+  .soz-gorselli figure img { max-height: 26cqi; }
+  .soz-gorselli .soz-paragraf figure img { max-height: 22cqi; }
+  .ayrac-parca.soz-gorselli blockquote { padding-right: 0; font-size: 5.4cqi; }
+  .ayrac-parca.soz-gorselli .soz-uzun blockquote { font-size: 5cqi; }
+  .ayrac-parca.soz-gorselli .soz-paragraf blockquote { font-size: 4.65cqi; }
+  .soz-gorselli li p { margin-top: 2.6cqi; font-size: 4.5cqi; }
+  .soz-gorselli li .soz-ceviren { font-size: 4.1cqi; }
+}
+.ayrac .soz-alt button:focus-visible { outline-color: #1d4ed8; outline-offset: 0; }
 @media (prefers-reduced-motion: reduce) { .soz-kart * { transition: none !important; } }
