@@ -9,9 +9,9 @@ KAPAK = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "assets",
 L = {"tr": dict(makale="Makale", konusma="Konuşma", bildiri="Bildiri", bolum="Kitap Bölümü", editorluk="Editörlük", ceviri="Çeviri", tez="Tez", on="/yayinlar/"),
      "en": dict(makale="Article", konusma="Talk", bildiri="Conference Paper", bolum="Book Chapter", editorluk="Editorial Work", ceviri="Translation", tez="Thesis", on="/en/publications/")}
 TUR = {"klu-ansiklopedi-maddeleri": dict(tr="Ansiklopedi Maddeleri", en="Encyclopedia Entries")}
-SECIM = ["wmde-omelas", "p4c-ile-dusunen-siniflar", "elestirel-teori-zorunlu-goc",
-         "marcuse-mefisto", "bauer-marx-emancipation", "rousseau-ozgurlugun-boyutlari",
-         "normative-reconstruction-freedom", "yapay-zeka-etik-felsefe", "social-media-democracy-technology"]
+SECIM = ["wmde-omelas", "p4c-ile-dusunen-siniflar", "marcuse-mefisto",
+         "normative-reconstruction-freedom", "yapay-zeka-etik-felsefe", "social-media-democracy-technology",
+         "elestirel-teori-zorunlu-goc", "bauer-marx-emancipation", "rousseau-ozgurlugun-boyutlari"]
 
 AYRAC_ILK = ["aristoteles-okulu", "ilk-satirlar-omelas"]
 
