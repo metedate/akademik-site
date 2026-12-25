@@ -17,13 +17,36 @@
   }
  },
  {
-  "id": "ilk-satirlar-2",
+  "id": "ilk-satirlar-3",
   "tarih": "2026-12-25",
   "tur": "soz",
   "tr": {
    "baslik": "Ünlü Kitapların İlk Satırları",
    "gorsel_kaynak": "Kaynak: Scribendi",
    "sozler": [
+    [
+     "Yaz şenliği, deniz kıyısındaki parlak kuleli Omelas kentine kırlangıçları havalandıran çan sesleriyle geldi. Limanda salınan teknelerde bayraklar dalgalanıyordu. Kırmızı damlı evler ve resimlerle süslü duvarlar arasındaki sokaklarda (…) geçit alayları yürüyordu.",
+     "Ursula K. Le Guin",
+     "Omelas’ı Bırakıp Gidenler, 1973",
+     {
+      "gorsel": "ilk-cumle-omelas.png",
+      "zemin": "#5f4778",
+      "yazi": "#ffffff",
+      "cizim": true,
+      "ceviren": "Çeviren: Ümit Altuğ, Ayrıntı Yayınları"
+     }
+    ],
+    [
+     "Pırıl pırıl, soğuk bir nisan günüydü; saatler on üçü vuruyordu. Dondurucu rüzgârdan korunmak için çenesini göğsüne gömmüş olan Winston Smith, bir toz burgacının da kendisiyle birlikte içeri dalmasını önleyecek kadar hızlı olmasa da, Zafer Konutları’nın cam kapılarından çabucak içeri süzüldü.",
+     "George Orwell",
+     "Bin Dokuz Yüz Seksen Dört, 1949",
+     {
+      "gorsel": "ilk-cumle-1984.png",
+      "zemin": "#bb3e38",
+      "yazi": "#ffffff",
+      "ceviren": "Çeviren: Celâl Üster, Can Yayınları"
+     }
+    ],
     [
      "Zamanların en iyisiydi… En kötüsü de. Akıl çağıydı, budalalık çağı da. İnanç çağıydı aynı zamanda, ama inkâr çağıydı da. Bir taraftan aydınlık, bir taraftan da karanlık bir mevsim yaşanıyordu. Umudun baharıydı, yeisin kışı…",
      "Charles Dickens",
@@ -36,103 +59,25 @@
      }
     ],
     [
-     "Yakmak bir zevkti. Bir şeylerin yendiğini görmek, karardığını ve değiştirildiğini görmek özel bir zevkti.",
-     "Ray Bradbury",
-     "Fahrenheit 451, 1953",
+     "Topraktaki bir oyukta bir hobbit yaşardı. Solucan kuyruklarıyla ve sulu çamur kokusuyla dolu, iğrenç, pis, ıslak bir oyuk değil, oturacak veya yemek yiyecek bir yeri olmayan kuru, çıplak, kumlu bir oyuk da değil: Bir hobbit kovuğuydu ve bu da konfor demekti.",
+     "J. R. R. Tolkien",
+     "Hobbit, 1937",
      {
-      "gorsel": "ilk-cumle-fahrenheit-451.png",
-      "zemin": "#644644",
+      "gorsel": "ilk-cumle-hobbit.png",
+      "zemin": "#8f5b34",
       "yazi": "#ffffff",
-      "ceviren": "Çeviren: Dost Körpe, İthaki Yayınları"
+      "ceviren": "Çeviren: Gamze Sarı, İthaki Yayınları"
      }
     ],
     [
-     "Uzaktaki gemiler her erkeğin dileğini taşır. Kimilerininki gelgitle limana girer. Kimilerininki ise hep ufukta yol alır, gözden hiç kaybolmaz ama karaya da yanaşmaz. Sonunda bakan kişi vazgeçip gözlerini çevirir, hayalleri Zaman’ın alayları altında ölüp gitmiştir. Erkeklerin hayatı budur.",
-     "Zora Neale Hurston",
-     "Tanrıya Bakıyorlardı, 1937",
+     "“Babam o baltayla nereye gidiyor?” dedi Fern annesine, kahvaltı sofrasını kurarlarken. “Domuz ahırına,” diye cevap verdi Bayan Arable. “Dün gece yavrular doğdu.” “Baltaya ne gerek var, anlamıyorum,” dedi sekiz yaşındaki Fern. “Yavrulardan biri çok cılız,” dedi annesi. “Ufacık, güçsüz bir şey, ondan hayır gelmez.”",
+     "E. B. White",
+     "Charlotte’un Sevgi Ağı, 1952",
      {
-      "gorsel": "ilk-cumle-tanriya-bakiyorlardi.png",
-      "zemin": "#dfbf58",
+      "gorsel": "ilk-cumle-charlotte.png",
+      "zemin": "#e5a8a8",
       "yazi": "#1b1713",
-      "ceviren": "J. B. Lippincott"
-     }
-    ],
-    [
-     "Ilium, New York, üç kısma bölünmüştür. Kuzeybatıda müdürler, mühendisler, devlet memurları ve birkaç profesyonel kişi yaşar; kuzeydoğuda makineler bulunur; güneyde, Iroquois Nehri’nin karşı yakasındaysa, yerel olarak Yurt adıyla tanınan bölge vardır; halkın çoğunluğu burada yaşar.",
-     "Kurt Vonnegut",
-     "Otomatik Piyano, 1952",
-     {
-      "gorsel": "ilk-cumle-otomatik-piyano.png",
-      "zemin": "#6b2434",
-      "yazi": "#ffffff",
-      "cizim": true,
-      "ceviren": "Çeviren: İrma Dolanoğlu-Çimen, Metis Yayınları"
-     }
-    ],
-    [
-     "Alice nehrin kıyısında, ablasıyla birlikte yapacak hiçbir şey olmadan oturmaktan sıkılmaya başlamıştı: (…) kitapta hiç resim ve konuşma göremeyince, “İçinde resim ve konuşma olmayan bir kitap ne işe yarar ki?” diye düşündü.",
-     "Lewis Carroll",
-     "Alice Harikalar Diyarında, 1865",
-     {
-      "gorsel": "ilk-cumle-alice.png",
-      "zemin": "#72bfdd",
-      "yazi": "#1b1713",
-      "ceviren": "Çeviren: Sinan Ezber, İş Bankası Kültür Yayınları"
-     }
-    ],
-    [
-     "Anlatacaklarımı gerçekten dinleyecekseniz, herhalde önce nerede doğduğumu, rezil çocukluğumun nasıl geçtiğini, ben doğmadan önce annemle babamın nasıl tanıştıklarını, tüm o David Copperfield zırvalıklarını filan da bilmek istersiniz, ama ben pek anlatmak istemiyorum.",
-     "J. D. Salinger",
-     "Çavdar Tarlasında Çocuklar, 1951",
-     {
-      "gorsel": "ilk-cumle-cavdar.png",
-      "zemin": "#f6efe0",
-      "yazi": "#1b1713",
-      "ceviren": "Çeviren: Coşkun Yerli, Yapı Kredi Yayınları"
-     }
-    ],
-    [
-     "Kuraklık başlayalı on milyon yıl kadar olmuş, korkunç sürüngenlerin dönemi henüz sona ermişti. Burada bir gün Afrika olarak anılacak olan Ekvator’da, varolma savaşı vahşetin yeni bir doruğuna ulaşmış, ancak ortaya bir galip çıkmamıştı henüz.",
-     "Arthur C. Clarke",
-     "2001: Bir Uzay Efsanesi, 1968",
-     {
-      "gorsel": "ilk-cumle-2001.png",
-      "zemin": "#2c3135",
-      "yazi": "#ffffff",
-      "ceviren": "Çeviren: Oya İşeri ve Ardan Tüzünsoy, İthaki Yayınları"
-     }
-    ],
-    [
-     "Yakın zamanda yargıçlıktan emekli olan Bay Wargrave sigara içilebilen birinci mevki kompartimanın köşesinde oturmuş, bir yandan purosunu tüttürürken bir yandan da ilgiyle The Times gazetesinin politik haberler bölümünü okuyordu.",
-     "Agatha Christie",
-     "On Kişiydiler, 1939",
-     {
-      "gorsel": "ilk-cumle-on-kisiydiler.png",
-      "zemin": "#958586",
-      "yazi": "#1b1713",
-      "ceviren": "Çeviren: Çiğdem Öztekin, Altın Kitaplar"
-     }
-    ],
-    [
-     "Yedi fersahlık çizme ve görünmezlik pelerini gibi şeylerin sahiden var olduğu Ingary ülkesinde üç kız kardeşin en büyüğü olarak doğmak büyük talihsizliktir. Üçünüz de kısmetinizi aramaya çıkarsanız, ilk olarak ve en kötü şekilde senin kaybedeceğini herkes bilir.",
-     "Diana Wynne Jones",
-     "Yürüyen Şato, 1986",
-     {
-      "gorsel": "ilk-cumle-yuruyen-sato.png",
-      "zemin": "#ddd9bb",
-      "yazi": "#1b1713",
-      "ceviren": "Çeviren: Bülent O. Doğan, İthaki Yayınları"
-     }
-    ],
-    [
-     "Galaksinin Batı Sarmal Kolu’nun bir ucunda, haritası bile çıkarılmamış ücra bir köşede, gözlerden uzak, küçük ve sarı bir güneş vardır. Bu güneşin yörüngesinde, kabaca yüz kırk sekiz milyon kilometre uzağında, tamamıyla önemsiz ve mavi-yeşil renkli, küçük bir gezegen döner.",
-     "Douglas Adams",
-     "Otostopçunun Galaksi Rehberi, 1979",
-     {
-      "gorsel": "ilk-cumle-otostopcu.png",
-      "zemin": "#26304a",
-      "yazi": "#ffffff",
-      "ceviren": "Çeviren: Nil Alt, Alfa Yayınları"
+      "ceviren": "Harper & Brothers"
      }
     ],
     [
@@ -147,14 +92,275 @@
      }
     ],
     [
-     "Tom Sawyer’ın Maceraları isimli kitabı okumadıysanız beni bilmezsiniz, ama önemi yok. O kitap Bay Mark Twain tarafından yazıldı ve kendisi çoğunlukla sahici şeyler anlattı. Olayları eğip büktüğü de oldu olmasına, ama genel olarak doğruları söyledi.",
-     "Mark Twain",
-     "Huckleberry Finn’in Maceraları, 1884",
+     "Ağabeyim Jem on üç yaşındayken, kolu dirseğinden çok kötü kırılmıştı. İyileşip de bir daha asla futbol oynayamayacağı korkusu yatıştıktan sonra sakatlığını neredeyse unuttu. Sol kolu, sağından bir parça kısa kalmıştı.",
+     "Harper Lee",
+     "Bülbülü Öldürmek, 1960",
      {
-      "gorsel": "ilk-cumle-huckleberry-finn.png",
-      "zemin": "#29313c",
+      "gorsel": "ilk-cumle-bulbul.png",
+      "zemin": "#fcfae5",
+      "yazi": "#1b1713",
+      "ceviren": "Çeviren: Özay Süsoy, Altın Kitaplar"
+     }
+    ],
+    [
+     "Hikayenin buraya kadar olan kısmı: İşin başında Evren yaratıldı. Bu, pek çok kişiyi çok kızdırdı ve genellikle kötü bir adım olarak değerlendirildi.",
+     "Douglas Adams",
+     "Evrenin Sonundaki Restoran, 1980",
+     {
+      "gorsel": "ilk-cumle-restoran.png",
+      "zemin": "#262a40",
       "yazi": "#ffffff",
-      "ceviren": "Çeviren: Büşra Balcan, İletişim Yayınları"
+      "ceviren": "Çeviren: İrem Kutluk, Sarmal Yayınevi"
+     }
+    ],
+    [
+     "Yakın zamanda yargıçlıktan emekli olan Bay Wargrave sigara içilebilen birinci mevki kompartimanın köşesinde oturmuş, bir yandan purosunu tüttürürken bir yandan da ilgiyle The Times gazetesinin politik haberler bölümünü okuyordu.",
+     "Agatha Christie",
+     "On Kişiydiler, 1939",
+     {
+      "gorsel": "ilk-cumle-on-kisiydiler.png",
+      "zemin": "#958586",
+      "yazi": "#1b1713",
+      "ceviren": "Çeviren: Çiğdem Öztekin, Altın Kitaplar"
+     }
+    ],
+    [
+     "Biri dışında, bütün çocuklar büyür. Büyüyeceklerini de çok geçmeden öğrenirler. Wendy de bunu şöyle öğrenmişti: İki yaşındayken bir gün bahçede oynuyordu, bir çiçek daha koparıp çiçekle birlikte annesine koştu.",
+     "J. M. Barrie",
+     "Peter Pan, 1911",
+     {
+      "gorsel": "ilk-cumle-peter-pan.png",
+      "zemin": "#5fa84f",
+      "yazi": "#0d1f0a",
+      "ceviren": "Çeviren: Derya Atakan, Bordo Siyah"
+     }
+    ],
+    [
+     "İlaçlar etkisini göstermeye başladığında, çölün bir ucu olan Barstow’da bir yerlerdeydik. “Biraz başım dönüyor, sanırım sen kullanmalısın,” dediğimi hatırlar gibiyim. Ve sonra aniden etrafımızı korkunç bir gürültü sardı.",
+     "Hunter S. Thompson",
+     "Las Vegas’ta Korku ve Nefret, 1971",
+     {
+      "gorsel": "ilk-cumle-las-vegas.png",
+      "zemin": "#1d1b3c",
+      "yazi": "#ffffff",
+      "ceviren": "Çeviren: Nur Kasapoğlu, Stüdyo İmge"
+     }
+    ]
+   ]
+  },
+  "en": {
+   "baslik": "Opening Lines of Famous Books",
+   "gorsel_kaynak": "Source: Scribendi",
+   "sozler": [
+    [
+     "With a clamor of bells that set the swallows soaring, the Festival of Summer came to the city Omelas, bright-towered by the sea. The rigging of the boats in harbor sparkled with flags. In the streets between houses with red roofs and painted walls (…) processions moved.",
+     "Ursula K. Le Guin",
+     "The Ones Who Walk Away from Omelas, 1973",
+     {
+      "gorsel": "ilk-cumle-omelas.png",
+      "zemin": "#5f4778",
+      "yazi": "#ffffff",
+      "cizim": true
+     }
+    ],
+    [
+     "It was a bright cold day in April, and the clocks were striking thirteen. Winston Smith, his chin nuzzled into his breast in an effort to escape the vile wind, slipped quickly through the glass doors of Victory Mansions, though not quickly enough to prevent a swirl of gritty dust from entering along with him.",
+     "George Orwell",
+     "Nineteen Eighty-Four, 1949",
+     {
+      "gorsel": "ilk-cumle-1984.png",
+      "zemin": "#bb3e38",
+      "yazi": "#ffffff"
+     }
+    ],
+    [
+     "It was the best of times, it was the worst of times, it was the age of wisdom, it was the age of foolishness, it was the epoch of belief, it was the epoch of incredulity, it was the season of Light, it was the season of Darkness, it was the spring of hope, it was the winter of despair…",
+     "Charles Dickens",
+     "A Tale of Two Cities, 1859",
+     {
+      "gorsel": "ilk-cumle-iki-sehrin-hikayesi.png",
+      "zemin": "#185ea1",
+      "yazi": "#ffffff"
+     }
+    ],
+    [
+     "In a hole in the ground there lived a hobbit. Not a nasty, dirty, wet hole, filled with the ends of worms and an oozy smell, nor yet a dry, bare, sandy hole with nothing in it to sit down on or to eat: it was a hobbit-hole, and that means comfort.",
+     "J. R. R. Tolkien",
+     "The Hobbit, 1937",
+     {
+      "gorsel": "ilk-cumle-hobbit.png",
+      "zemin": "#8f5b34",
+      "yazi": "#ffffff"
+     }
+    ],
+    [
+     "“Where’s Papa going with that ax?” said Fern to her mother as they were setting the table for breakfast. “Out to the hoghouse,” replied Mrs. Arable. “Some pigs were born last night.”",
+     "E. B. White",
+     "Charlotte’s Web, 1952",
+     {
+      "gorsel": "ilk-cumle-charlotte.png",
+      "zemin": "#e5a8a8",
+      "yazi": "#1b1713"
+     }
+    ],
+    [
+     "The stranger came early in February, one wintry day, through a biting wind and a driving snow, the last snowfall of the year, over the down, walking as it seemed from Bramblehurst railway station, and carrying a little black portmanteau in his thickly gloved hand.",
+     "H. G. Wells",
+     "The Invisible Man, 1897",
+     {
+      "gorsel": "ilk-cumle-gorunmez-adam.png",
+      "zemin": "#d59845",
+      "yazi": "#1b1713"
+     }
+    ],
+    [
+     "When he was nearly thirteen, my brother Jem got his arm badly broken at the elbow. When it healed, and Jem’s fears of never being able to play football were assuaged, he was seldom self-conscious about his injury. His left arm was somewhat shorter than his right…",
+     "Harper Lee",
+     "To Kill a Mockingbird, 1960",
+     {
+      "gorsel": "ilk-cumle-bulbul.png",
+      "zemin": "#fcfae5",
+      "yazi": "#1b1713"
+     }
+    ],
+    [
+     "The story so far: In the beginning the Universe was created. This has made a lot of people very angry and been widely regarded as a bad move.",
+     "Douglas Adams",
+     "The Restaurant at the End of the Universe, 1980",
+     {
+      "gorsel": "ilk-cumle-restoran.png",
+      "zemin": "#262a40",
+      "yazi": "#ffffff"
+     }
+    ],
+    [
+     "In the corner of a first-class smoking carriage, Mr. Justice Wargrave, lately retired from the bench, puffed at a cigar and ran an interested eye through the political news in The Times.",
+     "Agatha Christie",
+     "And Then There Were None, 1939",
+     {
+      "gorsel": "ilk-cumle-on-kisiydiler.png",
+      "zemin": "#958586",
+      "yazi": "#1b1713"
+     }
+    ],
+    [
+     "All children, except one, grow up. They soon know that they will grow up, and the way Wendy knew was this. One day when she was two years old she was playing in a garden, and she plucked another flower and ran with it to her mother.",
+     "J. M. Barrie",
+     "Peter and Wendy, 1911",
+     {
+      "gorsel": "ilk-cumle-peter-pan.png",
+      "zemin": "#5fa84f",
+      "yazi": "#0d1f0a"
+     }
+    ],
+    [
+     "We were somewhere around Barstow on the edge of the desert when the drugs began to take hold. I remember saying something like “I feel a bit lightheaded; maybe you should drive…” And suddenly there was a terrible roar all around us…",
+     "Hunter S. Thompson",
+     "Fear and Loathing in Las Vegas, 1971",
+     {
+      "gorsel": "ilk-cumle-las-vegas.png",
+      "zemin": "#1d1b3c",
+      "yazi": "#ffffff"
+     }
+    ]
+   ]
+  }
+ },
+ {
+  "id": "ilk-satirlar-2",
+  "tarih": "2026-12-25",
+  "tur": "soz",
+  "tr": {
+   "baslik": "Ünlü Kitapların İlk Satırları",
+   "gorsel_kaynak": "Kaynak: Scribendi",
+   "sozler": [
+    [
+     "Ilium, New York, üç kısma bölünmüştür. Kuzeybatıda müdürler, mühendisler, devlet memurları ve birkaç profesyonel kişi yaşar; kuzeydoğuda makineler bulunur; güneyde, Iroquois Nehri’nin karşı yakasındaysa, yerel olarak Yurt adıyla tanınan bölge vardır; halkın çoğunluğu burada yaşar.",
+     "Kurt Vonnegut",
+     "Otomatik Piyano, 1952",
+     {
+      "gorsel": "ilk-cumle-otomatik-piyano.png",
+      "zemin": "#6b2434",
+      "yazi": "#ffffff",
+      "cizim": true,
+      "ceviren": "Çeviren: İrma Dolanoğlu-Çimen, Metis Yayınları"
+     }
+    ],
+    [
+     "Yakmak bir zevkti. Bir şeylerin yendiğini görmek, karardığını ve değiştirildiğini görmek özel bir zevkti.",
+     "Ray Bradbury",
+     "Fahrenheit 451, 1953",
+     {
+      "gorsel": "ilk-cumle-fahrenheit-451.png",
+      "zemin": "#644644",
+      "yazi": "#ffffff",
+      "ceviren": "Çeviren: Dost Körpe, İthaki Yayınları"
+     }
+    ],
+    [
+     "Bütün mutlu aileler birbirine benzer, her mutsuz ailenin mutsuzluğu kendine göredir. Oblonskiylerin evinde işler karışmıştı. Evin hanımı, eskiden evlerinde çalışan Fransız mürebbiyeyle kocasının ilişkisi olduğunu öğrenmiş ve artık onunla aynı evde yaşayamayacağını bildirmişti.",
+     "Lev Tolstoy",
+     "Anna Karenina, 1877",
+     {
+      "gorsel": "ilk-cumle-anna-karenina.png",
+      "zemin": "#edeae5",
+      "yazi": "#33291f",
+      "ceviren": "Çeviren: Ayşe Hacıhasanoğlu, İş Bankası Kültür Yayınları"
+     }
+    ],
+    [
+     "Alice nehrin kıyısında, ablasıyla birlikte yapacak hiçbir şey olmadan oturmaktan sıkılmaya başlamıştı: (…) kitapta hiç resim ve konuşma göremeyince, “İçinde resim ve konuşma olmayan bir kitap ne işe yarar ki?” diye düşündü.",
+     "Lewis Carroll",
+     "Alice Harikalar Diyarında, 1865",
+     {
+      "gorsel": "ilk-cumle-alice.png",
+      "zemin": "#72bfdd",
+      "yazi": "#1b1713",
+      "ceviren": "Çeviren: Sinan Ezber, İş Bankası Kültür Yayınları"
+     }
+    ],
+    [
+     "Kasabada hâlâ o dev incinin öyküsü anlatılır; nasıl bulunmuş, nasıl kaybolmuş… Balıkçı Kino’yu da anlatırlar sonra, karısı Juana’yı ve bebekleri Coyotito’yu da.",
+     "John Steinbeck",
+     "İnci, 1947",
+     {
+      "gorsel": "ilk-cumle-inci.png",
+      "zemin": "#45989c",
+      "yazi": "#1b1713",
+      "ceviren": "Çeviren: Ayşegül Çetin, İletişim Yayınları"
+     }
+    ],
+    [
+     "Kuraklık başlayalı on milyon yıl kadar olmuş, korkunç sürüngenlerin dönemi henüz sona ermişti. Burada bir gün Afrika olarak anılacak olan Ekvator’da, varolma savaşı vahşetin yeni bir doruğuna ulaşmış, ancak ortaya bir galip çıkmamıştı henüz.",
+     "Arthur C. Clarke",
+     "2001: Bir Uzay Efsanesi, 1968",
+     {
+      "gorsel": "ilk-cumle-2001.png",
+      "zemin": "#2c3135",
+      "yazi": "#ffffff",
+      "ceviren": "Çeviren: Oya İşeri ve Ardan Tüzünsoy, İthaki Yayınları"
+     }
+    ],
+    [
+     "İlk görüşte aşktı. Yossarian papazı görür görmez, ona çılgınlar gibi âşık oldu. Yossarian hastanede yatıyordu. Karaciğerindeki ağrı, sarılık için beklenenden birazcık azdı. Hastalığın tam olarak sarılık olmaması doktorların kafasını karıştırıyordu.",
+     "Joseph Heller",
+     "Madde 22, 1961",
+     {
+      "gorsel": "ilk-cumle-madde-22.png",
+      "zemin": "#525c44",
+      "yazi": "#ffffff",
+      "ceviren": "Çeviren: Niran Elçi, İthaki Yayınları"
+     }
+    ],
+    [
+     "Dünyaca kabul edilmiş bir gerçektir, hali vakti yerinde olan her bekâr erkeğin mutlaka bir eşe ihtiyacı vardır. Böyle bir erkek yeni bir muhite ilk adımını atarken ne hissediyor, ne düşünüyor, kimse bilmez…",
+     "Jane Austen",
+     "Gurur ve Önyargı, 1813",
+     {
+      "gorsel": "ilk-cumle-gurur-ve-onyargi.png",
+      "zemin": "#27475c",
+      "yazi": "#ffffff",
+      "ceviren": "Çeviren: Hamdi Koç, İş Bankası Kültür Yayınları"
      }
     ],
     [
@@ -169,14 +375,14 @@
      }
     ],
     [
-     "İlaçlar etkisini göstermeye başladığında, çölün bir ucu olan Barstow’da bir yerlerdeydik. “Biraz başım dönüyor, sanırım sen kullanmalısın,” dediğimi hatırlar gibiyim. Ve sonra aniden etrafımızı korkunç bir gürültü sardı.",
-     "Hunter S. Thompson",
-     "Las Vegas’ta Korku ve Nefret, 1971",
+     "Bir zamanlar, isimleri Peter, Susan, Edmund ve Lucy olan dört çocuk vardı. Bu hikâye, savaş sırasında hava saldırıları yüzünden Londra’dan uzağa gönderildiklerinde, onların başına gelen bir şey hakkındadır.",
+     "C. S. Lewis",
+     "Aslan, Cadı ve Dolap, 1950",
      {
-      "gorsel": "ilk-cumle-las-vegas.png",
-      "zemin": "#1d1b3c",
-      "yazi": "#ffffff",
-      "ceviren": "Çeviren: Nur Kasapoğlu, Stüdyo İmge"
+      "gorsel": "ilk-cumle-narnia.png",
+      "zemin": "#e7c68f",
+      "yazi": "#35220f",
+      "ceviren": "Çeviren: Müfit Balabanlılar, Doğan Yayınları"
      }
     ],
     [
@@ -197,13 +403,14 @@
    "gorsel_kaynak": "Source: Scribendi",
    "sozler": [
     [
-     "It was the best of times, it was the worst of times, it was the age of wisdom, it was the age of foolishness, it was the epoch of belief, it was the epoch of incredulity, it was the season of Light, it was the season of Darkness, it was the spring of hope, it was the winter of despair…",
-     "Charles Dickens",
-     "A Tale of Two Cities, 1859",
+     "Ilium, New York, is divided into three parts. In the northwest are the managers and engineers and civil servants and a few professional people; in the northeast are the machines; and in the south, across the Iroquois River, is the area known locally as Homestead, where almost all of the people live.",
+     "Kurt Vonnegut",
+     "Player Piano, 1952",
      {
-      "gorsel": "ilk-cumle-iki-sehrin-hikayesi.png",
-      "zemin": "#185ea1",
-      "yazi": "#ffffff"
+      "gorsel": "ilk-cumle-otomatik-piyano.png",
+      "zemin": "#6b2434",
+      "yazi": "#ffffff",
+      "cizim": true
      }
     ],
     [
@@ -217,24 +424,14 @@
      }
     ],
     [
-     "Ships at a distance have every man’s wish on board. For some they come in with the tide. For others they sail forever on the horizon, never out of sight…",
-     "Zora Neale Hurston",
-     "Their Eyes Were Watching God, 1937",
+     "Happy families are all alike; every unhappy family is unhappy in its own way. Everything was in confusion in the Oblonskys’ house.",
+     "Lev Tolstoy",
+     "Anna Karenina, 1877",
      {
-      "gorsel": "ilk-cumle-tanriya-bakiyorlardi.png",
-      "zemin": "#dfbf58",
-      "yazi": "#1b1713"
-     }
-    ],
-    [
-     "Ilium, New York, is divided into three parts. In the northwest are the managers and engineers and civil servants and a few professional people; in the northeast are the machines; and in the south, across the Iroquois River, is the area known locally as Homestead, where almost all of the people live.",
-     "Kurt Vonnegut",
-     "Player Piano, 1952",
-     {
-      "gorsel": "ilk-cumle-otomatik-piyano.png",
-      "zemin": "#6b2434",
-      "yazi": "#ffffff",
-      "cizim": true
+      "gorsel": "ilk-cumle-anna-karenina.png",
+      "zemin": "#edeae5",
+      "yazi": "#33291f",
+      "ceviren": "Translated by Constance Garnett"
      }
     ],
     [
@@ -248,12 +445,12 @@
      }
     ],
     [
-     "If you really want to hear about it, the first thing you’ll probably want to know is where I was born, and what my lousy childhood was like, and how my parents were occupied and all before they had me, and all that David Copperfield kind of crap, but I don’t feel like going into it, if you want to know the truth.",
-     "J. D. Salinger",
-     "The Catcher in the Rye, 1951",
+     "In the town they tell the story of the great pearl—how it was found and how it was lost again. They tell of Kino, the fisherman, and of his wife, Juana, and of the baby, Coyotito.",
+     "John Steinbeck",
+     "The Pearl, 1947",
      {
-      "gorsel": "ilk-cumle-cavdar.png",
-      "zemin": "#f6efe0",
+      "gorsel": "ilk-cumle-inci.png",
+      "zemin": "#45989c",
       "yazi": "#1b1713"
      }
     ],
@@ -268,52 +465,22 @@
      }
     ],
     [
-     "In the corner of a first-class smoking carriage, Mr. Justice Wargrave, lately retired from the bench, puffed at a cigar and ran an interested eye through the political news in The Times.",
-     "Agatha Christie",
-     "And Then There Were None, 1939",
+     "It was love at first sight. The first time Yossarian saw the chaplain he fell madly in love with him. Yossarian was in the hospital with a pain in his liver that fell just short of being jaundice. The doctors were puzzled by the fact that it wasn’t quite jaundice.",
+     "Joseph Heller",
+     "Catch-22, 1961",
      {
-      "gorsel": "ilk-cumle-on-kisiydiler.png",
-      "zemin": "#958586",
-      "yazi": "#1b1713"
-     }
-    ],
-    [
-     "In the land of Ingary, where such things as seven-league boots and cloaks of invisibility really exist, it is quite a misfortune to be born the eldest of three. Everyone knows you are the one who will fail first, and worst, if the three of you set out to seek your fortunes.",
-     "Diana Wynne Jones",
-     "Howl’s Moving Castle, 1986",
-     {
-      "gorsel": "ilk-cumle-yuruyen-sato.png",
-      "zemin": "#ddd9bb",
-      "yazi": "#1b1713"
-     }
-    ],
-    [
-     "Far out in the uncharted backwaters of the unfashionable end of the Western Spiral arm of the Galaxy lies a small unregarded yellow sun. Orbiting this at a distance of roughly ninety-two million miles is an utterly insignificant little blue-green planet.",
-     "Douglas Adams",
-     "The Hitchhiker’s Guide to the Galaxy, 1979",
-     {
-      "gorsel": "ilk-cumle-otostopcu.png",
-      "zemin": "#26304a",
+      "gorsel": "ilk-cumle-madde-22.png",
+      "zemin": "#525c44",
       "yazi": "#ffffff"
      }
     ],
     [
-     "The stranger came early in February, one wintry day, through a biting wind and a driving snow, the last snowfall of the year, over the down, walking as it seemed from Bramblehurst railway station, and carrying a little black portmanteau in his thickly gloved hand.",
-     "H. G. Wells",
-     "The Invisible Man, 1897",
+     "It is a truth universally acknowledged, that a single man in possession of a good fortune, must be in want of a wife. However little known the feelings or views of such a man may be on his first entering a neighbourhood, this truth is so well fixed in the minds of the surrounding families, that he is considered as the rightful property of some one or other of their daughters.",
+     "Jane Austen",
+     "Pride and Prejudice, 1813",
      {
-      "gorsel": "ilk-cumle-gorunmez-adam.png",
-      "zemin": "#d59845",
-      "yazi": "#1b1713"
-     }
-    ],
-    [
-     "You don’t know about me without you have read a book by the name of The Adventures of Tom Sawyer; but that ain’t no matter. That book was made by Mr. Mark Twain, and he told the truth, mainly. There was things which he stretched, but mainly he told the truth.",
-     "Mark Twain",
-     "Adventures of Huckleberry Finn, 1884",
-     {
-      "gorsel": "ilk-cumle-huckleberry-finn.png",
-      "zemin": "#29313c",
+      "gorsel": "ilk-cumle-gurur-ve-onyargi.png",
+      "zemin": "#27475c",
       "yazi": "#ffffff"
      }
     ],
@@ -328,13 +495,13 @@
      }
     ],
     [
-     "We were somewhere around Barstow on the edge of the desert when the drugs began to take hold. I remember saying something like “I feel a bit lightheaded; maybe you should drive…” And suddenly there was a terrible roar all around us…",
-     "Hunter S. Thompson",
-     "Fear and Loathing in Las Vegas, 1971",
+     "Once there were four children whose names were Peter, Susan, Edmund and Lucy. This story is about something that happened to them when they were sent away from London during the war because of the air-raids.",
+     "C. S. Lewis",
+     "The Lion, the Witch and the Wardrobe, 1950",
      {
-      "gorsel": "ilk-cumle-las-vegas.png",
-      "zemin": "#1d1b3c",
-      "yazi": "#ffffff"
+      "gorsel": "ilk-cumle-narnia.png",
+      "zemin": "#e7c68f",
+      "yazi": "#35220f"
      }
     ],
     [
@@ -359,25 +526,15 @@
    "gorsel_kaynak": "Kaynak: Scribendi",
    "sozler": [
     [
-     "Bütün mutlu aileler birbirine benzer, her mutsuz ailenin mutsuzluğu kendine göredir. Oblonskiylerin evinde işler karışmıştı. Evin hanımı, eskiden evlerinde çalışan Fransız mürebbiyeyle kocasının ilişkisi olduğunu öğrenmiş ve artık onunla aynı evde yaşayamayacağını bildirmişti.",
-     "Lev Tolstoy",
-     "Anna Karenina, 1877",
+     "Hint köyünün ötesinde, ıssız bir sahilde taze ayak izlerine rastladım. Çürümüş yosunların, denizcevizlerinin ve bambuların arasındaki izler beni sahiplerine (…) bir Beyaz adama götürdü (…) İşte, Londra asilzadelerinin cerrahı Dr. Henry Goose’la tanışmam böyle oldu.",
+     "David Mitchell",
+     "Bulut Atlası, 2004",
      {
-      "gorsel": "ilk-cumle-anna-karenina.png",
-      "zemin": "#edeae5",
-      "yazi": "#33291f",
-      "ceviren": "Çeviren: Ayşe Hacıhasanoğlu, İş Bankası Kültür Yayınları"
-     }
-    ],
-    [
-     "Pırıl pırıl, soğuk bir nisan günüydü; saatler on üçü vuruyordu. Dondurucu rüzgârdan korunmak için çenesini göğsüne gömmüş olan Winston Smith, bir toz burgacının da kendisiyle birlikte içeri dalmasını önleyecek kadar hızlı olmasa da, Zafer Konutları’nın cam kapılarından çabucak içeri süzüldü.",
-     "George Orwell",
-     "Bin Dokuz Yüz Seksen Dört, 1949",
-     {
-      "gorsel": "ilk-cumle-1984.png",
-      "zemin": "#bb3e38",
+      "gorsel": "ilk-cumle-bulut-atlasi.png",
+      "zemin": "#2f4a73",
       "yazi": "#ffffff",
-      "ceviren": "Çeviren: Celâl Üster, Can Yayınları"
+      "cizim": true,
+      "ceviren": "Çeviren: Bilge Gündüz, Doğan Kitap"
      }
     ],
     [
@@ -392,114 +549,14 @@
      }
     ],
     [
-     "Hint köyünün ötesinde, ıssız bir sahilde taze ayak izlerine rastladım. Çürümüş yosunların, denizcevizlerinin ve bambuların arasındaki izler beni sahiplerine (…) bir Beyaz adama götürdü (…) İşte, Londra asilzadelerinin cerrahı Dr. Henry Goose’la tanışmam böyle oldu.",
-     "David Mitchell",
-     "Bulut Atlası, 2004",
+     "Uzaktaki gemiler her erkeğin dileğini taşır. Kimilerininki gelgitle limana girer. Kimilerininki ise hep ufukta yol alır, gözden hiç kaybolmaz ama karaya da yanaşmaz. Sonunda bakan kişi vazgeçip gözlerini çevirir, hayalleri Zaman’ın alayları altında ölüp gitmiştir. Erkeklerin hayatı budur.",
+     "Zora Neale Hurston",
+     "Tanrıya Bakıyorlardı, 1937",
      {
-      "gorsel": "ilk-cumle-bulut-atlasi.png",
-      "zemin": "#2f4a73",
-      "yazi": "#ffffff",
-      "cizim": true,
-      "ceviren": "Çeviren: Bilge Gündüz, Doğan Kitap"
-     }
-    ],
-    [
-     "Topraktaki bir oyukta bir hobbit yaşardı. Solucan kuyruklarıyla ve sulu çamur kokusuyla dolu, iğrenç, pis, ıslak bir oyuk değil, oturacak veya yemek yiyecek bir yeri olmayan kuru, çıplak, kumlu bir oyuk da değil: Bir hobbit kovuğuydu ve bu da konfor demekti.",
-     "J. R. R. Tolkien",
-     "Hobbit, 1937",
-     {
-      "gorsel": "ilk-cumle-hobbit.png",
-      "zemin": "#8f5b34",
-      "yazi": "#ffffff",
-      "ceviren": "Çeviren: Gamze Sarı, İthaki Yayınları"
-     }
-    ],
-    [
-     "İlk görüşte aşktı. Yossarian papazı görür görmez, ona çılgınlar gibi âşık oldu. Yossarian hastanede yatıyordu. Karaciğerindeki ağrı, sarılık için beklenenden birazcık azdı. Hastalığın tam olarak sarılık olmaması doktorların kafasını karıştırıyordu.",
-     "Joseph Heller",
-     "Madde 22, 1961",
-     {
-      "gorsel": "ilk-cumle-madde-22.png",
-      "zemin": "#525c44",
-      "yazi": "#ffffff",
-      "ceviren": "Çeviren: Niran Elçi, İthaki Yayınları"
-     }
-    ],
-    [
-     "“Babam o baltayla nereye gidiyor?” dedi Fern annesine, kahvaltı sofrasını kurarlarken. “Domuz ahırına,” diye cevap verdi Bayan Arable. “Dün gece yavrular doğdu.” “Baltaya ne gerek var, anlamıyorum,” dedi sekiz yaşındaki Fern. “Yavrulardan biri çok cılız,” dedi annesi. “Ufacık, güçsüz bir şey, ondan hayır gelmez.”",
-     "E. B. White",
-     "Charlotte’un Sevgi Ağı, 1952",
-     {
-      "gorsel": "ilk-cumle-charlotte.png",
-      "zemin": "#e5a8a8",
+      "gorsel": "ilk-cumle-tanriya-bakiyorlardi.png",
+      "zemin": "#dfbf58",
       "yazi": "#1b1713",
-      "ceviren": "Harper & Brothers"
-     }
-    ],
-    [
-     "Dünyaca kabul edilmiş bir gerçektir, hali vakti yerinde olan her bekâr erkeğin mutlaka bir eşe ihtiyacı vardır. Böyle bir erkek yeni bir muhite ilk adımını atarken ne hissediyor, ne düşünüyor, kimse bilmez…",
-     "Jane Austen",
-     "Gurur ve Önyargı, 1813",
-     {
-      "gorsel": "ilk-cumle-gurur-ve-onyargi.png",
-      "zemin": "#27475c",
-      "yazi": "#ffffff",
-      "ceviren": "Çeviren: Hamdi Koç, İş Bankası Kültür Yayınları"
-     }
-    ],
-    [
-     "Hikayenin buraya kadar olan kısmı: İşin başında Evren yaratıldı. Bu, pek çok kişiyi çok kızdırdı ve genellikle kötü bir adım olarak değerlendirildi.",
-     "Douglas Adams",
-     "Evrenin Sonundaki Restoran, 1980",
-     {
-      "gorsel": "ilk-cumle-restoran.png",
-      "zemin": "#262a40",
-      "yazi": "#ffffff",
-      "ceviren": "Çeviren: İrem Kutluk, Sarmal Yayınevi"
-     }
-    ],
-    [
-     "Kasabada hâlâ o dev incinin öyküsü anlatılır; nasıl bulunmuş, nasıl kaybolmuş… Balıkçı Kino’yu da anlatırlar sonra, karısı Juana’yı ve bebekleri Coyotito’yu da.",
-     "John Steinbeck",
-     "İnci, 1947",
-     {
-      "gorsel": "ilk-cumle-inci.png",
-      "zemin": "#45989c",
-      "yazi": "#1b1713",
-      "ceviren": "Çeviren: Ayşegül Çetin, İletişim Yayınları"
-     }
-    ],
-    [
-     "Ağabeyim Jem on üç yaşındayken, kolu dirseğinden çok kötü kırılmıştı. İyileşip de bir daha asla futbol oynayamayacağı korkusu yatıştıktan sonra sakatlığını neredeyse unuttu. Sol kolu, sağından bir parça kısa kalmıştı.",
-     "Harper Lee",
-     "Bülbülü Öldürmek, 1960",
-     {
-      "gorsel": "ilk-cumle-bulbul.png",
-      "zemin": "#fcfae5",
-      "yazi": "#1b1713",
-      "ceviren": "Çeviren: Özay Süsoy, Altın Kitaplar"
-     }
-    ],
-    [
-     "Biri dışında, bütün çocuklar büyür. Büyüyeceklerini de çok geçmeden öğrenirler. Wendy de bunu şöyle öğrenmişti: İki yaşındayken bir gün bahçede oynuyordu, bir çiçek daha koparıp çiçekle birlikte annesine koştu.",
-     "J. M. Barrie",
-     "Peter Pan, 1911",
-     {
-      "gorsel": "ilk-cumle-peter-pan.png",
-      "zemin": "#5fa84f",
-      "yazi": "#0d1f0a",
-      "ceviren": "Çeviren: Derya Atakan, Bordo Siyah"
-     }
-    ],
-    [
-     "Kör adam şehre vardığında, canlı kumlardan bir çölü aşıp geldiğini söyledi. Dediğine göre önce ölmüştü, sonra birden, şak diye, çöl. Hikâyesini dinleyen herkese anlatıyor, ayak seslerini izlemek için başını sallayıp duruyordu. Sakalından kızıl kumlar dökülüyordu.",
-     "Kevin Brockmeier",
-     "The Brief History of the Dead, 2006",
-     {
-      "gorsel": "ilk-cumle-olulerin.png",
-      "zemin": "#3c5c99",
-      "yazi": "#ffffff",
-      "ceviren": "Pantheon Books"
+      "ceviren": "J. B. Lippincott"
      }
     ],
     [
@@ -514,14 +571,58 @@
      }
     ],
     [
-     "Bir zamanlar, isimleri Peter, Susan, Edmund ve Lucy olan dört çocuk vardı. Bu hikâye, savaş sırasında hava saldırıları yüzünden Londra’dan uzağa gönderildiklerinde, onların başına gelen bir şey hakkındadır.",
-     "C. S. Lewis",
-     "Aslan, Cadı ve Dolap, 1950",
+     "Anlatacaklarımı gerçekten dinleyecekseniz, herhalde önce nerede doğduğumu, rezil çocukluğumun nasıl geçtiğini, ben doğmadan önce annemle babamın nasıl tanıştıklarını, tüm o David Copperfield zırvalıklarını filan da bilmek istersiniz, ama ben pek anlatmak istemiyorum.",
+     "J. D. Salinger",
+     "Çavdar Tarlasında Çocuklar, 1951",
      {
-      "gorsel": "ilk-cumle-narnia.png",
-      "zemin": "#e7c68f",
-      "yazi": "#35220f",
-      "ceviren": "Çeviren: Müfit Balabanlılar, Doğan Yayınları"
+      "gorsel": "ilk-cumle-cavdar.png",
+      "zemin": "#f6efe0",
+      "yazi": "#1b1713",
+      "ceviren": "Çeviren: Coşkun Yerli, Yapı Kredi Yayınları"
+     }
+    ],
+    [
+     "Galaksinin Batı Sarmal Kolu’nun bir ucunda, haritası bile çıkarılmamış ücra bir köşede, gözlerden uzak, küçük ve sarı bir güneş vardır. Bu güneşin yörüngesinde, kabaca yüz kırk sekiz milyon kilometre uzağında, tamamıyla önemsiz ve mavi-yeşil renkli, küçük bir gezegen döner.",
+     "Douglas Adams",
+     "Otostopçunun Galaksi Rehberi, 1979",
+     {
+      "gorsel": "ilk-cumle-otostopcu.png",
+      "zemin": "#26304a",
+      "yazi": "#ffffff",
+      "ceviren": "Çeviren: Nil Alt, Alfa Yayınları"
+     }
+    ],
+    [
+     "Tom Sawyer’ın Maceraları isimli kitabı okumadıysanız beni bilmezsiniz, ama önemi yok. O kitap Bay Mark Twain tarafından yazıldı ve kendisi çoğunlukla sahici şeyler anlattı. Olayları eğip büktüğü de oldu olmasına, ama genel olarak doğruları söyledi.",
+     "Mark Twain",
+     "Huckleberry Finn’in Maceraları, 1884",
+     {
+      "gorsel": "ilk-cumle-huckleberry-finn.png",
+      "zemin": "#29313c",
+      "yazi": "#ffffff",
+      "ceviren": "Çeviren: Büşra Balcan, İletişim Yayınları"
+     }
+    ],
+    [
+     "Kör adam şehre vardığında, canlı kumlardan bir çölü aşıp geldiğini söyledi. Dediğine göre önce ölmüştü, sonra birden, şak diye, çöl. Hikâyesini dinleyen herkese anlatıyor, ayak seslerini izlemek için başını sallayıp duruyordu. Sakalından kızıl kumlar dökülüyordu.",
+     "Kevin Brockmeier",
+     "The Brief History of the Dead, 2006",
+     {
+      "gorsel": "ilk-cumle-olulerin.png",
+      "zemin": "#3c5c99",
+      "yazi": "#ffffff",
+      "ceviren": "Pantheon Books"
+     }
+    ],
+    [
+     "Yedi fersahlık çizme ve görünmezlik pelerini gibi şeylerin sahiden var olduğu Ingary ülkesinde üç kız kardeşin en büyüğü olarak doğmak büyük talihsizliktir. Üçünüz de kısmetinizi aramaya çıkarsanız, ilk olarak ve en kötü şekilde senin kaybedeceğini herkes bilir.",
+     "Diana Wynne Jones",
+     "Yürüyen Şato, 1986",
+     {
+      "gorsel": "ilk-cumle-yuruyen-sato.png",
+      "zemin": "#ddd9bb",
+      "yazi": "#1b1713",
+      "ceviren": "Çeviren: Bülent O. Doğan, İthaki Yayınları"
      }
     ],
     [
@@ -542,24 +643,14 @@
    "gorsel_kaynak": "Source: Scribendi",
    "sozler": [
     [
-     "Happy families are all alike; every unhappy family is unhappy in its own way. Everything was in confusion in the Oblonskys’ house.",
-     "Lev Tolstoy",
-     "Anna Karenina, 1877",
+     "Beyond the Indian hamlet, upon a forlorn strand, I happened on a trail of recent footprints. Through rotting kelp, sea cocoa-nuts & bamboo, the tracks led me to their maker, a White man (…) Thus it was, I made the acquaintance of Dr. Henry Goose, surgeon to the London nobility.",
+     "David Mitchell",
+     "Cloud Atlas, 2004",
      {
-      "gorsel": "ilk-cumle-anna-karenina.png",
-      "zemin": "#edeae5",
-      "yazi": "#33291f",
-      "ceviren": "Translated by Constance Garnett"
-     }
-    ],
-    [
-     "It was a bright cold day in April, and the clocks were striking thirteen. Winston Smith, his chin nuzzled into his breast in an effort to escape the vile wind, slipped quickly through the glass doors of Victory Mansions, though not quickly enough to prevent a swirl of gritty dust from entering along with him.",
-     "George Orwell",
-     "Nineteen Eighty-Four, 1949",
-     {
-      "gorsel": "ilk-cumle-1984.png",
-      "zemin": "#bb3e38",
-      "yazi": "#ffffff"
+      "gorsel": "ilk-cumle-bulut-atlasi.png",
+      "zemin": "#2f4a73",
+      "yazi": "#ffffff",
+      "cizim": true
      }
     ],
     [
@@ -573,104 +664,13 @@
      }
     ],
     [
-     "Beyond the Indian hamlet, upon a forlorn strand, I happened on a trail of recent footprints. Through rotting kelp, sea cocoa-nuts & bamboo, the tracks led me to their maker, a White man (…) Thus it was, I made the acquaintance of Dr. Henry Goose, surgeon to the London nobility.",
-     "David Mitchell",
-     "Cloud Atlas, 2004",
+     "Ships at a distance have every man’s wish on board. For some they come in with the tide. For others they sail forever on the horizon, never out of sight…",
+     "Zora Neale Hurston",
+     "Their Eyes Were Watching God, 1937",
      {
-      "gorsel": "ilk-cumle-bulut-atlasi.png",
-      "zemin": "#2f4a73",
-      "yazi": "#ffffff",
-      "cizim": true
-     }
-    ],
-    [
-     "In a hole in the ground there lived a hobbit. Not a nasty, dirty, wet hole, filled with the ends of worms and an oozy smell, nor yet a dry, bare, sandy hole with nothing in it to sit down on or to eat: it was a hobbit-hole, and that means comfort.",
-     "J. R. R. Tolkien",
-     "The Hobbit, 1937",
-     {
-      "gorsel": "ilk-cumle-hobbit.png",
-      "zemin": "#8f5b34",
-      "yazi": "#ffffff"
-     }
-    ],
-    [
-     "It was love at first sight. The first time Yossarian saw the chaplain he fell madly in love with him. Yossarian was in the hospital with a pain in his liver that fell just short of being jaundice. The doctors were puzzled by the fact that it wasn’t quite jaundice.",
-     "Joseph Heller",
-     "Catch-22, 1961",
-     {
-      "gorsel": "ilk-cumle-madde-22.png",
-      "zemin": "#525c44",
-      "yazi": "#ffffff"
-     }
-    ],
-    [
-     "“Where’s Papa going with that ax?” said Fern to her mother as they were setting the table for breakfast. “Out to the hoghouse,” replied Mrs. Arable. “Some pigs were born last night.”",
-     "E. B. White",
-     "Charlotte’s Web, 1952",
-     {
-      "gorsel": "ilk-cumle-charlotte.png",
-      "zemin": "#e5a8a8",
+      "gorsel": "ilk-cumle-tanriya-bakiyorlardi.png",
+      "zemin": "#dfbf58",
       "yazi": "#1b1713"
-     }
-    ],
-    [
-     "It is a truth universally acknowledged, that a single man in possession of a good fortune, must be in want of a wife. However little known the feelings or views of such a man may be on his first entering a neighbourhood, this truth is so well fixed in the minds of the surrounding families, that he is considered as the rightful property of some one or other of their daughters.",
-     "Jane Austen",
-     "Pride and Prejudice, 1813",
-     {
-      "gorsel": "ilk-cumle-gurur-ve-onyargi.png",
-      "zemin": "#27475c",
-      "yazi": "#ffffff"
-     }
-    ],
-    [
-     "The story so far: In the beginning the Universe was created. This has made a lot of people very angry and been widely regarded as a bad move.",
-     "Douglas Adams",
-     "The Restaurant at the End of the Universe, 1980",
-     {
-      "gorsel": "ilk-cumle-restoran.png",
-      "zemin": "#262a40",
-      "yazi": "#ffffff"
-     }
-    ],
-    [
-     "In the town they tell the story of the great pearl—how it was found and how it was lost again. They tell of Kino, the fisherman, and of his wife, Juana, and of the baby, Coyotito.",
-     "John Steinbeck",
-     "The Pearl, 1947",
-     {
-      "gorsel": "ilk-cumle-inci.png",
-      "zemin": "#45989c",
-      "yazi": "#1b1713"
-     }
-    ],
-    [
-     "When he was nearly thirteen, my brother Jem got his arm badly broken at the elbow. When it healed, and Jem’s fears of never being able to play football were assuaged, he was seldom self-conscious about his injury. His left arm was somewhat shorter than his right…",
-     "Harper Lee",
-     "To Kill a Mockingbird, 1960",
-     {
-      "gorsel": "ilk-cumle-bulbul.png",
-      "zemin": "#fcfae5",
-      "yazi": "#1b1713"
-     }
-    ],
-    [
-     "All children, except one, grow up. They soon know that they will grow up, and the way Wendy knew was this. One day when she was two years old she was playing in a garden, and she plucked another flower and ran with it to her mother.",
-     "J. M. Barrie",
-     "Peter and Wendy, 1911",
-     {
-      "gorsel": "ilk-cumle-peter-pan.png",
-      "zemin": "#5fa84f",
-      "yazi": "#0d1f0a"
-     }
-    ],
-    [
-     "When the blind man arrived in the city, he claimed that he had traveled across a desert of living sand. First he had died, he said, and then—snap!—the desert.",
-     "Kevin Brockmeier",
-     "The Brief History of the Dead, 2006",
-     {
-      "gorsel": "ilk-cumle-olulerin.png",
-      "zemin": "#3c5c99",
-      "yazi": "#ffffff"
      }
     ],
     [
@@ -684,13 +684,53 @@
      }
     ],
     [
-     "Once there were four children whose names were Peter, Susan, Edmund and Lucy. This story is about something that happened to them when they were sent away from London during the war because of the air-raids.",
-     "C. S. Lewis",
-     "The Lion, the Witch and the Wardrobe, 1950",
+     "If you really want to hear about it, the first thing you’ll probably want to know is where I was born, and what my lousy childhood was like, and how my parents were occupied and all before they had me, and all that David Copperfield kind of crap, but I don’t feel like going into it, if you want to know the truth.",
+     "J. D. Salinger",
+     "The Catcher in the Rye, 1951",
      {
-      "gorsel": "ilk-cumle-narnia.png",
-      "zemin": "#e7c68f",
-      "yazi": "#35220f"
+      "gorsel": "ilk-cumle-cavdar.png",
+      "zemin": "#f6efe0",
+      "yazi": "#1b1713"
+     }
+    ],
+    [
+     "Far out in the uncharted backwaters of the unfashionable end of the Western Spiral arm of the Galaxy lies a small unregarded yellow sun. Orbiting this at a distance of roughly ninety-two million miles is an utterly insignificant little blue-green planet.",
+     "Douglas Adams",
+     "The Hitchhiker’s Guide to the Galaxy, 1979",
+     {
+      "gorsel": "ilk-cumle-otostopcu.png",
+      "zemin": "#26304a",
+      "yazi": "#ffffff"
+     }
+    ],
+    [
+     "You don’t know about me without you have read a book by the name of The Adventures of Tom Sawyer; but that ain’t no matter. That book was made by Mr. Mark Twain, and he told the truth, mainly. There was things which he stretched, but mainly he told the truth.",
+     "Mark Twain",
+     "Adventures of Huckleberry Finn, 1884",
+     {
+      "gorsel": "ilk-cumle-huckleberry-finn.png",
+      "zemin": "#29313c",
+      "yazi": "#ffffff"
+     }
+    ],
+    [
+     "When the blind man arrived in the city, he claimed that he had traveled across a desert of living sand. First he had died, he said, and then—snap!—the desert.",
+     "Kevin Brockmeier",
+     "The Brief History of the Dead, 2006",
+     {
+      "gorsel": "ilk-cumle-olulerin.png",
+      "zemin": "#3c5c99",
+      "yazi": "#ffffff"
+     }
+    ],
+    [
+     "In the land of Ingary, where such things as seven-league boots and cloaks of invisibility really exist, it is quite a misfortune to be born the eldest of three. Everyone knows you are the one who will fail first, and worst, if the three of you set out to seek your fortunes.",
+     "Diana Wynne Jones",
+     "Howl’s Moving Castle, 1986",
+     {
+      "gorsel": "ilk-cumle-yuruyen-sato.png",
+      "zemin": "#ddd9bb",
+      "yazi": "#1b1713"
      }
     ],
     [
