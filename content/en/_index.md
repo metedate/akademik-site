@@ -36,7 +36,7 @@ sections:
       title: "Citations"
       text: "Figures as of December 2026."
       items:
-        - statistic: "142"
+        - statistic: "143"
           description: "Total Citations"
           icon: hero/chat-bubble-left-right
         - statistic: "7"

@@ -127,6 +127,7 @@ R = [
 ("2020","pla","Dalkılıç, D., & Aktürk, H. (2020). Modern öncesi dönem ile Aydınlanma döneminde kadınların politik temsiline ilişkin düşünceler. TESAD. https://www.tesadernegi.org/modern-oncesi-donem-ile-aydinlanma-doneminde-kadinlarin-politik-temsiline-iliskin-dusunceler.html"),
 ("2020","pla","Durğun, S. (2020). Platon’un Timaios diyaloğunun feminist okuması. İ. Serbestoğlu (Ed.), Sosyal ve insani bilimler: Teori, güncel araştırmalar ve yeni eğilimler içinde (Cilt 2, ss. 43–63). IVPE."),
 ("2020","pla","Aygün, G. (2020). Habercilikte uzmanlaşma: Türk basınında sağlık haberciliği [Yüksek lisans tezi, Marmara Üniversitesi]. Marmara Üniversitesi. https://katalog.marmara.edu.tr/veriler/yordambt/cokluortam/3E/5f1978171d5df.pdf"),
+("2020","pla","Güler, Y. (2020). Aristoteles ve Farabi’nin siyaset felsefesinde devlet [Ön baskı]. ResearchGate."),
 ("2020","pla","Hafızoğlu, Y. (2020). Hakikat sonrası çağda kadın ve siyaset [Doktora tezi, Mersin Üniversitesi]. https://acikerisim.mersin.edu.tr/yayinaea/faf40f209654dc67c83be94f4725ac3f4616866663f8ba186463a.pdf"),
 ("2020","pla","Kızıltunç, R. (2020). Klasik İslam ahlâk düşüncesinde kadın algısı [Yüksek lisans tezi, Bayburt Üniversitesi]. SOBİAD."),
 ("2020","pla","Özdemir, F. T. A., & Kaynak İltar, E. (2020). Sokrates, Platon ve Aristoteles’in kadın söylemleri üzerine bir değerlendirme. Arkhe-Logos, (9), 93–108."),

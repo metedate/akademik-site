@@ -369,7 +369,7 @@ sections:
       title: {q(t['stats_title'])}
       text: {q(t['stats_text'])}
       items:
-        - statistic: "142"
+        - statistic: "143"
           description: {q(t['s1'])}
           icon: hero/chat-bubble-left-right
         - statistic: "7"
