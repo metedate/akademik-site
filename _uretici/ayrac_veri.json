@@ -1,5 +1,274 @@
 [
  {
+  "id": "ilk-satirlar-2",
+  "tarih": "2026-12-25",
+  "tur": "soz",
+  "tr": {
+   "baslik": "Ünlü Kitapların İlk Satırları 2",
+   "gorsel_kaynak": "Kaynak: Scribendi",
+   "sozler": [
+    [
+     "Alice, ırmağın kıyısında, ablasının yanı başında hiçbir şey yapmadan öylece oturmaktan sıkılmaya başlamıştı; ablasının okuduğu kitaba bir iki kez şöyle bir göz attı; ne ki kitapta ne bir resim vardı, ne de konuşma, ‘İçinde resim ve konuşma olmayan bir kitap, ne işe yarar ki,’ diye geçirdi aklından, Alice.",
+     "Lewis Carroll",
+     "Alice Harikalar Diyarında, 1865",
+     {
+      "gorsel": "ilk-cumle-alice.png",
+      "zemin": "#72bfdd",
+      "yazi": "#1b1713",
+      "ceviren": "Çeviren: Kıymet Erzincan Kına, İthaki Yayınları"
+     }
+    ],
+    [
+     "Tom Sawyer’ın Maceraları isimli kitabı okumadıysanız beni bilmezsiniz, ama önemi yok. O kitap Bay Mark Twain tarafından yazıldı ve kendisi çoğunlukla sahici şeyler anlattı. Olayları eğip büktüğü de oldu olmasına, ama genel olarak doğruları söyledi.",
+     "Mark Twain",
+     "Huckleberry Finn’in Maceraları, 1884",
+     {
+      "gorsel": "ilk-cumle-huckleberry-finn.png",
+      "zemin": "#29313c",
+      "yazi": "#ffffff",
+      "ceviren": "Çeviren: Büşra Balcan, İletişim Yayınları"
+     }
+    ],
+    [
+     "Anlatacaklarımı gerçekten dinleyecekseniz, herhalde önce nerede doğduğumu, rezil çocukluğumun nasıl geçtiğini, ben doğmadan önce annemle babamın nasıl tanıştıklarını, tüm o David Copperfield zırvalıklarını filan da bilmek istersiniz, ama ben pek anlatmak istemiyorum.",
+     "J. D. Salinger",
+     "Çavdar Tarlasında Çocuklar, 1951",
+     {
+      "gorsel": "ilk-cumle-cavdar.png",
+      "zemin": "#f6efe0",
+      "yazi": "#1b1713",
+      "ceviren": "Çeviren: Coşkun Yerli, Yapı Kredi Yayınları"
+     }
+    ],
+    [
+     "Galaksinin Batı Sarmal Kolu’nun bir ucunda, haritası bile çıkarılmamış ücra bir köşede, gözlerden uzak, küçük ve sarı bir güneş vardır. Bu güneşin yörüngesinde, kabaca yüz kırksekiz milyon kilometre uzağında, tamamıyla önemsiz ve mavi-yeşil renkli, küçük bir gezegen döner.",
+     "Douglas Adams",
+     "Otostopçunun Galaksi Rehberi, 1979",
+     {
+      "gorsel": "ilk-cumle-otostopcu.png",
+      "zemin": "#26304a",
+      "yazi": "#ffffff",
+      "ceviren": "Çeviren: Nil Alt, Alfa Yayınları"
+     }
+    ],
+    [
+     "Yabancı, şubatın başlarında, alçaklara yılın son karının yağdığı buz gibi bir kış günü, içe işleyen bir rüzgâr ve dur durak bilmeyen bir karın içinden, anlaşıldığı kadarıyla Bramblehurst tren istasyonunun oradan, kalın eldivenli elinde küçük siyah bir valizle yürüyerek çıkageldi.",
+     "H. G. Wells",
+     "Görünmez Adam, 1897",
+     {
+      "gorsel": "ilk-cumle-gorunmez-adam.png",
+      "zemin": "#d59845",
+      "yazi": "#1b1713",
+      "ceviren": "Çeviren: Celâl Üster, İş Bankası Kültür Yayınları"
+     }
+    ],
+    [
+     "Kuraklık başlayalı on milyon yıl kadar olmuş, korkunç sürüngenlerin dönemi henüz sona ermişti. Burada, bir gün Afrika olarak anılacak olan Ekvator’da, varolma savaşı vahşetin yeni bir doruğuna ulaşmış, ancak ortaya bir galip çıkmamıştı henüz.",
+     "Arthur C. Clarke",
+     "2001: Bir Uzay Destanı, 1968",
+     {
+      "gorsel": "ilk-cumle-2001.png",
+      "zemin": "#2c3135",
+      "yazi": "#ffffff",
+      "ceviren": "Çeviren: Oya İşeri ve Ardan Tüzünsoy, İthaki Yayınları"
+     }
+    ],
+    [
+     "Ufuktaki gemilerde, her adamın arzuları vardır. Bazıları için umutlar dalgalarla yanaşır. Diğerleri için ise, rüyalar sonsuza kadar ufukta yol alır, gözden hiç kaybolmadan seyredilir…",
+     "Zora Neale Hurston",
+     "Tanrıya Bakıyorlardı, 1937",
+     {
+      "gorsel": "ilk-cumle-tanriya-bakiyorlardi.png",
+      "zemin": "#dfbf58",
+      "yazi": "#1b1713",
+      "ceviren": "Çeviren: S. Ayla Okyayuz Yazal ve Ayşe Şirin Okyayuz Yener, Phoenix Yayınevi"
+     }
+    ],
+    [
+     "Uyuşturucu tesir etmeye başladığında Barstow yakınlarında, çölün kıyısında bir yerlerdeydik.",
+     "Hunter S. Thompson",
+     "Las Vegas’ta Korku ve Nefret, 1971",
+     {
+      "gorsel": "ilk-cumle-las-vegas.png",
+      "zemin": "#1d1b3c",
+      "yazi": "#ffffff",
+      "ceviren": "Çeviren: Nur Kasapoğlu, Stüdyo İmge"
+     }
+    ],
+    [
+     "Kasabada hâlâ o dev incinin öyküsü anlatılır; nasıl bulunmuş, nasıl kaybolmuş… Balıkçı Kino’yu da anlatırlar sonra, karısı Juana’yı ve bebekleri Coyotito’yu da.",
+     "John Steinbeck",
+     "İnci, 1947",
+     {
+      "gorsel": "ilk-cumle-inci.png",
+      "zemin": "#45989c",
+      "yazi": "#1b1713",
+      "ceviren": "Çeviren: Ayşegül Çetin, İletişim Yayınları"
+     }
+    ],
+    [
+     "Uyandığımda yatağımın diğer tarafı buz gibiydi. Parmaklarımı uzatıp, Prim’in sıcaklığını arıyorum ama tek bulduğum, yatağın sert kumaşı oluyor. Kötü bir rüya görüp, annemizin yanına tırmanmış olmalı. Tabii ki öyle yapmış. Bu gün, toplama günü.",
+     "Suzanne Collins",
+     "Açlık Oyunları, 2008",
+     {
+      "gorsel": "ilk-cumle-aclik-oyunlari.png",
+      "zemin": "#482a28",
+      "yazi": "#ffffff",
+      "ceviren": "Çeviren: Sevinç Tezcan Yanar, Pegasus Yayınları"
+     }
+    ],
+    [
+     "Yakın zamanda yargıçlıktan emekli olan Bay Wargrave sigara içilebilen birinci mevki kompartimanın köşesinde oturmuş, bir yandan purosunu tüttürürken bir yandan da ilgiyle The Times gazetesinin politik haberler bölümünü okuyordu.",
+     "Agatha Christie",
+     "On Kişiydiler, 1939",
+     {
+      "gorsel": "ilk-cumle-on-kisiydiler.png",
+      "zemin": "#958586",
+      "yazi": "#1b1713",
+      "ceviren": "Çeviren: Çiğdem Öztekin, Altın Kitaplar"
+     }
+    ],
+    [
+     "Yedi fersahlık çizme ve görünmezlik pelerini gibi şeylerin sahiden var olduğu Ingary ülkesinde üç kız kardeşin en büyüğü olarak doğmak büyük talihsizliktir.",
+     "Diana Wynne Jones",
+     "Yürüyen Şato, 1986",
+     {
+      "gorsel": "ilk-cumle-yuruyen-sato.png",
+      "zemin": "#ddd9bb",
+      "yazi": "#1b1713",
+      "ceviren": "Çeviren: Bülent O. Doğan, İthaki Yayınları"
+     }
+    ]
+   ]
+  },
+  "en": {
+   "baslik": "Opening Lines of Famous Books 2",
+   "gorsel_kaynak": "Source: Scribendi",
+   "sozler": [
+    [
+     "Alice was beginning to get very tired of sitting by her sister on the bank, and of having nothing to do: once or twice she had peeped into the book her sister was reading, but it had no pictures or conversations in it, ‘and what is the use of a book,’ thought Alice ‘without pictures or conversations?’",
+     "Lewis Carroll",
+     "Alice’s Adventures in Wonderland, 1865",
+     {
+      "gorsel": "ilk-cumle-alice.png",
+      "zemin": "#72bfdd",
+      "yazi": "#1b1713"
+     }
+    ],
+    [
+     "You don’t know about me without you have read a book by the name of The Adventures of Tom Sawyer; but that ain’t no matter. That book was made by Mr. Mark Twain, and he told the truth, mainly. There was things which he stretched, but mainly he told the truth.",
+     "Mark Twain",
+     "Adventures of Huckleberry Finn, 1884",
+     {
+      "gorsel": "ilk-cumle-huckleberry-finn.png",
+      "zemin": "#29313c",
+      "yazi": "#ffffff"
+     }
+    ],
+    [
+     "If you really want to hear about it, the first thing you’ll probably want to know is where I was born, and what my lousy childhood was like, and how my parents were occupied and all before they had me, and all that David Copperfield kind of crap, but I don’t feel like going into it, if you want to know the truth.",
+     "J. D. Salinger",
+     "The Catcher in the Rye, 1951",
+     {
+      "gorsel": "ilk-cumle-cavdar.png",
+      "zemin": "#f6efe0",
+      "yazi": "#1b1713"
+     }
+    ],
+    [
+     "Far out in the uncharted backwaters of the unfashionable end of the Western Spiral arm of the Galaxy lies a small unregarded yellow sun. Orbiting this at a distance of roughly ninety-two million miles is an utterly insignificant little blue-green planet.",
+     "Douglas Adams",
+     "The Hitchhiker’s Guide to the Galaxy, 1979",
+     {
+      "gorsel": "ilk-cumle-otostopcu.png",
+      "zemin": "#26304a",
+      "yazi": "#ffffff"
+     }
+    ],
+    [
+     "The stranger came early in February, one wintry day, through a biting wind and a driving snow, the last snowfall of the year, over the down, walking as it seemed from Bramblehurst railway station, and carrying a little black portmanteau in his thickly gloved hand.",
+     "H. G. Wells",
+     "The Invisible Man, 1897",
+     {
+      "gorsel": "ilk-cumle-gorunmez-adam.png",
+      "zemin": "#d59845",
+      "yazi": "#1b1713"
+     }
+    ],
+    [
+     "The drought had lasted now for ten million years, and the reign of the terrible lizards had long since ended. Here on the Equator, in the continent which would one day be known as Africa, the battle for existence had reached a new climax of ferocity, and the victor was not yet in sight.",
+     "Arthur C. Clarke",
+     "2001: A Space Odyssey, 1968",
+     {
+      "gorsel": "ilk-cumle-2001.png",
+      "zemin": "#2c3135",
+      "yazi": "#ffffff"
+     }
+    ],
+    [
+     "Ships at a distance have every man’s wish on board. For some they come in with the tide. For others they sail forever on the horizon, never out of sight…",
+     "Zora Neale Hurston",
+     "Their Eyes Were Watching God, 1937",
+     {
+      "gorsel": "ilk-cumle-tanriya-bakiyorlardi.png",
+      "zemin": "#dfbf58",
+      "yazi": "#1b1713"
+     }
+    ],
+    [
+     "We were somewhere around Barstow on the edge of the desert when the drugs began to take hold.",
+     "Hunter S. Thompson",
+     "Fear and Loathing in Las Vegas, 1971",
+     {
+      "gorsel": "ilk-cumle-las-vegas.png",
+      "zemin": "#1d1b3c",
+      "yazi": "#ffffff"
+     }
+    ],
+    [
+     "In the town they tell the story of the great pearl—how it was found and how it was lost again. They tell of Kino, the fisherman, and of his wife, Juana, and of the baby, Coyotito.",
+     "John Steinbeck",
+     "The Pearl, 1947",
+     {
+      "gorsel": "ilk-cumle-inci.png",
+      "zemin": "#45989c",
+      "yazi": "#1b1713"
+     }
+    ],
+    [
+     "When I wake up, the other side of the bed is cold. My fingers stretch out, seeking Prim’s warmth but finding only the rough canvas cover of the mattress. She must have had bad dreams and climbed in with our mother. Of course, she did. This is the day of the reaping.",
+     "Suzanne Collins",
+     "The Hunger Games, 2008",
+     {
+      "gorsel": "ilk-cumle-aclik-oyunlari.png",
+      "zemin": "#482a28",
+      "yazi": "#ffffff"
+     }
+    ],
+    [
+     "In the corner of a first-class smoking carriage, Mr. Justice Wargrave, lately retired from the bench, puffed at a cigar and ran an interested eye through the political news in The Times.",
+     "Agatha Christie",
+     "And Then There Were None, 1939",
+     {
+      "gorsel": "ilk-cumle-on-kisiydiler.png",
+      "zemin": "#958586",
+      "yazi": "#1b1713"
+     }
+    ],
+    [
+     "In the land of Ingary, where such things as seven-league boots and cloaks of invisibility really exist, it is quite a misfortune to be born the eldest of three.",
+     "Diana Wynne Jones",
+     "Howl’s Moving Castle, 1986",
+     {
+      "gorsel": "ilk-cumle-yuruyen-sato.png",
+      "zemin": "#ddd9bb",
+      "yazi": "#1b1713"
+     }
+    ]
+   ]
+  }
+ },
+ {
   "id": "ilk-cumleler",
   "tarih": "2026-12-24",
   "tur": "soz",
