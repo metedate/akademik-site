@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-24
+lastmod: 2026-12-25
 title: "Flowers for Algernon"
 type: "ayrac"
 show_date: false
@@ -14,21 +14,21 @@ Charlie Gordon is 32 and has a learning disability. He works in a bakery, goes t
 
 People often think that intelligence and happiness pull in opposite directions, and the book goes after that idea. Do we really become unhappier as we grow more intelligent? What makes us human: intelligence, love or compassion? Being clever looks like a good thing, but could it actually be a curse?
 
-![A passage from the book. Charlie says that intelligence without the ability to give and receive affection leads to breakdown](algernona-cicekler-7-sevgi-en.jpg#560 "Charlie weighs intelligence against love.")
+![A passage from the book. Charlie says that intelligence without the ability to give and receive affection leads to breakdown](algernona-cicekler-7-sevgi-en.jpg#560,sigdir=f9f5e9 "Charlie weighs intelligence against love.")
 
 At first the people at the bakery seem fond of Charlie. In fact they are making fun of him, and he thinks they are all laughing together. Once he becomes more intelligent, he sees it. Then their attitude changes completely. He makes them uncomfortable, and they no longer want him around.
 
-![A passage from the book. Charlie understands that his friends have been making fun of him and writes that he is ashamed](algernona-cicekler-6-alay-en.jpg#560 "Charlie realises that they have been laughing at him.")
+![A passage from the book. Charlie understands that his friends have been making fun of him and writes that he is ashamed](algernona-cicekler-6-alay-en.jpg#560,sigdir=f9f5e9 "Charlie realises that they have been laughing at him.")
 
 There is also the question of scientific ethics. Is it right to carry out an experiment like this on a human being? Charlie wants the operation himself, but how much can he understand of what is going to happen to him? And do the people running the experiment see a person, or just another test subject like Algernon?
 
 The way the book is told is original too. You read everything in Charlie's own words. Right at the start the doctor asks him to write down what he thinks and what happens to him, and the book is made up of these reports. The first pages are full of spelling mistakes.
 
-![The first report in the book, full of spelling mistakes. Charlie introduces himself and says he wants to be smart](algernona-cicekler-4-ilk-rapor-en.jpg#560 "The book opens with this report.")
+![The first report in the book, full of spelling mistakes. Charlie introduces himself and says he wants to be smart](algernona-cicekler-4-ilk-rapor-en.jpg#560,sigdir=f9f5e9 "The book opens with this report.")
 
 Then Charlie discovers punctuation, his sentences grow longer and his writing gets better and better. Nobody needs to tell you that he is becoming more intelligent.
 
-![A passage from the book. Charlie scatters every punctuation mark he knows through his sentences](algernona-cicekler-5-noktalama-en.jpg#560 "Charlie has just learnt about punctuation marks.")
+![A passage from the book. Charlie scatters every punctuation mark he knows through his sentences](algernona-cicekler-5-noktalama-en.jpg#560,sigdir=f9f5e9 "Charlie has just learnt about punctuation marks.")
 
 It has something in common with Pluribus as well. There, a virus makes everyone happy, and Carol turns that happiness down because she doesn't want to stop being herself. Charlie, too, seems happier when he has no idea what is going on, but he doesn't give up on learning. Both bring you to the same question. What would you give up to be happy?
 

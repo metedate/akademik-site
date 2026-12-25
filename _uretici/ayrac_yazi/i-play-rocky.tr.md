@@ -1,6 +1,6 @@
 Rocky dışarıdan bakınca basit bir boks filmi gibi duruyor ama bizim kuşağımız onunla büyüdü. Müzikleriyle, dövüş koreografisiyle izleyen herkesi inanılmaz etkiledi ve bir kültür ikonu oldu. Philadelphia'da koşarak çıktığı merdivenlerin adı bugün Rocky Merdivenleri, yanında da heykeli duruyor. 1976'da çekilen bu filmin senaryosunu Sylvester Stallone'un yazdığını ben ancak yıllar sonra öğrendim. I Play Rocky o senaryonun nasıl filme dönüştüğünü anlatıyor, belgesel tadında ve insanı içine çeken bir film.
 
-![Bereli, eşofmanlı Stallone diz çökmüş, büyük köpeği Butkus'a bakıyor](i-play-rocky-1-butkus.jpg "Stallone ile köpeği Butkus.")
+![Bereli, eşofmanlı Stallone diz çökmüş, büyük köpeği Butkus'a bakıyor](i-play-rocky-1-butkus.jpg#ust "Stallone ile köpeği Butkus.")
 
 Stallone dışarıdan bakılınca İngilizcede "meathead" dedikleri, bizim kas yığını diyeceğimiz biri gibi görülüyordu. Filmde de bir stüdyo yöneticisi ondan böyle söz ediyor, babası ise ona film yıldızı olacak tip olmadığını söylüyor. Gerçek hayatta da anlattığına göre babasından şiddet görmüş, annesi de onu hiç istememiş. Parasız kalmış, bir dönem köpeğiyle birlikte Penn İstasyonu'nda yerde uyumuş, sonunda o köpeği de satmış.
 
