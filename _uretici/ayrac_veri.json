@@ -13,7 +13,7 @@
      "Bin Dokuz Yüz Seksen Dört, 1949",
      {
       "gorsel": "ilk-cumle-1984.png",
-      "zemin": "#a92f32",
+      "zemin": "#bb3e38",
       "yazi": "#ffffff",
       "ceviren": "Çeviren: Celâl Üster, Can Yayınları"
      }
@@ -24,7 +24,7 @@
      "Hobbit, 1937",
      {
       "gorsel": "ilk-cumle-hobbit.png",
-      "zemin": "#7d5230",
+      "zemin": "#8f5b34",
       "yazi": "#ffffff",
       "ceviren": "Çeviren: Gamze Sarı, İthaki Yayınları"
      }
@@ -35,7 +35,7 @@
      "Anna Karenina, 1877",
      {
       "gorsel": "ilk-cumle-anna-karenina.png",
-      "zemin": "#eeeae1",
+      "zemin": "#edeae5",
       "yazi": "#33291f",
       "ceviren": "Çeviren: Ayşe Hacıhasanoğlu, İş Bankası Kültür Yayınları"
      }
@@ -46,7 +46,7 @@
      "Fahrenheit 451, 1953",
      {
       "gorsel": "ilk-cumle-fahrenheit-451.png",
-      "zemin": "#54393a",
+      "zemin": "#644644",
       "yazi": "#ffffff",
       "ceviren": "Çeviren: Dost Körpe, İthaki Yayınları"
      }
@@ -57,7 +57,7 @@
      "Gurur ve Önyargı, 1813",
      {
       "gorsel": "ilk-cumle-gurur-ve-onyargi.png",
-      "zemin": "#274962",
+      "zemin": "#27475c",
       "yazi": "#ffffff",
       "ceviren": "Çeviren: Hamdi Koç, İş Bankası Kültür Yayınları"
      }
@@ -79,7 +79,7 @@
      "Madde 22, 1961",
      {
       "gorsel": "ilk-cumle-madde-22.png",
-      "zemin": "#4d5642",
+      "zemin": "#525c44",
       "yazi": "#ffffff",
       "ceviren": "Çeviren: Niran Elçi, İthaki Yayınları"
      }
@@ -101,7 +101,7 @@
      "İki Şehrin Hikâyesi, 1859",
      {
       "gorsel": "ilk-cumle-iki-sehrin-hikayesi.png",
-      "zemin": "#1a4f8f",
+      "zemin": "#185ea1",
       "yazi": "#ffffff",
       "ceviren": "Çeviren: Mehmet Gökhan Topçu, Antik Kitap"
      }
@@ -112,8 +112,8 @@
      "Şampiyonların Kahvaltısı, 1973",
      {
       "gorsel": "ilk-cumle-sampiyonlarin-kahvaltisi.png",
-      "zemin": "#5a2c35",
-      "yazi": "#ffffff",
+      "zemin": "#5a968c",
+      "yazi": "#1b1713",
       "ceviren": "Çeviren: Cem Akaş, Can Yayınları"
      }
     ],
@@ -123,7 +123,7 @@
      "Aslan, Cadı ve Dolap, 1950",
      {
       "gorsel": "ilk-cumle-narnia.png",
-      "zemin": "#e8c994",
+      "zemin": "#e7c68f",
       "yazi": "#35220f",
       "ceviren": "Çeviren: Müfit Balabanlılar, Doğan Yayınları"
      }
@@ -140,7 +140,7 @@
      "Nineteen Eighty-Four, 1949",
      {
       "gorsel": "ilk-cumle-1984.png",
-      "zemin": "#a92f32",
+      "zemin": "#bb3e38",
       "yazi": "#ffffff"
      }
     ],
@@ -150,7 +150,7 @@
      "The Hobbit, 1937",
      {
       "gorsel": "ilk-cumle-hobbit.png",
-      "zemin": "#7d5230",
+      "zemin": "#8f5b34",
       "yazi": "#ffffff"
      }
     ],
@@ -160,7 +160,7 @@
      "Anna Karenina, 1877",
      {
       "gorsel": "ilk-cumle-anna-karenina.png",
-      "zemin": "#eeeae1",
+      "zemin": "#edeae5",
       "yazi": "#33291f",
       "ceviren": "Translated by Constance Garnett"
      }
@@ -171,7 +171,7 @@
      "Fahrenheit 451, 1953",
      {
       "gorsel": "ilk-cumle-fahrenheit-451.png",
-      "zemin": "#54393a",
+      "zemin": "#644644",
       "yazi": "#ffffff"
      }
     ],
@@ -181,7 +181,7 @@
      "Pride and Prejudice, 1813",
      {
       "gorsel": "ilk-cumle-gurur-ve-onyargi.png",
-      "zemin": "#274962",
+      "zemin": "#27475c",
       "yazi": "#ffffff"
      }
     ],
@@ -201,7 +201,7 @@
      "Catch-22, 1961",
      {
       "gorsel": "ilk-cumle-madde-22.png",
-      "zemin": "#4d5642",
+      "zemin": "#525c44",
       "yazi": "#ffffff"
      }
     ],
@@ -221,7 +221,7 @@
      "A Tale of Two Cities, 1859",
      {
       "gorsel": "ilk-cumle-iki-sehrin-hikayesi.png",
-      "zemin": "#1a4f8f",
+      "zemin": "#185ea1",
       "yazi": "#ffffff"
      }
     ],
@@ -231,8 +231,8 @@
      "Breakfast of Champions, 1973",
      {
       "gorsel": "ilk-cumle-sampiyonlarin-kahvaltisi.png",
-      "zemin": "#5a2c35",
-      "yazi": "#ffffff"
+      "zemin": "#5a968c",
+      "yazi": "#1b1713"
      }
     ],
     [
@@ -241,7 +241,7 @@
      "The Lion, the Witch and the Wardrobe, 1950",
      {
       "gorsel": "ilk-cumle-narnia.png",
-      "zemin": "#e8c994",
+      "zemin": "#e7c68f",
       "yazi": "#35220f"
      }
     ]
