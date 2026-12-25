@@ -647,6 +647,8 @@ main.ayrac { max-width: 67rem; margin: 0 auto; padding: 2.5rem 1.5rem 3rem; --ka
 .soz-gorselli .soz-paragraf { grid-template-columns: 27% minmax(0, 1fr); gap: 1.2rem; }
 .ayrac-parca.soz-gorselli .soz-paragraf blockquote { padding-right: 0; font-size: .88rem; line-height: 1.45; }
 .soz-gorselli .soz-paragraf p:not(.soz-ceviren) { margin-top: .6rem; }
+/* Çevirisi bize ait sözlerde özgün metin çevirinin altında durur */
+.soz-gorselli .soz-paragraf .soz-asil { padding-top: .6rem; border-top: 1px solid color-mix(in srgb, currentColor 35%, transparent); font-size: .8rem; line-height: 1.45; }
 @media (max-width: 760px) { .soz-gorselli li { grid-template-columns: minmax(0, 1fr); align-content: center; gap: 1rem; } .soz-gorselli figure img { max-height: 10rem; } .ayrac-parca.soz-gorselli blockquote { padding-right: 0; font-size: 1.05rem; } .soz-gorselli .soz-paragraf { grid-template-columns: minmax(0, 1fr); gap: .8rem; } .soz-gorselli .soz-paragraf figure img { max-height: 7rem; } }
 .ayrac .soz-alt button:focus-visible { outline-color: #1d4ed8; outline-offset: 0; }
 @media (max-width: 760px) { .ayrac-parca.soz-kart blockquote { font-size: 1.22rem; } }
