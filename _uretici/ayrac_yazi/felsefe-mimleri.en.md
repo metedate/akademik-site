@@ -1,8 +1,6 @@
-Turkish has a small problem with the word *meme*. Spelt like that, it already means "breast". So some people write it as *mim*, which isn't a translation at all, just the way the English word sounds (/miːm/).
+In everyday Turkish we usually have other names for a meme. Depending on the case we call it a *caps* (a picture with a caption on it), *internet geyiği* (internet banter), an *akım* (a trend) or a joke template.
 
-Is there a proper Turkish word for it, then? Not one that really fits. Depending on the case we might call it internet banter, a trend, a *caps* (our word for a picture with a caption on it) or a joke template.
-
-Richard Dawkins came up with the word in 1976. He thought that ideas, tunes and fashions pass from person to person, a bit like genes pass from one generation to the next, and he wanted a name for the unit that gets passed on. He took it from the Ancient Greek *mīmēma*, "something imitated".
+The word itself goes back to the Ancient Greek *mīmēma* (μίμημα), "something imitated". Richard Dawkins made it up from there in 1976. He thought that ideas, tunes and fashions pass from person to person, a bit like genes pass from one generation to the next, and he wanted a name for the unit that gets passed on.
 
 I have put a few of the philosophical ones below, and I'll be adding more.
 

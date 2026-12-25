@@ -10,11 +10,9 @@ description: "Mim kelimesi nereden geliyor? Kısaca onu anlattım, altına da fe
 parca: {"id": "felsefe-mimleri", "tur": "not", "baslik": "Felsefe Mimleri", "alt_baslik": "Mim Kelimesi Üzerine", "kart_kapak": "felsefe-mimleri-kapak.jpg", "metin": "Mim kelimesi nereden geliyor? Kısaca onu anlattım, altına da felsefeyle ilgili komik görseller koydum."}
 ---
 
-"Mim" kelimesini duymuşsunuzdur. Aslında bu bir çeviri değil, İngilizcedeki *meme* kelimesinin okunuşu (/miːm/). Olduğu gibi "meme" yazınca Türkçede akla bambaşka bir şey geldiği için "mim" diye okuyanlar, yazanlar var.
+Mim dediğimiz şeye günlük hayatta çoğu zaman başka adlar veriyoruz. Yerine göre caps diyoruz, internet geyiği diyoruz, akım ya da espri şablonu diyoruz.
 
-Peki Türkçesi ne? Tek bir kelimeyle tam oturmuyor. Yerine göre internet geyiği diyoruz, akım diyoruz, caps ya da espri şablonu diyoruz.
-
-Kelimeyi 1976'da Richard Dawkins türetmiş. Genler nasıl nesilden nesile geçiyorsa fikirlerin, ezgilerin, modaların da insandan insana geçtiğini düşünüyor ve kültürün aktarılan bu birimine bir ad arıyor. Adı da Eski Yunancadaki *mīmēma*, yani "taklit edilen şey" sözcüğünden çıkarıyor.
+Kelimenin kökeni Eski Yunancadaki *mīmēma* (μίμημα), yani "taklit edilen şey". 1976'da Richard Dawkins buradan türetmiş. Genler nasıl nesilden nesile geçiyorsa fikirlerin, ezgilerin, modaların da insandan insana geçtiğini düşünüyor ve kültürün aktarılan bu birimine bir ad arıyormuş.
 
 Felsefeyle ilgili olanlardan birkaçını aşağıya koydum, yenilerini de ekleyeceğim.
 
