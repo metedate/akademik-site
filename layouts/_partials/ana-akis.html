@@ -1,0 +1,43 @@
+{{/* Ana sayfadaki Öne Çıkanlar akışı (_uretici/haber.py): iki sıra çalışma (altı kart), bir sıra Ayraç (iki kart), sonra yine çalışmalar.
+     Girdi: kartlar (seçilenler), kalan (ötekiler, yeniden eskiye), ayrac_ilk (ilk Ayraç sırasındaki parçaların kimlikleri).
+     Sonraki Ayraç sıralarına kapağı ve kendi yazısı olan parçalar Ayraç sayfasındaki sırayla gelir; bitince yalnız çalışmalar sürer.
+     İlk öbek sayfada durur, ötekiler <template> içinde bekler ve akışın sonuna yaklaşıldıkça eklenir (sonsuz kaydırma) */}}
+{{ $tr := eq site.Language.Lang "tr" }}
+{{ $turler := partial "ayrac-tur.html" (dict "Lang" site.Language.Lang) }}
+{{ $ilk := .ayrac_ilk }}
+{{ $ayrac := slice }}
+{{ with site.GetPage (cond $tr "/ayrac" "/bookmark") }}{{ $kok := .RelPermalink }}{{ $parcalar := .Params.parcalar }}
+  {{ range $id := $ilk }}{{ range where $parcalar "id" $id }}{{ $ayrac = $ayrac | append (dict "p" . "kok" $kok "tr" $tr "tur" (index $turler .tur)) }}{{ end }}{{ end }}
+  {{ if ne (len $ayrac) (len $ilk) }}{{ errorf "Ana sayfa: haber.py AYRAC_ILK içindeki bir parça Ayraç'ta yok: %v" $ilk }}{{ end }}
+  {{ range $parcalar }}{{ if and .kapak .sayfa (not (in $ilk .id)) }}{{ $ayrac = $ayrac | append (dict "p" . "kok" $kok "tr" $tr "tur" (index $turler .tur)) }}{{ end }}{{ end }}
+{{ end }}
+{{ $isler := .kartlar | append .kalan }}
+{{ $obekler := slice }}
+{{ range $n := seq 0 (div (sub (len $isler) 1) 6) }}
+  {{ $obekler = $obekler | append (dict "isler" (first 6 (after (mul $n 6) $isler)) "ayrac" (first 2 (after (mul $n 2) $ayrac))) }}
+{{ end }}
+<div class="akis">
+  {{ range first 1 $obekler }}{{ partial "akis-obek.html" . }}{{ end }}
+</div>
+<template class="akis-kalan">{{ range after 1 $obekler }}{{ partial "akis-obek.html" . }}{{ end }}</template>
+<div class="akis-son" aria-hidden="true"></div>
+{{ partial "ayrac-soz-betik.html" . }}
+<script>
+(function () {
+  if (!('IntersectionObserver' in window)) return;
+  var son = document.querySelector('.akis-son'), akis = document.querySelector('.akis');
+  var b = [].slice.call(document.querySelector('.akis-kalan').content.querySelectorAll('.akis-obek'));
+  function ekle() { if (b.length) akis.appendChild(document.importNode(b.shift(), true)); }
+  /* Bir çalışmadan geri dönünce aynı yerde kalmak için açılan öbek sayısı saklanır */
+  var acik = (history.state && history.state.oneCikan) || 0;
+  for (var i = 0; i < acik; i++) ekle();
+  var izle = new IntersectionObserver(function (g) {
+    if (!g.some(function (x) { return x.isIntersecting; })) return;
+    ekle();
+    history.replaceState(Object.assign({}, history.state, { oneCikan: ++acik }), '');
+    izle.unobserve(son);
+    if (b.length) izle.observe(son);
+  }, { rootMargin: '0px 0px 600px 0px' });
+  if (b.length) izle.observe(son);
+})();
+</script>

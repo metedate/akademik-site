@@ -1,0 +1,8 @@
+{{/* Ana sayfa akışının bir öbeği: en çok altı çalışma, ardından (iki parça varsa) Ayraç sırası */}}
+<div class="akis-obek">
+  <ul class="etk-kartlar">{{ range .isler }}{{ partial "etk-kart.html" . }}{{ end }}</ul>
+  {{ if eq (len .ayrac) 2 }}
+  <p class="akis-ad">{{ if (index .ayrac 0).tr }}Ayraç’tan{{ else }}From Bookmark{{ end }}</p>
+  <div class="ayrac-liste">{{ range .ayrac }}{{ if .p.sozler }}{{ partial "ayrac-soz-kart.html" . }}{{ else }}{{ partial "ayrac-eser-kart.html" . }}{{ end }}{{ end }}</div>
+  {{ end }}
+</div>
