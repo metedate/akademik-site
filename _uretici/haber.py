@@ -1,6 +1,7 @@
 # Ana sayfanın sonundaki "Öne Çıkanlar" kartları. Kayıtları ve sırasını Mete seçer (25 Aralık 2026), yeni yayın kendiliğinden girmez.
 # Değiştirmek için SECIM'i düzenle: pubs.py'deki slug ya da etkinlik.py'deki etkinlik adı. Künye bilgileri oradan gelir.
 # SECIM dışında kalan bütün çalışma ve etkinlikler sayfa aşağı kaydırıldıkça, yeniden eskiye doğru eklenir (kalan()).
+# Her iki sıra çalışmadan sonra bir sıra Ayraç gelir (layouts/_partials/ana-akis.html). İlk sıradaki iki parçayı AYRAC_ILK belirler.
 import os
 import etkinlik
 from pubs import PUBS
@@ -11,6 +12,8 @@ TUR = {"klu-ansiklopedi-maddeleri": dict(tr="Ansiklopedi Maddeleri", en="Encyclo
 SECIM = ["wmde-omelas", "p4c-ile-dusunen-siniflar", "elestirel-teori-zorunlu-goc",
          "marcuse-mefisto", "bauer-marx-emancipation", "rousseau-ozgurlugun-boyutlari",
          "normative-reconstruction-freedom", "yapay-zeka-etik-felsefe", "social-media-democracy-technology"]
+
+AYRAC_ILK = ["aristoteles-okulu", "ilk-satirlar-omelas"]
 
 def yayin(lang, p):
     yer = (p.get("venue_en") if lang == "en" else p.get("venue_tr")) or p.get("venue") or (p.get("book_en") if lang == "en" else None) or p["book"]

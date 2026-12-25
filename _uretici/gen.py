@@ -307,7 +307,7 @@ def tum_yayinlar(lang, t):
     return f'<p class="secme-tum"><a href="/{"en/" if lang == "en" else ""}{t["pubs_slug"]}/">{html.escape(t["all_pubs"])} →</a></p>'
 def md_block(id_, title, text, kartlar=None, kalan=None):
     kart = f"      kartlar: {json.dumps(kartlar, ensure_ascii=False)}\n" if kartlar else ""
-    if kalan: kart += f"      kalan: {json.dumps(kalan, ensure_ascii=False)}\n"
+    if kalan: kart += f"      kalan: {json.dumps(kalan, ensure_ascii=False)}\n" + f"      ayrac_ilk: {json.dumps(haber.AYRAC_ILK)}\n"
     ind = "".join("        " + l + "\n" if l else "\n" for l in text.splitlines())
     return f"""  - block: markdown
     id: {id_}

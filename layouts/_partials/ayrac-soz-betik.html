@@ -1,0 +1,36 @@
+<script>
+/* Söz kartı: tık, ok düğmesi, sağ/sol ok tuşu ve parmakla kaydırma. Sondan başa döner */
+document.querySelectorAll('.soz-kart').forEach((kart) => {
+  const sozler = [...kart.querySelectorAll('li')], alt = kart.querySelector('.soz-alt'), sayi = alt.querySelector('span'), dugmeler = alt.querySelectorAll('button');
+  let i = 0, x = null, y = 0, kaydi = 0;
+  const git = (n) => {
+    i = (n + sozler.length) % sozler.length;
+    sozler.forEach((s, k) => s.classList.toggle('soz-acik', k === i));
+    if (sozler[i].style.length) ['--zemin', '--yazi-rengi'].forEach((r) => kart.style.setProperty(r, sozler[i].style.getPropertyValue(r)));
+    kart.querySelectorAll('.soz-kaynak-acik').forEach((f) => f.classList.remove('soz-kaynak-acik'));
+    sayi.textContent = `${i + 1} / ${sozler.length}`;
+  };
+  kart.classList.add('soz-hazir'); alt.hidden = false; git(0);
+  kart.querySelector('ol').setAttribute('aria-live', 'polite');
+  let dokunma = false;
+  kart.addEventListener('pointerdown', (e) => { dokunma = e.pointerType === 'touch'; });
+  kart.addEventListener('click', (e) => {
+    if (Date.now() - kaydi < 500 || (!getSelection().isCollapsed && kart.contains(getSelection().anchorNode))) return;
+    /* Telefonda görsele dokununca kaynağı görünür, söz değişmez */
+    const sekil = dokunma && e.target.closest('figure');
+    if (sekil) { sekil.classList.toggle('soz-kaynak-acik'); return; }
+    git(i + (e.target.closest('.soz-geri') ? -1 : 1));
+  });
+  alt.addEventListener('keydown', (e) => {
+    const yon = { ArrowRight: 1, ArrowLeft: -1 }[e.key];
+    if (yon) { e.preventDefault(); git(i + yon); }
+  });
+  kart.addEventListener('touchstart', (e) => { x = e.touches.length === 1 ? e.touches[0].clientX : null; y = e.touches[0].clientY; }, { passive: true });
+  kart.addEventListener('touchend', (e) => {
+    if (x === null) return;
+    const dx = e.changedTouches[0].clientX - x, dy = e.changedTouches[0].clientY - y;
+    x = null;
+    if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy)) { kaydi = Date.now(); git(i + (dx < 0 ? 1 : -1)); }
+  });
+});
+</script>
