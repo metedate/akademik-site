@@ -273,7 +273,7 @@ T = {
    alan="Çalışma Alanları",
    stats_title="Atıflar", stats_text="Sayılar Aralık 2026 itibarıyladır.",
    s1="Toplam Atıf", s2="h-indeksi", s3="i10-indeksi", s4="Atıf Alan Çalışma",
-   haber="Öne Çıkan Çalışmalar", all_pubs="Tüm Yayınlar",
+   haber="Öne Çıkanlar", all_pubs="Tüm Yayınlar",
    contact="İletişim", visit="Adres", connect="Bağlantılar",
    addr=["Afyon Kocatepe Üniversitesi", "Ahmet Necdet Sezer Kampüsü", "Fen-Edebiyat Fakültesi, Felsefe Bölümü, Ofis 227", "Gazlıgöl Yolu, 03200 Afyonkarahisar"],
    pubs_title="Akademik Faaliyetler", sec=dict(makale="Makaleler", bolum="Kitap Çalışmaları", editorluk="Editörlük", ceviri="Çeviriler", bildiri="Bildiriler", tez="Tezler"),
@@ -286,7 +286,7 @@ T = {
    alan="Research Areas",
    stats_title="Citations", stats_text="Figures as of December 2026.",
    s1="Total Citations", s2="h-index", s3="i10-index", s4="Cited Works",
-   haber="Featured Work", all_pubs="All Publications",
+   haber="Highlights", all_pubs="All Publications",
    contact="Contact", visit="Address", connect="Profiles",
    addr=["Afyon Kocatepe University", "Ahmet Necdet Sezer Campus", "Faculty of Science and Letters, Department of Philosophy, Office 227", "Gazlıgöl Yolu, 03200 Afyonkarahisar, Türkiye"],
    pubs_title="Academic Work", sec=dict(makale="Journal Articles", bolum="Book Chapters and Encyclopedia Entries", editorluk="Editorial Work", ceviri="Translations", bildiri="Conference Papers", tez="Theses"),
@@ -347,7 +347,7 @@ sections:
         about: ''
         education: ''
         interests: {q(t['alan'])}
-      education: false  # eğitim, sayfanın sonundaki kendi bölümünde
+      education: false  # eğitim, hemen alttaki kendi bölümünde
       konu_baglari: {json.dumps(konu.baglar(lang), ensure_ascii=False)}
     design:
       background:
@@ -358,6 +358,10 @@ sections:
       avatar:
         size: medium
         shape: circle
+  - block: egitim
+    id: egitim
+    content:
+      username: me
   - block: atif-ozeti
     id: citations
     content:
@@ -377,10 +381,6 @@ sections:
           description: {q(t['s4'])}
           icon: hero/document-text
       link: {'atiflar/' if lang == 'tr' else 'citations/'}
-  - block: egitim
-    id: egitim
-    content:
-      username: me
 {md_block("guncel", t["haber"], tum_yayinlar(lang, t), haber.kartlar(lang))}---
 """)
     # Yayınlar sayfası

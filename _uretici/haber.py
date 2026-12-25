@@ -1,4 +1,4 @@
-# Ana sayfada Eğitim'in altındaki "Öne Çıkan Çalışmalar" kartları. Kayıtları ve sırasını Mete seçer (25 Aralık 2026), yeni yayın kendiliğinden girmez.
+# Ana sayfanın sonundaki "Öne Çıkanlar" kartları. Kayıtları ve sırasını Mete seçer (25 Aralık 2026), yeni yayın kendiliğinden girmez.
 # Değiştirmek için SECIM'i düzenle: pubs.py'deki slug ya da etkinlik.py'deki etkinlik adı. Künye bilgileri oradan gelir.
 import os
 import etkinlik
@@ -27,7 +27,7 @@ def kartlar(lang):
             k["tarih"] = f"{L[lang]['bildiri']} · {yayinlar[ad]['date'][:4]}" if ad in yayinlar else f"{L[lang]['konusma']} · {k['tarih']}"
             r.append(k)
         elif ad in yayinlar:
-            assert os.path.exists(os.path.join(KAPAK, ad + ".jpg")), f"Öne Çıkan Çalışmalar: {ad} için kapak yok"
+            assert os.path.exists(os.path.join(KAPAK, ad + ".jpg")), f"Öne Çıkanlar: {ad} için kapak yok"
             r.append(yayin(lang, yayinlar[ad]))
         else:
             e = etkinlikler[ad]
