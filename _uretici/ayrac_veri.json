@@ -58,6 +58,18 @@
      }
     ],
     [
+     "Ilium, New York, üç kısma bölünmüştür. Kuzeybatıda müdürler, mühendisler, devlet memurları ve birkaç profesyonel kişi yaşar; kuzeydoğuda makineler bulunur; güneyde, Iroquois Nehri’nin karşı yakasındaysa, yerel olarak Yurt adıyla tanınan bölge vardır; halkın çoğunluğu burada yaşar.",
+     "Kurt Vonnegut",
+     "Otomatik Piyano, 1952",
+     {
+      "gorsel": "ilk-cumle-otomatik-piyano.png",
+      "zemin": "#6b2434",
+      "yazi": "#ffffff",
+      "cizim": true,
+      "ceviren": "Çeviren: İrma Dolanoğlu-Çimen, Metis Yayınları"
+     }
+    ],
+    [
      "Alice nehrin kıyısında, ablasıyla birlikte yapacak hiçbir şey olmadan oturmaktan sıkılmaya başlamıştı: Bir iki kez uzanıp ablasının okuduğu kitaba göz attı, fakat kitapta hiç resim ve konuşma göremeyince, “İçinde resim ve konuşma olmayan bir kitap ne işe yarar ki?” diye düşündü.",
      "Lewis Carroll",
      "Alice Harikalar Diyarında, 1865",
@@ -212,6 +224,17 @@
       "gorsel": "ilk-cumle-tanriya-bakiyorlardi.png",
       "zemin": "#dfbf58",
       "yazi": "#1b1713"
+     }
+    ],
+    [
+     "Ilium, New York, is divided into three parts. In the northwest are the managers and engineers and civil servants and a few professional people; in the northeast are the machines; and in the south, across the Iroquois River, is the area known locally as Homestead, where almost all of the people live.",
+     "Kurt Vonnegut",
+     "Player Piano, 1952",
+     {
+      "gorsel": "ilk-cumle-otomatik-piyano.png",
+      "zemin": "#6b2434",
+      "yazi": "#ffffff",
+      "cizim": true
      }
     ],
     [
