@@ -101,7 +101,8 @@ education:
     end: 2008-07-15
   - degree: Ortaokul ve Lise
     institution: Orhan Dengiz Anadolu Lisesi, Uşak
-    end: "7 yıl"
+    start: 1997-09-01
+    end: 2004-06-15
 
 experience:
   - role: Doçent
