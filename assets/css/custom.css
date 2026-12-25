@@ -298,6 +298,21 @@ html:not(.dark) .text-secondary-600 { color: var(--color-secondary-700); }
 .etk-kartlar img.etk-kapak { object-fit: contain; padding: .9rem; background: linear-gradient(160deg, #1e3a6e, #0b1730); }
 #guncel > .max-w-prose > h2 { margin-bottom: 1.5rem; }
 #guncel { padding-bottom: 3rem !important; }
+.kart-son { width: 100%; height: 1px; }
+/* Öne Çıkanlar akışında araya giren Ayraç sırası */
+.etk-kartlar > .ayrac-sira { grid-column: 1 / -1; display: block; }
+.ayrac-sira > p { margin: .75rem 0; font-size: .92rem; font-weight: 600; color: var(--color-primary-700); }
+.dark .ayrac-sira > p { color: var(--color-primary-300); }
+.ayrac-sira .ayrac-liste { gap: 1.25rem; margin-bottom: .75rem; }
+.ayrac-sira .ayrac-parca a, .ayrac-sira .ayrac-parca a:hover { display: inline; border: 0; border-radius: 0; background: none; overflow: visible; box-shadow: none; transform: none; transition: none; }
+.ayrac-sira .ayrac-parca a::before { border-radius: 1rem; }
+/* Öne Çıkanlar: akademik kartlar dikey 2:3, görsel üstte sabit payda, metin karta uyar */
+#guncel .etk-kartlar > li:not(.ayrac-sira) { aspect-ratio: 2 / 3; min-height: 0; }
+#guncel .etk-kartlar > li > a { min-height: 0; }
+#guncel .etk-kartlar > li > a > :is(img, .etk-slayt) { flex: 0 1 56%; min-height: 0; }
+#guncel .etk-slayt img { height: 100%; }
+#guncel .etk-oklar { height: 56%; }
+#guncel .etk-metin { flex: 1 0 auto; } /* uzun künyede metin kesilmez, görsel biraz kısalır */
 .etk-metin { display: flex; flex-direction: column; gap: .4rem; padding: 1.1rem 1.25rem 1.3rem; font-size: .95rem; line-height: 1.5; color: #475569; }
 .dark .etk-metin { color: #cbd5e1; }
 .etk-metin strong { font-family: "Playfair Display", Georgia, serif; font-size: 1.12rem; line-height: 1.3; color: #0f172a; }
@@ -512,8 +527,9 @@ main#icerik.max-w-6xl { max-width: 67rem; padding-left: 1.5rem; padding-right: 1
 .dark .arsiv a.arsiv-pdf { background: #e5e7eb; color: #10182b; }
 .arsiv-baglanti { font-size: .9rem; margin-top: 2.5rem; }
 /* Ayraç (layouts/ayrac): kartların sağ üstünden sarkan kurdele, sayfanın adını taşır */
-main.ayrac { max-width: 67rem; margin: 0 auto; padding: 2.5rem 1.5rem 3rem; --kart: #fff; --cizgi: rgba(148,163,184,.4); --yazi: #334155; --soluk: #526078; --koyu: #0f172a; }
-.dark main.ayrac { --kart: rgba(30,41,59,.5); --cizgi: rgba(148,163,184,.3); --yazi: #cbd5e1; --soluk: #a4b4ca; --koyu: #f8fafc; }
+main.ayrac { max-width: 67rem; margin: 0 auto; padding: 2.5rem 1.5rem 3rem; }
+:is(main.ayrac, .ayrac-sira) { --kart: #fff; --cizgi: rgba(148,163,184,.4); --yazi: #334155; --soluk: #526078; --koyu: #0f172a; }
+.dark :is(main.ayrac, .ayrac-sira) { --kart: rgba(30,41,59,.5); --cizgi: rgba(148,163,184,.3); --yazi: #cbd5e1; --soluk: #a4b4ca; --koyu: #f8fafc; }
 .ayrac h1 { margin: 0; color: var(--koyu); font-size: clamp(2.1rem, 1.4rem + 2.2vw, 2.85rem); font-weight: 700; line-height: 1.15; }
 .ayrac-giris { margin: .8rem 0 .7rem; max-width: 48rem; text-wrap: pretty; font-size: 1.2rem; line-height: 1.65; color: var(--yazi); }
 .ayrac-notu { margin: 0 0 1.75rem; max-width: 48rem; text-wrap: pretty; font-size: 1rem; line-height: 1.6; color: var(--soluk); }

@@ -27,6 +27,48 @@
     {{ range . }}{{ partial "etk-kart.html" . }}{{ end }}
   </ul>
   {{ end }}
+  {{/* Yerel: sonsuz kaydırma. Kalan kartlar <template> içinde bekler, listenin sonuna yaklaşıldıkça eklenir (_uretici/haber.py kalan()).
+       Her altı çalışmadan (iki sıra) önce Ayraç sayfasından, kapağı ve kendi yazısı olan iki parça gelir. Ayraç parçası bitince yalnız çalışmalar sürer */}}
+  {{ with index $content "kalan" }}
+  {{ $tr := eq site.Language.Lang "tr" }}
+  {{ $turler := partial "ayrac-tur.html" (dict "Lang" site.Language.Lang) }}
+  {{ $ayrac := slice }}
+  {{ with site.GetPage (cond $tr "/ayrac" "/bookmark") }}{{ $kok := .RelPermalink }}{{ range .Params.parcalar }}{{ if and .kapak .sayfa }}
+    {{ $ayrac = $ayrac | append (dict "p" . "kok" $kok "tur" (index $turler .tur)) }}
+  {{ end }}{{ end }}{{ end }}
+  <template class="kart-kalan">{{ range $i, $k := . }}
+    {{ if eq (mod $i 6) 0 }}{{ $iki := first 2 (after (mul (div $i 6) 2) $ayrac) }}{{ if eq (len $iki) 2 }}
+    <li class="ayrac-sira"><p>{{ if $tr }}Ayraç’tan{{ else }}From Bookmark{{ end }}</p><div class="ayrac-liste">{{ range $iki }}{{ partial "ayrac-eser-kart.html" . }}{{ end }}</div></li>
+    {{ end }}{{ end }}
+    {{ partial "etk-kart.html" $k }}{{ end }}</template>
+  <div class="kart-son" aria-hidden="true"></div>
+  <script>
+  (function () {
+    if (!('IntersectionObserver' in window)) return;
+    var son = document.currentScript.previousElementSibling, k = son.parentNode, l = k.querySelector('.etk-kartlar');
+    var b = [].filter.call(k.querySelector('.kart-kalan').content.children, function (x) { return x.tagName === 'LI'; });
+    /* Bir öbek: varsa Ayraç sırası ve ardından iki sıra çalışma */
+    function ekle() {
+      var n = 0;
+      while (b.length && n < 6 && !(n && b[0].className === 'ayrac-sira')) {
+        if (b[0].className !== 'ayrac-sira') n++;
+        l.appendChild(document.importNode(b.shift(), true));
+      }
+    }
+    /* Bir çalışmadan geri dönünce aynı yerde kalmak için açılan öbek sayısı saklanır */
+    var acik = (history.state && history.state.oneCikan) || 0;
+    for (var i = 0; i < acik; i++) ekle();
+    var izle = new IntersectionObserver(function (g) {
+      if (!g.some(function (x) { return x.isIntersecting; })) return;
+      ekle();
+      history.replaceState(Object.assign({}, history.state, { oneCikan: ++acik }), '');
+      izle.unobserve(son);
+      if (b.length) izle.observe(son);
+    }, { rootMargin: '0px 0px 600px 0px' });
+    if (b.length) izle.observe(son);
+  })();
+  </script>
+  {{ end }}
   {{/* We use DIV rather than P to support `prose` class and multiple paragraphs */}}
   {{ with $text }}<div class="prose prose-slate lg:prose-xl dark:prose-invert max-w-prose">{{ . }}</div>{{ end }}
 </div>
