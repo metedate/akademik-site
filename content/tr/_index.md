@@ -36,7 +36,7 @@ sections:
       title: "Atıflar"
       text: "Sayılar Aralık 2026 itibarıyladır."
       items:
-        - statistic: "142"
+        - statistic: "143"
           description: "Toplam Atıf"
           icon: hero/chat-bubble-left-right
         - statistic: "7"

@@ -6,6 +6,7 @@ ONE = rf"{ED1} [^,&()]+?"
 EDS = rf"((?:{ONE}(?:, | & ))*{ONE})"
 def en(s):
     s = s.replace("[Yüksek lisans tezi, ", "[Master's thesis, ").replace("[Doktora tezi, ", "[Doctoral dissertation, ")
+    s = s.replace("[Ön baskı]", "[Preprint]")
     s = s.replace("[Tez, ", "[Thesis, ").replace("(Tez No. ", "(Thesis No. ")
     s = re.sub(r"\((\d{4}), (\d{1,2}) Şubat\)", r"(\1, February \2)", s)
     def ed(m):
