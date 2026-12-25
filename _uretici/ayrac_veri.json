@@ -69,6 +69,17 @@
      }
     ],
     [
+     "Sinemanın karanlığından parlak gün ışığına çıktığımda aklımda yalnızca iki şey vardı: Paul Newman ve eve beni bırakacak biri.",
+     "S. E. Hinton",
+     "Dışarıdakiler, 1967",
+     {
+      "gorsel": "ilk-cumle-outsiders.png",
+      "zemin": "#303539",
+      "yazi": "#ffffff",
+      "asil": "When I stepped out into the bright sunlight from the darkness of the movie house, I had only two things on my mind: Paul Newman and a ride home."
+     }
+    ],
+    [
      "Galaksinin Batı Sarmal Kolu’nun bir ucunda, haritası bile çıkarılmamış ücra bir köşede, gözlerden uzak, küçük ve sarı bir güneş vardır. Bu güneşin yörüngesinde, kabaca yüz kırk sekiz milyon kilometre uzağında, tamamıyla önemsiz ve mavi-yeşil renkli, küçük bir gezegen döner.",
      "Douglas Adams",
      "Otostopçunun Galaksi Rehberi, 1979",
@@ -113,14 +124,14 @@
      }
     ],
     [
-     "Ufuktaki gemilerde, her adamın arzuları vardır. Bazıları için umutlar dalgalarla yanaşır. Diğerleri için ise, rüyalar sonsuza kadar ufukta yol alır, gözden hiç kaybolmadan seyredilir…",
+     "Uzaktaki gemiler her adamın dileğini taşır. Kimilerininki gelgitle limana girer. Kimilerininki ise hep ufukta yol alır, gözden hiç kaybolmaz…",
      "Zora Neale Hurston",
      "Tanrıya Bakıyorlardı, 1937",
      {
       "gorsel": "ilk-cumle-tanriya-bakiyorlardi.png",
       "zemin": "#dfbf58",
       "yazi": "#1b1713",
-      "ceviren": "Çeviren: S. Ayla Okyayuz Yazal ve Ayşe Şirin Okyayuz Yener, Phoenix Yayınevi"
+      "asil": "Ships at a distance have every man’s wish on board. For some they come in with the tide. For others they sail forever on the horizon, never out of sight…"
      }
     ],
     [
@@ -233,6 +244,16 @@
       "gorsel": "ilk-cumle-cavdar.png",
       "zemin": "#f6efe0",
       "yazi": "#1b1713"
+     }
+    ],
+    [
+     "When I stepped out into the bright sunlight from the darkness of the movie house, I had only two things on my mind: Paul Newman and a ride home.",
+     "S. E. Hinton",
+     "The Outsiders, 1967",
+     {
+      "gorsel": "ilk-cumle-outsiders.png",
+      "zemin": "#303539",
+      "yazi": "#ffffff"
      }
     ],
     [
@@ -412,6 +433,17 @@
      }
     ],
     [
+     "“Babam o baltayla nereye gidiyor?” dedi Fern annesine, kahvaltı sofrasını kurarlarken. “Domuz ahırına,” diye cevap verdi Bayan Arable. “Dün gece yavrular doğdu.”",
+     "E. B. White",
+     "Charlotte’un Sevgi Ağı, 1952",
+     {
+      "gorsel": "ilk-cumle-charlotte.png",
+      "zemin": "#e5a8a8",
+      "yazi": "#1b1713",
+      "asil": "“Where’s Papa going with that ax?” said Fern to her mother as they were setting the table for breakfast. “Out to the hoghouse,” replied Mrs. Arable. “Some pigs were born last night.”"
+     }
+    ],
+    [
      "Dünyaca kabul edilmiş bir gerçektir, hali vakti yerinde olan her bekâr erkeğin mutlaka bir eşe ihtiyacı vardır. Böyle bir erkek yeni bir muhite ilk adımını atarken ne hissediyor, ne düşünüyor, kimse bilmez, ama bu gerçek civardaki ailelerin aklına öyle yerleşmiştir ki onu kızlarından birinin ya da diğerinin tapulu malı sayarlar.",
      "Jane Austen",
      "Gurur ve Önyargı, 1813",
@@ -453,6 +485,17 @@
       "zemin": "#525c44",
       "yazi": "#ffffff",
       "ceviren": "Çeviren: Niran Elçi, İthaki Yayınları"
+     }
+    ],
+    [
+     "Kör adam şehre vardığında, canlı kumlardan bir çölü aşıp geldiğini söyledi. Dediğine göre önce ölmüştü, sonra birden, şak diye, çöl.",
+     "Kevin Brockmeier",
+     "The Brief History of the Dead, 2006",
+     {
+      "gorsel": "ilk-cumle-olulerin.png",
+      "zemin": "#3c5c99",
+      "yazi": "#ffffff",
+      "asil": "When the blind man arrived in the city, he claimed that he had traveled across a desert of living sand. First he had died, he said, and then—snap!—the desert."
      }
     ],
     [
@@ -568,6 +611,16 @@
      }
     ],
     [
+     "“Where’s Papa going with that ax?” said Fern to her mother as they were setting the table for breakfast. “Out to the hoghouse,” replied Mrs. Arable. “Some pigs were born last night.”",
+     "E. B. White",
+     "Charlotte’s Web, 1952",
+     {
+      "gorsel": "ilk-cumle-charlotte.png",
+      "zemin": "#e5a8a8",
+      "yazi": "#1b1713"
+     }
+    ],
+    [
      "It is a truth universally acknowledged, that a single man in possession of a good fortune, must be in want of a wife. However little known the feelings or views of such a man may be on his first entering a neighbourhood, this truth is so well fixed in the minds of the surrounding families, that he is considered as the rightful property of some one or other of their daughters.",
      "Jane Austen",
      "Pride and Prejudice, 1813",
@@ -604,6 +657,16 @@
      {
       "gorsel": "ilk-cumle-madde-22.png",
       "zemin": "#525c44",
+      "yazi": "#ffffff"
+     }
+    ],
+    [
+     "When the blind man arrived in the city, he claimed that he had traveled across a desert of living sand. First he had died, he said, and then—snap!—the desert.",
+     "Kevin Brockmeier",
+     "The Brief History of the Dead, 2006",
+     {
+      "gorsel": "ilk-cumle-olulerin.png",
+      "zemin": "#3c5c99",
       "yazi": "#ffffff"
      }
     ],
