@@ -33,7 +33,7 @@ rm -rf _uretici/__pycache__; for x in gen iletisim dersler atiflar arsiv cv_deta
 - Atıf düğmesi yalnız APA 7 künyesini gösterir. DOI etiketi "DOI" kalır.
 - E-posta adresi sitede yalnız görsel olarak yer alır.
 - Mete'nin gönderdiği fotoğraf ve PDF'lerin izinleri kendisindedir, telif konusu açılmaz.
-- Ayraç kartlarının boyu sabittir: genişlik 500 piksel, oran bilgisayarda 4:3 (500 × 375), telefonda 4:5. Metin karta uyar, kart metne göre büyümez. Sığmayan alıntı kısaltılır. Bu oran ve kartların görünümü Mete'ye sorulmadan değiştirilmez.
+- Ayraç kartlarının boyu sabittir: genişlik 500 piksel, oran bilgisayarda 3:2 (500 × 333), telefonda 4:5. Metin karta uyar, kart metne göre büyümez. Sığmayan alıntı kısaltılır. Bu oran ve kartların görünümü Mete'ye sorulmadan değiştirilmez.
 - Akademik Faaliyetler'de görselli etkinlik kartları en sonda, tezler hemen üstünde durur.
 - Ders notları sistemi Mete açana kadar bekler. O istemeden etkinleştirilmez.
 

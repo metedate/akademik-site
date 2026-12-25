@@ -528,8 +528,8 @@ main.ayrac { max-width: 67rem; margin: 0 auto; padding: 2.5rem 1.5rem 3rem; --ka
 .ayrac :is(a, button):focus-visible { outline: 3px solid #60a5fa; outline-offset: 3px; }
 /* Kartlar eşit boyda: kısa metinde boşluk alta, "Yazıyı Oku" en alta iner. İnfografik uzun olduğu için o varken yalnız aynı sıradakiler eşitlenir */
 .ayrac-liste { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; }
-/* Kart boyu sabittir: geniş kartta 4:3, dar kartta (telefon, tablet) 4:5. Metin karta sığacak kadar yazılır, kart metne göre büyümez */
-.ayrac-parca:not(:has(.ayrac-gorsel)) { aspect-ratio: 4 / 3; min-height: 0; container-type: inline-size; }
+/* Kart boyu sabittir: geniş kartta 3:2, dar kartta (telefon, tablet) 4:5. Metin karta sığacak kadar yazılır, kart metne göre büyümez */
+.ayrac-parca:not(:has(.ayrac-gorsel)) { aspect-ratio: 3 / 2; min-height: 0; container-type: inline-size; }
 @media (max-width: 560px), (min-width: 761px) and (max-width: 1071px) { .ayrac-parca:not(:has(.ayrac-gorsel)) { aspect-ratio: 4 / 5; } }
 .ayrac-parca[hidden] { display: none; }
 .ayrac-parca { position: relative; display: flex; flex-direction: column; padding: 1.5rem 1.6rem 1.6rem; border: 1px solid var(--cizgi); border-radius: 1rem; background: var(--kart); color: var(--yazi); line-height: 1.65; scroll-margin-top: 6rem; }
