@@ -392,6 +392,18 @@
      }
     ],
     [
+     "Hint köyünün ötesinde, ıssız bir sahilde taze ayak izlerine rastladım. Çürümüş yosunların, denizcevizlerinin ve bambuların arasındaki izler beni sahiplerine (…) bir Beyaz adama götürdü (…) İşte, Londra asilzadelerinin cerrahı Dr. Henry Goose’la tanışmam böyle oldu.",
+     "David Mitchell",
+     "Bulut Atlası, 2004",
+     {
+      "gorsel": "ilk-cumle-bulut-atlasi.png",
+      "zemin": "#2f4a73",
+      "yazi": "#ffffff",
+      "cizim": true,
+      "ceviren": "Çeviren: Bilge Gündüz, Doğan Kitap"
+     }
+    ],
+    [
      "Topraktaki bir oyukta bir hobbit yaşardı. Solucan kuyruklarıyla ve sulu çamur kokusuyla dolu, iğrenç, pis, ıslak bir oyuk değil, oturacak veya yemek yiyecek bir yeri olmayan kuru, çıplak, kumlu bir oyuk da değil: Bir hobbit kovuğuydu ve bu da konfor demekti.",
      "J. R. R. Tolkien",
      "Hobbit, 1937",
@@ -558,6 +570,17 @@
       "gorsel": "ilk-cumle-gatsby.png",
       "zemin": "#2c3135",
       "yazi": "#ffffff"
+     }
+    ],
+    [
+     "Beyond the Indian hamlet, upon a forlorn strand, I happened on a trail of recent footprints. Through rotting kelp, sea cocoa-nuts & bamboo, the tracks led me to their maker, a White man (…) Thus it was, I made the acquaintance of Dr. Henry Goose, surgeon to the London nobility.",
+     "David Mitchell",
+     "Cloud Atlas, 2004",
+     {
+      "gorsel": "ilk-cumle-bulut-atlasi.png",
+      "zemin": "#2f4a73",
+      "yazi": "#ffffff",
+      "cizim": true
      }
     ],
     [
