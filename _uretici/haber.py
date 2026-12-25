@@ -13,6 +13,8 @@ SECIM = ["wmde-omelas", "p4c-ile-dusunen-siniflar", "marcuse-mefisto",
          "normative-reconstruction-freedom", "yapay-zeka-etik-felsefe", "social-media-democracy-technology",
          "elestirel-teori-zorunlu-goc", "bauer-marx-emancipation", "rousseau-ozgurlugun-boyutlari"]
 
+# Dikey karta sığarken fotoğrafın hangi yanı kalsın (CSS object-position). Yazılmayan ortadan kırpılır
+ODAK = {"yapay-zeka-etik-felsefe": "0% 50%"}
 AYRAC_ILK = ["aristoteles-okulu", "ilk-satirlar-omelas"]
 
 def yayin(lang, p):
@@ -29,6 +31,7 @@ def kartlar(lang, secim=SECIM):
     for ad in secim:
         if ad in konusmalar:
             k = dict(konusmalar[ad])
+            if ad in ODAK: k["odak"] = ODAK[ad]
             k["tarih"] = f"{L[lang]['bildiri']} · {yayinlar[ad]['date'][:4]}" if ad in yayinlar else f"{L[lang]['konusma']} · {k['tarih']}"
             r.append(k)
         elif ad in yayinlar:
