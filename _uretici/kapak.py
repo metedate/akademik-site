@@ -12,7 +12,7 @@ KITAP = {"bilimsel-devrimler-politik-devrimler": 4, "honneth-taninma-ugruna-muca
          "toplum-sozlesmesi-leviathan": 3, "normative-reconstruction-freedom": 3, "machine-ethics-utilitarianism": 4, "honneth-taninma-kavrami-2018": 4}
 YOK = {"platon-kadin", "pogge-rawls",  # kapak Drive ana klasördeki ayrı dosyadan elle eklendi
        "doktora-tezi-honneth", "yuksek-lisans-tezi-machiavelli", "lisans-tezi-devlet-toplum"}  # ciltli tez kapağının fotoğrafı (Mete'den)
-KIRP = {"normative-reconstruction-freedom": (.105, .068, .892, .939)}  # kitap kapağının çevresindeki beyaz boşluk (sayfa oranı: sol, üst, sağ, alt)
+KIRP = {"normative-reconstruction-freedom": (.107, .069, .920, .937)}  # kitap kapağının çevresindeki beyaz boşluk (sayfa oranı: sol, üst, sağ, alt)
 def kaydet(pg, klasor, s, en, kirp=(0, 0, 1, 1)):
     w, h = pg.rect.width, pg.rect.height; alan = fitz.Rect(kirp[0] * w, kirp[1] * h, kirp[2] * w, kirp[3] * h)
     z = en / alan.width
