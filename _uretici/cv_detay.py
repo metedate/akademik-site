@@ -1,9 +1,11 @@
 # Ayrıntılı özgeçmiş (Özgeçmiş/CV sayfasındaki renkli zaman çizgileri + PDF).
 # Kaynak: YÖKSİS özgeçmişi (Kasım 2026).
 # Kullanım: python3 -I _uretici/cv_detay.py SITE_DIR  (gen.py'den sonra; ozgecmis.md / cv.md'ye ekler, PDF üretir)
-import json, os, re, sys, subprocess, tempfile
+import json, os, re, sys
+sys.dont_write_bytecode = True; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import cv_pdf
 SITE = sys.argv[1]
-# " | " sayfadaki kartta başlıkla yeri ayırır, PDF'te virgül olur
+# " | " başlıkla yeri ayırır
 S = {
  "tr": dict(baslik="Ayrıntılı Özgeçmiş", pdf="Özgeçmişi PDF Olarak İndir", dosya="Mete_Han_Ariturk_Ozgecmis.pdf", bolumler=[
   ("Akademik Görevler", [
@@ -157,20 +159,17 @@ EGITIM = {
 YAYIN = {"tr": [("makale", "Makaleler"), ("bolum", "Kitap Bölümleri ve Ansiklopedi Maddeleri"), ("editorluk", "Kitap Editörlüğü"), ("ceviri", "Çeviriler")],
          "en": [("makale", "Journal Articles"), ("bolum", "Book Chapters and Encyclopedia Entries"), ("editorluk", "Edited Books"), ("ceviri", "Translations")]}
 def yayinlar(lang):
-    sys.dont_write_bytecode = True; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
     from pubs import PUBS; from apa import apa
     out = []
     for cat, ad in YAYIN[lang]:
         ps = sorted((p for p in PUBS if p["cat"] == cat and not p.get("dergi")), key=lambda p: p["date"], reverse=True)
         out.append((ad, [re.sub(r"(https://\S+)$", r"<\1>", re.sub(r"</?i>", "*", apa(p, lang))) for p in ps]))
     return out
-def hakemlik(lang):
-    """Yalnız PDF'e giren Hakemlikler bölümü; kaynağı Akademik Faaliyetler'dekiyle aynı (faaliyet_veri.py)."""
+def hakemlikler(lang):
+    """Yalnız PDF'e giren Hakemlikler: (dergi, yıl · sayı · dizin). Kaynağı Akademik Faaliyetler'dekiyle aynı (faaliyet_veri.py)."""
     from faaliyet_veri import HAKEM
-    tr = lang == "tr"
-    n = lambda k: f"{k} değerlendirme" if tr else f"{k} review" + ("s" if k > 1 else "")
-    return ("Hakemlikler" if tr else "Peer Review",
-            [f"*{a if tr else b}*" + (f" ({ic})" if (ic := "; ".join(x for x in (yil, n(k) if k else "", dizin) if x)) else "") for a, b, yil, k, dizin in HAKEM])
+    n = lambda k: f"{k} değerlendirme" if lang == "tr" else f"{k} review" + ("s" if k > 1 else "")
+    return [(a if lang == "tr" else b, " · ".join(x for x in (yil, n(k) if k else "", dizin) if x)) for a, b, yil, k, dizin in HAKEM]
 EK = {"Bildiriler": "Bildirilerin tam listesi ve PDF'leri [Akademik Faaliyetler](/yayinlar/#bildiri) sayfasındadır.",
       "Conference Papers": "The full list of papers, with PDFs, is on the [Academic Work](/en/publications/#bildiri) page.",
       "Konuşmalar, Seminerler ve Atölyeler": "Ayrıntılar [Akademik Faaliyetler](/yayinlar/#konusmalar) sayfasındadır.",
@@ -194,6 +193,38 @@ def kart(n, i):
         gorev, _, kalan = yer.partition(", "); ad, yer = gorev, ad + (", " + kalan if kalan else "")
     yer = re.sub(r"^(\d+)\.", r"\1\\.", yer)  # "35. ..." markdown'da liste sayılmasın
     return dict(baslik=ad, yer=yer, tarih=f"{tur} · {tarih}" if tur else tarih, aciklama="")
+def pdf_bolumleri(lang):
+    """Veriyi PDF'in bölümlerine çevirir: solda yıl, sağda ad ve altında açıklama."""
+    K, B, b = cv_pdf.kayit, cv_pdf.bolum, S[lang]["bolumler"]
+    gorev = [re.fullmatch(r"(.+?), (.+) \((.+)\)", i).groups() for i in b[0][1]]
+    out = [B(b[0][0], [K(*g) for g in gorev])]
+    egitim = []
+    for i in EGITIM[lang][1]:  # "derece, kurum (yıllar, not). tez ve danışman"
+        ad, yil, ek, tez = re.fullmatch(r"(.+?) \((\d{4}–\d{4})(?:, ([^)]+))?\)(?:\. (.+))?", i).groups()
+        ad, kurum = ad.rsplit(", ", 1)
+        egitim.append(K(ad + (f" ({ek})" if ek else ""), [kurum, tez or ""], yil))
+    out.append(B(EGITIM[lang][0], egitim))
+    for ad, kunyeler in yayinlar(lang):  # yıl yalnız değiştiğinde yazılır
+        onceki, ks = None, []
+        for i in kunyeler:
+            yil = re.search(r"\((\d{4})", i)[1]
+            ks.append(K(i, "", "" if yil == onceki else yil)); onceki = yil
+        out.append(B(ad, ks, "yayin"))
+    for n, (h, items) in enumerate(b):
+        if not n: continue
+        ks = []
+        for i in items:
+            koor = re.findall(r"(\w+ \w+) \((\d{4}–\d{4})\)", i) if n == 2 else []
+            if len(koor) > 1:  # Bologna ve Erasmus koordinatörlükleri ayrı satır
+                ks += [K(ad, i.split(" | ")[1], yil) for ad, yil in koor]; continue
+            k = kart(n, i); aciklama = k["aciklama"].rstrip("."); tur, _, yil = k["tarih"].rpartition(" · ")
+            yer = k["yer"].replace("\\.", ".") + (f"\u00a0·\u00a0{tur}" if tur else "")
+            ks.append(K(f"*{k['baslik']}*", f"{yer}, {aciklama}", yil) if n == 3 else K(k["baslik"], yer or aciklama, yil))
+        out.append(B(h, ks))
+        if n == 2:
+            hk = [K(*x) for x in hakemlikler(lang)]
+            out.append(B("Hakemlikler" if lang == "tr" else "Peer Review", [f'<div class="cift">{"".join(hk[x:x + 2])}</div>' for x in range(0, len(hk), 2)]))
+    return out
 TR_FILE = {"tr": "content/tr/ozgecmis.md", "en": "content/en/cv.md"}
 for lang, s in S.items():
     # 1) Sayfadaki zaman çizgileri
@@ -214,30 +245,7 @@ for lang, s in S.items():
     if "id: ozgecmis-pdf" not in fm: fm = fm.replace("sections:\n", "sections:\n" + ust, 1)
     fm = fm.rstrip("\n") + "\n" + block.rstrip("\n")
     open(p, "w", encoding="utf-8").write(head + sep + fm + "\n---\n" + body)
-    # 2) PDF
-    name = "Mete Han Arıtürk"
-    doc = [f"# {name}", "Doç. Dr., Felsefe Bölümü, Afyon Kocatepe Üniversitesi" if lang == "tr" else "Associate Professor of Philosophy, Afyon Kocatepe University",
-           "", f"![]({os.path.join(os.path.dirname(os.path.abspath(__file__)), 'eposta.png')}){{width=1.461in height=0.140in}} · metehanariturk.com · ORCID 0000-0003-3773-9610", ""]  # e-posta resim olarak (botlar okumasın)
-    for h, items in s["bolumler"][:1] + [EGITIM[lang]] + yayinlar(lang) + s["bolumler"][1:3] + [hakemlik(lang)] + s["bolumler"][3:]:
-        doc.append(f"## {h}"); doc += ["- " + i.replace(" | ", ", ") for i in items]; doc.append("")
+    # 2) PDF (tasarımı cv_pdf.py'de)
     out = os.path.join(SITE, "static", "cv"); os.makedirs(out, exist_ok=True)
-    with tempfile.TemporaryDirectory() as d:
-        mdf = os.path.join(d, "cv.md"); open(mdf, "w", encoding="utf-8").write("\n".join(doc))
-        docx = os.path.join(d, "cv.docx")
-        subprocess.run(["pandoc", mdf, "-o", docx], check=True)
-        # satır içi resmin (e-posta) yan boşluklarını sıfırla; LibreOffice yoksa ~3 mm ekliyor
-        import zipfile, shutil
-        tmp = docx + ".tmp"
-        with zipfile.ZipFile(docx) as zi, zipfile.ZipFile(tmp, "w", zipfile.ZIP_DEFLATED) as zo:
-            for it in zi.infolist():
-                b = zi.read(it.filename)
-                if it.filename == "word/document.xml":
-                    b = b.replace(b"<wp:inline>", b'<wp:inline distT="0" distB="0" distL="0" distR="0">')
-                    # kâğıt A4, kenarlar 2,2 cm (varsayılan ABD letter)
-                    b, n = re.subn(rb"<w:sectPr\s*/>|<w:sectPr\b[^>]*>.*?</w:sectPr>", b'<w:sectPr><w:pgSz w:w="11906" w:h="16838"/><w:pgMar w:top="1247" w:right="1247" w:bottom="1247" w:left="1247" w:header="709" w:footer="709" w:gutter="0"/></w:sectPr>', b, flags=re.S)
-                    assert n == 1, "sectPr bulunamadı"
-                zo.writestr(it, b)
-        shutil.move(tmp, docx)
-        subprocess.run(["soffice", "--headless", "--convert-to", "pdf", "--outdir", d, docx], check=True, capture_output=True)
-        os.replace(os.path.join(d, "cv.pdf"), os.path.join(out, s["dosya"]))
+    cv_pdf.uret(lang, pdf_bolumleri(lang), os.path.join(out, s["dosya"]))
 print("ok")
