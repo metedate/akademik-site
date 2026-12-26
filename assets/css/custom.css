@@ -203,9 +203,10 @@ dialog.not-pencere::backdrop { background: rgba(2,8,23,.65); }
 .vk-ekran { position: relative; flex: none; aspect-ratio: 16 / 9; background: #0b1730; }
 .vk-oynat { position: absolute; inset: 0; width: 100%; padding: 0; border: 0; cursor: pointer; }
 .vk-oynat img { width: 100%; height: 100%; object-fit: cover; }
-/* Düğme kapaktaki yazıların ve afişin arasındaki boşlukta durur */
-.vk-oynat span { position: absolute; left: 55%; bottom: 5%; display: grid; place-items: center; height: 17%; aspect-ratio: 1; translate: -50% 0; border-radius: 50%; background: #13264a; color: #fff; box-shadow: 0 6px 16px -4px rgba(2,6,23,.55); transition: scale .15s ease; }
-.vk-oynat span svg { width: 58%; }
+/* Tuş saydam ve kapağın tam ortasında (Mete istedi, 26 Aralık 2026) */
+.vk-oynat span { position: absolute; left: 50%; top: 50%; display: grid; place-items: center; height: 21%; aspect-ratio: 1; translate: -50% -50%; border: 1.5px solid rgba(255,255,255,.75); border-radius: 50%; background: rgba(19,38,74,.45); color: #fff; transition: scale .15s ease, background-color .15s ease; }
+.vk-oynat:hover span { background: rgba(19,38,74,.65); }
+.vk-oynat span svg { width: 56%; translate: 4% 0; }
 .vk-oynat:hover span { scale: 1.1; }
 .vk-yuva { position: absolute; inset: 0; }
 :is(.vk-yuva, .vk-sahne) video { display: block; width: 100%; height: 100%; object-fit: contain; background: #0b1730; }
