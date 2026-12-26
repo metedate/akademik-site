@@ -496,6 +496,7 @@ main#icerik.max-w-6xl { max-width: 67rem; padding-left: 1.5rem; padding-right: 1
 /* İletişim: mesaj formu, görüşme saatleri ve adres ortada ve daha büyük */
 .iletisim-orta { text-align: center; font-size: 1.15rem; }
 .iletisim-orta p, .iletisim-orta li, .iletisim-orta h2, .iletisim-orta ~ h2 { text-align: center !important; }
+.iletisim-orta .oda-foto { display: block; width: 100%; max-width: 42rem; height: auto; aspect-ratio: 3 / 2; object-fit: cover; margin: 1.5rem auto 0; border-radius: .75rem; }
 .iletisim-orta ul { list-style: none; padding-left: 0; }
 .iletisim-orta li { padding-left: 0; }
 .iletisim-orta .mesaj-form { max-width: 42rem; margin: 1.5rem auto; text-align: left; gap: 1rem; }

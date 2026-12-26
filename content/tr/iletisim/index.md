@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-24
+lastmod: 2026-12-26
 show_date: false
 reading_time: false
 share: false
@@ -89,6 +89,8 @@ Bu formla gönderdiğiniz mesaj doğrudan AKÜ e-posta <span class="eposta-kutu"
 - Perşembe 12.00–13.00
 
 Bu saatlerde 227 numaralı ofisime gelebilirsiniz. Başka bir saatte görüşmek için önceden e-posta göndermeniz yeterlidir.
+
+{{< oda-foto "Ofis 227: pencerelerin önünde çalışma masası, solda kitaplık" >}}
 
 ## Adres
 
