@@ -7,7 +7,7 @@
   <h2 id="video-baslik">{{ if $tr }}Konuşma Videosu{{ else }}Video of the Talk{{ end }}</h2>
   {{ range . }}
   {{ $ad := cond $tr .tr .en }}
-  {{ $olcu := cond (eq .dikey true) "720x1280 webp q82" "1280x720 webp q82" }}
+  {{ $olcu := cond (eq .dikey true) "720x1280 Center webp q82" "1280x720 Center webp q82" }}
   {{ $kok := strings.TrimSuffix ".mp4" (path.Base .dosya) }}
   {{ $diller := cond $tr (slice "tr" "en") (slice "en" "tr") }}
   {{ $altyazi := slice }}
