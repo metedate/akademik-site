@@ -2,16 +2,16 @@
 # Dosyalar Cloudflare R2'deki konusma-videolari deposundadır; kapaklar assets/etkinlik/video/ içindedir.
 human-emancipation-technology-abstract:
   - dosya: https://video.metehanariturk.com/2014-hirvatistan-frane-petric-ses.mp4
-    kapak: 2014-hirvatistan-frane-petric.jpg
+    kapak: 2014-hirvatistan-frane-petric
     tr: "23rd Days of Frane Petrić, Cres, Hırvatistan, 2014"
     en: "23rd Days of Frane Petrić, Cres, Croatia, 2014"
 normative-reconstruction-freedom:
   - dosya: https://video.metehanariturk.com/2024-hegel-kongresi.mp4
-    kapak: 2024-hegel-kongresi.jpg
+    kapak: 2024-hegel-kongresi
     tr: "35. Uluslararası Hegel Kongresi, Tiflis, 2024"
     en: "35th International Hegel Congress, Tbilisi, 2024"
 toplumsal-patolojiler-taninma:
   - dosya: https://video.metehanariturk.com/2022-izmir-felsefe-gunleri-ses.mp4
-    kapak: 2022-izmir-felsefe-gunleri.jpg
+    kapak: 2022-izmir-felsefe-gunleri
     tr: "10. İzmir Felsefe Günleri, 2022"
     en: "10th Izmir Philosophy Days, 2022"
