@@ -617,9 +617,10 @@ main.ayrac { max-width: 67rem; margin: 0 auto; padding: 2.5rem 1.5rem 3rem; }
 .ayrac-yazi .ayrac-kare img { aspect-ratio: var(--o); object-fit: cover; }
 .ayrac-yazi .ayrac-sigan { background: var(--zemin); }
 .ayrac-yazi .ayrac-sigan img { object-fit: contain; }
-/* Üç ve daha çok görsel ikişerli dizilir. Yanında kapak yoksa sayfanın tamamını kullanır, metin aynı genişlikte kalır */
+/* Üç ve daha çok görsel ikişerli dizilir. Bilgisayarda kapağın altına da uzanıp sayfanın tamamını kullanır */
 @media (min-width: 761px) {
   .ayrac-yazi p:has(> .ayrac-kare:nth-child(3)) { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; }
+  .ayrac-iki:not(.ayrac-tek) .ayrac-yazi p:has(> .ayrac-kare:nth-child(3)) { margin-left: -18.5rem; }
   .ayrac-iki.ayrac-tek:has(.ayrac-kare:nth-child(3)) { max-width: none; }
   .ayrac-tek .ayrac-yazi:has(.ayrac-kare:nth-child(3)) > :not(:has(> .ayrac-kare:nth-child(3))) { max-width: 45rem; }
 }

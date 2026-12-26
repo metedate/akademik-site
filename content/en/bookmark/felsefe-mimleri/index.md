@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-25
+lastmod: 2026-12-26
 title: "Philosophy Memes"
 type: "ayrac"
 show_date: false
@@ -7,7 +7,7 @@ reading_time: false
 share: false
 translationKey: "ayrac-felsefe-mimleri"
 description: "Where does the word meme come from? A short answer, with some funny pictures about philosophy underneath."
-parca: {"id": "felsefe-mimleri", "tur": "not", "baslik": "Philosophy Memes", "alt_baslik": "On the Word Meme", "kart_kapak": "felsefe-mimleri-kapak.jpg", "metin": "Where does the word meme come from? A short answer, with some funny pictures about philosophy underneath."}
+parca: {"id": "felsefe-mimleri", "tur": "not", "kapak": "felsefe-mimleri-kapak.jpg", "baslik": "Philosophy Memes", "alt_baslik": "On the Word Meme", "metin": "Where does the word meme come from? A short answer, with some funny pictures about philosophy underneath."}
 ---
 
 In everyday Turkish we usually have other names for a meme. Depending on the case we call it a *caps* (a picture with a caption on it), *internet geyiği* (internet banter), an *akım* (a trend) or a joke template.
