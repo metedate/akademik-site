@@ -1,5 +1,6 @@
 {{/* Ana sayfadaki video kutucuklarının (akis-video.html) büyük penceresi ve betiği. Girdi: tr.
-     Aynı <video> pencereye taşınır, böylece kaldığı yerden sürer ve ikinci kez inmez. Kapanınca durur ve kutucuğuna döner. */}}
+     Aynı <video> pencereye taşınır, böylece kaldığı yerden sürer ve ikinci kez inmez. Kapanınca durur ve kutucuğuna döner.
+     Telefonda pencere videoyu pek büyütmediği için doğrudan tam ekran açılır (Mete istedi, 27 Aralık 2026). */}}
 <dialog class="vk-pencere" aria-labelledby="vk-ad">
   <div class="vk-ust"><p id="vk-ad"></p><button type="button" class="vk-kapat" aria-label="{{ if .tr }}Kapat{{ else }}Close{{ end }}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
   <div class="vk-sahne"></div>
@@ -7,7 +8,7 @@
 <script>
 (function () {
   var akis = document.querySelector('.akis'), pencere = document.querySelector('.vk-pencere');
-  var sahne = pencere.querySelector('.vk-sahne'), acik = null;
+  var sahne = pencere.querySelector('.vk-sahne'), acik = null, tamEkran = null;
   function oynat(v) {
     if (v.dataset.kapak) { v.poster = v.dataset.kapak; delete v.dataset.kapak; }
     /* Safari "default" altyazıyı kendiliğinden göstermeyebiliyor; ilk oynatışta açılır, izleyici sonra kapatabilir */
@@ -24,7 +25,15 @@
     if (!d) return;
     var kart = d.closest('.vk'), v = kart.querySelector('video');
     if (d.matches('.vk-oynat')) { goster(kart, true); v.focus(); oynat(v); return; }
-    if (!pencere.showModal) { goster(kart, true); oynat(v); if (v.requestFullscreen) v.requestFullscreen(); return; }
+    var telefon = matchMedia('(hover: none) and (pointer: coarse)').matches && Math.min(screen.width, screen.height) < 600;
+    if (v.requestFullscreen && (telefon || !pencere.showModal)) {
+      goster(kart, true);
+      v.requestFullscreen().then(function () { tamEkran = v; }, function () { if (pencere.showModal) pencerede(kart, v); });
+      oynat(v);
+    } else if (pencere.showModal) pencerede(kart, v);
+    else { goster(kart, true); oynat(v); }
+  });
+  function pencerede(kart, v) {
     acik = kart;
     pencere.querySelector('#vk-ad').textContent = kart.querySelector('.vk-alt a').textContent;
     goster(kart, false);
@@ -32,6 +41,10 @@
     sahne.appendChild(v);
     v.focus();
     oynat(v);
+  }
+  /* Büyüt ile açılan tam ekrandan çıkınca video durur */
+  document.addEventListener('fullscreenchange', function () {
+    if (tamEkran && !document.fullscreenElement) { tamEkran.pause(); tamEkran = null; }
   });
   pencere.querySelector('.vk-kapat').addEventListener('click', function () { pencere.close(); });
   pencere.addEventListener('click', function (e) { if (e.target === pencere) pencere.close(); });
