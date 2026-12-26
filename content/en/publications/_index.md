@@ -41,7 +41,7 @@ sections:
   - block: markdown
     id: konusmalar
     content:
-      title: "Other Talks and Events"
+      title: "Talks and Events"
       text: |-
         <style>#konusmalar ul{list-style:none!important;padding-left:0!important}#konusmalar li{padding-left:0!important}#konusmalar li::marker{content:none}</style>
 

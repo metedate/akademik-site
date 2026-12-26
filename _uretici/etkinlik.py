@@ -29,8 +29,8 @@ KAYIT = [
 ]
 AY = {a: i + 1 for d in ("Ocak Şubat Mart Nisan Mayıs Haziran Temmuz Ağustos Eylül Ekim Kasım Aralık",
       "January February March April May June July August September October November December") for i, a in enumerate(d.split())}
-L = {"tr": dict(sec="etkinlik", on="/etkinlik/", ad="Diğer Konuşmalar ve Etkinlikler", ust="/yayinlar/#konusmalar", ozet="Özet"),
-     "en": dict(sec="event", on="/en/event/", ad="Other Talks and Events", ust="/en/publications/#konusmalar", ozet="Summary")}
+L = {"tr": dict(sec="etkinlik", on="/etkinlik/", ad="Konuşmalar ve Etkinlikler", ust="/yayinlar/#konusmalar", ozet="Özet"),
+     "en": dict(sec="event", on="/en/event/", ad="Talks and Events", ust="/en/publications/#konusmalar", ozet="Summary")}
 
 def oku(lang):
     t = open(os.path.join(BURA, f"talks_{lang}.md"), encoding="utf-8").read()
