@@ -1,0 +1,1756 @@
+1
+00:00:04,200 --> 00:00:06,894
+I titled my presentation
+"Recognition in the Light
+
+2
+00:00:06,894 --> 00:00:10,900
+of Social Pathologies and
+Experiences of Disregard."
+
+3
+00:00:11,100 --> 00:00:15,406
+Since this is the first session,
+and considering that among our
+
+4
+00:00:15,406 --> 00:00:19,780
+guests there are both those
+professionally engaged in philosophy
+
+5
+00:00:19,780 --> 00:00:24,195
+and perhaps some encountering
+it for the first time,
+
+6
+00:00:24,195 --> 00:00:28,780
+I want to focus my talk
+partly on what recognition is.
+
+7
+00:00:28,780 --> 00:00:34,480
+I also think this will help make the
+upcoming sessions clearer to understand.
+
+8
+00:00:34,580 --> 00:00:36,660
+That is why I prepared such a talk.
+
+9
+00:00:37,060 --> 00:00:41,709
+Now, there are various scholars working
+on recognition theory, yet among them,
+
+10
+00:00:41,709 --> 00:00:46,000
+within what we know as Critical
+Theory—also called the Frankfurt School—
+
+11
+00:00:46,000 --> 00:00:51,880
+Axel Honneth, the representative
+of its third generation, stands out.
+
+12
+00:00:52,220 --> 00:00:55,820
+Interest in Honneth's work has
+also been steadily growing.
+
+13
+00:00:55,820 --> 00:01:00,915
+The theoretical framework of recognition
+theory is constantly evolving,
+
+14
+00:01:00,915 --> 00:01:05,220
+and as a vibrant subject,
+it continues to attract attention.
+
+15
+00:01:06,380 --> 00:01:11,180
+This causes the number of readers and
+thinkers working on it to grow day by day.
+
+16
+00:01:11,660 --> 00:01:16,362
+Honneth's recognition theory provides us
+with a highly flexible framework in which
+
+17
+00:01:16,362 --> 00:01:20,720
+diverse theoretical issues and practical
+problems can be examined in detail.
+
+18
+00:01:20,720 --> 00:01:23,200
+As those interested in philosophy know,
+
+19
+00:01:23,200 --> 00:01:26,380
+Critical Theory takes
+a specific task upon itself:
+
+20
+00:01:27,460 --> 00:01:31,127
+It is a school that strives not
+only to analyze social problems,
+
+21
+00:01:31,127 --> 00:01:33,820
+but also to produce
+proposals for solving them.
+
+22
+00:01:34,100 --> 00:01:37,180
+Honneth's philosophy is likewise
+connected to this commitment.
+
+23
+00:01:37,220 --> 00:01:39,380
+He does not merely offer an analysis;
+
+24
+00:01:39,400 --> 00:01:42,918
+at the same time,
+he pursues methodological
+
+25
+00:01:42,918 --> 00:01:46,600
+and philosophical ways
+out of these problems.
+
+26
+00:01:46,680 --> 00:01:49,240
+His aim is to develop this
+kind of social philosophy.
+
+27
+00:01:50,720 --> 00:01:54,403
+Simon Thompson, a thinker who has
+written extensively on Honneth,
+
+28
+00:01:54,403 --> 00:01:56,840
+summarized Honneth's
+philosophy as follows:
+
+29
+00:01:57,420 --> 00:02:00,405
+Given that Honneth's philosophy
+offers, among other things,
+
+30
+00:02:00,405 --> 00:02:03,440
+an intersubjective account
+of individual identity formation,
+
+31
+00:02:04,100 --> 00:02:07,760
+a framework for understanding the
+political struggle of social movements,
+
+32
+00:02:08,500 --> 00:02:11,503
+an account of the nature
+of social justice,
+
+33
+00:02:11,503 --> 00:02:16,600
+and a perspective from which capitalist
+labor relations can be evaluated,
+
+34
+00:02:16,600 --> 00:02:20,821
+this helps us understand why Honneth's
+influence is now wide and deep,
+
+35
+00:02:20,821 --> 00:02:24,500
+and why it will continue to be
+so for the foreseeable future.
+
+36
+00:02:25,580 --> 00:02:30,068
+Because Honneth's discussion
+engages not only with cultural
+
+37
+00:02:30,068 --> 00:02:33,720
+and identity politics
+and debates over identity,
+
+38
+00:02:33,720 --> 00:02:37,620
+but also encompasses the economistic
+debates inherited from the past.
+
+39
+00:02:38,020 --> 00:02:41,680
+In particular, he has a well-known
+debate with Nancy Fraser.
+
+40
+00:02:42,360 --> 00:02:45,780
+I recall that Professor Fırat will
+say something on this topic tomorrow.
+
+41
+00:02:46,600 --> 00:02:48,180
+So I will not dwell on it right now.
+
+42
+00:02:48,880 --> 00:02:51,691
+There, the debate is over
+whether redistribution
+
+43
+00:02:51,691 --> 00:02:54,620
+or recognition serves
+as the overarching category.
+
+44
+00:02:55,540 --> 00:02:58,376
+And in this debate you
+can see, for instance,
+
+45
+00:02:58,376 --> 00:03:03,480
+that a struggle for women's rights is not
+so different from an economic struggle.
+
+46
+00:03:03,580 --> 00:03:07,400
+For example, "equal pay for equal work" is
+something we hear very often these days.
+
+47
+00:03:07,520 --> 00:03:10,394
+Or regarding women's
+representation in parliament:
+
+48
+00:03:10,394 --> 00:03:14,820
+while half of society is women, we do
+not see half of parliament being women.
+
+49
+00:03:14,960 --> 00:03:16,140
+Not even a quarter are women.
+
+50
+00:03:16,600 --> 00:03:20,746
+Looking at these debates, equal
+pay seems like an economic issue,
+
+51
+00:03:20,746 --> 00:03:25,020
+yet at the same time it is about
+the recognition of women's rights.
+
+52
+00:03:25,100 --> 00:03:28,627
+Indeed, debates converge
+in such a way that when
+
+53
+00:03:28,627 --> 00:03:32,300
+you enter a discussion
+on gay rights, for example,
+
+54
+00:03:32,300 --> 00:03:35,666
+you also arrive at discussions
+of how gay people are placed
+
+55
+00:03:35,666 --> 00:03:39,260
+in an inferior category because
+they are perceived as feminine.
+
+56
+00:03:39,260 --> 00:03:45,412
+Thus, through Honneth's framework,
+economic debates, debates on recognition,
+
+57
+00:03:45,412 --> 00:03:49,540
+and cultural-identity
+debates are brought together.
+
+58
+00:03:49,820 --> 00:03:51,180
+That is Honneth's aim as well.
+
+59
+00:03:51,300 --> 00:03:55,240
+Otherwise, as they point out—and
+Fraser agrees with this too:
+
+60
+00:03:55,320 --> 00:04:01,114
+If we completely separate these struggles
+from one another, even a woman demanding
+
+61
+00:04:01,114 --> 00:04:06,060
+her rights and a disabled person
+demanding theirs can end up clashing.
+
+62
+00:04:06,060 --> 00:04:11,386
+Or these demands for rights could be
+pacified with mere token affirmations,
+
+63
+00:04:11,386 --> 00:04:15,220
+applause, or simply saying,
+"Alright, we see you too."
+
+64
+00:04:15,420 --> 00:04:19,631
+Yet these struggles for rights form
+an interconnected structure—none
+
+65
+00:04:19,631 --> 00:04:23,780
+independent of the others—that must
+be pursued together, he argues.
+
+66
+00:04:24,040 --> 00:04:28,400
+As you know, Critical Theory
+has always shared such an aim.
+
+67
+00:04:28,400 --> 00:04:34,302
+Looking at the concept of recognition
+in this context, we see different groups
+
+68
+00:04:34,302 --> 00:04:40,280
+in a society struggling at least as much
+as they do over resource distribution,
+
+69
+00:04:40,280 --> 00:04:46,540
+and perhaps even more so,
+in order to gain recognition.
+
+70
+00:04:46,720 --> 00:04:51,015
+These groups are engaged in a new kind
+of politics—also called the politics
+
+71
+00:04:51,015 --> 00:04:55,080
+of difference or identity politics—and
+a search for political identity.
+
+72
+00:04:55,080 --> 00:04:59,106
+With such an approach, struggles
+hitherto known under different
+
+73
+00:04:59,106 --> 00:05:02,620
+names and usually treated
+as separate from one another—
+
+74
+00:05:02,620 --> 00:05:06,443
+those of disabled people,
+Black people, women, workers,
+
+75
+00:05:06,443 --> 00:05:09,780
+gay people, and many other
+groups you could add—
+
+76
+00:05:10,140 --> 00:05:13,560
+for example, Fraser mentions the
+headscarf issue of Muslim women.
+
+77
+00:05:13,620 --> 00:05:17,620
+She notes that this too is debated
+within recognition theory.
+
+78
+00:05:17,620 --> 00:05:21,398
+It thus becomes possible for us
+to address and examine these struggles
+
+79
+00:05:21,398 --> 00:05:25,500
+holistically under the umbrella or
+category of the struggle for recognition.
+
+80
+00:05:25,880 --> 00:05:29,560
+Another aspect showing
+the importance of Honneth's
+
+81
+00:05:29,560 --> 00:05:34,197
+recognition theory in contemporary
+debates is its applicability
+
+82
+00:05:34,197 --> 00:05:38,540
+to diverse theoretical issues
+and practical problems alike.
+
+83
+00:05:38,820 --> 00:05:46,480
+To give a brief example, a book came out
+titled The Politics of Misrecognition.
+
+84
+00:05:47,620 --> 00:05:51,190
+In the book, the contributing
+chapter authors carry out
+
+85
+00:05:51,190 --> 00:05:55,280
+various discussions drawing
+on Honneth's theory of recognition.
+
+86
+00:05:55,440 --> 00:06:00,093
+And looking at the chapters,
+topics such as racism, slavery,
+
+87
+00:06:00,093 --> 00:06:04,669
+the unequal division of labor,
+disability, penal judgments,
+
+88
+00:06:04,669 --> 00:06:08,780
+and even leprosy are analyzed
+through this framework.
+
+89
+00:06:08,900 --> 00:06:12,260
+This shows how widely it is used
+in practical analysis as well.
+
+90
+00:06:12,260 --> 00:06:16,474
+Beyond this example, the list of topics
+where Honneth's ideas are applied
+
+91
+00:06:16,474 --> 00:06:20,400
+includes identity and difference
+politics, multiculturalism debates,
+
+92
+00:06:20,400 --> 00:06:24,108
+social movements, global
+justice, political economy,
+
+93
+00:06:24,108 --> 00:06:27,460
+and the like, and can be
+expanded even further.
+
+94
+00:06:27,460 --> 00:06:32,550
+Here we see that recognition,
+virtually resuscitated from Hegelian
+
+95
+00:06:32,550 --> 00:06:37,640
+philosophy by political and social
+philosophers including Honneth,
+
+96
+00:06:37,640 --> 00:06:42,220
+ranging today from Muslim women's
+headscarf issues and women's childcare
+
+97
+00:06:42,220 --> 00:06:46,800
+roles to disability rights struggles
+and debates over same-sex marriage,
+
+98
+00:06:46,800 --> 00:06:52,438
+has come to be used to conceptualize
+a wide spectrum of debates and
+
+99
+00:06:52,438 --> 00:06:57,740
+to analyze the normative foundations
+of their political claims.
+
+100
+00:06:58,240 --> 00:07:02,885
+As a category conditioning the autonomy
+of subjects intersubjectively,
+
+101
+00:07:02,885 --> 00:07:04,080
+mutual recognition
+
+102
+00:07:04,080 --> 00:07:07,077
+clearly offers these theorists
+a theoretical framework
+
+103
+00:07:07,077 --> 00:07:10,740
+for articulating the moral grammar
+of many contemporary conflicts.
+
+104
+00:07:10,740 --> 00:07:13,573
+According to Honneth and Fraser,
+
+105
+00:07:13,573 --> 00:07:19,860
+as a rapidly globalizing capitalism
+accelerates transcultural contacts,
+
+106
+00:07:20,720 --> 00:07:24,368
+fractures interpretative schemas,
+pluralizes value horizons,
+
+107
+00:07:24,368 --> 00:07:28,746
+and politicizes identities and
+differences, it is hardly surprising that
+
+108
+00:07:28,746 --> 00:07:32,880
+Hegel's old figure of the struggle
+for recognition finds new takers.
+
+109
+00:07:32,880 --> 00:07:36,940
+Now, after this general
+introductory overview
+
+110
+00:07:36,940 --> 00:07:41,000
+of Honneth and the
+philosophy of recognition,
+
+111
+00:07:41,000 --> 00:07:44,704
+what are these pathologies,
+what is disrespect about,
+
+112
+00:07:44,704 --> 00:07:47,500
+and how are they related to one another?
+
+113
+00:07:47,500 --> 00:07:50,920
+I will try to touch on these
+briefly as far as my time allows.
+
+114
+00:07:51,760 --> 00:07:55,113
+Honneth has revived the
+concept of social pathology
+
+115
+00:07:55,113 --> 00:07:59,320
+as a critical concept for social
+philosophy and Critical Theory.
+
+116
+00:07:59,660 --> 00:08:02,300
+As you know, pathology
+is also used in medicine;
+
+117
+00:08:02,880 --> 00:08:06,300
+in usage, it carries the meaning
+of being diseased or morbid.
+
+118
+00:08:06,780 --> 00:08:09,920
+When we say social pathology,
+it means the illnesses of society.
+
+119
+00:08:10,080 --> 00:08:13,395
+Contemporary examples may
+immediately come to mind:
+
+120
+00:08:13,395 --> 00:08:16,060
+for instance, is racism a social illness?
+
+121
+00:08:16,340 --> 00:08:20,000
+You can evaluate many
+phenomena in this light.
+
+122
+00:08:20,100 --> 00:08:23,200
+That is, what is a social illness?
+What is a social pathology?
+
+123
+00:08:23,260 --> 00:08:27,120
+In Honneth, however, this concept
+takes on a somewhat broader meaning.
+
+124
+00:08:27,260 --> 00:08:29,420
+Honneth did not actually
+invent this concept.
+
+125
+00:08:29,420 --> 00:08:32,740
+We see this concept being used at the very
+beginning of Critical Theory as well.
+
+126
+00:08:32,820 --> 00:08:36,697
+Yet its content in Critical
+Theory—especially in the first
+
+127
+00:08:36,697 --> 00:08:40,040
+generation—was confined
+to an economistic context.
+
+128
+00:08:40,100 --> 00:08:43,220
+Namely, what? The pathologies
+created in society by capitalism.
+
+129
+00:08:43,380 --> 00:08:47,712
+It was confined to the pathologies
+of capitalism, whereas by the third
+
+130
+00:08:47,712 --> 00:08:52,540
+generation, cultural, identity, and
+broader social dimensions have been added.
+
+131
+00:08:52,540 --> 00:08:55,791
+Honneth approaches social
+philosophy broadly,
+
+132
+00:08:55,791 --> 00:09:01,064
+defining social philosophy's task
+as diagnosing pathologies, and Critical
+
+133
+00:09:01,064 --> 00:09:05,760
+Theory's task as both diagnosing
+and treating social pathologies.
+
+134
+00:09:06,700 --> 00:09:11,208
+Honneth's aim is to establish social
+philosophy as an evaluative approach
+
+135
+00:09:11,208 --> 00:09:15,840
+to social reality that cannot be reduced
+to moral and political philosophy.
+
+136
+00:09:16,820 --> 00:09:19,933
+The kind of social philosophy
+Honneth describes cannot be
+
+137
+00:09:19,933 --> 00:09:23,320
+reached with the vocabulary
+of moral and political philosophy.
+
+138
+00:09:23,400 --> 00:09:27,160
+Diagnosing ills and maladies at this level
+
+139
+00:09:27,160 --> 00:09:31,100
+requires a vocabulary
+of social pathologies.
+
+140
+00:09:31,880 --> 00:09:35,693
+In this respect, social philosophy
+for Honneth can be regarded as
+
+141
+00:09:35,693 --> 00:09:39,800
+a critical enterprise for diagnosing
+and remedying social pathologies.
+
+142
+00:09:39,800 --> 00:09:43,772
+Nevertheless, it would not be wrong
+to say that Honneth himself has not
+
+143
+00:09:43,772 --> 00:09:47,800
+maintained complete semantic consistency
+in defining social pathologies.
+
+144
+00:09:48,460 --> 00:09:53,023
+When we examine Honneth's works,
+we see that this idea of social
+
+145
+00:09:53,023 --> 00:09:57,300
+pathologies changes over time
+and is used in different ways.
+
+146
+00:09:57,360 --> 00:10:01,560
+In particular, I identified
+three distinct usages.
+
+147
+00:10:01,560 --> 00:10:06,207
+The first of these, following
+in the footsteps of Critical Theory,
+
+148
+00:10:06,207 --> 00:10:10,220
+seeks to analyze the historical
+stages of moral progress.
+
+149
+00:10:10,380 --> 00:10:14,458
+In this context, we arrive
+at a definition whereby persistent
+
+150
+00:10:14,458 --> 00:10:18,069
+and resistant disturbances
+emerging during the gradual
+
+151
+00:10:18,069 --> 00:10:21,880
+realization of rationality
+are called social pathologies.
+
+152
+00:10:21,880 --> 00:10:27,061
+What does that mean? Persistent
+and resistant disturbances arising
+
+153
+00:10:27,061 --> 00:10:32,163
+during the gradual realization
+of rationality—or rationalization,
+
+154
+00:10:32,163 --> 00:10:36,480
+as we may call it at this
+level—are social pathologies.
+
+155
+00:10:37,160 --> 00:10:41,497
+In their diagnoses to date, critical
+theorists have adopted a strategy
+
+156
+00:10:41,497 --> 00:10:45,400
+that regards capitalism as a
+pathological condition of society.
+
+157
+00:10:45,400 --> 00:10:49,235
+Through this strategy,
+they have shown the failure
+
+158
+00:10:49,235 --> 00:10:53,760
+to properly and adequately
+realize the potential of reason.
+
+159
+00:10:53,900 --> 00:10:57,055
+Here we bring what
+Professor Yusuf said about
+
+160
+00:10:57,055 --> 00:11:00,840
+the Enlightenment into a more
+contemporary discussion.
+
+161
+00:11:00,900 --> 00:11:04,680
+And the debates of the past
+century in particular
+
+162
+00:11:04,680 --> 00:11:07,380
+were generally economistic debates:
+
+163
+00:11:07,380 --> 00:11:10,031
+namely, the debate between
+capitalism and communism,
+
+164
+00:11:10,031 --> 00:11:12,020
+the debate between freedom and justice.
+
+165
+00:11:12,020 --> 00:11:16,538
+These were debates going all
+the way back to Lycurgus and Solon,
+
+166
+00:11:16,538 --> 00:11:18,020
+to Athens and Sparta.
+
+167
+00:11:18,820 --> 00:11:24,480
+By this means, an expanding new dimension
+has now been added to those debates.
+
+168
+00:11:24,820 --> 00:11:28,176
+Honneth notes that in his
+early works he approached
+
+169
+00:11:28,176 --> 00:11:30,940
+social pathologies more anthropologically,
+
+170
+00:11:31,020 --> 00:11:35,480
+treating them as deviations from our
+naturally determined form of life.
+
+171
+00:11:35,480 --> 00:11:39,958
+Later on, Honneth adopts the approach
+of Christopher Zurn—an important
+
+172
+00:11:39,958 --> 00:11:44,180
+scholar working on these topics
+whom Honneth engages with closely—
+
+173
+00:11:44,940 --> 00:11:50,422
+defining social pathologies
+as socially caused obstacles
+
+174
+00:11:50,422 --> 00:11:55,807
+to the full realization
+of existing rational potential,
+
+175
+00:11:55,807 --> 00:12:00,800
+and conceptualizing them
+as second-order disorders.
+
+176
+00:12:00,800 --> 00:12:04,734
+Especially in Freedom's Right,
+Honneth defines this conception
+
+177
+00:12:04,734 --> 00:12:09,620
+of social pathology—shaped under the
+influence of Zurn's critique—as follows.
+
+178
+00:12:09,720 --> 00:12:11,200
+These are Honneth's own words:
+
+179
+00:12:11,940 --> 00:12:14,673
+He understands them
+as pathologies of freedom
+
+180
+00:12:14,673 --> 00:12:18,196
+arising from societal members'
+failure to adequately grasp
+
+181
+00:12:18,196 --> 00:12:21,780
+the grammar of the incomplete
+freedoms of law and morality.
+
+182
+00:12:22,100 --> 00:12:25,540
+Law and morality create the
+possibility of exit or voice;
+
+183
+00:12:25,540 --> 00:12:29,526
+and when members of society
+mistakenly take this possibility
+
+184
+00:12:29,526 --> 00:12:32,980
+for the whole of freedom,
+social pathologies emerge.
+
+185
+00:12:33,380 --> 00:12:37,220
+As examples of what Zurn defines
+as second-order disorders,
+
+186
+00:12:37,220 --> 00:12:40,540
+we can cite pathologies
+of ideological recognition.
+
+187
+00:12:41,160 --> 00:12:48,024
+These include maldistribution—distributive
+injustice—invisibilization, rationality
+
+188
+00:12:48,024 --> 00:12:54,720
+distortions, reification, and pathologies
+of institutionalized self-realization.
+
+189
+00:12:55,540 --> 00:12:57,820
+When we say reification,
+some may be unfamiliar with the term.
+
+190
+00:12:58,560 --> 00:13:01,301
+It is a concept within Marxist philosophy,
+
+191
+00:13:01,301 --> 00:13:04,760
+also used in Critical
+Theory—in English, reification.
+
+192
+00:13:05,460 --> 00:13:07,920
+By reification, briefly,
+we mean the following:
+
+193
+00:13:08,040 --> 00:13:11,528
+It is the process whereby social
+relations come to be perceived as natural
+
+194
+00:13:11,528 --> 00:13:14,780
+attributes of the people involved,
+or—if a traded commodity relation—
+
+195
+00:13:15,540 --> 00:13:18,560
+as attributes of certain
+products themselves.
+
+196
+00:13:18,680 --> 00:13:21,183
+This also means that
+objects are turned into
+
+197
+00:13:21,183 --> 00:13:23,800
+subjects and subjects
+are turned into objects.
+
+198
+00:13:25,540 --> 00:13:27,867
+While subjects become
+passive or determined,
+
+199
+00:13:27,867 --> 00:13:30,300
+objects become the active,
+determining factor.
+
+200
+00:13:31,120 --> 00:13:34,699
+So its Turkish rendering,
+"şeyleştirme" (turning into a thing),
+
+201
+00:13:34,699 --> 00:13:36,460
+captures the meaning very well.
+
+202
+00:13:37,360 --> 00:13:41,569
+Alongside Zurn's definition
+of social pathology used by Honneth,
+
+203
+00:13:41,569 --> 00:13:44,200
+we can identify two further definitions.
+
+204
+00:13:45,220 --> 00:13:48,760
+The first of these is called
+the organicist approach.
+
+205
+00:13:49,040 --> 00:13:52,080
+And we define it as follows:
+
+206
+00:13:52,080 --> 00:13:55,817
+It holds that social abnormalities
+arousing suspicion of pathology may
+
+207
+00:13:55,817 --> 00:13:59,820
+also consist of behavioral patterns
+that do not cause individual suffering,
+
+208
+00:13:59,820 --> 00:14:04,700
+and therefore do not necessarily
+produce psychic disorders.
+
+209
+00:14:05,740 --> 00:14:07,035
+According to Arto Laitinen,
+
+210
+00:14:07,035 --> 00:14:10,680
+another conception of social pathology
+that can be drawn from Honneth's work
+
+211
+00:14:10,680 --> 00:14:17,540
+articulates the idea of social pathology
+in terms of the stagnation of social life.
+
+212
+00:14:17,540 --> 00:14:22,580
+Thus, we can discern three distinct
+approaches in Honneth's philosophy.
+
+213
+00:14:22,620 --> 00:14:25,855
+Yet if we are to unify
+all these definitions,
+
+214
+00:14:25,855 --> 00:14:30,600
+the core argument of Honneth's
+first article on social pathologies
+
+215
+00:14:30,760 --> 00:14:35,905
+is that they define the subject matter
+of social philosophy and must be grasped
+
+216
+00:14:35,905 --> 00:14:40,920
+as social developments that impair
+members' prospects for living a good life.
+
+217
+00:14:40,920 --> 00:14:43,652
+From this negative claim
+about the good life,
+
+218
+00:14:43,652 --> 00:14:47,720
+Honneth concludes that social
+philosophy rests on ethical criteria.
+
+219
+00:14:48,680 --> 00:14:52,481
+Social philosophy,
+as the diagnosis of social pathologies,
+
+220
+00:14:52,481 --> 00:14:56,871
+carries this distinctiveness
+by providing an instance of reflection
+
+221
+00:14:56,871 --> 00:15:01,000
+where criteria for successful
+forms of social life are debated.
+
+222
+00:15:01,980 --> 00:15:06,472
+As can be seen, even though
+social pathology has seemingly
+
+223
+00:15:06,472 --> 00:15:09,725
+incompatible definitions even for Honneth,
+
+224
+00:15:09,725 --> 00:15:14,760
+the concept itself ultimately
+suffices to explain its core point.
+
+225
+00:15:14,840 --> 00:15:17,993
+Social pathologies
+point to social maladies
+
+226
+00:15:17,993 --> 00:15:20,780
+that obstruct the progress of society.
+
+227
+00:15:20,780 --> 00:15:24,756
+What we mean by progress
+here—when we think
+
+228
+00:15:24,756 --> 00:15:29,380
+of Honneth—is the greater
+emancipation of society.
+
+229
+00:15:29,500 --> 00:15:32,947
+Indeed, Critical Theory
+is a school whose mission is
+
+230
+00:15:32,947 --> 00:15:36,660
+to expand freedom and diminish
+domination and suffering.
+
+231
+00:15:36,780 --> 00:15:40,220
+In Honneth too, emancipation
+proceeds as the highest category.
+
+232
+00:15:40,360 --> 00:15:44,180
+In this sense, the progress
+of society means its emancipation.
+
+233
+00:15:44,720 --> 00:15:47,320
+In fact, this is also a point
+on which Honneth has been criticized.
+
+234
+00:15:48,600 --> 00:15:52,460
+When examining the historical processes
+surrounding capitalism, Honneth
+
+235
+00:15:52,980 --> 00:15:58,864
+argues that the reason people chose
+capitalism over past systems was that,
+
+236
+00:15:58,864 --> 00:16:02,840
+even implicitly, they saw
+it as more emancipatory.
+
+237
+00:16:02,920 --> 00:16:04,706
+He has been criticized on that front as
+
+238
+00:16:04,706 --> 00:16:06,720
+well—that is a topic
+for another discussion.
+
+239
+00:16:07,420 --> 00:16:12,960
+Now, what causes these
+pathologies emerges as disrespect.
+
+240
+00:16:12,960 --> 00:16:15,558
+Let me speed up a bit so I stay on time;
+
+241
+00:16:15,558 --> 00:16:19,000
+if I have seven minutes left,
+I need to go very fast.
+
+242
+00:16:20,340 --> 00:16:23,858
+In Honneth's theory, there
+are three forms that provide
+
+243
+00:16:23,858 --> 00:16:27,440
+recognition and three
+corresponding forms of disrespect.
+
+244
+00:16:27,720 --> 00:16:32,300
+The forms that provide recognition
+are love, rights, and solidarity.
+
+245
+00:16:32,320 --> 00:16:35,800
+Honneth defines them as Liebe,
+Recht, Solidarität.
+
+246
+00:16:36,200 --> 00:16:39,556
+First, the category of love is structured
+
+247
+00:16:39,556 --> 00:16:43,240
+to take place among
+a small number of people.
+
+248
+00:16:43,320 --> 00:16:46,300
+Above all, recognition must
+necessarily be intersubjective.
+
+249
+00:16:47,000 --> 00:16:50,764
+Here Honneth draws especially
+on Hegel's master-slave
+
+250
+00:16:50,764 --> 00:16:53,960
+dialectic and his other
+views on recognition.
+
+251
+00:16:54,100 --> 00:16:59,380
+It cannot be one-sided recognition;
+it must be mutual recognition,
+
+252
+00:16:59,380 --> 00:17:03,700
+and that mutual recognition
+must occur between equals.
+
+253
+00:17:03,700 --> 00:17:07,419
+I won't explain Hegel's master-slave
+dialectic at length now,
+
+254
+00:17:07,419 --> 00:17:11,260
+but is a slave's recognition
+of the master genuine recognition?
+
+255
+00:17:11,400 --> 00:17:16,200
+Or is it recognition out of fear, because
+the slave is forced to recognize him?
+
+256
+00:17:16,360 --> 00:17:21,980
+Can a master's recognition of a slave
+contain respect, love, or solidarity?
+
+257
+00:17:22,100 --> 00:17:26,160
+That kind of recognition is not
+between equals; it is not genuine.
+
+258
+00:17:26,220 --> 00:17:30,176
+For genuine recognition to occur,
+it must be both intersubjective
+
+259
+00:17:30,176 --> 00:17:33,280
+and between subjects who
+stand on an equal footing.
+
+260
+00:17:33,700 --> 00:17:39,220
+Our first category is love. Love can only
+take place among a small number of people.
+
+261
+00:17:39,480 --> 00:17:41,894
+For instance, this relationship
+begins between a mother
+
+262
+00:17:41,894 --> 00:17:44,000
+and her infant—that is how
+Honneth describes it.
+
+263
+00:17:44,540 --> 00:17:49,340
+And this process culminates
+in mutual recognition. How so?
+
+264
+00:17:49,420 --> 00:17:51,863
+As you know, the relationship
+between mother and
+
+265
+00:17:51,863 --> 00:17:54,000
+child develops through gradual separation.
+
+266
+00:17:54,020 --> 00:17:56,800
+Gradually the child becomes
+independent—first ceasing to nurse,
+
+267
+00:17:57,740 --> 00:18:04,540
+then learning to walk and run
+on their own, gaining independence.
+
+268
+00:18:05,120 --> 00:18:09,260
+The child separates from the mother, and
+as a result, mutual recognition emerges.
+
+269
+00:18:09,460 --> 00:18:15,860
+Honneth begins with this example, yet
+this applies only to love relationships.
+
+270
+00:18:15,980 --> 00:18:20,400
+A person cannot love everyone in their
+country or everyone in the world.
+
+271
+00:18:20,440 --> 00:18:23,475
+People sometimes say,
+"I love all human beings." No,
+
+272
+00:18:23,475 --> 00:18:26,160
+you cannot; love exists
+among very few people.
+
+273
+00:18:26,420 --> 00:18:30,520
+It happens with people we know personally
+and form primary relationships with.
+
+274
+00:18:30,720 --> 00:18:33,588
+Forms of recognition
+across society as a whole,
+
+275
+00:18:33,588 --> 00:18:36,640
+by contrast, emerge through
+rights and solidarity.
+
+276
+00:18:36,820 --> 00:18:39,492
+And the dimensions
+of personality corresponding
+
+277
+00:18:39,492 --> 00:18:41,880
+to these are self-respect and self-esteem.
+
+278
+00:18:41,900 --> 00:18:45,014
+When a person feels and knows
+that they are respected
+
+279
+00:18:45,014 --> 00:18:48,540
+in society and possess equal
+rights, they become socialized.
+
+280
+00:18:48,540 --> 00:18:52,805
+But if an individual feels
+they lack rights, are excluded,
+
+281
+00:18:52,805 --> 00:18:58,100
+and are unvalued, they begin to feel
+they do not belong to that society.
+
+282
+00:18:58,760 --> 00:19:00,986
+Likewise, feeling valued
+through solidarity
+
+283
+00:19:00,986 --> 00:19:03,420
+constitutes the third
+dimension of recognition.
+
+284
+00:19:03,500 --> 00:19:06,864
+This means the individual
+feels valued in society,
+
+285
+00:19:06,864 --> 00:19:12,380
+feels their way of life has meaning, and
+feels they have a place in the community.
+
+286
+00:19:12,700 --> 00:19:15,820
+When these are realized,
+recognition takes place;
+
+287
+00:19:15,820 --> 00:19:18,240
+when they are not, disrespect emerges.
+
+288
+00:19:18,540 --> 00:19:21,199
+Correspondingly, Honneth
+characterizes the form
+
+289
+00:19:21,199 --> 00:19:24,480
+of disrespect opposite to love
+as physical abuse and rape.
+
+290
+00:19:24,600 --> 00:19:28,606
+This is a form of disrespect
+directed straight at a person's body,
+
+291
+00:19:28,606 --> 00:19:31,580
+and its destructive impact
+is the most immediate.
+
+292
+00:19:32,220 --> 00:19:34,702
+When someone suffers abuse,
+rape, or torture,
+
+293
+00:19:34,702 --> 00:19:38,840
+their capacity for social trust and
+socialization breaks down most rapidly.
+
+294
+00:19:39,640 --> 00:19:43,280
+We need not think of this merely
+as isolated individual cases.
+
+295
+00:19:43,280 --> 00:19:47,061
+For instance, widespread
+harassment and sexual violence
+
+296
+00:19:47,061 --> 00:19:50,980
+against women in society
+alienates them from social life.
+
+297
+00:19:51,420 --> 00:19:54,860
+Not being protected by the law
+is another facet of this,
+
+298
+00:19:54,900 --> 00:19:58,300
+just as suffering torture severely
+alienates a person from society.
+
+299
+00:19:58,480 --> 00:20:02,476
+Turning to the second dimension,
+tied to respect and legal rights,
+
+300
+00:20:02,476 --> 00:20:05,080
+we find the denial
+of rights and exclusion.
+
+301
+00:20:05,700 --> 00:20:09,490
+If an individual feels excluded
+from society and feels their
+
+302
+00:20:09,490 --> 00:20:13,280
+rights are unequal, this causes
+them to detach from society.
+
+303
+00:20:13,600 --> 00:20:15,940
+One could give countless examples of this.
+
+304
+00:20:16,800 --> 00:20:19,938
+A very simple example that came
+to my mind is this: in the past,
+
+305
+00:20:19,938 --> 00:20:22,340
+people could not freely
+give any name they wanted
+
+306
+00:20:22,340 --> 00:20:25,878
+to their child, or take any
+name they wished for themselves.
+
+307
+00:20:25,878 --> 00:20:28,060
+As you know, the law on this changed.
+
+308
+00:20:28,300 --> 00:20:31,795
+Rights existed—everyone
+could name their child—yet
+
+309
+00:20:31,795 --> 00:20:35,080
+there was a restricted
+list of permitted names;
+
+310
+00:20:35,280 --> 00:20:36,974
+at one time you were told,
+
+311
+00:20:36,974 --> 00:20:42,120
+"You may only choose names we approve."
+Even that creates a sense of exclusion.
+
+312
+00:20:42,120 --> 00:20:44,815
+For Honneth, that belongs
+to the denial of rights
+
+313
+00:20:44,815 --> 00:20:47,620
+and exclusion—a concrete
+example that came to mind.
+
+314
+00:20:47,660 --> 00:20:51,820
+You can multiply such examples endlessly.
+For instance, marriage is a right.
+
+315
+00:20:52,620 --> 00:20:55,254
+A woman and a man can
+marry, and as you know,
+
+316
+00:20:55,254 --> 00:20:59,760
+across Europe same-sex marriage is rapidly
+becoming legalized and widespread.
+
+317
+00:20:59,960 --> 00:21:02,453
+Marriage is a right,
+inheritance is a right,
+
+318
+00:21:02,453 --> 00:21:06,760
+spouses sharing each other's social
+insurance coverage is a right, isn't it?
+
+319
+00:21:06,860 --> 00:21:11,240
+Yet think of a same-sex couple in this
+regard: they cannot get married.
+
+320
+00:21:12,120 --> 00:21:17,019
+They cannot leave an inheritance to one
+another or benefit from each other's
+
+321
+00:21:17,019 --> 00:21:21,660
+health insurance, right? On paper it
+looks as if everyone has the right;
+
+322
+00:21:21,800 --> 00:21:25,797
+the constitution says everyone has
+the right to marry, yet in practice
+
+323
+00:21:25,797 --> 00:21:29,508
+they do not. That too falls under
+denial of rights and exclusion.
+
+324
+00:21:29,508 --> 00:21:32,020
+I am simply trying
+to give concrete examples
+
+325
+00:21:32,500 --> 00:21:36,555
+so we don't remain purely
+at an abstract conceptual level.
+
+326
+00:21:36,555 --> 00:21:40,680
+The third dimension emerges
+as humiliation and denigration.
+
+327
+00:21:40,680 --> 00:21:44,466
+In this dimension as well,
+if a person feels unvalued in society,
+
+328
+00:21:44,466 --> 00:21:46,680
+feels what they do carries no meaning,
+
+329
+00:21:47,540 --> 00:21:52,520
+and feels demeaned in society,
+they withdraw from social integration.
+
+330
+00:21:53,300 --> 00:21:56,800
+Let me touch upon something
+Honneth says on this point:
+
+331
+00:21:56,800 --> 00:22:01,739
+When individuals are excluded
+by being deprived of legal rights,
+
+332
+00:22:01,739 --> 00:22:04,980
+or when their ways of life are denigrated,
+
+333
+00:22:04,980 --> 00:22:08,668
+their feelings are injured;
+if they possess a semantic vocabulary
+
+334
+00:22:08,668 --> 00:22:12,640
+allowing them to grasp that their
+personal disappointments are shared,
+
+335
+00:22:12,640 --> 00:22:18,360
+a motivational impetus arises for a
+collective struggle for recognition.
+
+336
+00:22:18,360 --> 00:22:21,755
+This in turn can lead to social action
+that expands relations of recognition.
+
+337
+00:22:21,755 --> 00:22:23,960
+That is what we call the
+struggle for recognition.
+
+338
+00:22:24,140 --> 00:22:27,783
+Looking at women's rights, for instance,
+
+339
+00:22:27,783 --> 00:22:34,340
+a few centuries ago women's inheritance
+rights were severely restricted.
+
+340
+00:22:34,340 --> 00:22:36,853
+Liberal feminism and women's
+movements fought over this—or
+
+341
+00:22:36,853 --> 00:22:39,020
+consider the right to vote
+and stand for election.
+
+342
+00:22:40,660 --> 00:22:46,300
+Take elections: in some places
+elections were held for centuries.
+
+343
+00:22:46,300 --> 00:22:48,025
+In Athens, for instance—where democracy
+
+344
+00:22:48,025 --> 00:22:50,060
+was born—women did not
+have the right to vote.
+
+345
+00:22:51,100 --> 00:22:56,240
+Or looking at our own society, women
+won the right to vote and be elected.
+
+346
+00:22:56,760 --> 00:22:59,700
+They won it over time,
+and they won it through struggle.
+
+347
+00:23:00,700 --> 00:23:06,620
+To put it in a concrete example, that
+is what a struggle for recognition is.
+
+348
+00:23:06,620 --> 00:23:10,400
+Through these struggles, society
+becomes freer and moves forward.
+
+349
+00:23:10,720 --> 00:23:13,996
+When we speak of conflict and
+the struggle for recognition,
+
+350
+00:23:13,996 --> 00:23:15,440
+Honneth's aim is not this:
+
+351
+00:23:15,600 --> 00:23:20,089
+It is not that society should fragment,
+with every group defending only
+
+352
+00:23:20,089 --> 00:23:23,820
+its own interest and splitting
+society into isolated atoms.
+
+353
+00:23:23,980 --> 00:23:28,058
+The aim of recognition theory is to ask
+how we can hold society together,
+
+354
+00:23:28,058 --> 00:23:30,740
+how individuals can feel
+they belong to society,
+
+355
+00:23:31,480 --> 00:23:33,860
+and under what conditions they
+become alienated from social life.
+
+356
+00:23:33,860 --> 00:23:38,085
+Viewed in this light,
+these struggles emerge as
+
+357
+00:23:38,085 --> 00:23:42,760
+freedom-expanding struggles
+that emancipate society.
+
+358
+00:23:43,880 --> 00:23:48,598
+I do not want to take up any more time,
+and I have more or less wrapped up.
+
+359
+00:23:48,598 --> 00:23:50,360
+Thank you all for listening.
