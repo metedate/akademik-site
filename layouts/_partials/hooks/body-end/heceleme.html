@@ -1,0 +1,26 @@
+{{- /* Chrome Türkçe heceleme bilmez. İki yana yaslı satırlar seyrek kalmasın diye Türkçe düz yazıya gizli hece tireleri tarayıcıda konur.
+      Arama dizini ve kopyalanan metin temiz kalır, özel adlar bölünmez */ -}}
+<script>
+(() => {
+  const hece = /(?<=\p{L}{2})(?=[^aeıioöuüâîû\P{L}][aeıioöuüâîû]\p{L})/gu;
+  // Özel adlar bölünmez, kurum adlarında geçen sıradan sözcükler bölünür
+  const kurum = /^(Üniversite|Fakülte|Bölüm|Lisans|Edebiyat|Felsefe|Enstitü|Araştırma|Çocuk)/;
+  let var_ = false;
+  document.querySelectorAll('main p, section p, .bio-text').forEach((p) => {
+    // Türkçe sayfadaki İngilizce özetleri tarayıcı kendi sözlüğüyle heceler
+    if ((p.textContent.match(/\b(the|of|and|is|in)\b/g) || []).length > 4) p.lang = 'en';
+    if (p.closest('[lang]').lang.slice(0, 2) !== 'tr' || getComputedStyle(p).textAlign !== 'justify') return;
+    const w = document.createTreeWalker(p, NodeFilter.SHOW_TEXT);
+    while (w.nextNode()) {
+      const n = w.currentNode;
+      if (n.data.includes('\u00ad') || n.parentElement.closest('.ayrac-aciklama, script, style, code')) continue;
+      n.data = n.data.replace(/\p{L}{5,}/gu, (k) => (/^\p{Lu}/u.test(k) && !kurum.test(k) ? k : k.replace(hece, '\u00ad')));
+      var_ = true;
+    }
+  });
+  if (var_) document.addEventListener('copy', (e) => {
+    const t = String(getSelection());
+    if (t.includes('\u00ad')) { e.clipboardData.setData('text/plain', t.replaceAll('\u00ad', '')); e.preventDefault(); }
+  });
+})();
+</script>

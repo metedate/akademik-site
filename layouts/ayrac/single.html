@@ -17,21 +17,4 @@
     <div class="ayrac-yazi">{{ .Content }}</div>
   </div>
 </main>
-{{ if eq .Lang "tr" }}{{/* Chrome Türkçe heceleme bilmez, iki yana yaslı satırlar seyrek kalmasın diye gizli hece tireleri tarayıcıda konur. Arama dizini ve kopyalanan metin temiz kalır, büyük harfle başlayan adlar bölünmez */}}
-<script>
-(() => {
-  const hece = /(?<=\p{L}{3})(?=[^aeıioöuüâîû\P{L}][aeıioöuüâîû]\p{L})/gu;
-  document.querySelectorAll('.ayrac-yazi > p').forEach((p) => {
-    const w = document.createTreeWalker(p, NodeFilter.SHOW_TEXT);
-    while (w.nextNode()) {
-      const n = w.currentNode;
-      if (!n.parentElement.closest('.ayrac-aciklama')) n.data = n.data.replace(/\p{L}{6,}/gu, (k) => (/^\p{Lu}/u.test(k) ? k : k.replace(hece, '\u00ad')));
-    }
-  });
-  document.addEventListener('copy', (e) => {
-    const t = String(getSelection());
-    if (t.includes('\u00ad')) { e.clipboardData.setData('text/plain', t.replaceAll('\u00ad', '')); e.preventDefault(); }
-  });
-})();
-</script>{{ end }}
 {{ end }}
