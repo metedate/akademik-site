@@ -3,7 +3,7 @@
 # Hepsi tek renktir, sayfanın vurgu mavisi (Mete, 26 Aralık 2026). Yalnız Atıflar'dakiler istatistik halkasıyla uyumlu renklidir.
 CIZIM = {
     'tez': '<path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/>',  # graduation-cap
-    'bildiri': '<circle cx="12" cy="4.25" r="2.75"/><path d="M6.5 14v-1a3 3 0 0 1 3-3h5a3 3 0 0 1 3 3v1"/><path d="M3 14h18"/><path d="M5.5 14 7 22h10l1.5-8"/>',  # kürsüde konuşan biri (kendi çizimimiz)
+    'bildiri': '<g fill="currentColor" stroke="none"><circle cx="12" cy="4" r="3.3"/><path d="M6.4 12.6v-.4a4.2 4.2 0 0 1 3.8-4L12 10l1.8-1.8a4.2 4.2 0 0 1 3.8 4v.4z"/><path d="M3.6 13.7h16.8a.6.6 0 0 1 .6.75l-.7 2.6a.6.6 0 0 1-.6.45h-.9V23h-1.5v-6.8H6.7V23H5.2v-5.5h-.9a.6.6 0 0 1-.6-.45l-.7-2.6a.6.6 0 0 1 .6-.75z"/><path d="M8.6 18.2h6.8v1.3H8.6zM8.6 21.3h6.8v1.3H8.6z"/></g>',  # kürsüde konuşan biri (kendi çizimimiz)
     'arastirma': '<path d="M6 20a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2"/><path d="M8 18V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v14"/><path d="M10 20h4"/><circle cx="16" cy="20" r="2"/><circle cx="8" cy="20" r="2"/>',  # luggage
     'dekan': '<path d="M10 18v-7"/><path d="M11.119 2.205a2 2 0 0 1 1.762 0l7.84 3.846A.5.5 0 0 1 20.5 7h-17a.5.5 0 0 1-.22-.949z"/><path d="M14 18v-7"/><path d="M18 18v-7"/><path d="M3 22h18"/><path d="M6 18v-7"/>',  # landmark
     'kurul': '<path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><path d="M16 3.128a4 4 0 0 1 0 7.744"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><circle cx="9" cy="7" r="4"/>',  # users
