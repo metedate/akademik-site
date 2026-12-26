@@ -1,6 +1,8 @@
 ---
-lastmod: 2026-12-25
+lastmod: 2026-12-26
 title: "Burçlar Neden Hep Bizi Anlatır?"
+seo: {"title": "Burçlar Neden Hep Bizi Anlatır? Forer Etkisi Üzerine | {brand}"}
+yayin: "2026-12-24"
 type: "ayrac"
 show_date: false
 reading_time: false

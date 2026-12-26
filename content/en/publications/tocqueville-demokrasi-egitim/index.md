@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-22
+lastmod: 2026-12-26
 description: "This study analyzes Alexis de Tocqueville’s understanding of democracy and education through his seminal work, Democracy in America. Tocqueville emphasizes…"
 translationKey: yayin-tocqueville-demokrasi-egitim
 title: "Alexis de Tocqueville'in Demokrasi ve Eğitim Anlayışı: Eşitlik ve Özgürlük Arasında Bir Denge Arayışı"
@@ -15,7 +15,7 @@ tags:
   - "Article"
 featured: false
 apa: "Arıtürk, M. H. (2024). Alexis de Tocqueville'in demokrasi ve eğitim anlayışı: Eşitlik ve özgürlük arasında bir denge arayışı [Alexis de Tocqueville's understanding of democracy and education: Seeking balance between equality and liberty]. <i>Felsefi Düşün: Akademik Felsefe Dergisi</i>, (23), 328–345."
-ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"Alexis de Tocqueville'in Demokrasi ve Eğitim Anlayışı: Eşitlik ve Özgürlük Arasında Bir Denge Arayışı\", \"headline\": \"Alexis de Tocqueville'in Demokrasi ve Eğitim Anlayışı: Eşitlik ve Özgürlük Arasında Bir Denge Arayışı\", \"datePublished\": \"2024\", \"inLanguage\": \"tr\", \"alternateName\": \"Alexis de Tocqueville's Understanding of Democracy and Education: Seeking Balance between Equality and Liberty\", \"pagination\": \"328–345\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460863\", \"author\": [{\"@type\": \"Person\", \"name\": \"Mete Han Arıtürk\"}], \"isPartOf\": {\"@type\": \"PublicationIssue\", \"issueNumber\": \"23\", \"isPartOf\": {\"@type\": \"Periodical\", \"name\": \"Felsefi Düşün: Akademik Felsefe Dergisi\"}}}"
+ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"Alexis de Tocqueville'in Demokrasi ve Eğitim Anlayışı: Eşitlik ve Özgürlük Arasında Bir Denge Arayışı\", \"headline\": \"Alexis de Tocqueville'in Demokrasi ve Eğitim Anlayışı: Eşitlik ve Özgürlük Arasında Bir Denge Arayışı\", \"datePublished\": \"2024\", \"inLanguage\": \"tr\", \"alternateName\": \"Alexis de Tocqueville's Understanding of Democracy and Education: Seeking Balance between Equality and Liberty\", \"pagination\": \"328–345\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460863\", \"author\": [{\"@type\": \"Person\", \"@id\": \"https://metehanariturk.com/#mete\", \"name\": \"Mete Han Arıtürk\", \"url\": \"https://metehanariturk.com/en/\"}], \"isPartOf\": {\"@type\": \"PublicationIssue\", \"issueNumber\": \"23\", \"isPartOf\": {\"@type\": \"Periodical\", \"name\": \"Felsefi Düşün: Akademik Felsefe Dergisi\"}}}"
 en_title: "Alexis de Tocqueville's Understanding of Democracy and Education: Seeking Balance between Equality and Liberty"
 seo:
   title: "Alexis de Tocqueville's Understanding of Democracy and Education: Seeking Balance between Equality and Liberty | {brand}"

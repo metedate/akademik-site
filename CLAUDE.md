@@ -10,6 +10,8 @@
 - `claude/quirky-euler-16xt4x` ve `sinema-394` dalları artık kullanılmaz.
 - Görünümü değiştiren işlerde yayından önce ekran görüntüsü gösterilir. Büyük işlerden önce sorulur.
 - Depo herkese açıktır. Gizli bağlantı ya da anahtar eklenmez.
+- Yayın canlıda doğrulandıktan sonra `python3 -I _uretici/indexnow.py` çalıştırılır, değişen sayfaları Bing'e bildirir. Google değişiklikleri site haritasından kendisi görür.
+- Arama sonuçlarındaki başlık (`seo.title`) sayfadaki başlıktan ayrıdır: bölümlerinki `_uretici/meta.py` BASLIK, ötekiler kendi üretici betiğindedir. Paylaşım görseli ve yapılandırılmış veri sayfanın kendi görselini kullanır (`layouts/_partials/sayfa-gorsel.html`). Yeni videoya `data/video.yaml` içinde `yayin` tarihi yazılır.
 - Yeni afiş ya da dosya yayından hemen sonra kısa süre 404 verebilir. Bir iki dakika sonra yeniden denetle.
 
 ## Üretim zinciri

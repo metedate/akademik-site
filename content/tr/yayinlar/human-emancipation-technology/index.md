@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-22
+lastmod: 2026-12-26
 description: "Mary Kaldor ve Sabine Selchow, 2013’te Journal of Civil Society’de yayımlanan “The ‘Bubbling Up’ of Subterranean Politics in Europe” adlı makalelerinde…"
 translationKey: yayin-human-emancipation-technology
 title: "Is Human Emancipation through Technology Possible?"
@@ -17,7 +17,7 @@ tags:
   - "Makale"
 featured: true
 apa: "Gülenç, K., & Arıtürk, M. H. (2016). Is human emancipation through technology possible? <i>Synthesis Philosophica</i>, <i>31</i>(1), 83–103. https://doi.org/10.21464/sp31106"
-ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"Is Human Emancipation through Technology Possible?\", \"headline\": \"Is Human Emancipation through Technology Possible?\", \"datePublished\": \"2016\", \"inLanguage\": \"en\", \"pagination\": \"83–103\", \"sameAs\": \"https://doi.org/10.21464/sp31106\", \"author\": [{\"@type\": \"Person\", \"name\": \"Kurtul Gülenç\"}, {\"@type\": \"Person\", \"name\": \"Mete Han Arıtürk\"}], \"isPartOf\": {\"@type\": \"PublicationIssue\", \"issueNumber\": \"1\", \"isPartOf\": {\"@type\": \"PublicationVolume\", \"volumeNumber\": \"31\", \"isPartOf\": {\"@type\": \"Periodical\", \"name\": \"Synthesis Philosophica\"}}}}"
+ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"Is Human Emancipation through Technology Possible?\", \"headline\": \"Is Human Emancipation through Technology Possible?\", \"datePublished\": \"2016\", \"inLanguage\": \"en\", \"pagination\": \"83–103\", \"sameAs\": \"https://doi.org/10.21464/sp31106\", \"author\": [{\"@type\": \"Person\", \"name\": \"Kurtul Gülenç\"}, {\"@type\": \"Person\", \"@id\": \"https://metehanariturk.com/#mete\", \"name\": \"Mete Han Arıtürk\", \"url\": \"https://metehanariturk.com/\"}], \"isPartOf\": {\"@type\": \"PublicationIssue\", \"issueNumber\": \"1\", \"isPartOf\": {\"@type\": \"PublicationVolume\", \"volumeNumber\": \"31\", \"isPartOf\": {\"@type\": \"Periodical\", \"name\": \"Synthesis Philosophica\"}}}}"
 links:
   - type: doi
     url: https://doi.org/10.21464/sp31106

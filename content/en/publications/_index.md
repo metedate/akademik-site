@@ -1,5 +1,6 @@
 ---
 lastmod: 2026-12-26
+seo: {"title": "Publications and Academic Work | {brand}"}
 description: "Academic work of Mete Han Arıtürk: articles, book chapters, conference papers, talks, editorial work, translations, peer review, supervised theses, service and theses."
 translationKey: yayinlar
 title: "Academic Work"

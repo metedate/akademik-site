@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-22
+lastmod: 2026-12-26
 description: "Bu bildiri, bilimsel ve politik değişimlerin kökleri ile kesişim noktaları üzerine felsefi bir tartışma sunmayı hedeflemektedir. Bu bağlamda, devrim…"
 translationKey: yayin-bilimsel-devrimler-politik-devrimler
 title: "Bilimsel Devrimleri Politik Devrimlerin Gölgesinde Yeniden Düşünmek"
@@ -23,7 +23,7 @@ scholar:
   - ["citation_firstpage", "558"]
   - ["citation_lastpage", "559"]
   - ["citation_pdf_url", "https://metehanariturk.com/yayinlar/bilimsel-devrimler-politik-devrimler/bilimsel-devrimler-politik-devrimler.pdf"]
-ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"Bilimsel Devrimleri Politik Devrimlerin Gölgesinde Yeniden Düşünmek\", \"headline\": \"Bilimsel Devrimleri Politik Devrimlerin Gölgesinde Yeniden Düşünmek\", \"datePublished\": \"2025\", \"inLanguage\": \"tr\", \"alternateName\": \"Rethinking Scientific Revolutions in the Shadow of Political Revolutions\", \"pagination\": \"558–559\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460927\", \"author\": [{\"@type\": \"Person\", \"name\": \"Mete Han Arıtürk\"}], \"isPartOf\": {\"@type\": \"Book\", \"name\": \"Efes International Scientific Research and Innovation Congress-III\", \"publisher\": {\"@type\": \"Organization\", \"name\": \"Liberty Publishing House\"}}}"
+ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"Bilimsel Devrimleri Politik Devrimlerin Gölgesinde Yeniden Düşünmek\", \"headline\": \"Bilimsel Devrimleri Politik Devrimlerin Gölgesinde Yeniden Düşünmek\", \"datePublished\": \"2025\", \"inLanguage\": \"tr\", \"alternateName\": \"Rethinking Scientific Revolutions in the Shadow of Political Revolutions\", \"pagination\": \"558–559\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460927\", \"author\": [{\"@type\": \"Person\", \"@id\": \"https://metehanariturk.com/#mete\", \"name\": \"Mete Han Arıtürk\", \"url\": \"https://metehanariturk.com/\"}], \"isPartOf\": {\"@type\": \"Book\", \"name\": \"Efes International Scientific Research and Innovation Congress-III\", \"publisher\": {\"@type\": \"Organization\", \"name\": \"Liberty Publishing House\"}}}"
 links:
   - type: doi
     url: https://doi.org/10.5281/zenodo.25460927

@@ -1,0 +1,35 @@
+{{- /* Arama motorları için: büyük görsel izni ve sayfanın türüne göre schema.org kaydı.
+     Yayınların kaydı akademik-meta.html içindedir. Kişi kaydı ana sayfadadır, öteki kayıtlar ona @id ile bağlanır. */ -}}
+{{- if and (not .Params.private) (ne .Kind "404") }}
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+{{- end }}
+{{- $tr := eq .Lang "tr" }}
+{{- $ben := dict "@type" "Person" "@id" "https://metehanariturk.com/#mete" "name" "Mete Han Arıtürk" "url" site.Home.Permalink }}
+{{- $gorsel := partialCached "sayfa-gorsel.html" . .RelPermalink }}
+{{- if and .IsPage (in (slice "ayrac" "konu") .Type) }}
+{{- $m := dict "@context" "https://schema.org" "@type" "Article" "@id" (printf "%s#yazi" .Permalink) "mainEntityOfPage" .Permalink "url" .Permalink "headline" .Title "inLanguage" .Lang "author" $ben "publisher" $ben }}
+{{- with .Description }}{{ $m = merge $m (dict "description" .) }}{{ end }}
+{{- with $gorsel }}{{ $m = merge $m (dict "image" (dict "@type" "ImageObject" "url" .Permalink "width" .Width "height" .Height)) }}{{ end }}
+{{- with .Params.yayin | default (cond (eq .Type "konu") (.Date.Format "2006-01-02") "") }}{{ $m = merge $m (dict "datePublished" .) }}{{ end }}
+{{- with .Params.lastmod }}{{ $m = merge $m (dict "dateModified" ((time .).Format "2006-01-02")) }}{{ end }}
+{{- with .Params.parca }}
+  {{- $tur := index (dict "kitap" "Book" "cizgiroman" "Book" "film" "Movie" "dizi" "TVSeries" "anime" "CreativeWork" "oyun" "VideoGame") .tur }}
+  {{- with $tur }}{{ $m = merge $m (dict "about" (dict "@type" . "name" $.Title)) }}{{ end }}
+{{- end }}
+<script type="application/ld+json">{{ $m | jsonify | safeJS }}</script>
+{{- end }}
+{{- if and .IsPage (eq .Type "arsiv") }}
+{{- $e := .Params.eser }}
+{{- $m := dict "@context" "https://schema.org" "@type" "Thesis" "name" .Title "url" .Permalink "author" (dict "@type" "Person" "name" .Params.yazar)
+  "datePublished" (string $e.yil) "inLanguage" ($e.dil | default "tr") "inSupportOf" (cond $tr $e.tur $e.tur_en)
+  "sourceOrganization" (dict "@type" "CollegeOrUniversity" "name" (cond $tr $e.kurum $e.kurum_en))
+  "encoding" (dict "@type" "MediaObject" "encodingFormat" "application/pdf" "contentUrl" (.Params.pdf | absURL)) }}
+{{- if ne $e.baslik .Title }}{{ $m = merge $m (dict "alternateName" $e.baslik) }}{{ end }}
+{{- with .Description }}{{ $m = merge $m (dict "description" .) }}{{ end }}
+<script type="application/ld+json">{{ $m | jsonify | safeJS }}</script>
+{{- end }}
+{{- if and .IsPage .File }}{{ range index (hugo.Data.video | default dict) (path.Base .File.Dir) }}
+{{- $v := . }}
+{{- with resources.Get (printf "etkinlik/video/%s.%s.jpg" .kapak $.Lang) }}
+<script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "VideoObject" "name" $.Title "description" (printf "%s. %s" (cond $tr $v.tr $v.en) $.Description) "thumbnailUrl" (slice .Permalink) "uploadDate" (printf "%sT12:00:00+03:00" $v.yayin) "contentUrl" $v.dosya "url" $.Permalink "creator" $ben | jsonify | safeJS }}</script>
+{{- end }}{{ end }}{{ end }}

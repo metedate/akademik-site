@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-22
+lastmod: 2026-12-26
 description: "Bu çalışma, yirmi birinci yüzyıl düşüncesindeki ‘ontolojik dönüş’ bağlamında ‘politik ontoloji’ ve ‘yeni ontoloji’ kavramları arasındaki karmaşık ve çok…"
 translationKey: yayin-politics-of-being
 title: "The Politics of Being, the Being of Politics: A Critical Analysis of Political Ontology and New Ontologies of Becoming"
@@ -15,7 +15,7 @@ tags:
   - "Makale"
 featured: false
 apa: "Arıtürk, M. H. (2025). The politics of being, the being of politics: A critical analysis of political ontology and new ontologies of becoming. <i>FLSF Felsefe ve Sosyal Bilimler Dergisi</i>, (41), 281–302. https://doi.org/10.53844/flsf.1730320"
-ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"The Politics of Being, the Being of Politics: A Critical Analysis of Political Ontology and New Ontologies of Becoming\", \"headline\": \"The Politics of Being, the Being of Politics: A Critical Analysis of Political Ontology and New Ontologies of Becoming\", \"datePublished\": \"2025\", \"inLanguage\": \"en\", \"pagination\": \"281–302\", \"sameAs\": \"https://doi.org/10.53844/flsf.1730320\", \"author\": [{\"@type\": \"Person\", \"name\": \"Mete Han Arıtürk\"}], \"isPartOf\": {\"@type\": \"PublicationIssue\", \"issueNumber\": \"41\", \"isPartOf\": {\"@type\": \"Periodical\", \"name\": \"FLSF Felsefe ve Sosyal Bilimler Dergisi\"}}}"
+ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"The Politics of Being, the Being of Politics: A Critical Analysis of Political Ontology and New Ontologies of Becoming\", \"headline\": \"The Politics of Being, the Being of Politics: A Critical Analysis of Political Ontology and New Ontologies of Becoming\", \"datePublished\": \"2025\", \"inLanguage\": \"en\", \"pagination\": \"281–302\", \"sameAs\": \"https://doi.org/10.53844/flsf.1730320\", \"author\": [{\"@type\": \"Person\", \"@id\": \"https://metehanariturk.com/#mete\", \"name\": \"Mete Han Arıtürk\", \"url\": \"https://metehanariturk.com/\"}], \"isPartOf\": {\"@type\": \"PublicationIssue\", \"issueNumber\": \"41\", \"isPartOf\": {\"@type\": \"Periodical\", \"name\": \"FLSF Felsefe ve Sosyal Bilimler Dergisi\"}}}"
 links:
   - type: doi
     url: https://doi.org/10.53844/flsf.1730320

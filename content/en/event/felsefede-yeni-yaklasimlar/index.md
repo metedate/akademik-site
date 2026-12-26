@@ -1,6 +1,8 @@
 ---
-lastmod: 2026-12-22
+lastmod: 2026-12-26
 title: "New Approaches in Philosophy"
+seo:
+  title: "New Approaches in Philosophy (Talk, 2023) | {brand}"
 description: "At this online meeting of the Career Planning and Alumni Relations Office of Dokuz Eylül University, students and graduates discussed new approaches in…"
 translationKey: etkinlik-felsefede-yeni-yaklasimlar
 type: etkinlik

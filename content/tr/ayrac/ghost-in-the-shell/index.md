@@ -1,6 +1,8 @@
 ---
-lastmod: 2026-12-23
+lastmod: 2026-12-26
 title: "Ghost in the Shell"
+seo: {"title": "Ghost in the Shell (Anime, 1995) | {brand}"}
+yayin: "2026-12-23"
 type: "ayrac"
 show_date: false
 reading_time: false

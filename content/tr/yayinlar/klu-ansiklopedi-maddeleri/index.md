@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-22
+lastmod: 2026-12-26
 description: "KLÜ Felsefe Ansiklopedisi’nin ikinci baskısı için yazılan üç madde, modern toplum ve siyaset düşüncesinin üç durağını anlatır. “Aydınlanma” maddesi Kant’ın…"
 translationKey: yayin-klu-ansiklopedi-maddeleri
 title: "KLÜ Felsefe Ansiklopedisi Maddeleri: \"Aydınlanma\", \"Berlin, Isaiah\", \"Frankfurt Okulu\""
@@ -21,7 +21,7 @@ scholar:
   - ["citation_inbook_title", "KLÜ Felsefe Ansiklopedisi"]
   - ["citation_publisher", "Pinhan Yayıncılık"]
   - ["citation_pdf_url", "https://metehanariturk.com/yayinlar/klu-ansiklopedi-maddeleri/klu-ansiklopedi-maddeleri.pdf"]
-ld: "{\"@context\": \"https://schema.org\", \"@type\": \"Chapter\", \"name\": \"KLÜ Felsefe Ansiklopedisi Maddeleri: \\\"Aydınlanma\\\", \\\"Berlin, Isaiah\\\", \\\"Frankfurt Okulu\\\"\", \"headline\": \"KLÜ Felsefe Ansiklopedisi Maddeleri: \\\"Aydınlanma\\\", \\\"Berlin, Isaiah\\\", \\\"Frankfurt Okulu\\\"\", \"datePublished\": \"2026\", \"inLanguage\": \"tr\", \"author\": [{\"@type\": \"Person\", \"name\": \"Mete Han Arıtürk\"}], \"isPartOf\": {\"@type\": \"Book\", \"name\": \"KLÜ Felsefe Ansiklopedisi\", \"isbn\": \"978-625-8393-52-1\", \"editor\": [{\"@type\": \"Person\", \"name\": \"G. Murteza\"}, {\"@type\": \"Person\", \"name\": \"E. Yolsal Murteza\"}], \"publisher\": {\"@type\": \"Organization\", \"name\": \"Pinhan Yayıncılık\"}}}"
+ld: "{\"@context\": \"https://schema.org\", \"@type\": \"Chapter\", \"name\": \"KLÜ Felsefe Ansiklopedisi Maddeleri: \\\"Aydınlanma\\\", \\\"Berlin, Isaiah\\\", \\\"Frankfurt Okulu\\\"\", \"headline\": \"KLÜ Felsefe Ansiklopedisi Maddeleri: \\\"Aydınlanma\\\", \\\"Berlin, Isaiah\\\", \\\"Frankfurt Okulu\\\"\", \"datePublished\": \"2026\", \"inLanguage\": \"tr\", \"author\": [{\"@type\": \"Person\", \"@id\": \"https://metehanariturk.com/#mete\", \"name\": \"Mete Han Arıtürk\", \"url\": \"https://metehanariturk.com/\"}], \"isPartOf\": {\"@type\": \"Book\", \"name\": \"KLÜ Felsefe Ansiklopedisi\", \"isbn\": \"978-625-8393-52-1\", \"editor\": [{\"@type\": \"Person\", \"name\": \"G. Murteza\"}, {\"@type\": \"Person\", \"name\": \"E. Yolsal Murteza\"}], \"publisher\": {\"@type\": \"Organization\", \"name\": \"Pinhan Yayıncılık\"}}}"
 links:
   - type: site
     url: "https://kasif.mkutup.gov.tr/SonucDetay.aspx?MakId=3496230&MatTip=1639"

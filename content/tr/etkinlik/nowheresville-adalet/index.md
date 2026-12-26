@@ -1,6 +1,8 @@
 ---
-lastmod: 2026-12-22
+lastmod: 2026-12-26
 title: "Joel Feinberg'in Nowheresville'i Üzerinden Bir Adalet Tartışması"
+seo:
+  title: "Joel Feinberg'in Nowheresville'i Üzerinden Bir Adalet Tartışması (Konuşma, 2022) | {brand}"
 description: "Joel Feinberg bir düşünce deneyi önerir. İnsanların iyiliksever olduğu, görevlerini de yerine getirdiği ama hiç kimsenin hak sahibi olmadığı bir yer hayal…"
 translationKey: etkinlik-nowheresville-adalet
 type: etkinlik

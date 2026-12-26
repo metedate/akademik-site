@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-22
+lastmod: 2026-12-26
 description: "Niccolò Machiavelli, considered one of the founders of modern political philosophy, remains one of the most debated thinkers even more than five hundred…"
 translationKey: yayin-machiavelli-prens-soylevler
 title: "Machiavelli'yi Yeniden Değerlendirmek: Prens ve Söylevler Ekseninde Siyaset, Ahlak ve Erdem"
@@ -14,7 +14,7 @@ tags:
   - "Conference Paper"
 featured: false
 apa: "Arıtürk, M. H. (2025). Machiavelli'yi yeniden değerlendirmek: Prens ve Söylevler ekseninde siyaset, ahlak ve erdem [Re-evaluating Machiavelli: Politics, morality, and virtue in the axis of The Prince and The Discourses]. In <i>2. Uluslararası Rabat Bilimsel Araştırmalar ve İnovasyon Kongresi</i> (pp. 109–110). Bilsel Publishing."
-ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"Machiavelli'yi Yeniden Değerlendirmek: Prens ve Söylevler Ekseninde Siyaset, Ahlak ve Erdem\", \"headline\": \"Machiavelli'yi Yeniden Değerlendirmek: Prens ve Söylevler Ekseninde Siyaset, Ahlak ve Erdem\", \"datePublished\": \"2025\", \"inLanguage\": \"tr\", \"alternateName\": \"Re-evaluating Machiavelli: Politics, Morality, and Virtue in the Axis of The Prince and The Discourses\", \"pagination\": \"109–110\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460929\", \"author\": [{\"@type\": \"Person\", \"name\": \"Mete Han Arıtürk\"}], \"isPartOf\": {\"@type\": \"Book\", \"name\": \"2. Uluslararası Rabat Bilimsel Araştırmalar ve İnovasyon Kongresi\", \"publisher\": {\"@type\": \"Organization\", \"name\": \"Bilsel Publishing\"}}}"
+ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"Machiavelli'yi Yeniden Değerlendirmek: Prens ve Söylevler Ekseninde Siyaset, Ahlak ve Erdem\", \"headline\": \"Machiavelli'yi Yeniden Değerlendirmek: Prens ve Söylevler Ekseninde Siyaset, Ahlak ve Erdem\", \"datePublished\": \"2025\", \"inLanguage\": \"tr\", \"alternateName\": \"Re-evaluating Machiavelli: Politics, Morality, and Virtue in the Axis of The Prince and The Discourses\", \"pagination\": \"109–110\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460929\", \"author\": [{\"@type\": \"Person\", \"@id\": \"https://metehanariturk.com/#mete\", \"name\": \"Mete Han Arıtürk\", \"url\": \"https://metehanariturk.com/en/\"}], \"isPartOf\": {\"@type\": \"Book\", \"name\": \"2. Uluslararası Rabat Bilimsel Araştırmalar ve İnovasyon Kongresi\", \"publisher\": {\"@type\": \"Organization\", \"name\": \"Bilsel Publishing\"}}}"
 en_title: "Re-evaluating Machiavelli: Politics, Morality, and Virtue in the Axis of The Prince and The Discourses"
 seo:
   title: "Re-evaluating Machiavelli: Politics, Morality, and Virtue in the Axis of The Prince and The Discourses | {brand}"

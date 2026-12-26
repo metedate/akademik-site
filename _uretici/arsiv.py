@@ -6,6 +6,9 @@ SITE = sys.argv[1]; URL = "https://metehanariturk.com"
 V = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "arsiv_veri.json"), encoding="utf-8"))
 DIL = {"tr": ("acikarsiv", "Açık Arşiv", "Yayınlarıma atıf yapan tezlerin tam metinleri."),
        "en": ("openarchive", "Open Archive", "Full texts of theses that cite my publications.")}
+# arama sonuçlarında görünen açıklama
+ACIKLAMA = {"tr": "Mete Han Arıtürk'ün yayınlarına atıf yapan yüksek lisans ve doktora tezleri. Her tezin künyesi, özeti ve PDF olarak tam metni.",
+            "en": "Master's and PhD theses that cite the publications of Mete Han Arıtürk, each with its details, abstract and full text as a PDF."}
 j = lambda x: json.dumps(x, ensure_ascii=False)
 def kisalt(t, n=158):
     t = " ".join(t.split())
@@ -17,7 +20,7 @@ for dil, (bolum, ad, tanim) in DIL.items():
     tr = dil == "tr"; K = os.path.join(SITE, "content", dil, bolum)
     shutil.rmtree(K, ignore_errors=True)
     # type: arsiv -> layouts/arsiv
-    yaz(f"{K}/_index.md", dict(title=ad, type="arsiv", translationKey="acikarsiv", seo=dict(title=ad + " | {brand}"), outputs=["HTML"], description=tanim))
+    yaz(f"{K}/_index.md", dict(title=ad, type="arsiv", translationKey="acikarsiv", seo=dict(title=ad + " | {brand}"), outputs=["HTML"], description=ACIKLAMA[dil]))
     for k, m in V.items():
         pdf = f"/acikarsiv/{k}/{k}.pdf"
         boy = os.path.getsize(os.path.join(SITE, "static" + pdf))

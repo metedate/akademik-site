@@ -1,6 +1,8 @@
 ---
-lastmod: 2026-12-25
+lastmod: 2026-12-26
 title: "Flowers for Algernon"
+seo: {"title": "Flowers for Algernon (Book, 1966) | {brand}"}
+yayin: "2026-12-23"
 type: "ayrac"
 show_date: false
 reading_time: false

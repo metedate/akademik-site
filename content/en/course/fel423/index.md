@@ -1,6 +1,7 @@
 ---
-lastmod: 2026-12-22
+lastmod: 2026-12-26
 title: "Technology and Philosophy"
+seo: {title: "FEL423 Technology and Philosophy | {brand}"}
 description: "FEL423 (SD417) Technology and Philosophy: syllabus, readings and lecture notes for the course taught by Mete Han Arıtürk at Afyon Kocatepe University."
 translationKey: ders-fel423
 url: /en/courses/fel423/

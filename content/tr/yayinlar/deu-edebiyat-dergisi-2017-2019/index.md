@@ -1,6 +1,6 @@
 ---
-lastmod: 2026-12-22
-description: "Dokuz Eylül Üniversitesi Edebiyat Fakültesi Dergisi, fakültenin yılda iki sayı çıkan hakemli dergisidir. İnsan bilimlerinin farklı alanlarından makaleler…"
+lastmod: 2026-12-26
+description: "Yayın kurulu üyeliği, 2017–2019. Dokuz Eylül Üniversitesi Edebiyat Fakültesi Dergisi, fakültenin yılda iki sayı çıkan hakemli dergisidir. İnsan bilimlerinin…"
 translationKey: yayin-deu-edebiyat-dergisi-2017-2019
 title: "Dokuz Eylül Üniversitesi Edebiyat Fakültesi Dergisi (Cilt 4–6, 2017–2019)"
 authors:
@@ -13,7 +13,7 @@ tags:
   - "Editörlük"
 featured: false
 apa: ""
-ld: "{\"@context\": \"https://schema.org\", \"@type\": \"Periodical\", \"name\": \"Dokuz Eylül Üniversitesi Edebiyat Fakültesi Dergisi (Cilt 4–6, 2017–2019)\", \"datePublished\": \"2019\", \"inLanguage\": \"tr\", \"editor\": [{\"@type\": \"Person\", \"name\": \"Mete Han Arıtürk\"}]}"
+ld: "{\"@context\": \"https://schema.org\", \"@type\": \"Periodical\", \"name\": \"Dokuz Eylül Üniversitesi Edebiyat Fakültesi Dergisi (Cilt 4–6, 2017–2019)\", \"datePublished\": \"2019\", \"inLanguage\": \"tr\", \"editor\": [{\"@type\": \"Person\", \"@id\": \"https://metehanariturk.com/#mete\", \"name\": \"Mete Han Arıtürk\", \"url\": \"https://metehanariturk.com/\"}]}"
 links:
   - type: pdf
     url: /yayinlar/deu-edebiyat-dergisi-2017-2019/deu-edebiyat-dergisi-2017-2019.pdf

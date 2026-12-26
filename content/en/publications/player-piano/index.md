@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-22
+lastmod: 2026-12-26
 description: "This article examines the state of extreme mechanization in modern industrial societies, which leads to a strict separation of the various spheres of life…"
 translationKey: yayin-player-piano
 title: "Technological a priori and Communicative Action in Kurt Vonnegut's Player Piano"
@@ -27,7 +27,7 @@ scholar:
   - ["citation_lastpage", "84"]
   - ["citation_doi", "10.21497/sefad.1343482"]
   - ["citation_pdf_url", "https://metehanariturk.com/en/publications/player-piano/player-piano.pdf"]
-ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"Technological a priori and Communicative Action in Kurt Vonnegut's Player Piano\", \"headline\": \"Technological a priori and Communicative Action in Kurt Vonnegut's Player Piano\", \"datePublished\": \"2024\", \"inLanguage\": \"en\", \"pagination\": \"65–84\", \"sameAs\": \"https://doi.org/10.21497/sefad.1343482\", \"author\": [{\"@type\": \"Person\", \"name\": \"Mete Han Arıtürk\"}, {\"@type\": \"Person\", \"name\": \"Mehmet Büyüktuncay\"}], \"isPartOf\": {\"@type\": \"PublicationIssue\", \"issueNumber\": \"51\", \"isPartOf\": {\"@type\": \"Periodical\", \"name\": \"Selçuk Üniversitesi Edebiyat Fakültesi Dergisi\"}}}"
+ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"Technological a priori and Communicative Action in Kurt Vonnegut's Player Piano\", \"headline\": \"Technological a priori and Communicative Action in Kurt Vonnegut's Player Piano\", \"datePublished\": \"2024\", \"inLanguage\": \"en\", \"pagination\": \"65–84\", \"sameAs\": \"https://doi.org/10.21497/sefad.1343482\", \"author\": [{\"@type\": \"Person\", \"@id\": \"https://metehanariturk.com/#mete\", \"name\": \"Mete Han Arıtürk\", \"url\": \"https://metehanariturk.com/en/\"}, {\"@type\": \"Person\", \"name\": \"Mehmet Büyüktuncay\"}], \"isPartOf\": {\"@type\": \"PublicationIssue\", \"issueNumber\": \"51\", \"isPartOf\": {\"@type\": \"Periodical\", \"name\": \"Selçuk Üniversitesi Edebiyat Fakültesi Dergisi\"}}}"
 links:
   - type: doi
     url: https://doi.org/10.21497/sefad.1343482

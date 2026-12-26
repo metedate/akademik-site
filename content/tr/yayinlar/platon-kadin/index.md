@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-22
+lastmod: 2026-12-26
 description: "Antikçağ’dan modern dönemlere değin kadınların mevcut durumlarının iyileştirilmesine dair çalışmaların sayısının oldukça yetersiz kaldığını söylemek yanlış…"
 translationKey: yayin-platon-kadin
 title: "Platon'un Toplum İdeali İçerisinde Kadının Yeri"
@@ -26,7 +26,7 @@ scholar:
   - ["citation_firstpage", "28"]
   - ["citation_lastpage", "38"]
   - ["citation_pdf_url", "https://metehanariturk.com/yayinlar/platon-kadin/platon-kadin.pdf"]
-ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"Platon'un Toplum İdeali İçerisinde Kadının Yeri\", \"headline\": \"Platon'un Toplum İdeali İçerisinde Kadının Yeri\", \"datePublished\": \"2017\", \"inLanguage\": \"tr\", \"alternateName\": \"The Place of the Woman in Plato's Ideal Society\", \"pagination\": \"28–38\", \"sameAs\": \"https://doi.org/10.5281/zenodo.7419891\", \"author\": [{\"@type\": \"Person\", \"name\": \"Mete Han Arıtürk\"}], \"isPartOf\": {\"@type\": \"PublicationIssue\", \"issueNumber\": \"10\", \"isPartOf\": {\"@type\": \"PublicationVolume\", \"volumeNumber\": \"5\", \"isPartOf\": {\"@type\": \"Periodical\", \"name\": \"Posseible: Düşünme Dergisi\"}}}}"
+ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"Platon'un Toplum İdeali İçerisinde Kadının Yeri\", \"headline\": \"Platon'un Toplum İdeali İçerisinde Kadının Yeri\", \"datePublished\": \"2017\", \"inLanguage\": \"tr\", \"alternateName\": \"The Place of the Woman in Plato's Ideal Society\", \"pagination\": \"28–38\", \"sameAs\": \"https://doi.org/10.5281/zenodo.7419891\", \"author\": [{\"@type\": \"Person\", \"@id\": \"https://metehanariturk.com/#mete\", \"name\": \"Mete Han Arıtürk\", \"url\": \"https://metehanariturk.com/\"}], \"isPartOf\": {\"@type\": \"PublicationIssue\", \"issueNumber\": \"10\", \"isPartOf\": {\"@type\": \"PublicationVolume\", \"volumeNumber\": \"5\", \"isPartOf\": {\"@type\": \"Periodical\", \"name\": \"Posseible: Düşünme Dergisi\"}}}}"
 links:
   - type: doi
     url: https://doi.org/10.5281/zenodo.7419891

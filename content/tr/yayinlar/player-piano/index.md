@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-22
+lastmod: 2026-12-26
 description: "Bu makale, modern endüstri toplumlarında yaşantı sahalarını birbirinden keskince ayırarak nihayetinde insan unsurunu tamamen oyun dışına iten aşırı…"
 translationKey: yayin-player-piano
 title: "Technological a priori and Communicative Action in Kurt Vonnegut's Player Piano"
@@ -16,7 +16,7 @@ tags:
   - "Makale"
 featured: false
 apa: "Arıtürk, M. H., & Büyüktuncay, M. (2024). Technological a priori and communicative action in Kurt Vonnegut's Player Piano. <i>Selçuk Üniversitesi Edebiyat Fakültesi Dergisi</i>, (51), 65–84. https://doi.org/10.21497/sefad.1343482"
-ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"Technological a priori and Communicative Action in Kurt Vonnegut's Player Piano\", \"headline\": \"Technological a priori and Communicative Action in Kurt Vonnegut's Player Piano\", \"datePublished\": \"2024\", \"inLanguage\": \"en\", \"pagination\": \"65–84\", \"sameAs\": \"https://doi.org/10.21497/sefad.1343482\", \"author\": [{\"@type\": \"Person\", \"name\": \"Mete Han Arıtürk\"}, {\"@type\": \"Person\", \"name\": \"Mehmet Büyüktuncay\"}], \"isPartOf\": {\"@type\": \"PublicationIssue\", \"issueNumber\": \"51\", \"isPartOf\": {\"@type\": \"Periodical\", \"name\": \"Selçuk Üniversitesi Edebiyat Fakültesi Dergisi\"}}}"
+ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"Technological a priori and Communicative Action in Kurt Vonnegut's Player Piano\", \"headline\": \"Technological a priori and Communicative Action in Kurt Vonnegut's Player Piano\", \"datePublished\": \"2024\", \"inLanguage\": \"en\", \"pagination\": \"65–84\", \"sameAs\": \"https://doi.org/10.21497/sefad.1343482\", \"author\": [{\"@type\": \"Person\", \"@id\": \"https://metehanariturk.com/#mete\", \"name\": \"Mete Han Arıtürk\", \"url\": \"https://metehanariturk.com/\"}, {\"@type\": \"Person\", \"name\": \"Mehmet Büyüktuncay\"}], \"isPartOf\": {\"@type\": \"PublicationIssue\", \"issueNumber\": \"51\", \"isPartOf\": {\"@type\": \"Periodical\", \"name\": \"Selçuk Üniversitesi Edebiyat Fakültesi Dergisi\"}}}"
 links:
   - type: doi
     url: https://doi.org/10.21497/sefad.1343482

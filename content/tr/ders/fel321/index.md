@@ -1,6 +1,7 @@
 ---
-lastmod: 2026-12-22
+lastmod: 2026-12-26
 title: "Felsefede Ütopyalar ve Distopyalar"
+seo: {title: "FEL321 Felsefede Ütopyalar ve Distopyalar | {brand}"}
 description: "FEL321 (SD307) Felsefede Ütopyalar ve Distopyalar: Afyon Kocatepe Üniversitesi Felsefe Bölümü'nde Mete Han Arıtürk'ün verdiği dersin izlencesi, kaynakları ve ders notları."
 translationKey: ders-fel321
 url: /dersler/fel321/

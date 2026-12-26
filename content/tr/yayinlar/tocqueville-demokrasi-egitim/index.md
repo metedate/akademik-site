@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-22
+lastmod: 2026-12-26
 description: "Bu çalışma, Alexis de Tocqueville’in Amerika’da Demokrasi eseri üzerinden demokrasi ve eğitim anlayışını analiz etmektedir. Tocqueville, demokrasinin sadece…"
 translationKey: yayin-tocqueville-demokrasi-egitim
 title: "Alexis de Tocqueville'in Demokrasi ve Eğitim Anlayışı: Eşitlik ve Özgürlük Arasında Bir Denge Arayışı"
@@ -24,7 +24,7 @@ scholar:
   - ["citation_firstpage", "328"]
   - ["citation_lastpage", "345"]
   - ["citation_pdf_url", "https://metehanariturk.com/yayinlar/tocqueville-demokrasi-egitim/tocqueville-demokrasi-egitim.pdf"]
-ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"Alexis de Tocqueville'in Demokrasi ve Eğitim Anlayışı: Eşitlik ve Özgürlük Arasında Bir Denge Arayışı\", \"headline\": \"Alexis de Tocqueville'in Demokrasi ve Eğitim Anlayışı: Eşitlik ve Özgürlük Arasında Bir Denge Arayışı\", \"datePublished\": \"2024\", \"inLanguage\": \"tr\", \"alternateName\": \"Alexis de Tocqueville's Understanding of Democracy and Education: Seeking Balance between Equality and Liberty\", \"pagination\": \"328–345\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460863\", \"author\": [{\"@type\": \"Person\", \"name\": \"Mete Han Arıtürk\"}], \"isPartOf\": {\"@type\": \"PublicationIssue\", \"issueNumber\": \"23\", \"isPartOf\": {\"@type\": \"Periodical\", \"name\": \"Felsefi Düşün: Akademik Felsefe Dergisi\"}}}"
+ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"Alexis de Tocqueville'in Demokrasi ve Eğitim Anlayışı: Eşitlik ve Özgürlük Arasında Bir Denge Arayışı\", \"headline\": \"Alexis de Tocqueville'in Demokrasi ve Eğitim Anlayışı: Eşitlik ve Özgürlük Arasında Bir Denge Arayışı\", \"datePublished\": \"2024\", \"inLanguage\": \"tr\", \"alternateName\": \"Alexis de Tocqueville's Understanding of Democracy and Education: Seeking Balance between Equality and Liberty\", \"pagination\": \"328–345\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460863\", \"author\": [{\"@type\": \"Person\", \"@id\": \"https://metehanariturk.com/#mete\", \"name\": \"Mete Han Arıtürk\", \"url\": \"https://metehanariturk.com/\"}], \"isPartOf\": {\"@type\": \"PublicationIssue\", \"issueNumber\": \"23\", \"isPartOf\": {\"@type\": \"Periodical\", \"name\": \"Felsefi Düşün: Akademik Felsefe Dergisi\"}}}"
 links:
   - type: doi
     url: https://doi.org/10.5281/zenodo.25460863

@@ -1,5 +1,6 @@
 ---
 lastmod: 2026-12-26
+seo: {"title": "Ayraç: Kitap, Film, Dizi ve Oyun Yazıları | {brand}"}
 title: "Ayraç"
 type: "ayrac"
 show_date: false

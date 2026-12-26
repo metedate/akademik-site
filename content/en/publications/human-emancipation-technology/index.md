@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-22
+lastmod: 2026-12-26
 description: "In the paper “The ‘Bubbling Up’ of Subterranean Politics in Europe”, which was published in 2013 in the Journal of Civil Society, Mary Kaldor and Sabine…"
 translationKey: yayin-human-emancipation-technology
 title: "Is Human Emancipation through Technology Possible?"
@@ -29,7 +29,7 @@ scholar:
   - ["citation_lastpage", "103"]
   - ["citation_doi", "10.21464/sp31106"]
   - ["citation_pdf_url", "https://metehanariturk.com/en/publications/human-emancipation-technology/human-emancipation-technology.pdf"]
-ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"Is Human Emancipation through Technology Possible?\", \"headline\": \"Is Human Emancipation through Technology Possible?\", \"datePublished\": \"2016\", \"inLanguage\": \"en\", \"pagination\": \"83–103\", \"sameAs\": \"https://doi.org/10.21464/sp31106\", \"author\": [{\"@type\": \"Person\", \"name\": \"Kurtul Gülenç\"}, {\"@type\": \"Person\", \"name\": \"Mete Han Arıtürk\"}], \"isPartOf\": {\"@type\": \"PublicationIssue\", \"issueNumber\": \"1\", \"isPartOf\": {\"@type\": \"PublicationVolume\", \"volumeNumber\": \"31\", \"isPartOf\": {\"@type\": \"Periodical\", \"name\": \"Synthesis Philosophica\"}}}}"
+ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"Is Human Emancipation through Technology Possible?\", \"headline\": \"Is Human Emancipation through Technology Possible?\", \"datePublished\": \"2016\", \"inLanguage\": \"en\", \"pagination\": \"83–103\", \"sameAs\": \"https://doi.org/10.21464/sp31106\", \"author\": [{\"@type\": \"Person\", \"name\": \"Kurtul Gülenç\"}, {\"@type\": \"Person\", \"@id\": \"https://metehanariturk.com/#mete\", \"name\": \"Mete Han Arıtürk\", \"url\": \"https://metehanariturk.com/en/\"}], \"isPartOf\": {\"@type\": \"PublicationIssue\", \"issueNumber\": \"1\", \"isPartOf\": {\"@type\": \"PublicationVolume\", \"volumeNumber\": \"31\", \"isPartOf\": {\"@type\": \"Periodical\", \"name\": \"Synthesis Philosophica\"}}}}"
 links:
   - type: doi
     url: https://doi.org/10.21464/sp31106

@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-22
+lastmod: 2026-12-26
 description: "Jean-Jacques Rousseau’s views on the relationship between freedom, politics and art hold a distinctive and seemingly contradictory place in Enlightenment…"
 translationKey: yayin-rousseau-ozgurlugun-boyutlari
 title: "Jean-Jacques Rousseau'da Özgürlüğün Politik ve Estetik Boyutları"
@@ -14,7 +14,7 @@ tags:
   - "Conference Paper"
 featured: false
 apa: "Arıtürk, M. H. (2025). Jean-Jacques Rousseau'da özgürlüğün politik ve estetik boyutları [The political and aesthetic dimensions of freedom in Jean-Jacques Rousseau]. In <i>11. Çağdaş Siyaset Felsefesi Sempozyumu</i> (p. 23). Mantık Derneği Yayınları."
-ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"Jean-Jacques Rousseau'da Özgürlüğün Politik ve Estetik Boyutları\", \"headline\": \"Jean-Jacques Rousseau'da Özgürlüğün Politik ve Estetik Boyutları\", \"datePublished\": \"2025\", \"inLanguage\": \"tr\", \"alternateName\": \"The Political and Aesthetic Dimensions of Freedom in Jean-Jacques Rousseau\", \"pagination\": \"23\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460923\", \"author\": [{\"@type\": \"Person\", \"name\": \"Mete Han Arıtürk\"}], \"isPartOf\": {\"@type\": \"Book\", \"name\": \"11. Çağdaş Siyaset Felsefesi Sempozyumu\", \"publisher\": {\"@type\": \"Organization\", \"name\": \"Mantık Derneği Yayınları\"}}}"
+ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"Jean-Jacques Rousseau'da Özgürlüğün Politik ve Estetik Boyutları\", \"headline\": \"Jean-Jacques Rousseau'da Özgürlüğün Politik ve Estetik Boyutları\", \"datePublished\": \"2025\", \"inLanguage\": \"tr\", \"alternateName\": \"The Political and Aesthetic Dimensions of Freedom in Jean-Jacques Rousseau\", \"pagination\": \"23\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460923\", \"author\": [{\"@type\": \"Person\", \"@id\": \"https://metehanariturk.com/#mete\", \"name\": \"Mete Han Arıtürk\", \"url\": \"https://metehanariturk.com/en/\"}], \"isPartOf\": {\"@type\": \"Book\", \"name\": \"11. Çağdaş Siyaset Felsefesi Sempozyumu\", \"publisher\": {\"@type\": \"Organization\", \"name\": \"Mantık Derneği Yayınları\"}}}"
 en_title: "The Political and Aesthetic Dimensions of Freedom in Jean-Jacques Rousseau"
 seo:
   title: "The Political and Aesthetic Dimensions of Freedom in Jean-Jacques Rousseau | {brand}"

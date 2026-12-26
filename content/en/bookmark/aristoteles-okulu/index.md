@@ -1,6 +1,8 @@
 ---
-lastmod: 2026-12-25
+lastmod: 2026-12-26
 title: "The School Where Aristotle Taught Alexander"
+seo: {"title": "The School Where Aristotle Taught Alexander: On the Mieza Mosaic | {brand}"}
+yayin: "2026-12-24"
 type: "ayrac"
 show_date: false
 reading_time: false

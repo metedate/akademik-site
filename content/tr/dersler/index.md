@@ -3,6 +3,7 @@ lastmod: 2026-12-26
 show_date: false
 reading_time: false
 share: false
+seo: {"title": "Verdiği Dersler ve İzlenceler | {brand}"}
 description: "Mete Han Arıtürk'ün Afyon Kocatepe Üniversitesi'nde verdiği dersler, izlenceleri ve öğrencilere açık ders notları."
 translationKey: dersler
 title: "Dersler"

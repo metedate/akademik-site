@@ -1,6 +1,8 @@
 ---
-lastmod: 2026-12-22
+lastmod: 2026-12-26
 title: "Axel Honneth'in Tanınma Teorisi ve Hegelci Kökenleri"
+seo:
+  title: "Axel Honneth'in Tanınma Teorisi ve Hegelci Kökenleri (Konuşma, 2021) | {brand}"
 description: "Hegel, Tinin Fenomenolojisi'nden sonra tanınma ve öznelerarasılık düşüncesinden vazgeçti mi? Habermas ve erken dönem Honneth bu soruya evet cevabını verir ve…"
 translationKey: etkinlik-honneth-hegelci-kokenler
 type: etkinlik

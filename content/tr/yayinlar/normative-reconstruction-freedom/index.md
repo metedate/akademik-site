@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-22
+lastmod: 2026-12-26
 description: "Hegel’in ortaya koyduğu ve Axel Honneth’in geliştirdiği tanınma ilkesi, devlet içinde özgürlüğün gerçekleşmesinin kilit koşuludur. Hegel’in ‘etik yaşam’…"
 translationKey: yayin-normative-reconstruction-freedom
 title: "The Normative Reconstruction of Freedom: Honneth's Dialogue with Hegel on the Ethical State"
@@ -14,7 +14,7 @@ tags:
   - "Bildiri"
 featured: false
 apa: "Arıtürk, M. H. (2024). The normative reconstruction of freedom: Honneth's dialogue with Hegel on the ethical state. <i>35th International Hegel Congress of the International Hegel Society, Tbilisi</i> içinde (s. 86)."
-ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"The Normative Reconstruction of Freedom: Honneth's Dialogue with Hegel on the Ethical State\", \"headline\": \"The Normative Reconstruction of Freedom: Honneth's Dialogue with Hegel on the Ethical State\", \"datePublished\": \"2024\", \"inLanguage\": \"en\", \"pagination\": \"86\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460917\", \"author\": [{\"@type\": \"Person\", \"name\": \"Mete Han Arıtürk\"}], \"isPartOf\": {\"@type\": \"Book\", \"name\": \"35th International Hegel Congress of the International Hegel Society, Tbilisi\"}}"
+ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"The Normative Reconstruction of Freedom: Honneth's Dialogue with Hegel on the Ethical State\", \"headline\": \"The Normative Reconstruction of Freedom: Honneth's Dialogue with Hegel on the Ethical State\", \"datePublished\": \"2024\", \"inLanguage\": \"en\", \"pagination\": \"86\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460917\", \"author\": [{\"@type\": \"Person\", \"@id\": \"https://metehanariturk.com/#mete\", \"name\": \"Mete Han Arıtürk\", \"url\": \"https://metehanariturk.com/\"}], \"isPartOf\": {\"@type\": \"Book\", \"name\": \"35th International Hegel Congress of the International Hegel Society, Tbilisi\"}}"
 links:
   - type: doi
     url: https://doi.org/10.5281/zenodo.25460917

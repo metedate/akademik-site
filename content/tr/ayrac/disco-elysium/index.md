@@ -1,6 +1,8 @@
 ---
-lastmod: 2026-12-23
+lastmod: 2026-12-26
 title: "Disco Elysium"
+seo: {"title": "Disco Elysium (Oyun, 2019) | {brand}"}
+yayin: "2026-12-23"
 type: "ayrac"
 show_date: false
 reading_time: false

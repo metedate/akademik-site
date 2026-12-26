@@ -1,6 +1,8 @@
 ---
-lastmod: 2026-12-22
+lastmod: 2026-12-26
 title: "Antikçağdan Günümüze Politika Felsefesi"
+seo:
+  title: "Antikçağdan Günümüze Politika Felsefesi (Konuşma, 2022) | {brand}"
 description: "Ege Üniversitesi 3. Yaş Üniversitesi'nin çevrimiçi dersi, politika felsefesinin temel sorunlarını Antikçağ'dan bugüne izledi. Ders, ileri yaşta öğrenmeyi…"
 translationKey: etkinlik-antikcagdan-gunumuze-politika-felsefesi
 type: etkinlik

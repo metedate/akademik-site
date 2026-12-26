@@ -1,6 +1,8 @@
 ---
-lastmod: 2026-12-22
+lastmod: 2026-12-26
 title: "Yapay Zekâ, Etik ve Felsefeye Düşen Görev"
+seo:
+  title: "Yapay Zekâ, Etik ve Felsefeye Düşen Görev (Konuşma, 2023) | {brand}"
 description: "Kendi kararını veren makineler ahlaki bir ikilemle karşılaştığında ne yapmalı? Asimov'un robot yasaları bu soruya yetmez, çünkü zararın kaçınılmaz olduğu…"
 translationKey: etkinlik-yapay-zeka-etik-felsefe
 type: etkinlik

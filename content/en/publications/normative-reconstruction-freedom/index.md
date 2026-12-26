@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-22
+lastmod: 2026-12-26
 description: "The principle of recognition, as elucidated by Hegel and further developed by Axel Honneth, serves as a linchpin in the realization of freedom within the…"
 translationKey: yayin-normative-reconstruction-freedom
 title: "The Normative Reconstruction of Freedom: Honneth's Dialogue with Hegel on the Ethical State"
@@ -21,7 +21,7 @@ scholar:
   - ["citation_conference_title", "35th International Hegel Congress of the International Hegel Society, Tbilisi"]
   - ["citation_firstpage", "86"]
   - ["citation_pdf_url", "https://metehanariturk.com/en/publications/normative-reconstruction-freedom/normative-reconstruction-freedom.pdf"]
-ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"The Normative Reconstruction of Freedom: Honneth's Dialogue with Hegel on the Ethical State\", \"headline\": \"The Normative Reconstruction of Freedom: Honneth's Dialogue with Hegel on the Ethical State\", \"datePublished\": \"2024\", \"inLanguage\": \"en\", \"pagination\": \"86\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460917\", \"author\": [{\"@type\": \"Person\", \"name\": \"Mete Han Arıtürk\"}], \"isPartOf\": {\"@type\": \"Book\", \"name\": \"35th International Hegel Congress of the International Hegel Society, Tbilisi\"}}"
+ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"The Normative Reconstruction of Freedom: Honneth's Dialogue with Hegel on the Ethical State\", \"headline\": \"The Normative Reconstruction of Freedom: Honneth's Dialogue with Hegel on the Ethical State\", \"datePublished\": \"2024\", \"inLanguage\": \"en\", \"pagination\": \"86\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460917\", \"author\": [{\"@type\": \"Person\", \"@id\": \"https://metehanariturk.com/#mete\", \"name\": \"Mete Han Arıtürk\", \"url\": \"https://metehanariturk.com/en/\"}], \"isPartOf\": {\"@type\": \"Book\", \"name\": \"35th International Hegel Congress of the International Hegel Society, Tbilisi\"}}"
 links:
   - type: doi
     url: https://doi.org/10.5281/zenodo.25460917

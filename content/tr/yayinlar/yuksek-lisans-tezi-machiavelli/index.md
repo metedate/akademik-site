@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-22
+lastmod: 2026-12-26
 description: "Siyaset ve erdem arasındaki ilişki, siyaset teorisine yönelik araştırmalarda her zaman merkezi bir rol oynamıştır ve ne zaman bu konu bir soruşturma konusu…"
 translationKey: yayin-yuksek-lisans-tezi-machiavelli
 title: "Siyaset, Erdem ve Özgürlük İlişkisi Bağlamında Niccolò Machiavelli"
@@ -19,7 +19,7 @@ scholar:
   - ["citation_publication_date", "2015"]
   - ["citation_dissertation_institution", "Dokuz Eylül Üniversitesi"]
   - ["citation_pdf_url", "https://metehanariturk.com/yayinlar/yuksek-lisans-tezi-machiavelli/yuksek-lisans-tezi-machiavelli.pdf"]
-ld: "{\"@context\": \"https://schema.org\", \"@type\": \"Thesis\", \"name\": \"Siyaset, Erdem ve Özgürlük İlişkisi Bağlamında Niccolò Machiavelli\", \"headline\": \"Siyaset, Erdem ve Özgürlük İlişkisi Bağlamında Niccolò Machiavelli\", \"datePublished\": \"2015\", \"inLanguage\": \"tr\", \"alternateName\": \"Niccolò Machiavelli in the Context of Politics, Virtue and Liberty\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460897\", \"author\": [{\"@type\": \"Person\", \"name\": \"Mete Han Arıtürk\"}], \"inSupportOf\": \"Yüksek Lisans\", \"sourceOrganization\": {\"@type\": \"CollegeOrUniversity\", \"name\": \"Dokuz Eylül Üniversitesi\"}}"
+ld: "{\"@context\": \"https://schema.org\", \"@type\": \"Thesis\", \"name\": \"Siyaset, Erdem ve Özgürlük İlişkisi Bağlamında Niccolò Machiavelli\", \"headline\": \"Siyaset, Erdem ve Özgürlük İlişkisi Bağlamında Niccolò Machiavelli\", \"datePublished\": \"2015\", \"inLanguage\": \"tr\", \"alternateName\": \"Niccolò Machiavelli in the Context of Politics, Virtue and Liberty\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460897\", \"author\": [{\"@type\": \"Person\", \"@id\": \"https://metehanariturk.com/#mete\", \"name\": \"Mete Han Arıtürk\", \"url\": \"https://metehanariturk.com/\"}], \"inSupportOf\": \"Yüksek Lisans\", \"sourceOrganization\": {\"@type\": \"CollegeOrUniversity\", \"name\": \"Dokuz Eylül Üniversitesi\"}}"
 links:
   - type: doi
     url: https://doi.org/10.5281/zenodo.25460897

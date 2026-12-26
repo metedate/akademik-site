@@ -1,6 +1,7 @@
 ---
-lastmod: 2026-12-22
+lastmod: 2026-12-26
 title: "Bilimsel Araştırma Yöntemleri ve Yayın Etiği"
+seo: {title: "FEL709 Bilimsel Araştırma Yöntemleri ve Yayın Etiği | {brand}"}
 description: "FEL709 Bilimsel Araştırma Yöntemleri ve Yayın Etiği: Afyon Kocatepe Üniversitesi Felsefe Bölümü'nde Mete Han Arıtürk'ün verdiği dersin izlencesi, kaynakları ve ders notları."
 translationKey: ders-fel709
 url: /dersler/fel709/

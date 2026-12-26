@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-22
+lastmod: 2026-12-26
 description: "Bu çalışmada, Axel Honneth’in tanınma teorisiyle şekillenen felsefesi ve geliştirdiği normatif rekonstrüksiyon yönteminin, Eleştirel Teori’de uzunca bir…"
 translationKey: yayin-doktora-tezi-honneth
 title: "Eleştirel Teori'de Normatif ve Metodolojik Arayışlar: Axel Honneth ve Tanınma Tartışmaları"
@@ -19,7 +19,7 @@ scholar:
   - ["citation_publication_date", "2022"]
   - ["citation_dissertation_institution", "Dokuz Eylül Üniversitesi"]
   - ["citation_pdf_url", "https://metehanariturk.com/yayinlar/doktora-tezi-honneth/doktora-tezi-honneth.pdf"]
-ld: "{\"@context\": \"https://schema.org\", \"@type\": \"Thesis\", \"name\": \"Eleştirel Teori'de Normatif ve Metodolojik Arayışlar: Axel Honneth ve Tanınma Tartışmaları\", \"headline\": \"Eleştirel Teori'de Normatif ve Metodolojik Arayışlar: Axel Honneth ve Tanınma Tartışmaları\", \"datePublished\": \"2022\", \"inLanguage\": \"tr\", \"alternateName\": \"Normative and Methodological Quest in the Critical Theory: Axel Honneth and the Debates on Recognition\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460899\", \"author\": [{\"@type\": \"Person\", \"name\": \"Mete Han Arıtürk\"}], \"inSupportOf\": \"Doktora\", \"sourceOrganization\": {\"@type\": \"CollegeOrUniversity\", \"name\": \"Dokuz Eylül Üniversitesi\"}}"
+ld: "{\"@context\": \"https://schema.org\", \"@type\": \"Thesis\", \"name\": \"Eleştirel Teori'de Normatif ve Metodolojik Arayışlar: Axel Honneth ve Tanınma Tartışmaları\", \"headline\": \"Eleştirel Teori'de Normatif ve Metodolojik Arayışlar: Axel Honneth ve Tanınma Tartışmaları\", \"datePublished\": \"2022\", \"inLanguage\": \"tr\", \"alternateName\": \"Normative and Methodological Quest in the Critical Theory: Axel Honneth and the Debates on Recognition\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460899\", \"author\": [{\"@type\": \"Person\", \"@id\": \"https://metehanariturk.com/#mete\", \"name\": \"Mete Han Arıtürk\", \"url\": \"https://metehanariturk.com/\"}], \"inSupportOf\": \"Doktora\", \"sourceOrganization\": {\"@type\": \"CollegeOrUniversity\", \"name\": \"Dokuz Eylül Üniversitesi\"}}"
 links:
   - type: doi
     url: https://doi.org/10.5281/zenodo.25460899

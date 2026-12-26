@@ -1,6 +1,7 @@
 ---
-lastmod: 2026-12-22
+lastmod: 2026-12-26
 title: "Felsefe Semineri I"
+seo: {title: "FEL307 Felsefe Semineri I | {brand}"}
 description: "FEL307 Felsefe Semineri I: Felsefe Bölümü yazım kılavuzu, değerlendirme ölçütleri ve ders notları."
 translationKey: ders-fel307
 url: /dersler/fel307/

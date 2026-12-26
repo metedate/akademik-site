@@ -1,6 +1,7 @@
 ---
-lastmod: 2026-12-22
+lastmod: 2026-12-26
 title: "Graduation Project I"
+seo: {title: "FEL403 Graduation Project I | {brand}"}
 description: "FEL403 Graduation Project I: the Department of Philosophy writing guide, assessment criteria and lecture notes."
 translationKey: ders-fel403
 url: /en/courses/fel403/

@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-22
+lastmod: 2026-12-26
 description: "Modern siyaset felsefesinin kurucularından kabul edilen Niccolò Machiavelli, Prens adlı eserinin yazılmasının üzerinden beş yüz yılı aşkın bir süre geçmesine…"
 translationKey: yayin-machiavelli-prens-soylevler
 title: "Machiavelli'yi Yeniden Değerlendirmek: Prens ve Söylevler Ekseninde Siyaset, Ahlak ve Erdem"
@@ -23,7 +23,7 @@ scholar:
   - ["citation_firstpage", "109"]
   - ["citation_lastpage", "110"]
   - ["citation_pdf_url", "https://metehanariturk.com/yayinlar/machiavelli-prens-soylevler/machiavelli-prens-soylevler.pdf"]
-ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"Machiavelli'yi Yeniden Değerlendirmek: Prens ve Söylevler Ekseninde Siyaset, Ahlak ve Erdem\", \"headline\": \"Machiavelli'yi Yeniden Değerlendirmek: Prens ve Söylevler Ekseninde Siyaset, Ahlak ve Erdem\", \"datePublished\": \"2025\", \"inLanguage\": \"tr\", \"alternateName\": \"Re-evaluating Machiavelli: Politics, Morality, and Virtue in the Axis of The Prince and The Discourses\", \"pagination\": \"109–110\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460929\", \"author\": [{\"@type\": \"Person\", \"name\": \"Mete Han Arıtürk\"}], \"isPartOf\": {\"@type\": \"Book\", \"name\": \"2. Uluslararası Rabat Bilimsel Araştırmalar ve İnovasyon Kongresi\", \"publisher\": {\"@type\": \"Organization\", \"name\": \"Bilsel Publishing\"}}}"
+ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"Machiavelli'yi Yeniden Değerlendirmek: Prens ve Söylevler Ekseninde Siyaset, Ahlak ve Erdem\", \"headline\": \"Machiavelli'yi Yeniden Değerlendirmek: Prens ve Söylevler Ekseninde Siyaset, Ahlak ve Erdem\", \"datePublished\": \"2025\", \"inLanguage\": \"tr\", \"alternateName\": \"Re-evaluating Machiavelli: Politics, Morality, and Virtue in the Axis of The Prince and The Discourses\", \"pagination\": \"109–110\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460929\", \"author\": [{\"@type\": \"Person\", \"@id\": \"https://metehanariturk.com/#mete\", \"name\": \"Mete Han Arıtürk\", \"url\": \"https://metehanariturk.com/\"}], \"isPartOf\": {\"@type\": \"Book\", \"name\": \"2. Uluslararası Rabat Bilimsel Araştırmalar ve İnovasyon Kongresi\", \"publisher\": {\"@type\": \"Organization\", \"name\": \"Bilsel Publishing\"}}}"
 links:
   - type: doi
     url: https://doi.org/10.5281/zenodo.25460929

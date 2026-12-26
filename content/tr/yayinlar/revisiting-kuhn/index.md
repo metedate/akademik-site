@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-22
+lastmod: 2026-12-26
 description: "Thomas Kuhn’un bilim kuramı bilim felsefesinin dışındaki birçok alanı etkiledi. Perspektivizm, rölativizm ve çokkültürlülük tartışmaları bunların…"
 translationKey: yayin-revisiting-kuhn
 title: "Revisiting Kuhn's Theory of Science: Perspectivism, Relativism and Multiculturalism"
@@ -14,7 +14,7 @@ tags:
   - "Kitap Bölümü"
 featured: false
 apa: "Arıtürk, M. H. (2019). Revisiting Kuhn's theory of science: Perspectivism, relativism and multiculturalism. D. Arlı Çil & N. P. Boyacı (Ed.), <i>Philosophical problems in the contemporary world</i> içinde (ss. 11–23). Peter Lang."
-ld: "{\"@context\": \"https://schema.org\", \"@type\": \"Chapter\", \"name\": \"Revisiting Kuhn's Theory of Science: Perspectivism, Relativism and Multiculturalism\", \"headline\": \"Revisiting Kuhn's Theory of Science: Perspectivism, Relativism and Multiculturalism\", \"datePublished\": \"2019\", \"inLanguage\": \"en\", \"pagination\": \"11–23\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460891\", \"author\": [{\"@type\": \"Person\", \"name\": \"Mete Han Arıtürk\"}], \"isPartOf\": {\"@type\": \"Book\", \"name\": \"Philosophical Problems in the Contemporary World\", \"isbn\": \"978-3-631-78129-6\", \"editor\": [{\"@type\": \"Person\", \"name\": \"D. Arlı Çil\"}, {\"@type\": \"Person\", \"name\": \"N. P. Boyacı\"}], \"publisher\": {\"@type\": \"Organization\", \"name\": \"Peter Lang\"}}}"
+ld: "{\"@context\": \"https://schema.org\", \"@type\": \"Chapter\", \"name\": \"Revisiting Kuhn's Theory of Science: Perspectivism, Relativism and Multiculturalism\", \"headline\": \"Revisiting Kuhn's Theory of Science: Perspectivism, Relativism and Multiculturalism\", \"datePublished\": \"2019\", \"inLanguage\": \"en\", \"pagination\": \"11–23\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460891\", \"author\": [{\"@type\": \"Person\", \"@id\": \"https://metehanariturk.com/#mete\", \"name\": \"Mete Han Arıtürk\", \"url\": \"https://metehanariturk.com/\"}], \"isPartOf\": {\"@type\": \"Book\", \"name\": \"Philosophical Problems in the Contemporary World\", \"isbn\": \"978-3-631-78129-6\", \"editor\": [{\"@type\": \"Person\", \"name\": \"D. Arlı Çil\"}, {\"@type\": \"Person\", \"name\": \"N. P. Boyacı\"}], \"publisher\": {\"@type\": \"Organization\", \"name\": \"Peter Lang\"}}}"
 links:
   - type: site
     url: "https://search.worldcat.org/title/1105199867"

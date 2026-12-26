@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-22
+lastmod: 2026-12-26
 description: "Bu çalışma Jürgen Habermas ve Hans-Georg Gadamer’in hermeneutik perspektiflerini sosyo-politik bir bağlamda karşılaştırmayı amaçlamaktadır. Eleştirel bir…"
 translationKey: yayin-habermas-gadamer
 title: "Eleştirel Bir Hermeneutik Teoriye Doğru: Habermas-Gadamer Tartışmasının Yeniden Değerlendirilmesi"
@@ -26,7 +26,7 @@ scholar:
   - ["citation_firstpage", "74"]
   - ["citation_lastpage", "87"]
   - ["citation_pdf_url", "https://metehanariturk.com/yayinlar/habermas-gadamer/habermas-gadamer.pdf"]
-ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"Eleştirel Bir Hermeneutik Teoriye Doğru: Habermas-Gadamer Tartışmasının Yeniden Değerlendirilmesi\", \"headline\": \"Eleştirel Bir Hermeneutik Teoriye Doğru: Habermas-Gadamer Tartışmasının Yeniden Değerlendirilmesi\", \"datePublished\": \"2024\", \"inLanguage\": \"tr\", \"alternateName\": \"Towards a Critical Hermeneutic Theory: Revisiting the Habermas-Gadamer Debate\", \"pagination\": \"74–87\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460869\", \"author\": [{\"@type\": \"Person\", \"name\": \"Mete Han Arıtürk\"}], \"isPartOf\": {\"@type\": \"PublicationIssue\", \"issueNumber\": \"1\", \"isPartOf\": {\"@type\": \"PublicationVolume\", \"volumeNumber\": \"11\", \"isPartOf\": {\"@type\": \"Periodical\", \"name\": \"Dokuz Eylül Üniversitesi Edebiyat Fakültesi Dergisi\"}}}}"
+ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"Eleştirel Bir Hermeneutik Teoriye Doğru: Habermas-Gadamer Tartışmasının Yeniden Değerlendirilmesi\", \"headline\": \"Eleştirel Bir Hermeneutik Teoriye Doğru: Habermas-Gadamer Tartışmasının Yeniden Değerlendirilmesi\", \"datePublished\": \"2024\", \"inLanguage\": \"tr\", \"alternateName\": \"Towards a Critical Hermeneutic Theory: Revisiting the Habermas-Gadamer Debate\", \"pagination\": \"74–87\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460869\", \"author\": [{\"@type\": \"Person\", \"@id\": \"https://metehanariturk.com/#mete\", \"name\": \"Mete Han Arıtürk\", \"url\": \"https://metehanariturk.com/\"}], \"isPartOf\": {\"@type\": \"PublicationIssue\", \"issueNumber\": \"1\", \"isPartOf\": {\"@type\": \"PublicationVolume\", \"volumeNumber\": \"11\", \"isPartOf\": {\"@type\": \"Periodical\", \"name\": \"Dokuz Eylül Üniversitesi Edebiyat Fakültesi Dergisi\"}}}}"
 links:
   - type: doi
     url: https://doi.org/10.5281/zenodo.25460869

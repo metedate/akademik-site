@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-22
+lastmod: 2026-12-26
 description: "The shift from a theologically grounded conception of the state to an anthropocentric and secular mode of political thought during the Renaissance and the…"
 translationKey: yayin-lisans-tezi-devlet-toplum
 title: "Machiavelli, Locke, Hobbes ve Rousseau'nun Devlet ve Toplum Anlayışları Üzerine Karşılaştırmalı Bir İnceleme"
@@ -13,7 +13,7 @@ tags:
   - "Thesis"
 featured: false
 apa: "Arıtürk, M. H. (2012). <i>Machiavelli, Locke, Hobbes ve Rousseau'nun devlet ve toplum anlayışları üzerine karşılaştırmalı bir inceleme</i> [A comparative study of the conceptions of state and society in Machiavelli, Locke, Hobbes and Rousseau] [Bachelor's thesis, Ankara University]."
-ld: "{\"@context\": \"https://schema.org\", \"@type\": \"Thesis\", \"name\": \"Machiavelli, Locke, Hobbes ve Rousseau'nun Devlet ve Toplum Anlayışları Üzerine Karşılaştırmalı Bir İnceleme\", \"headline\": \"Machiavelli, Locke, Hobbes ve Rousseau'nun Devlet ve Toplum Anlayışları Üzerine Karşılaştırmalı Bir İnceleme\", \"datePublished\": \"2012\", \"inLanguage\": \"tr\", \"alternateName\": \"A Comparative Study of the Conceptions of State and Society in Machiavelli, Locke, Hobbes and Rousseau\", \"author\": [{\"@type\": \"Person\", \"name\": \"Mete Han Arıtürk\"}], \"inSupportOf\": \"BA\", \"sourceOrganization\": {\"@type\": \"CollegeOrUniversity\", \"name\": \"Ankara University\"}}"
+ld: "{\"@context\": \"https://schema.org\", \"@type\": \"Thesis\", \"name\": \"Machiavelli, Locke, Hobbes ve Rousseau'nun Devlet ve Toplum Anlayışları Üzerine Karşılaştırmalı Bir İnceleme\", \"headline\": \"Machiavelli, Locke, Hobbes ve Rousseau'nun Devlet ve Toplum Anlayışları Üzerine Karşılaştırmalı Bir İnceleme\", \"datePublished\": \"2012\", \"inLanguage\": \"tr\", \"alternateName\": \"A Comparative Study of the Conceptions of State and Society in Machiavelli, Locke, Hobbes and Rousseau\", \"author\": [{\"@type\": \"Person\", \"@id\": \"https://metehanariturk.com/#mete\", \"name\": \"Mete Han Arıtürk\", \"url\": \"https://metehanariturk.com/en/\"}], \"inSupportOf\": \"BA\", \"sourceOrganization\": {\"@type\": \"CollegeOrUniversity\", \"name\": \"Ankara University\"}}"
 en_title: "A Comparative Study of the Conceptions of State and Society in Machiavelli, Locke, Hobbes and Rousseau"
 seo:
   title: "A Comparative Study of the Conceptions of State and Society in Machiavelli, Locke, Hobbes and Rousseau | {brand}"

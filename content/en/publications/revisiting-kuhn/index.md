@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-22
+lastmod: 2026-12-26
 description: "Thomas Kuhn’s theory of science has influenced many areas outside the philosophy of science, and debates on perspectivism, relativism and multiculturalism…"
 translationKey: yayin-revisiting-kuhn
 title: "Revisiting Kuhn's Theory of Science: Perspectivism, Relativism and Multiculturalism"
@@ -23,7 +23,7 @@ scholar:
   - ["citation_firstpage", "11"]
   - ["citation_lastpage", "23"]
   - ["citation_pdf_url", "https://metehanariturk.com/en/publications/revisiting-kuhn/revisiting-kuhn.pdf"]
-ld: "{\"@context\": \"https://schema.org\", \"@type\": \"Chapter\", \"name\": \"Revisiting Kuhn's Theory of Science: Perspectivism, Relativism and Multiculturalism\", \"headline\": \"Revisiting Kuhn's Theory of Science: Perspectivism, Relativism and Multiculturalism\", \"datePublished\": \"2019\", \"inLanguage\": \"en\", \"pagination\": \"11–23\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460891\", \"author\": [{\"@type\": \"Person\", \"name\": \"Mete Han Arıtürk\"}], \"isPartOf\": {\"@type\": \"Book\", \"name\": \"Philosophical Problems in the Contemporary World\", \"isbn\": \"978-3-631-78129-6\", \"editor\": [{\"@type\": \"Person\", \"name\": \"D. Arlı Çil\"}, {\"@type\": \"Person\", \"name\": \"N. P. Boyacı\"}], \"publisher\": {\"@type\": \"Organization\", \"name\": \"Peter Lang\"}}}"
+ld: "{\"@context\": \"https://schema.org\", \"@type\": \"Chapter\", \"name\": \"Revisiting Kuhn's Theory of Science: Perspectivism, Relativism and Multiculturalism\", \"headline\": \"Revisiting Kuhn's Theory of Science: Perspectivism, Relativism and Multiculturalism\", \"datePublished\": \"2019\", \"inLanguage\": \"en\", \"pagination\": \"11–23\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460891\", \"author\": [{\"@type\": \"Person\", \"@id\": \"https://metehanariturk.com/#mete\", \"name\": \"Mete Han Arıtürk\", \"url\": \"https://metehanariturk.com/en/\"}], \"isPartOf\": {\"@type\": \"Book\", \"name\": \"Philosophical Problems in the Contemporary World\", \"isbn\": \"978-3-631-78129-6\", \"editor\": [{\"@type\": \"Person\", \"name\": \"D. Arlı Çil\"}, {\"@type\": \"Person\", \"name\": \"N. P. Boyacı\"}], \"publisher\": {\"@type\": \"Organization\", \"name\": \"Peter Lang\"}}}"
 links:
   - type: site
     url: "https://search.worldcat.org/title/1105199867"

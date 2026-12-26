@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-22
+lastmod: 2026-12-26
 description: "This article argues that Plato’s political philosophy in the Republic is inseparable from his epistemology, using the Allegory of the Cave and the Divided…"
 translationKey: yayin-plato-cave-tyranny
 title: "From the Idea of the Good to the Darkness of Tyranny: A Reading of Politics through Plato's Allegory of the Cave and the Analogy of the Divided Line"
@@ -26,7 +26,7 @@ scholar:
   - ["citation_firstpage", "72"]
   - ["citation_lastpage", "95"]
   - ["citation_pdf_url", "https://metehanariturk.com/en/publications/plato-cave-tyranny/plato-cave-tyranny.pdf"]
-ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"From the Idea of the Good to the Darkness of Tyranny: A Reading of Politics through Plato's Allegory of the Cave and the Analogy of the Divided Line\", \"headline\": \"From the Idea of the Good to the Darkness of Tyranny: A Reading of Politics through Plato's Allegory of the Cave and the Analogy of the Divided Line\", \"datePublished\": \"2025\", \"inLanguage\": \"en\", \"pagination\": \"72–95\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460850\", \"author\": [{\"@type\": \"Person\", \"name\": \"Mete Han Arıtürk\"}], \"isPartOf\": {\"@type\": \"PublicationIssue\", \"issueNumber\": \"2\", \"isPartOf\": {\"@type\": \"PublicationVolume\", \"volumeNumber\": \"17\", \"isPartOf\": {\"@type\": \"Periodical\", \"name\": \"Synesis\"}}}}"
+ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"From the Idea of the Good to the Darkness of Tyranny: A Reading of Politics through Plato's Allegory of the Cave and the Analogy of the Divided Line\", \"headline\": \"From the Idea of the Good to the Darkness of Tyranny: A Reading of Politics through Plato's Allegory of the Cave and the Analogy of the Divided Line\", \"datePublished\": \"2025\", \"inLanguage\": \"en\", \"pagination\": \"72–95\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460850\", \"author\": [{\"@type\": \"Person\", \"@id\": \"https://metehanariturk.com/#mete\", \"name\": \"Mete Han Arıtürk\", \"url\": \"https://metehanariturk.com/en/\"}], \"isPartOf\": {\"@type\": \"PublicationIssue\", \"issueNumber\": \"2\", \"isPartOf\": {\"@type\": \"PublicationVolume\", \"volumeNumber\": \"17\", \"isPartOf\": {\"@type\": \"Periodical\", \"name\": \"Synesis\"}}}}"
 links:
   - type: doi
     url: https://doi.org/10.5281/zenodo.25460850

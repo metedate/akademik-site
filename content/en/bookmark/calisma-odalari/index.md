@@ -1,6 +1,8 @@
 ---
 lastmod: 2026-12-26
 title: "My Offices"
+seo: {"title": "My Offices: Four Rooms, from Dokuz Eylül to Afyon | {brand}"}
+yayin: "2026-12-27"
 type: "ayrac"
 show_date: false
 reading_time: false

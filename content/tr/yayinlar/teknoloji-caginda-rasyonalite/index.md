@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-22
+lastmod: 2026-12-26
 description: "Bu çalışmada modern endüstri toplumlarında teknolojinin, bireylerin ve bir bütün olarak toplumun rasyonalitesini nasıl etkilediği ve bunun da ötesinde nasıl…"
 translationKey: yayin-teknoloji-caginda-rasyonalite
 title: "Teknoloji Çağında Rasyonalite, Deneyim ve Bilgi: Sorunlar & Eleştiriler"
@@ -27,7 +27,7 @@ scholar:
   - ["citation_lastpage", "131"]
   - ["citation_doi", "10.20981/kuufefd.66507"]
   - ["citation_pdf_url", "https://metehanariturk.com/yayinlar/teknoloji-caginda-rasyonalite/teknoloji-caginda-rasyonalite.pdf"]
-ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"Teknoloji Çağında Rasyonalite, Deneyim ve Bilgi: Sorunlar & Eleştiriler\", \"headline\": \"Teknoloji Çağında Rasyonalite, Deneyim ve Bilgi: Sorunlar & Eleştiriler\", \"datePublished\": \"2014\", \"inLanguage\": \"tr\", \"alternateName\": \"Rationality, Experience and Knowledge in the Age of Technology: Problems & Criticisms\", \"pagination\": \"113–131\", \"sameAs\": \"https://doi.org/10.20981/kuufefd.66507\", \"author\": [{\"@type\": \"Person\", \"name\": \"Kurtul Gülenç\"}, {\"@type\": \"Person\", \"name\": \"Mete Han Arıtürk\"}], \"isPartOf\": {\"@type\": \"PublicationIssue\", \"issueNumber\": \"22\", \"isPartOf\": {\"@type\": \"Periodical\", \"name\": \"Kaygı. Uludağ Üniversitesi Fen-Edebiyat Fakültesi Felsefe Dergisi\"}}}"
+ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"Teknoloji Çağında Rasyonalite, Deneyim ve Bilgi: Sorunlar & Eleştiriler\", \"headline\": \"Teknoloji Çağında Rasyonalite, Deneyim ve Bilgi: Sorunlar & Eleştiriler\", \"datePublished\": \"2014\", \"inLanguage\": \"tr\", \"alternateName\": \"Rationality, Experience and Knowledge in the Age of Technology: Problems & Criticisms\", \"pagination\": \"113–131\", \"sameAs\": \"https://doi.org/10.20981/kuufefd.66507\", \"author\": [{\"@type\": \"Person\", \"name\": \"Kurtul Gülenç\"}, {\"@type\": \"Person\", \"@id\": \"https://metehanariturk.com/#mete\", \"name\": \"Mete Han Arıtürk\", \"url\": \"https://metehanariturk.com/\"}], \"isPartOf\": {\"@type\": \"PublicationIssue\", \"issueNumber\": \"22\", \"isPartOf\": {\"@type\": \"Periodical\", \"name\": \"Kaygı. Uludağ Üniversitesi Fen-Edebiyat Fakültesi Felsefe Dergisi\"}}}"
 links:
   - type: doi
     url: https://doi.org/10.20981/kuufefd.66507

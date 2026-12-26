@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-22
+lastmod: 2026-12-26
 description: "Çocukluk felsefesi yeni bir alandır ve hem çocuklarla yapılan felsefeyle hem de çocuğu inceleyen öteki disiplinlerle ilişkisini belirlemesi gerekir. Bölüm…"
 translationKey: yayin-cocukluk-felsefesi
 title: "Çocukluk Felsefesi"
@@ -23,7 +23,7 @@ scholar:
   - ["citation_firstpage", "93"]
   - ["citation_lastpage", "109"]
   - ["citation_pdf_url", "https://metehanariturk.com/yayinlar/cocukluk-felsefesi/cocukluk-felsefesi.pdf"]
-ld: "{\"@context\": \"https://schema.org\", \"@type\": \"Chapter\", \"name\": \"Çocukluk Felsefesi\", \"headline\": \"Çocukluk Felsefesi\", \"datePublished\": \"2015\", \"inLanguage\": \"tr\", \"alternateName\": \"Philosophy of Childhood\", \"pagination\": \"93–109\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460879\", \"author\": [{\"@type\": \"Person\", \"name\": \"Mete Han Arıtürk\"}], \"isPartOf\": {\"@type\": \"Book\", \"name\": \"Farklı Perspektiflerden Çocukluk ve Sosyolojisi\", \"isbn\": \"978-605-9278-01-0\", \"editor\": [{\"@type\": \"Person\", \"name\": \"L. Eraslan\"}], \"publisher\": {\"@type\": \"Organization\", \"name\": \"Vize Yayıncılık\"}}}"
+ld: "{\"@context\": \"https://schema.org\", \"@type\": \"Chapter\", \"name\": \"Çocukluk Felsefesi\", \"headline\": \"Çocukluk Felsefesi\", \"datePublished\": \"2015\", \"inLanguage\": \"tr\", \"alternateName\": \"Philosophy of Childhood\", \"pagination\": \"93–109\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460879\", \"author\": [{\"@type\": \"Person\", \"@id\": \"https://metehanariturk.com/#mete\", \"name\": \"Mete Han Arıtürk\", \"url\": \"https://metehanariturk.com/\"}], \"isPartOf\": {\"@type\": \"Book\", \"name\": \"Farklı Perspektiflerden Çocukluk ve Sosyolojisi\", \"isbn\": \"978-605-9278-01-0\", \"editor\": [{\"@type\": \"Person\", \"name\": \"L. Eraslan\"}], \"publisher\": {\"@type\": \"Organization\", \"name\": \"Vize Yayıncılık\"}}}"
 links:
   - type: site
     url: "https://kasif.mkutup.gov.tr/SonucDetay.aspx?MakId=2150793&MatTip=1639"

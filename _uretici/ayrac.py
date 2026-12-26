@@ -85,6 +85,16 @@ def karistir(parcalar):
         if not kalan[t]: del kalan[t]
     return sira
 
+# Arama sonuçlarındaki başlık: eserlerde tür ve yıl ("Pluribus (Dizi, 2025)"), notlarda alt başlık eklenir. Sayfadaki başlık değişmez.
+TUR = {"tr": dict(kitap="Kitap", cizgiroman="Çizgi Roman", film="Film", dizi="Dizi", anime="Anime", oyun="Oyun"),
+       "en": dict(kitap="Book", cizgiroman="Graphic Novel", film="Film", dizi="TV Series", anime="Anime", oyun="Video Game")}
+def arama_basligi(p, dil):
+    b, alt = re.sub("[“”]", "", p["baslik"]), re.sub("[“”]", "", p.get("alt_baslik") or "")
+    if p["tur"] in TUR[dil]:
+        yil = re.search(r"\d{4}$", alt)
+        return f"{b} ({TUR[dil][p['tur']]}{', ' + yil[0] if yil else ''})"
+    return b + ("" if not alt else " " if b[-1] in "?!" else ": ") + alt
+
 def yaz(site):
     veri = json.load(open(os.path.join(BURA, "ayrac_veri.json"), encoding="utf-8"))
     denetle(site, veri)
@@ -113,7 +123,7 @@ def yaz(site):
                 assert p.get("baslik"), f"Ayraç: {k['id']} ({dil}) sayfasının başlığı yok"
                 duz = " ".join(re.sub(r"\[([^\]]*)\]\([^)]*\)|[*_`]", r"\1", p.get("metin", "")).split())
                 if len(duz) > 158: duz = duz[:158].rsplit(" ", 1)[0].rstrip(",;:") + "…"
-                dosya(f"{K}/{k['id']}/index.md", dict(title=p["baslik"], **ortak, translationKey="ayrac-" + k["id"], description=duz, parca=p),
+                dosya(f"{K}/{k['id']}/index.md", dict(title=p["baslik"], seo=dict(title=arama_basligi(p, dil) + " | {brand}"), yayin=k["tarih"], **ortak, translationKey="ayrac-" + k["id"], description=duz, parca=p),
                       "\n" + open(yazi, encoding="utf-8").read().strip() + "\n")
                 p = p | dict(sayfa=True); sayfa += 1
             if p.get("kart_kapak"): p = p | dict(kapak=p["kart_kapak"])

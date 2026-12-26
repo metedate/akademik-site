@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-22
+lastmod: 2026-12-26
 description: "Rönesans ve Reform hareketleriyle birlikte Avrupa’da teolojik temelli devlet tasarımının yerini insan merkezli ve seküler bir siyasal düşünüşe bırakması…"
 translationKey: yayin-lisans-tezi-devlet-toplum
 title: "Machiavelli, Locke, Hobbes ve Rousseau'nun Devlet ve Toplum Anlayışları Üzerine Karşılaştırmalı Bir İnceleme"
@@ -13,7 +13,7 @@ tags:
   - "Tez"
 featured: false
 apa: "Arıtürk, M. H. (2012). <i>Machiavelli, Locke, Hobbes ve Rousseau'nun devlet ve toplum anlayışları üzerine karşılaştırmalı bir inceleme</i> [Lisans bitirme tezi, Ankara Üniversitesi]."
-ld: "{\"@context\": \"https://schema.org\", \"@type\": \"Thesis\", \"name\": \"Machiavelli, Locke, Hobbes ve Rousseau'nun Devlet ve Toplum Anlayışları Üzerine Karşılaştırmalı Bir İnceleme\", \"headline\": \"Machiavelli, Locke, Hobbes ve Rousseau'nun Devlet ve Toplum Anlayışları Üzerine Karşılaştırmalı Bir İnceleme\", \"datePublished\": \"2012\", \"inLanguage\": \"tr\", \"alternateName\": \"A Comparative Study of the Conceptions of State and Society in Machiavelli, Locke, Hobbes and Rousseau\", \"author\": [{\"@type\": \"Person\", \"name\": \"Mete Han Arıtürk\"}], \"inSupportOf\": \"Lisans\", \"sourceOrganization\": {\"@type\": \"CollegeOrUniversity\", \"name\": \"Ankara Üniversitesi\"}}"
+ld: "{\"@context\": \"https://schema.org\", \"@type\": \"Thesis\", \"name\": \"Machiavelli, Locke, Hobbes ve Rousseau'nun Devlet ve Toplum Anlayışları Üzerine Karşılaştırmalı Bir İnceleme\", \"headline\": \"Machiavelli, Locke, Hobbes ve Rousseau'nun Devlet ve Toplum Anlayışları Üzerine Karşılaştırmalı Bir İnceleme\", \"datePublished\": \"2012\", \"inLanguage\": \"tr\", \"alternateName\": \"A Comparative Study of the Conceptions of State and Society in Machiavelli, Locke, Hobbes and Rousseau\", \"author\": [{\"@type\": \"Person\", \"@id\": \"https://metehanariturk.com/#mete\", \"name\": \"Mete Han Arıtürk\", \"url\": \"https://metehanariturk.com/\"}], \"inSupportOf\": \"Lisans\", \"sourceOrganization\": {\"@type\": \"CollegeOrUniversity\", \"name\": \"Ankara Üniversitesi\"}}"
 ---
 
 ## Özet

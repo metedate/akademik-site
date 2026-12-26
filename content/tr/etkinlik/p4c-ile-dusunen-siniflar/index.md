@@ -1,6 +1,8 @@
 ---
-lastmod: 2026-12-22
+lastmod: 2026-12-26
 title: "P4C ile Düşünen Sınıflar"
+seo:
+  title: "P4C ile Düşünen Sınıflar (Eğitim, 2026) | {brand}"
 description: "Bir felsefe oturumu okul öncesi sınıfında nasıl başlar, nasıl yürür, nasıl biter? Afyonkarahisar'daki okul öncesi öğretmenleri için hazırlanan beş günlük…"
 translationKey: etkinlik-p4c-ile-dusunen-siniflar
 type: etkinlik

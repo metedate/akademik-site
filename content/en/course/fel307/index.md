@@ -1,6 +1,7 @@
 ---
-lastmod: 2026-12-22
+lastmod: 2026-12-26
 title: "Philosophy Seminar I"
+seo: {title: "FEL307 Philosophy Seminar I | {brand}"}
 description: "FEL307 Philosophy Seminar I: the Department of Philosophy writing guide, assessment criteria and lecture notes."
 translationKey: ders-fel307
 url: /en/courses/fel307/

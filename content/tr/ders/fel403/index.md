@@ -1,6 +1,7 @@
 ---
-lastmod: 2026-12-22
+lastmod: 2026-12-26
 title: "Bitirme Projesi I"
+seo: {title: "FEL403 Bitirme Projesi I | {brand}"}
 description: "FEL403 Bitirme Projesi I: Felsefe Bölümü yazım kılavuzu, değerlendirme ölçütleri ve ders notları."
 translationKey: ders-fel403
 url: /dersler/fel403/

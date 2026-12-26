@@ -9,15 +9,22 @@
 {{- /* Yayının türüne göre kayıt (Makale, Bölüm, Kitap, Tez, Dergi): alanlar _uretici/gen.py içindeki ld() işlevinden JSON olarak gelir */ -}}
 {{- with .Params.ld }}
 {{- $ld := merge (. | transform.Unmarshal) (dict "url" $.Permalink) }}
+{{- with partialCached "sayfa-gorsel.html" $ $.RelPermalink }}{{ $ld = merge $ld (dict "image" .Permalink) }}{{ end }}
 {{- with $.Description }}{{ $ld = merge $ld (dict "description" .) }}{{ end }}
 <script type="application/ld+json">{{ $ld | jsonify | safeJS }}</script>
 {{- end }}
 {{- if .IsHome }}
 {{- $tr := eq .Site.Language.Lang "tr" }}
 {{- $person := dict
-  "@context" "https://schema.org"
   "@type" "Person"
+  "@id" "https://metehanariturk.com/#mete"
   "name" "Mete Han Arıtürk"
+  "givenName" "Mete Han"
+  "familyName" "Arıtürk"
+  "alternateName" (slice "Mete Han Ariturk" "M. H. Arıtürk")
+  "description" .Description
+  "knowsAbout" (cond $tr (slice "Toplum ve siyaset felsefesi" "Eleştirel teori" "Teknoloji felsefesi" "Çocukluk felsefesi" "Çocuklar için felsefe (P4C)" "Axel Honneth" "Niccolò Machiavelli") (slice "Social and political philosophy" "Critical theory" "Philosophy of technology" "Philosophy of childhood" "Philosophy for Children (P4C)" "Axel Honneth" "Niccolò Machiavelli"))
+  "alumniOf" (slice (dict "@type" "CollegeOrUniversity" "name" (cond $tr "Dokuz Eylül Üniversitesi" "Dokuz Eylül University")) (dict "@type" "CollegeOrUniversity" "name" (cond $tr "Ankara Üniversitesi" "Ankara University")))
   "honorificPrefix" (cond $tr "Doç. Dr." "Assoc. Prof.")
   "jobTitle" (cond $tr "Doçent" "Associate Professor")
   "affiliation" (dict "@type" "CollegeOrUniversity" "name" (cond $tr "Afyon Kocatepe Üniversitesi" "Afyon Kocatepe University"))
@@ -32,5 +39,8 @@
     "https://www.scopus.com/authid/detail.uri?authorId=57194588795"
     "https://akademik.yok.gov.tr/academician-details?authorGuidId=290DCA069405659D")
 }}
-<script type="application/ld+json">{{ $person | jsonify | safeJS }}</script>
+{{- with resources.Get "media/authors/me.jpg" }}{{ $person = merge $person (dict "image" (.Fill "800x800 Center jpg q88").Permalink) }}{{ end }}
+{{- $profil := dict "@context" "https://schema.org" "@type" "ProfilePage" "url" .Permalink "name" (site.Params.home_title | default site.Title) "inLanguage" .Lang "mainEntity" $person }}
+{{- with .Params.lastmod }}{{ $profil = merge $profil (dict "dateModified" ((time .).Format "2006-01-02T15:04:05Z07:00")) }}{{ end }}
+<script type="application/ld+json">{{ $profil | jsonify | safeJS }}</script>
 {{- end }}

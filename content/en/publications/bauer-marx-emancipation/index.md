@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-22
+lastmod: 2026-12-26
 description: "This study explores Karl Marx’s “On the Jewish Question,” positioning his arguments against Bruno Bauer as a broader critique of political emancipation’s…"
 translationKey: yayin-bauer-marx-emancipation
 title: "From Bauer's Critique to Marx's Vision: Redefining Emancipation in \"On the Jewish Question\""
@@ -27,7 +27,7 @@ scholar:
   - ["citation_lastpage", "1174"]
   - ["citation_doi", "10.29228/beytulhikme.82307"]
   - ["citation_pdf_url", "https://metehanariturk.com/en/publications/bauer-marx-emancipation/bauer-marx-emancipation.pdf"]
-ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"From Bauer's Critique to Marx's Vision: Redefining Emancipation in \\\"On the Jewish Question\\\"\", \"headline\": \"From Bauer's Critique to Marx's Vision: Redefining Emancipation in \\\"On the Jewish Question\\\"\", \"datePublished\": \"2025\", \"inLanguage\": \"en\", \"pagination\": \"1155–1174\", \"sameAs\": \"https://doi.org/10.29228/beytulhikme.82307\", \"author\": [{\"@type\": \"Person\", \"name\": \"Mete Han Arıtürk\"}], \"isPartOf\": {\"@type\": \"PublicationIssue\", \"issueNumber\": \"3\", \"isPartOf\": {\"@type\": \"PublicationVolume\", \"volumeNumber\": \"15\", \"isPartOf\": {\"@type\": \"Periodical\", \"name\": \"Beytulhikme An International Journal of Philosophy\"}}}}"
+ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"From Bauer's Critique to Marx's Vision: Redefining Emancipation in \\\"On the Jewish Question\\\"\", \"headline\": \"From Bauer's Critique to Marx's Vision: Redefining Emancipation in \\\"On the Jewish Question\\\"\", \"datePublished\": \"2025\", \"inLanguage\": \"en\", \"pagination\": \"1155–1174\", \"sameAs\": \"https://doi.org/10.29228/beytulhikme.82307\", \"author\": [{\"@type\": \"Person\", \"@id\": \"https://metehanariturk.com/#mete\", \"name\": \"Mete Han Arıtürk\", \"url\": \"https://metehanariturk.com/en/\"}], \"isPartOf\": {\"@type\": \"PublicationIssue\", \"issueNumber\": \"3\", \"isPartOf\": {\"@type\": \"PublicationVolume\", \"volumeNumber\": \"15\", \"isPartOf\": {\"@type\": \"Periodical\", \"name\": \"Beytulhikme An International Journal of Philosophy\"}}}}"
 links:
   - type: doi
     url: https://doi.org/10.29228/beytulhikme.82307

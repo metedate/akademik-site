@@ -1,6 +1,8 @@
 ---
 lastmod: 2026-12-26
 title: "Philosophy Memes"
+seo: {"title": "Philosophy Memes: On the Word Meme | {brand}"}
+yayin: "2026-12-25"
 type: "ayrac"
 show_date: false
 reading_time: false

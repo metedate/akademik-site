@@ -6,6 +6,7 @@
 {{- $description = $description | plainify -}}
 
 {{- $image := partial "functions/get_featured_image" $page -}}
+{{- if not $image }}{{ $image = partialCached "sayfa-gorsel.html" $page $page.RelPermalink }}{{ end -}}{{/* Yerel */}}
 {{- if not $image -}}
   {{- $image = partial "functions/get_site_icon" 512 -}}
 {{- end -}}
@@ -39,7 +40,9 @@
   {{- $webpage = merge $webpage (dict "description" $description) -}}
 {{- end -}}
 
-{{- if and (not $page.Date.IsZero) (not $page.Params.ld) }}{{/* Yerel: yayınlarda yalnız yıl bilinir, akademik-meta.html yazar */}}
+{{- if $page.Params.yayin }}
+  {{- $webpage = merge $webpage (dict "datePublished" $page.Params.yayin) -}}
+{{- else if and (not $page.Date.IsZero) (not $page.Params.ld) }}{{/* Yerel: yayınlarda yalnız yıl bilinir, akademik-meta.html yazar */}}
   {{- $webpage = merge $webpage (dict "datePublished" ($page.Date.Format "2006-01-02T15:04:05Z07:00")) -}}
 {{- end -}}
 

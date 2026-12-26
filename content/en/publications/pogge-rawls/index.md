@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-22
+lastmod: 2026-12-26
 description: "Thomas Pogge, a student of John Rawls, is one of the philosophers who have rethought his teacher’s theory of justice on a global scale. The chapter first…"
 translationKey: yayin-pogge-rawls
 title: "Pogge'nin Rawls'u: Adaletin İzinde"
@@ -15,7 +15,7 @@ tags:
   - "Book Chapter"
 featured: false
 apa: "Arıtürk, M. H., & Gülenç, K. (2023). Pogge'nin Rawls'u: Adaletin izinde [Pogge's Rawls: On the trail of justice]. In E. Yolsal Murteza (Ed.), <i>Filozofların filozofları</i> (pp. 295–313). Pinhan Yayıncılık."
-ld: "{\"@context\": \"https://schema.org\", \"@type\": \"Chapter\", \"name\": \"Pogge'nin Rawls'u: Adaletin İzinde\", \"headline\": \"Pogge'nin Rawls'u: Adaletin İzinde\", \"datePublished\": \"2023\", \"inLanguage\": \"tr\", \"alternateName\": \"Pogge's Rawls: On the Trail of Justice\", \"pagination\": \"295–313\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460877\", \"author\": [{\"@type\": \"Person\", \"name\": \"Mete Han Arıtürk\"}, {\"@type\": \"Person\", \"name\": \"Kurtul Gülenç\"}], \"isPartOf\": {\"@type\": \"Book\", \"name\": \"Filozofların Filozofları\", \"isbn\": \"978-625-8393-54-5\", \"editor\": [{\"@type\": \"Person\", \"name\": \"E. Yolsal Murteza\"}], \"publisher\": {\"@type\": \"Organization\", \"name\": \"Pinhan Yayıncılık\"}}}"
+ld: "{\"@context\": \"https://schema.org\", \"@type\": \"Chapter\", \"name\": \"Pogge'nin Rawls'u: Adaletin İzinde\", \"headline\": \"Pogge'nin Rawls'u: Adaletin İzinde\", \"datePublished\": \"2023\", \"inLanguage\": \"tr\", \"alternateName\": \"Pogge's Rawls: On the Trail of Justice\", \"pagination\": \"295–313\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460877\", \"author\": [{\"@type\": \"Person\", \"@id\": \"https://metehanariturk.com/#mete\", \"name\": \"Mete Han Arıtürk\", \"url\": \"https://metehanariturk.com/en/\"}, {\"@type\": \"Person\", \"name\": \"Kurtul Gülenç\"}], \"isPartOf\": {\"@type\": \"Book\", \"name\": \"Filozofların Filozofları\", \"isbn\": \"978-625-8393-54-5\", \"editor\": [{\"@type\": \"Person\", \"name\": \"E. Yolsal Murteza\"}], \"publisher\": {\"@type\": \"Organization\", \"name\": \"Pinhan Yayıncılık\"}}}"
 en_title: "Pogge's Rawls: On the Trail of Justice"
 seo:
   title: "Pogge's Rawls: On the Trail of Justice | {brand}"

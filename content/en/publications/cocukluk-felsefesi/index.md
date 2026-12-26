@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-22
+lastmod: 2026-12-26
 description: "The philosophy of childhood is a new field, and it has to determine its relation both to philosophy for children and to the other disciplines that study the…"
 translationKey: yayin-cocukluk-felsefesi
 title: "Çocukluk Felsefesi"
@@ -14,7 +14,7 @@ tags:
   - "Book Chapter"
 featured: true
 apa: "Arıtürk, M. H. (2015). Çocukluk felsefesi [Philosophy of childhood]. In L. Eraslan (Ed.), <i>Farklı perspektiflerden çocukluk ve sosyolojisi</i> (pp. 93–109). Vize Yayıncılık."
-ld: "{\"@context\": \"https://schema.org\", \"@type\": \"Chapter\", \"name\": \"Çocukluk Felsefesi\", \"headline\": \"Çocukluk Felsefesi\", \"datePublished\": \"2015\", \"inLanguage\": \"tr\", \"alternateName\": \"Philosophy of Childhood\", \"pagination\": \"93–109\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460879\", \"author\": [{\"@type\": \"Person\", \"name\": \"Mete Han Arıtürk\"}], \"isPartOf\": {\"@type\": \"Book\", \"name\": \"Farklı Perspektiflerden Çocukluk ve Sosyolojisi\", \"isbn\": \"978-605-9278-01-0\", \"editor\": [{\"@type\": \"Person\", \"name\": \"L. Eraslan\"}], \"publisher\": {\"@type\": \"Organization\", \"name\": \"Vize Yayıncılık\"}}}"
+ld: "{\"@context\": \"https://schema.org\", \"@type\": \"Chapter\", \"name\": \"Çocukluk Felsefesi\", \"headline\": \"Çocukluk Felsefesi\", \"datePublished\": \"2015\", \"inLanguage\": \"tr\", \"alternateName\": \"Philosophy of Childhood\", \"pagination\": \"93–109\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460879\", \"author\": [{\"@type\": \"Person\", \"@id\": \"https://metehanariturk.com/#mete\", \"name\": \"Mete Han Arıtürk\", \"url\": \"https://metehanariturk.com/en/\"}], \"isPartOf\": {\"@type\": \"Book\", \"name\": \"Farklı Perspektiflerden Çocukluk ve Sosyolojisi\", \"isbn\": \"978-605-9278-01-0\", \"editor\": [{\"@type\": \"Person\", \"name\": \"L. Eraslan\"}], \"publisher\": {\"@type\": \"Organization\", \"name\": \"Vize Yayıncılık\"}}}"
 en_title: "Philosophy of Childhood"
 seo:
   title: "Philosophy of Childhood | {brand}"

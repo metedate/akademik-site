@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-22
+lastmod: 2026-12-26
 description: "II. Dünya Savaşı sonrası Avusturya’sında ampirizm ve bilimsel yöntem üzerine yazmaya başlayan Feyerabend, önceleri mantıksal pozitivizmle uyum gösterse de…"
 translationKey: yayin-feyerabend-demokratiklesme
 title: "Bilimsel Çoğulculuğun Politik Yansımaları: Feyerabend'in Bilim Anlayışında Araştırmanın Demokratikleşmesi"
@@ -26,7 +26,7 @@ scholar:
   - ["citation_firstpage", "215"]
   - ["citation_lastpage", "240"]
   - ["citation_pdf_url", "https://metehanariturk.com/yayinlar/feyerabend-demokratiklesme/feyerabend-demokratiklesme.pdf"]
-ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"Bilimsel Çoğulculuğun Politik Yansımaları: Feyerabend'in Bilim Anlayışında Araştırmanın Demokratikleşmesi\", \"headline\": \"Bilimsel Çoğulculuğun Politik Yansımaları: Feyerabend'in Bilim Anlayışında Araştırmanın Demokratikleşmesi\", \"datePublished\": \"2024\", \"inLanguage\": \"tr\", \"alternateName\": \"The Political Implications of Scientific Pluralism: The Democratisation of Scientific Inquiry in Feyerabend's Understanding of Science\", \"pagination\": \"215–240\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460865\", \"author\": [{\"@type\": \"Person\", \"name\": \"Mehmet Büyüktuncay\"}, {\"@type\": \"Person\", \"name\": \"Mete Han Arıtürk\"}], \"isPartOf\": {\"@type\": \"PublicationIssue\", \"issueNumber\": \"2\", \"isPartOf\": {\"@type\": \"Periodical\", \"name\": \"Kilikya Felsefe Dergisi\"}}}"
+ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"Bilimsel Çoğulculuğun Politik Yansımaları: Feyerabend'in Bilim Anlayışında Araştırmanın Demokratikleşmesi\", \"headline\": \"Bilimsel Çoğulculuğun Politik Yansımaları: Feyerabend'in Bilim Anlayışında Araştırmanın Demokratikleşmesi\", \"datePublished\": \"2024\", \"inLanguage\": \"tr\", \"alternateName\": \"The Political Implications of Scientific Pluralism: The Democratisation of Scientific Inquiry in Feyerabend's Understanding of Science\", \"pagination\": \"215–240\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460865\", \"author\": [{\"@type\": \"Person\", \"name\": \"Mehmet Büyüktuncay\"}, {\"@type\": \"Person\", \"@id\": \"https://metehanariturk.com/#mete\", \"name\": \"Mete Han Arıtürk\", \"url\": \"https://metehanariturk.com/\"}], \"isPartOf\": {\"@type\": \"PublicationIssue\", \"issueNumber\": \"2\", \"isPartOf\": {\"@type\": \"Periodical\", \"name\": \"Kilikya Felsefe Dergisi\"}}}"
 links:
   - type: doi
     url: https://doi.org/10.5281/zenodo.25460865

@@ -1,5 +1,6 @@
 ---
 lastmod: 2026-12-26
+seo: {"title": "Bookmark: Notes on Books, Films, Series and Games | {brand}"}
 title: "Bookmark"
 type: "ayrac"
 show_date: false

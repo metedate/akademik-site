@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-22
+lastmod: 2026-12-26
 description: "Mary Kaldor ile Sabine Selchow’un 2013’te Journal of Civil Society’de yayımlanan “‘Bubbling Up’ of Subterranean Politics in Europe” başlıklı makalesi…"
 translationKey: yayin-human-emancipation-technology-abstract
 title: "Is Human Emancipation through Technology Possible?"
@@ -15,7 +15,9 @@ tags:
   - "Bildiri"
 featured: false
 apa: "Gülenç, K., & Arıtürk, M. H. (2014). Is human emancipation through technology possible? [Özet]. <i>23rd Days of Frane Petrić, The Man-Made World Symposium, Cres</i> içinde (ss. 78–79). Croatian Philosophical Society."
-ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"Is Human Emancipation through Technology Possible?\", \"headline\": \"Is Human Emancipation through Technology Possible?\", \"datePublished\": \"2014\", \"inLanguage\": \"en\", \"pagination\": \"78–79\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460915\", \"author\": [{\"@type\": \"Person\", \"name\": \"Kurtul Gülenç\"}, {\"@type\": \"Person\", \"name\": \"Mete Han Arıtürk\"}], \"isPartOf\": {\"@type\": \"Book\", \"name\": \"23rd Days of Frane Petrić, The Man-Made World Symposium, Cres\", \"publisher\": {\"@type\": \"Organization\", \"name\": \"Croatian Philosophical Society\"}}}"
+ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"Is Human Emancipation through Technology Possible?\", \"headline\": \"Is Human Emancipation through Technology Possible?\", \"datePublished\": \"2014\", \"inLanguage\": \"en\", \"pagination\": \"78–79\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460915\", \"author\": [{\"@type\": \"Person\", \"name\": \"Kurtul Gülenç\"}, {\"@type\": \"Person\", \"@id\": \"https://metehanariturk.com/#mete\", \"name\": \"Mete Han Arıtürk\", \"url\": \"https://metehanariturk.com/\"}], \"isPartOf\": {\"@type\": \"Book\", \"name\": \"23rd Days of Frane Petrić, The Man-Made World Symposium, Cres\", \"publisher\": {\"@type\": \"Organization\", \"name\": \"Croatian Philosophical Society\"}}}"
+seo:
+  title: "Is Human Emancipation through Technology Possible? (Özet Bildiri, 2014) | {brand}"
 links:
   - type: doi
     url: https://doi.org/10.5281/zenodo.25460915

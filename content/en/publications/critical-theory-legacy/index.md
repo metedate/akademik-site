@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-22
+lastmod: 2026-12-26
 description: "This article examines the intellectual legacy of the Frankfurt School and Critical Theory, focusing on its origins, transformations, and intergenerational…"
 translationKey: yayin-critical-theory-legacy
 title: "The Intellectual Legacy of Critical Theory: Origins, Transformations, and Intergenerational Dialogues"
@@ -27,7 +27,7 @@ scholar:
   - ["citation_lastpage", "746"]
   - ["citation_doi", "10.69878/deuefad.1687669"]
   - ["citation_pdf_url", "https://metehanariturk.com/en/publications/critical-theory-legacy/critical-theory-legacy.pdf"]
-ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"The Intellectual Legacy of Critical Theory: Origins, Transformations, and Intergenerational Dialogues\", \"headline\": \"The Intellectual Legacy of Critical Theory: Origins, Transformations, and Intergenerational Dialogues\", \"datePublished\": \"2025\", \"inLanguage\": \"en\", \"pagination\": \"724–746\", \"sameAs\": \"https://doi.org/10.69878/deuefad.1687669\", \"author\": [{\"@type\": \"Person\", \"name\": \"Mete Han Arıtürk\"}], \"isPartOf\": {\"@type\": \"PublicationIssue\", \"issueNumber\": \"2\", \"isPartOf\": {\"@type\": \"PublicationVolume\", \"volumeNumber\": \"12\", \"isPartOf\": {\"@type\": \"Periodical\", \"name\": \"Dokuz Eylül Üniversitesi Edebiyat Fakültesi Dergisi\"}}}}"
+ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"The Intellectual Legacy of Critical Theory: Origins, Transformations, and Intergenerational Dialogues\", \"headline\": \"The Intellectual Legacy of Critical Theory: Origins, Transformations, and Intergenerational Dialogues\", \"datePublished\": \"2025\", \"inLanguage\": \"en\", \"pagination\": \"724–746\", \"sameAs\": \"https://doi.org/10.69878/deuefad.1687669\", \"author\": [{\"@type\": \"Person\", \"@id\": \"https://metehanariturk.com/#mete\", \"name\": \"Mete Han Arıtürk\", \"url\": \"https://metehanariturk.com/en/\"}], \"isPartOf\": {\"@type\": \"PublicationIssue\", \"issueNumber\": \"2\", \"isPartOf\": {\"@type\": \"PublicationVolume\", \"volumeNumber\": \"12\", \"isPartOf\": {\"@type\": \"Periodical\", \"name\": \"Dokuz Eylül Üniversitesi Edebiyat Fakültesi Dergisi\"}}}}"
 links:
   - type: doi
     url: https://doi.org/10.69878/deuefad.1687669

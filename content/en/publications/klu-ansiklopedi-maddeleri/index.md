@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-22
+lastmod: 2026-12-26
 description: "The three entries written for the second edition of KLÜ Felsefe Ansiklopedisi (KLÜ Encyclopedia of Philosophy) deal with three stages of modern social and…"
 translationKey: yayin-klu-ansiklopedi-maddeleri
 title: "Entries in KLÜ Felsefe Ansiklopedisi: \"Aydınlanma\", \"Berlin, Isaiah\", \"Frankfurt Okulu\""
@@ -14,7 +14,7 @@ tags:
   - "Book Chapter"
 featured: false
 apa: "Arıtürk, M. H. (2026). Entries in KLÜ Felsefe Ansiklopedisi: \"Aydınlanma\", \"Berlin, Isaiah\", \"Frankfurt Okulu\". In G. Murteza & E. Yolsal Murteza (Eds.), <i>KLÜ Felsefe Ansiklopedisi</i> (2nd ed., pp. 58–60, 85–86, 238–239). Pinhan Yayıncılık."
-ld: "{\"@context\": \"https://schema.org\", \"@type\": \"Chapter\", \"name\": \"Entries in KLÜ Felsefe Ansiklopedisi: \\\"Aydınlanma\\\", \\\"Berlin, Isaiah\\\", \\\"Frankfurt Okulu\\\"\", \"headline\": \"Entries in KLÜ Felsefe Ansiklopedisi: \\\"Aydınlanma\\\", \\\"Berlin, Isaiah\\\", \\\"Frankfurt Okulu\\\"\", \"datePublished\": \"2026\", \"inLanguage\": \"tr\", \"author\": [{\"@type\": \"Person\", \"name\": \"Mete Han Arıtürk\"}], \"isPartOf\": {\"@type\": \"Book\", \"name\": \"KLÜ Felsefe Ansiklopedisi\", \"isbn\": \"978-625-8393-52-1\", \"editor\": [{\"@type\": \"Person\", \"name\": \"G. Murteza\"}, {\"@type\": \"Person\", \"name\": \"E. Yolsal Murteza\"}], \"publisher\": {\"@type\": \"Organization\", \"name\": \"Pinhan Yayıncılık\"}}}"
+ld: "{\"@context\": \"https://schema.org\", \"@type\": \"Chapter\", \"name\": \"Entries in KLÜ Felsefe Ansiklopedisi: \\\"Aydınlanma\\\", \\\"Berlin, Isaiah\\\", \\\"Frankfurt Okulu\\\"\", \"headline\": \"Entries in KLÜ Felsefe Ansiklopedisi: \\\"Aydınlanma\\\", \\\"Berlin, Isaiah\\\", \\\"Frankfurt Okulu\\\"\", \"datePublished\": \"2026\", \"inLanguage\": \"tr\", \"author\": [{\"@type\": \"Person\", \"@id\": \"https://metehanariturk.com/#mete\", \"name\": \"Mete Han Arıtürk\", \"url\": \"https://metehanariturk.com/en/\"}], \"isPartOf\": {\"@type\": \"Book\", \"name\": \"KLÜ Felsefe Ansiklopedisi\", \"isbn\": \"978-625-8393-52-1\", \"editor\": [{\"@type\": \"Person\", \"name\": \"G. Murteza\"}, {\"@type\": \"Person\", \"name\": \"E. Yolsal Murteza\"}], \"publisher\": {\"@type\": \"Organization\", \"name\": \"Pinhan Yayıncılık\"}}}"
 links:
   - type: site
     url: "https://kasif.mkutup.gov.tr/SonucDetay.aspx?MakId=3496230&MatTip=1639"

@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-22
+lastmod: 2026-12-26
 description: "This paper re-evaluates the fundamental thesis put forward by Sigmund Freud in his work Civilisation and Its Discontents, focusing on political philosophy…"
 translationKey: yayin-eros-thanatos-state
 title: "Eros, Thanatos, and the State: The Inevitable Tragedy of Political Life"
@@ -23,7 +23,7 @@ scholar:
   - ["citation_firstpage", "79"]
   - ["citation_lastpage", "80"]
   - ["citation_pdf_url", "https://metehanariturk.com/en/publications/eros-thanatos-state/eros-thanatos-state.pdf"]
-ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"Eros, Thanatos, and the State: The Inevitable Tragedy of Political Life\", \"headline\": \"Eros, Thanatos, and the State: The Inevitable Tragedy of Political Life\", \"datePublished\": \"2025\", \"inLanguage\": \"en\", \"pagination\": \"79–80\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460919\", \"author\": [{\"@type\": \"Person\", \"name\": \"Mete Han Arıtürk\"}], \"isPartOf\": {\"@type\": \"Book\", \"name\": \"16th International Başkent Congress on Social, Humanities, Administrative, and Educational Sciences\", \"publisher\": {\"@type\": \"Organization\", \"name\": \"BZT Turan Publishing House\"}}}"
+ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"Eros, Thanatos, and the State: The Inevitable Tragedy of Political Life\", \"headline\": \"Eros, Thanatos, and the State: The Inevitable Tragedy of Political Life\", \"datePublished\": \"2025\", \"inLanguage\": \"en\", \"pagination\": \"79–80\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460919\", \"author\": [{\"@type\": \"Person\", \"@id\": \"https://metehanariturk.com/#mete\", \"name\": \"Mete Han Arıtürk\", \"url\": \"https://metehanariturk.com/en/\"}], \"isPartOf\": {\"@type\": \"Book\", \"name\": \"16th International Başkent Congress on Social, Humanities, Administrative, and Educational Sciences\", \"publisher\": {\"@type\": \"Organization\", \"name\": \"BZT Turan Publishing House\"}}}"
 links:
   - type: doi
     url: https://doi.org/10.5281/zenodo.25460919

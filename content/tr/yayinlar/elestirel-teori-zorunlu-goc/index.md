@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-22
+lastmod: 2026-12-26
 description: "Bu makale, zorunlu göçü Eleştirel Teori merceğinden inceleyerek, kapitalist sistemin bu olguyu ve bunun sonucunda ortaya çıkan toplumsal eşitsizlikleri nasıl…"
 translationKey: yayin-elestirel-teori-zorunlu-goc
 title: "Eleştirel Teori ve Sosyal Eşitsizlikler: Zorunlu Göçün Kapitalizm Tarafından Derinleştirilmesi"
@@ -26,7 +26,7 @@ scholar:
   - ["citation_lastpage", "103"]
   - ["citation_doi", "10.26650/PB/SSc21.2026.004.010"]
   - ["citation_pdf_url", "https://metehanariturk.com/yayinlar/elestirel-teori-zorunlu-goc/elestirel-teori-zorunlu-goc.pdf"]
-ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"Eleştirel Teori ve Sosyal Eşitsizlikler: Zorunlu Göçün Kapitalizm Tarafından Derinleştirilmesi\", \"headline\": \"Eleştirel Teori ve Sosyal Eşitsizlikler: Zorunlu Göçün Kapitalizm Tarafından Derinleştirilmesi\", \"datePublished\": \"2026\", \"inLanguage\": \"tr\", \"alternateName\": \"Critical Theory and Social Inequalities: The Deepening of Forced Migration by Capitalism\", \"pagination\": \"95–103\", \"sameAs\": \"https://doi.org/10.26650/PB/SSc21.2026.004.010\", \"author\": [{\"@type\": \"Person\", \"name\": \"Mete Han Arıtürk\"}, {\"@type\": \"Person\", \"name\": \"Ceren Boyacı\"}], \"isPartOf\": {\"@type\": \"Book\", \"name\": \"3. Uluslararası Sosyal Bilimler Kongresi (tam metin)\", \"publisher\": {\"@type\": \"Organization\", \"name\": \"Istanbul University Press\"}}}"
+ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"Eleştirel Teori ve Sosyal Eşitsizlikler: Zorunlu Göçün Kapitalizm Tarafından Derinleştirilmesi\", \"headline\": \"Eleştirel Teori ve Sosyal Eşitsizlikler: Zorunlu Göçün Kapitalizm Tarafından Derinleştirilmesi\", \"datePublished\": \"2026\", \"inLanguage\": \"tr\", \"alternateName\": \"Critical Theory and Social Inequalities: The Deepening of Forced Migration by Capitalism\", \"pagination\": \"95–103\", \"sameAs\": \"https://doi.org/10.26650/PB/SSc21.2026.004.010\", \"author\": [{\"@type\": \"Person\", \"@id\": \"https://metehanariturk.com/#mete\", \"name\": \"Mete Han Arıtürk\", \"url\": \"https://metehanariturk.com/\"}, {\"@type\": \"Person\", \"name\": \"Ceren Boyacı\"}], \"isPartOf\": {\"@type\": \"Book\", \"name\": \"3. Uluslararası Sosyal Bilimler Kongresi (tam metin)\", \"publisher\": {\"@type\": \"Organization\", \"name\": \"Istanbul University Press\"}}}"
 links:
   - type: doi
     url: https://doi.org/10.26650/PB/SSc21.2026.004.010

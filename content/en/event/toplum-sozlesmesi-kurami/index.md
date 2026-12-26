@@ -1,6 +1,8 @@
 ---
-lastmod: 2026-12-22
+lastmod: 2026-12-26
 title: "Social Contract Theory: Past and Present"
+seo:
+  title: "Social Contract Theory: Past and Present (Talk, 2023) | {brand}"
 description: "Is the state a natural structure, or something that human beings have set up by agreement? The lecture began with the roots of this question in Protagoras…"
 translationKey: etkinlik-toplum-sozlesmesi-kurami
 type: etkinlik

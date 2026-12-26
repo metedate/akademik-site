@@ -1,6 +1,6 @@
 ---
-lastmod: 2026-12-22
-description: "The Dokuz Eylül University Journal of Humanities is the peer-reviewed journal of the Faculty of Letters and appears twice a year. It publishes articles from…"
+lastmod: 2026-12-26
+description: "Assistant editor, 2020–2022. The Dokuz Eylül University Journal of Humanities is the peer-reviewed journal of the Faculty of Letters and appears twice a…"
 translationKey: yayin-deu-edebiyat-dergisi-2020-2022
 title: "Dokuz Eylül University Journal of Humanities (Vols. 7–9, 2020–2022)"
 authors:
@@ -13,7 +13,7 @@ tags:
   - "Edited Volume"
 featured: false
 apa: ""
-ld: "{\"@context\": \"https://schema.org\", \"@type\": \"Periodical\", \"name\": \"Dokuz Eylül University Journal of Humanities (Vols. 7–9, 2020–2022)\", \"datePublished\": \"2022\", \"inLanguage\": \"tr\", \"editor\": [{\"@type\": \"Person\", \"name\": \"Mete Han Arıtürk\"}]}"
+ld: "{\"@context\": \"https://schema.org\", \"@type\": \"Periodical\", \"name\": \"Dokuz Eylül University Journal of Humanities (Vols. 7–9, 2020–2022)\", \"datePublished\": \"2022\", \"inLanguage\": \"tr\", \"editor\": [{\"@type\": \"Person\", \"@id\": \"https://metehanariturk.com/#mete\", \"name\": \"Mete Han Arıtürk\", \"url\": \"https://metehanariturk.com/en/\"}]}"
 links:
   - type: pdf
     url: /yayinlar/deu-edebiyat-dergisi-2020-2022/deu-edebiyat-dergisi-2020-2022.pdf

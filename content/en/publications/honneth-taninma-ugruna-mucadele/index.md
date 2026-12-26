@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-22
+lastmod: 2026-12-26
 description: "This study examines the theory of recognition and the method of normative reconstruction developed by Axel Honneth, a leading figure of the third generation…"
 translationKey: yayin-honneth-taninma-ugruna-mucadele
 title: "Axel Honneth, Eleştirel Teori ve Tanınma Uğruna Mücadele"
@@ -14,7 +14,7 @@ tags:
   - "Conference Paper"
 featured: false
 apa: "Arıtürk, M. H. (2025). Axel Honneth, eleştirel teori ve tanınma uğruna mücadele [Axel Honneth, critical theory, and the struggle for recognition]. In <i>7. Bilsel Uluslararası Sümela Bilimsel Araştırmalar Kongresi</i> (pp. 137–138). Bilsel Publishing."
-ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"Axel Honneth, Eleştirel Teori ve Tanınma Uğruna Mücadele\", \"headline\": \"Axel Honneth, Eleştirel Teori ve Tanınma Uğruna Mücadele\", \"datePublished\": \"2025\", \"inLanguage\": \"tr\", \"alternateName\": \"Axel Honneth, Critical Theory, and the Struggle for Recognition\", \"pagination\": \"137–138\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460921\", \"author\": [{\"@type\": \"Person\", \"name\": \"Mete Han Arıtürk\"}], \"isPartOf\": {\"@type\": \"Book\", \"name\": \"7. Bilsel Uluslararası Sümela Bilimsel Araştırmalar Kongresi\", \"publisher\": {\"@type\": \"Organization\", \"name\": \"Bilsel Publishing\"}}}"
+ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"Axel Honneth, Eleştirel Teori ve Tanınma Uğruna Mücadele\", \"headline\": \"Axel Honneth, Eleştirel Teori ve Tanınma Uğruna Mücadele\", \"datePublished\": \"2025\", \"inLanguage\": \"tr\", \"alternateName\": \"Axel Honneth, Critical Theory, and the Struggle for Recognition\", \"pagination\": \"137–138\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460921\", \"author\": [{\"@type\": \"Person\", \"@id\": \"https://metehanariturk.com/#mete\", \"name\": \"Mete Han Arıtürk\", \"url\": \"https://metehanariturk.com/en/\"}], \"isPartOf\": {\"@type\": \"Book\", \"name\": \"7. Bilsel Uluslararası Sümela Bilimsel Araştırmalar Kongresi\", \"publisher\": {\"@type\": \"Organization\", \"name\": \"Bilsel Publishing\"}}}"
 en_title: "Axel Honneth, Critical Theory, and the Struggle for Recognition"
 seo:
   title: "Axel Honneth, Critical Theory, and the Struggle for Recognition | {brand}"

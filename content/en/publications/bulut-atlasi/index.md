@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-22
+lastmod: 2026-12-26
 description: "David Mitchell’s Cloud Atlas nests six stories within one another. Each is written in a different genre, and they run from the Chatham Islands in 1850 to a…"
 translationKey: yayin-bulut-atlasi
 title: "Bulut Atlası'nda Bengi Dönüş ve Güç İstenci: Yinelenen Yaşamlar, Yinelenen Zamanlar"
@@ -14,7 +14,7 @@ tags:
   - "Book Chapter"
 featured: false
 apa: "Arıtürk, M. H. (2022). Bulut Atlası'nda bengi dönüş ve güç istenci: Yinelenen yaşamlar, yinelenen zamanlar [Eternal recurrence and will to power in Cloud Atlas: Recurring lives, recurring times]. In E. Cengiz & M. H. Arıtürk (Eds.), <i>Edebiyatın felsefi yüzleri</i> (pp. 191–209). Nobel Akademik Yayıncılık."
-ld: "{\"@context\": \"https://schema.org\", \"@type\": \"Chapter\", \"name\": \"Bulut Atlası'nda Bengi Dönüş ve Güç İstenci: Yinelenen Yaşamlar, Yinelenen Zamanlar\", \"headline\": \"Bulut Atlası'nda Bengi Dönüş ve Güç İstenci: Yinelenen Yaşamlar, Yinelenen Zamanlar\", \"datePublished\": \"2022\", \"inLanguage\": \"tr\", \"alternateName\": \"Eternal Recurrence and Will to Power in Cloud Atlas: Recurring Lives, Recurring Times\", \"pagination\": \"191–209\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460883\", \"author\": [{\"@type\": \"Person\", \"name\": \"Mete Han Arıtürk\"}], \"isPartOf\": {\"@type\": \"Book\", \"name\": \"Edebiyatın Felsefi Yüzleri\", \"isbn\": \"978-625-427-728-3\", \"editor\": [{\"@type\": \"Person\", \"name\": \"E. Cengiz\"}, {\"@type\": \"Person\", \"name\": \"M. H. Arıtürk\"}], \"publisher\": {\"@type\": \"Organization\", \"name\": \"Nobel Akademik Yayıncılık\"}}}"
+ld: "{\"@context\": \"https://schema.org\", \"@type\": \"Chapter\", \"name\": \"Bulut Atlası'nda Bengi Dönüş ve Güç İstenci: Yinelenen Yaşamlar, Yinelenen Zamanlar\", \"headline\": \"Bulut Atlası'nda Bengi Dönüş ve Güç İstenci: Yinelenen Yaşamlar, Yinelenen Zamanlar\", \"datePublished\": \"2022\", \"inLanguage\": \"tr\", \"alternateName\": \"Eternal Recurrence and Will to Power in Cloud Atlas: Recurring Lives, Recurring Times\", \"pagination\": \"191–209\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460883\", \"author\": [{\"@type\": \"Person\", \"@id\": \"https://metehanariturk.com/#mete\", \"name\": \"Mete Han Arıtürk\", \"url\": \"https://metehanariturk.com/en/\"}], \"isPartOf\": {\"@type\": \"Book\", \"name\": \"Edebiyatın Felsefi Yüzleri\", \"isbn\": \"978-625-427-728-3\", \"editor\": [{\"@type\": \"Person\", \"name\": \"E. Cengiz\"}, {\"@type\": \"Person\", \"name\": \"M. H. Arıtürk\"}], \"publisher\": {\"@type\": \"Organization\", \"name\": \"Nobel Akademik Yayıncılık\"}}}"
 en_title: "Eternal Recurrence and Will to Power in Cloud Atlas: Recurring Lives, Recurring Times"
 seo:
   title: "Eternal Recurrence and Will to Power in Cloud Atlas: Recurring Lives, Recurring Times | {brand}"

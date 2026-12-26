@@ -1,6 +1,8 @@
 ---
-lastmod: 2026-12-25
+lastmod: 2026-12-26
 title: "Maus: Hayatta Kalanın Öyküsü"
+seo: {"title": "Maus: Hayatta Kalanın Öyküsü (Çizgi Roman, 1991) | {brand}"}
+yayin: "2026-12-23"
 type: "ayrac"
 show_date: false
 reading_time: false

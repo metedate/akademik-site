@@ -1,6 +1,8 @@
 ---
-lastmod: 2026-12-25
+lastmod: 2026-12-26
 title: "Pluribus"
+seo: {"title": "Pluribus (Dizi, 2025) | {brand}"}
+yayin: "2026-12-23"
 type: "ayrac"
 show_date: false
 reading_time: false

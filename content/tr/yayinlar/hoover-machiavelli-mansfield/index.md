@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-22
+lastmod: 2026-12-26
 description: "Herbert Hoover’ın 1919’da kurduğu ve Stanford Üniversitesi’ne bağlı olan Hoover Enstitüsü, ABD siyasetine yön vermeye çalışan düşünce kuruluşlarından…"
 translationKey: yayin-hoover-machiavelli-mansfield
 title: "Hoover Enstitüsünü Niccolò Machiavelli ve Harvey Mansfield Üzerinden Okumak"
@@ -23,7 +23,7 @@ scholar:
   - ["citation_firstpage", "131"]
   - ["citation_lastpage", "155"]
   - ["citation_pdf_url", "https://metehanariturk.com/yayinlar/hoover-machiavelli-mansfield/hoover-machiavelli-mansfield.pdf"]
-ld: "{\"@context\": \"https://schema.org\", \"@type\": \"Chapter\", \"name\": \"Hoover Enstitüsünü Niccolò Machiavelli ve Harvey Mansfield Üzerinden Okumak\", \"headline\": \"Hoover Enstitüsünü Niccolò Machiavelli ve Harvey Mansfield Üzerinden Okumak\", \"datePublished\": \"2022\", \"inLanguage\": \"tr\", \"alternateName\": \"Reading the Hoover Institution through Niccolò Machiavelli and Harvey Mansfield\", \"pagination\": \"131–155\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460887\", \"author\": [{\"@type\": \"Person\", \"name\": \"Mete Han Arıtürk\"}], \"isPartOf\": {\"@type\": \"Book\", \"name\": \"ABD Merkezli Düşünce Kuruluşlarının Türkiye Raporları\", \"isbn\": \"978-625-8365-78-8\", \"editor\": [{\"@type\": \"Person\", \"name\": \"T. Töreli\"}], \"publisher\": {\"@type\": \"Organization\", \"name\": \"Berikan Yayınevi\"}}}"
+ld: "{\"@context\": \"https://schema.org\", \"@type\": \"Chapter\", \"name\": \"Hoover Enstitüsünü Niccolò Machiavelli ve Harvey Mansfield Üzerinden Okumak\", \"headline\": \"Hoover Enstitüsünü Niccolò Machiavelli ve Harvey Mansfield Üzerinden Okumak\", \"datePublished\": \"2022\", \"inLanguage\": \"tr\", \"alternateName\": \"Reading the Hoover Institution through Niccolò Machiavelli and Harvey Mansfield\", \"pagination\": \"131–155\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460887\", \"author\": [{\"@type\": \"Person\", \"@id\": \"https://metehanariturk.com/#mete\", \"name\": \"Mete Han Arıtürk\", \"url\": \"https://metehanariturk.com/\"}], \"isPartOf\": {\"@type\": \"Book\", \"name\": \"ABD Merkezli Düşünce Kuruluşlarının Türkiye Raporları\", \"isbn\": \"978-625-8365-78-8\", \"editor\": [{\"@type\": \"Person\", \"name\": \"T. Töreli\"}], \"publisher\": {\"@type\": \"Organization\", \"name\": \"Berikan Yayınevi\"}}}"
 links:
   - type: site
     url: "https://kasif.mkutup.gov.tr/SonucDetay.aspx?MakId=2865687&MatTip=1639"

@@ -1,6 +1,8 @@
 ---
-lastmod: 2026-12-22
+lastmod: 2026-12-26
 title: "Axel Honneth's Theory of Recognition in the Context of Intersubjectivity"
+seo:
+  title: "Axel Honneth's Theory of Recognition in the Context of Intersubjectivity (Talk, 2021) | {brand}"
 description: "Nobody learns to be a self alone. According to Axel Honneth, a person gains self-confidence in relations of love, self-respect in the sphere of rights and…"
 translationKey: etkinlik-oznelerarasilik-honneth
 type: etkinlik

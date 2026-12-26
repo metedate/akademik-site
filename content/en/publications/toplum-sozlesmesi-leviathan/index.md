@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-22
+lastmod: 2026-12-26
 description: "Some of the ideas behind social contract theory can be traced back to Antiquity, especially to the Sophists and Epicurus. The theory in its full form…"
 translationKey: yayin-toplum-sozlesmesi-leviathan
 title: "Toplum Sözleşmesi Teorisinin Dünü ve Bugünü: Leviathan'dan Minimal Devlete Meşruiyet Arayışı"
@@ -14,7 +14,7 @@ tags:
   - "Conference Paper"
 featured: false
 apa: "Arıtürk, M. H. (2025). Toplum sözleşmesi teorisinin dünü ve bugünü: Leviathan'dan minimal devlete meşruiyet arayışı [The past and present of social contract theory: The search for legitimacy from Leviathan to the minimal state]. In <i>Cumhuriyet 15. Uluslararası Sosyal Bilimler Kongresi</i> (p. 269). Academy Global Publishing House."
-ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"Toplum Sözleşmesi Teorisinin Dünü ve Bugünü: Leviathan'dan Minimal Devlete Meşruiyet Arayışı\", \"headline\": \"Toplum Sözleşmesi Teorisinin Dünü ve Bugünü: Leviathan'dan Minimal Devlete Meşruiyet Arayışı\", \"datePublished\": \"2025\", \"inLanguage\": \"tr\", \"alternateName\": \"The Past and Present of Social Contract Theory: The Search for Legitimacy from Leviathan to the Minimal State\", \"pagination\": \"269\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460933\", \"author\": [{\"@type\": \"Person\", \"name\": \"Mete Han Arıtürk\"}], \"isPartOf\": {\"@type\": \"Book\", \"name\": \"Cumhuriyet 15. Uluslararası Sosyal Bilimler Kongresi\", \"publisher\": {\"@type\": \"Organization\", \"name\": \"Academy Global Publishing House\"}}}"
+ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"Toplum Sözleşmesi Teorisinin Dünü ve Bugünü: Leviathan'dan Minimal Devlete Meşruiyet Arayışı\", \"headline\": \"Toplum Sözleşmesi Teorisinin Dünü ve Bugünü: Leviathan'dan Minimal Devlete Meşruiyet Arayışı\", \"datePublished\": \"2025\", \"inLanguage\": \"tr\", \"alternateName\": \"The Past and Present of Social Contract Theory: The Search for Legitimacy from Leviathan to the Minimal State\", \"pagination\": \"269\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460933\", \"author\": [{\"@type\": \"Person\", \"@id\": \"https://metehanariturk.com/#mete\", \"name\": \"Mete Han Arıtürk\", \"url\": \"https://metehanariturk.com/en/\"}], \"isPartOf\": {\"@type\": \"Book\", \"name\": \"Cumhuriyet 15. Uluslararası Sosyal Bilimler Kongresi\", \"publisher\": {\"@type\": \"Organization\", \"name\": \"Academy Global Publishing House\"}}}"
 en_title: "The Past and Present of Social Contract Theory: The Search for Legitimacy from Leviathan to the Minimal State"
 seo:
   title: "The Past and Present of Social Contract Theory: The Search for Legitimacy from Leviathan to the Minimal State | {brand}"

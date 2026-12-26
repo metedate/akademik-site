@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-22
+lastmod: 2026-12-26
 description: "Bu çalışma, Axel Honneth’in tanınma kuramına temel teşkil eden Hegel’in tanınma ve öznelerarasılık üzerine görüşlerinin zaman içinde değişip değişmediğini…"
 translationKey: yayin-hegelian-roots-honneth
 title: "Hegelian Roots of Axel Honneth's Theory of Recognition"
@@ -16,7 +16,7 @@ tags:
   - "Makale"
 featured: true
 apa: "Arıtürk, M. H. (2021). Hegelian roots of Axel Honneth's theory of recognition. <i>MSGSÜ Sosyal Bilimler Dergisi</i>, <i>1</i>(23), 15–27."
-ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"Hegelian Roots of Axel Honneth's Theory of Recognition\", \"headline\": \"Hegelian Roots of Axel Honneth's Theory of Recognition\", \"datePublished\": \"2021\", \"inLanguage\": \"en\", \"pagination\": \"15–27\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460872\", \"author\": [{\"@type\": \"Person\", \"name\": \"Mete Han Arıtürk\"}], \"isPartOf\": {\"@type\": \"PublicationIssue\", \"issueNumber\": \"23\", \"isPartOf\": {\"@type\": \"PublicationVolume\", \"volumeNumber\": \"1\", \"isPartOf\": {\"@type\": \"Periodical\", \"name\": \"MSGSÜ Sosyal Bilimler Dergisi\"}}}}"
+ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"Hegelian Roots of Axel Honneth's Theory of Recognition\", \"headline\": \"Hegelian Roots of Axel Honneth's Theory of Recognition\", \"datePublished\": \"2021\", \"inLanguage\": \"en\", \"pagination\": \"15–27\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460872\", \"author\": [{\"@type\": \"Person\", \"@id\": \"https://metehanariturk.com/#mete\", \"name\": \"Mete Han Arıtürk\", \"url\": \"https://metehanariturk.com/\"}], \"isPartOf\": {\"@type\": \"PublicationIssue\", \"issueNumber\": \"23\", \"isPartOf\": {\"@type\": \"PublicationVolume\", \"volumeNumber\": \"1\", \"isPartOf\": {\"@type\": \"Periodical\", \"name\": \"MSGSÜ Sosyal Bilimler Dergisi\"}}}}"
 links:
   - type: doi
     url: https://doi.org/10.5281/zenodo.25460872

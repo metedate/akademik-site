@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-22
+lastmod: 2026-12-26
 description: "Bu çalışma, Eleştirel Teori’nin üçüncü kuşak temsilcilerinin önde gelen ismi Axel Honneth’in tanınma teorisini ve normatif rekonstrüksiyon yöntemini…"
 translationKey: yayin-honneth-taninma-ugruna-mucadele
 title: "Axel Honneth, Eleştirel Teori ve Tanınma Uğruna Mücadele"
@@ -23,7 +23,7 @@ scholar:
   - ["citation_firstpage", "137"]
   - ["citation_lastpage", "138"]
   - ["citation_pdf_url", "https://metehanariturk.com/yayinlar/honneth-taninma-ugruna-mucadele/honneth-taninma-ugruna-mucadele.pdf"]
-ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"Axel Honneth, Eleştirel Teori ve Tanınma Uğruna Mücadele\", \"headline\": \"Axel Honneth, Eleştirel Teori ve Tanınma Uğruna Mücadele\", \"datePublished\": \"2025\", \"inLanguage\": \"tr\", \"alternateName\": \"Axel Honneth, Critical Theory, and the Struggle for Recognition\", \"pagination\": \"137–138\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460921\", \"author\": [{\"@type\": \"Person\", \"name\": \"Mete Han Arıtürk\"}], \"isPartOf\": {\"@type\": \"Book\", \"name\": \"7. Bilsel Uluslararası Sümela Bilimsel Araştırmalar Kongresi\", \"publisher\": {\"@type\": \"Organization\", \"name\": \"Bilsel Publishing\"}}}"
+ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"Axel Honneth, Eleştirel Teori ve Tanınma Uğruna Mücadele\", \"headline\": \"Axel Honneth, Eleştirel Teori ve Tanınma Uğruna Mücadele\", \"datePublished\": \"2025\", \"inLanguage\": \"tr\", \"alternateName\": \"Axel Honneth, Critical Theory, and the Struggle for Recognition\", \"pagination\": \"137–138\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460921\", \"author\": [{\"@type\": \"Person\", \"@id\": \"https://metehanariturk.com/#mete\", \"name\": \"Mete Han Arıtürk\", \"url\": \"https://metehanariturk.com/\"}], \"isPartOf\": {\"@type\": \"Book\", \"name\": \"7. Bilsel Uluslararası Sümela Bilimsel Araştırmalar Kongresi\", \"publisher\": {\"@type\": \"Organization\", \"name\": \"Bilsel Publishing\"}}}"
 links:
   - type: doi
     url: https://doi.org/10.5281/zenodo.25460921

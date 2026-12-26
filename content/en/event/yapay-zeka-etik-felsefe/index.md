@@ -1,6 +1,8 @@
 ---
-lastmod: 2026-12-22
+lastmod: 2026-12-26
 title: "Artificial Intelligence, Ethics and the Task of Philosophy"
+seo:
+  title: "Artificial Intelligence, Ethics and the Task of Philosophy (Talk, 2023) | {brand}"
 description: "What should machines that make their own decisions do when they face a moral dilemma? Asimov's laws of robotics are not enough for this question, because…"
 translationKey: etkinlik-yapay-zeka-etik-felsefe
 type: etkinlik

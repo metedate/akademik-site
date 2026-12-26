@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-22
+lastmod: 2026-12-26
 description: "This study attempts to understand whether there were changes over time in Hegel’s opinions on the idea of recognition, which were the basis of Axel Honneth’s…"
 translationKey: yayin-hegelian-roots-honneth
 title: "Hegelian Roots of Axel Honneth's Theory of Recognition"
@@ -26,7 +26,7 @@ scholar:
   - ["citation_firstpage", "15"]
   - ["citation_lastpage", "27"]
   - ["citation_pdf_url", "https://metehanariturk.com/en/publications/hegelian-roots-honneth/hegelian-roots-honneth.pdf"]
-ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"Hegelian Roots of Axel Honneth's Theory of Recognition\", \"headline\": \"Hegelian Roots of Axel Honneth's Theory of Recognition\", \"datePublished\": \"2021\", \"inLanguage\": \"en\", \"pagination\": \"15–27\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460872\", \"author\": [{\"@type\": \"Person\", \"name\": \"Mete Han Arıtürk\"}], \"isPartOf\": {\"@type\": \"PublicationIssue\", \"issueNumber\": \"23\", \"isPartOf\": {\"@type\": \"PublicationVolume\", \"volumeNumber\": \"1\", \"isPartOf\": {\"@type\": \"Periodical\", \"name\": \"MSGSÜ Sosyal Bilimler Dergisi\"}}}}"
+ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"Hegelian Roots of Axel Honneth's Theory of Recognition\", \"headline\": \"Hegelian Roots of Axel Honneth's Theory of Recognition\", \"datePublished\": \"2021\", \"inLanguage\": \"en\", \"pagination\": \"15–27\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460872\", \"author\": [{\"@type\": \"Person\", \"@id\": \"https://metehanariturk.com/#mete\", \"name\": \"Mete Han Arıtürk\", \"url\": \"https://metehanariturk.com/en/\"}], \"isPartOf\": {\"@type\": \"PublicationIssue\", \"issueNumber\": \"23\", \"isPartOf\": {\"@type\": \"PublicationVolume\", \"volumeNumber\": \"1\", \"isPartOf\": {\"@type\": \"Periodical\", \"name\": \"MSGSÜ Sosyal Bilimler Dergisi\"}}}}"
 links:
   - type: doi
     url: https://doi.org/10.5281/zenodo.25460872

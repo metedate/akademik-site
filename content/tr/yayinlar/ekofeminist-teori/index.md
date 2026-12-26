@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-22
+lastmod: 2026-12-26
 description: "İnsanlık çevre sorunlarını geçici ya da kalıcı görünen çözümlerle aşmaya çalışıyor ama ortak zihniyet dönüşmedikçe bu çabalar yetersiz kalıyor. Ekofeminizm…"
 translationKey: yayin-ekofeminist-teori
 title: "Ekofeminist Teori ve Ekolojik Dönüşüm: Kadın ve Doğa İlişkisi"
@@ -23,7 +23,7 @@ scholar:
   - ["citation_firstpage", "189"]
   - ["citation_lastpage", "206"]
   - ["citation_pdf_url", "https://metehanariturk.com/yayinlar/ekofeminist-teori/ekofeminist-teori.pdf"]
-ld: "{\"@context\": \"https://schema.org\", \"@type\": \"Chapter\", \"name\": \"Ekofeminist Teori ve Ekolojik Dönüşüm: Kadın ve Doğa İlişkisi\", \"headline\": \"Ekofeminist Teori ve Ekolojik Dönüşüm: Kadın ve Doğa İlişkisi\", \"datePublished\": \"2023\", \"inLanguage\": \"tr\", \"alternateName\": \"Ecofeminist Theory and Ecological Transformation: The Relationship between Women and Nature\", \"pagination\": \"189–206\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460894\", \"author\": [{\"@type\": \"Person\", \"name\": \"Mete Han Arıtürk\"}], \"isPartOf\": {\"@type\": \"Book\", \"name\": \"İklim Krizi Üzerine Felsefi Yaklaşımlar\", \"isbn\": \"978-625-393-389-0\", \"editor\": [{\"@type\": \"Person\", \"name\": \"E. Cengiz\"}, {\"@type\": \"Person\", \"name\": \"C. A. Cengiz\"}], \"publisher\": {\"@type\": \"Organization\", \"name\": \"Nobel Bilimsel Eserler\"}}}"
+ld: "{\"@context\": \"https://schema.org\", \"@type\": \"Chapter\", \"name\": \"Ekofeminist Teori ve Ekolojik Dönüşüm: Kadın ve Doğa İlişkisi\", \"headline\": \"Ekofeminist Teori ve Ekolojik Dönüşüm: Kadın ve Doğa İlişkisi\", \"datePublished\": \"2023\", \"inLanguage\": \"tr\", \"alternateName\": \"Ecofeminist Theory and Ecological Transformation: The Relationship between Women and Nature\", \"pagination\": \"189–206\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460894\", \"author\": [{\"@type\": \"Person\", \"@id\": \"https://metehanariturk.com/#mete\", \"name\": \"Mete Han Arıtürk\", \"url\": \"https://metehanariturk.com/\"}], \"isPartOf\": {\"@type\": \"Book\", \"name\": \"İklim Krizi Üzerine Felsefi Yaklaşımlar\", \"isbn\": \"978-625-393-389-0\", \"editor\": [{\"@type\": \"Person\", \"name\": \"E. Cengiz\"}, {\"@type\": \"Person\", \"name\": \"C. A. Cengiz\"}], \"publisher\": {\"@type\": \"Organization\", \"name\": \"Nobel Bilimsel Eserler\"}}}"
 links:
   - type: site
     url: "https://kasif.mkutup.gov.tr/SonucDetay.aspx?MakId=3108752&MatTip=1639"

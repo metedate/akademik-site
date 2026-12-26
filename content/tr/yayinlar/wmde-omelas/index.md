@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-22
+lastmod: 2026-12-26
 description: "Yapay zekâ (YZ) sistemleri, etik sonuçları olan kararlara giderek daha fazla dâhil oluyor. Ahlaki yapay zekâ için önerilen yaklaşımlar arasında aşağıdan…"
 translationKey: yayin-wmde-omelas
 title: "Human-Weighted Ethical Pluralism in AI Decision Support: Introducing the Weighted Meta-Decision Engine (WMDE) through the Omelas Dilemma"
@@ -18,7 +18,7 @@ tags:
   - "Makale"
 featured: true
 apa: "Göçen, A., Arıtürk, M. H., & Alhanahnah, M. (2026). Human-weighted ethical pluralism in AI decision support: Introducing the Weighted Meta-Decision Engine (WMDE) through the Omelas dilemma. <i>AI and Ethics</i>, <i>6</i>(5), Makale 513. https://doi.org/10.1007/s43681-026-01356-0"
-ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"Human-Weighted Ethical Pluralism in AI Decision Support: Introducing the Weighted Meta-Decision Engine (WMDE) through the Omelas Dilemma\", \"headline\": \"Human-Weighted Ethical Pluralism in AI Decision Support: Introducing the Weighted Meta-Decision Engine (WMDE) through the Omelas Dilemma\", \"datePublished\": \"2026\", \"inLanguage\": \"en\", \"sameAs\": \"https://doi.org/10.1007/s43681-026-01356-0\", \"author\": [{\"@type\": \"Person\", \"name\": \"Ahmet Göçen\"}, {\"@type\": \"Person\", \"name\": \"Mete Han Arıtürk\"}, {\"@type\": \"Person\", \"name\": \"Mohannad Alhanahnah\"}], \"isPartOf\": {\"@type\": \"PublicationIssue\", \"issueNumber\": \"5\", \"isPartOf\": {\"@type\": \"PublicationVolume\", \"volumeNumber\": \"6\", \"isPartOf\": {\"@type\": \"Periodical\", \"name\": \"AI and Ethics\"}}}}"
+ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"Human-Weighted Ethical Pluralism in AI Decision Support: Introducing the Weighted Meta-Decision Engine (WMDE) through the Omelas Dilemma\", \"headline\": \"Human-Weighted Ethical Pluralism in AI Decision Support: Introducing the Weighted Meta-Decision Engine (WMDE) through the Omelas Dilemma\", \"datePublished\": \"2026\", \"inLanguage\": \"en\", \"sameAs\": \"https://doi.org/10.1007/s43681-026-01356-0\", \"author\": [{\"@type\": \"Person\", \"name\": \"Ahmet Göçen\"}, {\"@type\": \"Person\", \"@id\": \"https://metehanariturk.com/#mete\", \"name\": \"Mete Han Arıtürk\", \"url\": \"https://metehanariturk.com/\"}, {\"@type\": \"Person\", \"name\": \"Mohannad Alhanahnah\"}], \"isPartOf\": {\"@type\": \"PublicationIssue\", \"issueNumber\": \"5\", \"isPartOf\": {\"@type\": \"PublicationVolume\", \"volumeNumber\": \"6\", \"isPartOf\": {\"@type\": \"Periodical\", \"name\": \"AI and Ethics\"}}}}"
 links:
   - type: doi
     url: https://doi.org/10.1007/s43681-026-01356-0

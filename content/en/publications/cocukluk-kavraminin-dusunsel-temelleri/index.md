@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-22
+lastmod: 2026-12-26
 description: "There have been children in every age, but what was understood by childhood changed from one age to the next. This textbook chapter, written for university…"
 translationKey: yayin-cocukluk-kavraminin-dusunsel-temelleri
 title: "Çocukluk Kavramının Düşünsel Temelleri"
@@ -14,7 +14,7 @@ tags:
   - "Book Chapter"
 featured: false
 apa: "Arıtürk, M. H. (2020). Çocukluk kavramının düşünsel temelleri [The intellectual foundations of the concept of childhood]. In L. Eraslan (Ed.), <i>Çocukluk sosyolojisi</i> (pp. 80–101). Anadolu Üniversitesi Yayınları."
-ld: "{\"@context\": \"https://schema.org\", \"@type\": \"Chapter\", \"name\": \"Çocukluk Kavramının Düşünsel Temelleri\", \"headline\": \"Çocukluk Kavramının Düşünsel Temelleri\", \"datePublished\": \"2020\", \"inLanguage\": \"tr\", \"alternateName\": \"The Intellectual Foundations of the Concept of Childhood\", \"pagination\": \"80–101\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460881\", \"author\": [{\"@type\": \"Person\", \"name\": \"Mete Han Arıtürk\"}], \"isPartOf\": {\"@type\": \"Book\", \"name\": \"Çocukluk Sosyolojisi\", \"isbn\": \"978-975-06-4124-4\", \"editor\": [{\"@type\": \"Person\", \"name\": \"L. Eraslan\"}], \"publisher\": {\"@type\": \"Organization\", \"name\": \"Anadolu Üniversitesi Yayınları\"}}}"
+ld: "{\"@context\": \"https://schema.org\", \"@type\": \"Chapter\", \"name\": \"Çocukluk Kavramının Düşünsel Temelleri\", \"headline\": \"Çocukluk Kavramının Düşünsel Temelleri\", \"datePublished\": \"2020\", \"inLanguage\": \"tr\", \"alternateName\": \"The Intellectual Foundations of the Concept of Childhood\", \"pagination\": \"80–101\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460881\", \"author\": [{\"@type\": \"Person\", \"@id\": \"https://metehanariturk.com/#mete\", \"name\": \"Mete Han Arıtürk\", \"url\": \"https://metehanariturk.com/en/\"}], \"isPartOf\": {\"@type\": \"Book\", \"name\": \"Çocukluk Sosyolojisi\", \"isbn\": \"978-975-06-4124-4\", \"editor\": [{\"@type\": \"Person\", \"name\": \"L. Eraslan\"}], \"publisher\": {\"@type\": \"Organization\", \"name\": \"Anadolu Üniversitesi Yayınları\"}}}"
 en_title: "The Intellectual Foundations of the Concept of Childhood"
 seo:
   title: "The Intellectual Foundations of the Concept of Childhood | {brand}"

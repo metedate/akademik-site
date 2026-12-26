@@ -3,6 +3,7 @@ lastmod: 2026-12-26
 show_date: false
 reading_time: false
 share: false
+seo: {"title": "Yayınlarına Gelen Atıflar | {brand}"}
 description: "Mete Han Arıtürk'ün yayınlarına gelen atıflar, yıllara göre APA 7 biçiminde listelenmiş tam liste."
 translationKey: atiflar
 title: "Atıflar"

@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-22
+lastmod: 2026-12-26
 description: "How human potential is imprisoned in contemporary capitalism is a central question for every social theory that claims to be critical. It can be made…"
 translationKey: yayin-teknoloji-caginda-rasyonalite
 title: "Teknoloji Çağında Rasyonalite, Deneyim ve Bilgi: Sorunlar & Eleştiriler"
@@ -16,7 +16,7 @@ tags:
   - "Article"
 featured: false
 apa: "Gülenç, K., & Arıtürk, M. H. (2014). Teknoloji çağında rasyonalite, deneyim ve bilgi: Sorunlar & eleştiriler [Rationality, experience and knowledge in the age of technology: Problems & criticisms]. <i>Kaygı. Uludağ Üniversitesi Fen-Edebiyat Fakültesi Felsefe Dergisi</i>, (22), 113–131. https://doi.org/10.20981/kuufefd.66507"
-ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"Teknoloji Çağında Rasyonalite, Deneyim ve Bilgi: Sorunlar & Eleştiriler\", \"headline\": \"Teknoloji Çağında Rasyonalite, Deneyim ve Bilgi: Sorunlar & Eleştiriler\", \"datePublished\": \"2014\", \"inLanguage\": \"tr\", \"alternateName\": \"Rationality, Experience and Knowledge in the Age of Technology: Problems & Criticisms\", \"pagination\": \"113–131\", \"sameAs\": \"https://doi.org/10.20981/kuufefd.66507\", \"author\": [{\"@type\": \"Person\", \"name\": \"Kurtul Gülenç\"}, {\"@type\": \"Person\", \"name\": \"Mete Han Arıtürk\"}], \"isPartOf\": {\"@type\": \"PublicationIssue\", \"issueNumber\": \"22\", \"isPartOf\": {\"@type\": \"Periodical\", \"name\": \"Kaygı. Uludağ Üniversitesi Fen-Edebiyat Fakültesi Felsefe Dergisi\"}}}"
+ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"Teknoloji Çağında Rasyonalite, Deneyim ve Bilgi: Sorunlar & Eleştiriler\", \"headline\": \"Teknoloji Çağında Rasyonalite, Deneyim ve Bilgi: Sorunlar & Eleştiriler\", \"datePublished\": \"2014\", \"inLanguage\": \"tr\", \"alternateName\": \"Rationality, Experience and Knowledge in the Age of Technology: Problems & Criticisms\", \"pagination\": \"113–131\", \"sameAs\": \"https://doi.org/10.20981/kuufefd.66507\", \"author\": [{\"@type\": \"Person\", \"name\": \"Kurtul Gülenç\"}, {\"@type\": \"Person\", \"@id\": \"https://metehanariturk.com/#mete\", \"name\": \"Mete Han Arıtürk\", \"url\": \"https://metehanariturk.com/en/\"}], \"isPartOf\": {\"@type\": \"PublicationIssue\", \"issueNumber\": \"22\", \"isPartOf\": {\"@type\": \"Periodical\", \"name\": \"Kaygı. Uludağ Üniversitesi Fen-Edebiyat Fakültesi Felsefe Dergisi\"}}}"
 en_title: "Rationality, Experience and Knowledge in the Age of Technology: Problems & Criticisms"
 seo:
   title: "Rationality, Experience and Knowledge in the Age of Technology: Problems & Criticisms | {brand}"

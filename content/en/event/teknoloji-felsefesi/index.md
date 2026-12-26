@@ -1,6 +1,8 @@
 ---
-lastmod: 2026-12-22
+lastmod: 2026-12-26
 title: "Philosophy of Technology: Basic Problems and Debates"
+seo:
+  title: "Philosophy of Technology: Basic Problems and Debates (Talk, 2022) | {brand}"
 description: "Thinking about technology goes back to the concept of technē in Democritus, Plato and Aristotle, but the philosophy of technology became a separate field in…"
 translationKey: etkinlik-teknoloji-felsefesi
 type: etkinlik

@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-22
+lastmod: 2026-12-26
 description: "Jean-Jacques Rousseau’nun özgürlük, politika ve sanat arasındaki ilişkiye dair görüşleri, Aydınlanma düşüncesi içinde özgün ve görünüşte çelişkili bir…"
 translationKey: yayin-rousseau-ozgurlugun-boyutlari
 title: "Jean-Jacques Rousseau'da Özgürlüğün Politik ve Estetik Boyutları"
@@ -22,7 +22,7 @@ scholar:
   - ["citation_publisher", "Mantık Derneği Yayınları"]
   - ["citation_firstpage", "23"]
   - ["citation_pdf_url", "https://metehanariturk.com/yayinlar/rousseau-ozgurlugun-boyutlari/rousseau-ozgurlugun-boyutlari.pdf"]
-ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"Jean-Jacques Rousseau'da Özgürlüğün Politik ve Estetik Boyutları\", \"headline\": \"Jean-Jacques Rousseau'da Özgürlüğün Politik ve Estetik Boyutları\", \"datePublished\": \"2025\", \"inLanguage\": \"tr\", \"alternateName\": \"The Political and Aesthetic Dimensions of Freedom in Jean-Jacques Rousseau\", \"pagination\": \"23\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460923\", \"author\": [{\"@type\": \"Person\", \"name\": \"Mete Han Arıtürk\"}], \"isPartOf\": {\"@type\": \"Book\", \"name\": \"11. Çağdaş Siyaset Felsefesi Sempozyumu\", \"publisher\": {\"@type\": \"Organization\", \"name\": \"Mantık Derneği Yayınları\"}}}"
+ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"Jean-Jacques Rousseau'da Özgürlüğün Politik ve Estetik Boyutları\", \"headline\": \"Jean-Jacques Rousseau'da Özgürlüğün Politik ve Estetik Boyutları\", \"datePublished\": \"2025\", \"inLanguage\": \"tr\", \"alternateName\": \"The Political and Aesthetic Dimensions of Freedom in Jean-Jacques Rousseau\", \"pagination\": \"23\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460923\", \"author\": [{\"@type\": \"Person\", \"@id\": \"https://metehanariturk.com/#mete\", \"name\": \"Mete Han Arıtürk\", \"url\": \"https://metehanariturk.com/\"}], \"isPartOf\": {\"@type\": \"Book\", \"name\": \"11. Çağdaş Siyaset Felsefesi Sempozyumu\", \"publisher\": {\"@type\": \"Organization\", \"name\": \"Mantık Derneği Yayınları\"}}}"
 links:
   - type: doi
     url: https://doi.org/10.5281/zenodo.25460923

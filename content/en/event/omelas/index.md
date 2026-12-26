@@ -1,6 +1,8 @@
 ---
-lastmod: 2026-12-22
+lastmod: 2026-12-26
 title: "Thinking with a Tale: The Ones Who Walk Away from Omelas"
+seo:
+  title: "Thinking with a Tale: The Ones Who Walk Away from Omelas (Talk, 2014) | {brand}"
 description: "In Ursula K. Le Guin's story, Omelas is a happy city, but its happiness depends on the suffering of a single child in a dark room. Everyone who lives in the…"
 translationKey: etkinlik-omelas
 type: etkinlik

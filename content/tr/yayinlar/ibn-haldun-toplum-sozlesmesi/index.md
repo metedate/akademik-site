@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-22
+lastmod: 2026-12-26
 description: "İbn Haldun’un politik vizyonu Hobbes ve Locke’un toplum sözleşmesi kuramlarıyla karşılaştırıldığında ne görülür? Bölüm bu soruyu Jaan Islam’ın 2016 tarihli…"
 translationKey: yayin-ibn-haldun-toplum-sozlesmesi
 title: "İbn Haldun'un Politik Vizyonunu Toplum Sözleşmesi Kuramıyla Düşünmek"
@@ -23,7 +23,7 @@ scholar:
   - ["citation_firstpage", "249"]
   - ["citation_lastpage", "259"]
   - ["citation_pdf_url", "https://metehanariturk.com/yayinlar/ibn-haldun-toplum-sozlesmesi/ibn-haldun-toplum-sozlesmesi.pdf"]
-ld: "{\"@context\": \"https://schema.org\", \"@type\": \"Chapter\", \"name\": \"İbn Haldun'un Politik Vizyonunu Toplum Sözleşmesi Kuramıyla Düşünmek\", \"headline\": \"İbn Haldun'un Politik Vizyonunu Toplum Sözleşmesi Kuramıyla Düşünmek\", \"datePublished\": \"2023\", \"inLanguage\": \"tr\", \"alternateName\": \"Thinking Ibn Khaldun's Political Vision through Social Contract Theory\", \"pagination\": \"249–259\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460885\", \"author\": [{\"@type\": \"Person\", \"name\": \"Mete Han Arıtürk\"}], \"isPartOf\": {\"@type\": \"Book\", \"name\": \"İbn Haldun'un Düşünce Dünyası Üzerine İncelemeler\", \"isbn\": \"978-625-439-429-4\", \"editor\": [{\"@type\": \"Person\", \"name\": \"C. A. Cengiz\"}, {\"@type\": \"Person\", \"name\": \"T. T. Gözütok\"}], \"publisher\": {\"@type\": \"Organization\", \"name\": \"Nobel Akademik Yayıncılık\"}}}"
+ld: "{\"@context\": \"https://schema.org\", \"@type\": \"Chapter\", \"name\": \"İbn Haldun'un Politik Vizyonunu Toplum Sözleşmesi Kuramıyla Düşünmek\", \"headline\": \"İbn Haldun'un Politik Vizyonunu Toplum Sözleşmesi Kuramıyla Düşünmek\", \"datePublished\": \"2023\", \"inLanguage\": \"tr\", \"alternateName\": \"Thinking Ibn Khaldun's Political Vision through Social Contract Theory\", \"pagination\": \"249–259\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460885\", \"author\": [{\"@type\": \"Person\", \"@id\": \"https://metehanariturk.com/#mete\", \"name\": \"Mete Han Arıtürk\", \"url\": \"https://metehanariturk.com/\"}], \"isPartOf\": {\"@type\": \"Book\", \"name\": \"İbn Haldun'un Düşünce Dünyası Üzerine İncelemeler\", \"isbn\": \"978-625-439-429-4\", \"editor\": [{\"@type\": \"Person\", \"name\": \"C. A. Cengiz\"}, {\"@type\": \"Person\", \"name\": \"T. T. Gözütok\"}], \"publisher\": {\"@type\": \"Organization\", \"name\": \"Nobel Akademik Yayıncılık\"}}}"
 links:
   - type: site
     url: "https://kasif.mkutup.gov.tr/SonucDetay.aspx?MakId=2687188&MatTip=1639"

@@ -1,6 +1,8 @@
 ---
 lastmod: 2026-12-26
 title: "Çalışma Odalarım"
+seo: {"title": "Çalışma Odalarım: Dokuz Eylül’den Afyon’a, Dört Oda | {brand}"}
+yayin: "2026-12-27"
 type: "ayrac"
 show_date: false
 reading_time: false

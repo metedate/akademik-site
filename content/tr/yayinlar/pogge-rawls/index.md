@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-22
+lastmod: 2026-12-26
 description: "John Rawls’un öğrencisi Thomas Pogge, hocasının adalet kuramını küresel ölçekte yeniden düşünen filozoflardan biridir. Bölüm önce Rawls’un kuramını Bir…"
 translationKey: yayin-pogge-rawls
 title: "Pogge'nin Rawls'u: Adaletin İzinde"
@@ -25,7 +25,7 @@ scholar:
   - ["citation_firstpage", "295"]
   - ["citation_lastpage", "313"]
   - ["citation_pdf_url", "https://metehanariturk.com/yayinlar/pogge-rawls/pogge-rawls.pdf"]
-ld: "{\"@context\": \"https://schema.org\", \"@type\": \"Chapter\", \"name\": \"Pogge'nin Rawls'u: Adaletin İzinde\", \"headline\": \"Pogge'nin Rawls'u: Adaletin İzinde\", \"datePublished\": \"2023\", \"inLanguage\": \"tr\", \"alternateName\": \"Pogge's Rawls: On the Trail of Justice\", \"pagination\": \"295–313\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460877\", \"author\": [{\"@type\": \"Person\", \"name\": \"Mete Han Arıtürk\"}, {\"@type\": \"Person\", \"name\": \"Kurtul Gülenç\"}], \"isPartOf\": {\"@type\": \"Book\", \"name\": \"Filozofların Filozofları\", \"isbn\": \"978-625-8393-54-5\", \"editor\": [{\"@type\": \"Person\", \"name\": \"E. Yolsal Murteza\"}], \"publisher\": {\"@type\": \"Organization\", \"name\": \"Pinhan Yayıncılık\"}}}"
+ld: "{\"@context\": \"https://schema.org\", \"@type\": \"Chapter\", \"name\": \"Pogge'nin Rawls'u: Adaletin İzinde\", \"headline\": \"Pogge'nin Rawls'u: Adaletin İzinde\", \"datePublished\": \"2023\", \"inLanguage\": \"tr\", \"alternateName\": \"Pogge's Rawls: On the Trail of Justice\", \"pagination\": \"295–313\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460877\", \"author\": [{\"@type\": \"Person\", \"@id\": \"https://metehanariturk.com/#mete\", \"name\": \"Mete Han Arıtürk\", \"url\": \"https://metehanariturk.com/\"}, {\"@type\": \"Person\", \"name\": \"Kurtul Gülenç\"}], \"isPartOf\": {\"@type\": \"Book\", \"name\": \"Filozofların Filozofları\", \"isbn\": \"978-625-8393-54-5\", \"editor\": [{\"@type\": \"Person\", \"name\": \"E. Yolsal Murteza\"}], \"publisher\": {\"@type\": \"Organization\", \"name\": \"Pinhan Yayıncılık\"}}}"
 links:
   - type: site
     url: "https://kasif.mkutup.gov.tr/SonucDetay.aspx?MakId=2850476&MatTip=1639"

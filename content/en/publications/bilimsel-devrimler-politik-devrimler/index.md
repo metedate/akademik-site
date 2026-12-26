@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-22
+lastmod: 2026-12-26
 description: "This paper aims to present a philosophical discussion on the roots and intersections of scientific and political change. In this context, the concept of…"
 translationKey: yayin-bilimsel-devrimler-politik-devrimler
 title: "Bilimsel Devrimleri Politik Devrimlerin Gölgesinde Yeniden Düşünmek"
@@ -14,7 +14,7 @@ tags:
   - "Conference Paper"
 featured: false
 apa: "Arıtürk, M. H. (2025). Bilimsel devrimleri politik devrimlerin gölgesinde yeniden düşünmek [Rethinking scientific revolutions in the shadow of political revolutions]. In <i>Efes International Scientific Research and Innovation Congress-III</i> (pp. 558–559). Liberty Publishing House."
-ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"Bilimsel Devrimleri Politik Devrimlerin Gölgesinde Yeniden Düşünmek\", \"headline\": \"Bilimsel Devrimleri Politik Devrimlerin Gölgesinde Yeniden Düşünmek\", \"datePublished\": \"2025\", \"inLanguage\": \"tr\", \"alternateName\": \"Rethinking Scientific Revolutions in the Shadow of Political Revolutions\", \"pagination\": \"558–559\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460927\", \"author\": [{\"@type\": \"Person\", \"name\": \"Mete Han Arıtürk\"}], \"isPartOf\": {\"@type\": \"Book\", \"name\": \"Efes International Scientific Research and Innovation Congress-III\", \"publisher\": {\"@type\": \"Organization\", \"name\": \"Liberty Publishing House\"}}}"
+ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"Bilimsel Devrimleri Politik Devrimlerin Gölgesinde Yeniden Düşünmek\", \"headline\": \"Bilimsel Devrimleri Politik Devrimlerin Gölgesinde Yeniden Düşünmek\", \"datePublished\": \"2025\", \"inLanguage\": \"tr\", \"alternateName\": \"Rethinking Scientific Revolutions in the Shadow of Political Revolutions\", \"pagination\": \"558–559\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460927\", \"author\": [{\"@type\": \"Person\", \"@id\": \"https://metehanariturk.com/#mete\", \"name\": \"Mete Han Arıtürk\", \"url\": \"https://metehanariturk.com/en/\"}], \"isPartOf\": {\"@type\": \"Book\", \"name\": \"Efes International Scientific Research and Innovation Congress-III\", \"publisher\": {\"@type\": \"Organization\", \"name\": \"Liberty Publishing House\"}}}"
 en_title: "Rethinking Scientific Revolutions in the Shadow of Political Revolutions"
 seo:
   title: "Rethinking Scientific Revolutions in the Shadow of Political Revolutions | {brand}"

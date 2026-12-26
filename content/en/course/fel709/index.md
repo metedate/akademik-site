@@ -1,6 +1,7 @@
 ---
-lastmod: 2026-12-22
+lastmod: 2026-12-26
 title: "Scientific Research Methods and Publication Ethics"
+seo: {title: "FEL709 Scientific Research Methods and Publication Ethics | {brand}"}
 description: "FEL709 Scientific Research Methods and Publication Ethics: syllabus, readings and lecture notes for the course taught by Mete Han Arıtürk at Afyon Kocatepe University."
 translationKey: ders-fel709
 url: /en/courses/fel709/

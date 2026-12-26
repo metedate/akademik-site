@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-22
+lastmod: 2026-12-26
 description: "Çocuk her çağda vardı ama çocukluktan ne anlaşıldığı çağdan çağa değişti. Üniversite öğrencileri için yazılan bu ders kitabı bölümü, çocukluk kavramının…"
 translationKey: yayin-cocukluk-kavraminin-dusunsel-temelleri
 title: "Çocukluk Kavramının Düşünsel Temelleri"
@@ -23,7 +23,7 @@ scholar:
   - ["citation_firstpage", "80"]
   - ["citation_lastpage", "101"]
   - ["citation_pdf_url", "https://metehanariturk.com/yayinlar/cocukluk-kavraminin-dusunsel-temelleri/cocukluk-kavraminin-dusunsel-temelleri.pdf"]
-ld: "{\"@context\": \"https://schema.org\", \"@type\": \"Chapter\", \"name\": \"Çocukluk Kavramının Düşünsel Temelleri\", \"headline\": \"Çocukluk Kavramının Düşünsel Temelleri\", \"datePublished\": \"2020\", \"inLanguage\": \"tr\", \"alternateName\": \"The Intellectual Foundations of the Concept of Childhood\", \"pagination\": \"80–101\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460881\", \"author\": [{\"@type\": \"Person\", \"name\": \"Mete Han Arıtürk\"}], \"isPartOf\": {\"@type\": \"Book\", \"name\": \"Çocukluk Sosyolojisi\", \"isbn\": \"978-975-06-4124-4\", \"editor\": [{\"@type\": \"Person\", \"name\": \"L. Eraslan\"}], \"publisher\": {\"@type\": \"Organization\", \"name\": \"Anadolu Üniversitesi Yayınları\"}}}"
+ld: "{\"@context\": \"https://schema.org\", \"@type\": \"Chapter\", \"name\": \"Çocukluk Kavramının Düşünsel Temelleri\", \"headline\": \"Çocukluk Kavramının Düşünsel Temelleri\", \"datePublished\": \"2020\", \"inLanguage\": \"tr\", \"alternateName\": \"The Intellectual Foundations of the Concept of Childhood\", \"pagination\": \"80–101\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460881\", \"author\": [{\"@type\": \"Person\", \"@id\": \"https://metehanariturk.com/#mete\", \"name\": \"Mete Han Arıtürk\", \"url\": \"https://metehanariturk.com/\"}], \"isPartOf\": {\"@type\": \"Book\", \"name\": \"Çocukluk Sosyolojisi\", \"isbn\": \"978-975-06-4124-4\", \"editor\": [{\"@type\": \"Person\", \"name\": \"L. Eraslan\"}], \"publisher\": {\"@type\": \"Organization\", \"name\": \"Anadolu Üniversitesi Yayınları\"}}}"
 links:
   - type: site
     url: "https://bookcites.com/books/wlihGKABAtLz9tQ7nWBu/%C3%A7ocukluk-sosyolojisi"

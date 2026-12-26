@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-22
+lastmod: 2026-12-26
 description: "Edebiyatın Felsefi Yüzleri (The Philosophical Faces of Literature) is a collection of nineteen chapters on the relationship between philosophy and…"
 translationKey: yayin-edebiyatin-felsefi-yuzleri
 title: "Edebiyatın Felsefi Yüzleri"
@@ -13,7 +13,7 @@ tags:
   - "Edited Volume"
 featured: false
 apa: "Cengiz, E., & Arıtürk, M. H. (Eds.). (2022). <i>Edebiyatın felsefi yüzleri</i> [The philosophical faces of literature]. Nobel Akademik Yayıncılık."
-ld: "{\"@context\": \"https://schema.org\", \"@type\": \"Book\", \"name\": \"Edebiyatın Felsefi Yüzleri\", \"headline\": \"Edebiyatın Felsefi Yüzleri\", \"datePublished\": \"2022\", \"inLanguage\": \"tr\", \"alternateName\": \"The Philosophical Faces of Literature\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460935\", \"editor\": [{\"@type\": \"Person\", \"name\": \"Emine Cengiz\"}, {\"@type\": \"Person\", \"name\": \"Mete Han Arıtürk\"}], \"publisher\": {\"@type\": \"Organization\", \"name\": \"Nobel Akademik Yayıncılık\"}, \"isbn\": \"978-625-427-728-3\"}"
+ld: "{\"@context\": \"https://schema.org\", \"@type\": \"Book\", \"name\": \"Edebiyatın Felsefi Yüzleri\", \"headline\": \"Edebiyatın Felsefi Yüzleri\", \"datePublished\": \"2022\", \"inLanguage\": \"tr\", \"alternateName\": \"The Philosophical Faces of Literature\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460935\", \"editor\": [{\"@type\": \"Person\", \"name\": \"Emine Cengiz\"}, {\"@type\": \"Person\", \"@id\": \"https://metehanariturk.com/#mete\", \"name\": \"Mete Han Arıtürk\", \"url\": \"https://metehanariturk.com/en/\"}], \"publisher\": {\"@type\": \"Organization\", \"name\": \"Nobel Akademik Yayıncılık\"}, \"isbn\": \"978-625-427-728-3\"}"
 en_title: "The Philosophical Faces of Literature"
 seo:
   title: "The Philosophical Faces of Literature | {brand}"

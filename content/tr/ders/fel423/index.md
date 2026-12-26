@@ -1,6 +1,7 @@
 ---
-lastmod: 2026-12-22
+lastmod: 2026-12-26
 title: "Teknoloji ve Felsefe"
+seo: {title: "FEL423 Teknoloji ve Felsefe | {brand}"}
 description: "FEL423 (SD417) Teknoloji ve Felsefe: Afyon Kocatepe Üniversitesi Felsefe Bölümü'nde Mete Han Arıtürk'ün verdiği dersin izlencesi, kaynakları ve ders notları."
 translationKey: ders-fel423
 url: /dersler/fel423/

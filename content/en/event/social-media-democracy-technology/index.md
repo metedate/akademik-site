@@ -1,6 +1,8 @@
 ---
-lastmod: 2026-12-22
+lastmod: 2026-12-26
 title: "Social Media in the Context of the Relationship between Democracy and Technology"
+seo:
+  title: "Social Media in the Context of the Relationship between Democracy and Technology (Talk, 2022) | {brand}"
 description: "Is technology compatible with freedom? According to Heidegger, enframing, which makes human beings the masters of the earth, belongs to the essence of modern…"
 translationKey: etkinlik-social-media-democracy-technology
 type: etkinlik

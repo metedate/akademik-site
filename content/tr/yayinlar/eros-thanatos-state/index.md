@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-22
+lastmod: 2026-12-26
 description: "Freud’un Uygarlığın Huzursuzluğu’nda ileri sürdüğü temel tez, siyaset felsefesi ve psikanalitik kuram açısından yeniden okunabilir. Freud’a göre bireyin…"
 translationKey: yayin-eros-thanatos-state
 title: "Eros, Thanatos, and the State: The Inevitable Tragedy of Political Life"
@@ -14,7 +14,7 @@ tags:
   - "Bildiri"
 featured: false
 apa: "Arıtürk, M. H. (2025). Eros, Thanatos, and the state: The inevitable tragedy of political life. <i>16th International Başkent Congress on Social, Humanities, Administrative, and Educational Sciences</i> içinde (ss. 79–80). BZT Turan Publishing House."
-ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"Eros, Thanatos, and the State: The Inevitable Tragedy of Political Life\", \"headline\": \"Eros, Thanatos, and the State: The Inevitable Tragedy of Political Life\", \"datePublished\": \"2025\", \"inLanguage\": \"en\", \"pagination\": \"79–80\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460919\", \"author\": [{\"@type\": \"Person\", \"name\": \"Mete Han Arıtürk\"}], \"isPartOf\": {\"@type\": \"Book\", \"name\": \"16th International Başkent Congress on Social, Humanities, Administrative, and Educational Sciences\", \"publisher\": {\"@type\": \"Organization\", \"name\": \"BZT Turan Publishing House\"}}}"
+ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"Eros, Thanatos, and the State: The Inevitable Tragedy of Political Life\", \"headline\": \"Eros, Thanatos, and the State: The Inevitable Tragedy of Political Life\", \"datePublished\": \"2025\", \"inLanguage\": \"en\", \"pagination\": \"79–80\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460919\", \"author\": [{\"@type\": \"Person\", \"@id\": \"https://metehanariturk.com/#mete\", \"name\": \"Mete Han Arıtürk\", \"url\": \"https://metehanariturk.com/\"}], \"isPartOf\": {\"@type\": \"Book\", \"name\": \"16th International Başkent Congress on Social, Humanities, Administrative, and Educational Sciences\", \"publisher\": {\"@type\": \"Organization\", \"name\": \"BZT Turan Publishing House\"}}}"
 links:
   - type: doi
     url: https://doi.org/10.5281/zenodo.25460919

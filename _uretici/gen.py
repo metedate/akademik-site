@@ -121,7 +121,8 @@ EK = {"klu-ansiklopedi-maddeleri": [
 CEVIRMEN = {"neden-dusunmeliyiz": ["N. P. Boyacı", "Kurtul Gülenç", "Mete Han Arıtürk"], "iklim-krizindeki-etik-guclukler": ["Mete Han Arıtürk"]}
 def ld(p, lang, d):
     """schema.org kaydı: makale ScholarlyArticle, bölüm Chapter, kitap Book, tez Thesis, dergi görevi Periodical."""
-    kisi = lambda a: {"@type": "Person", "name": "Mete Han Arıtürk" if a == ME else a}
+    kisi = lambda a: ({"@type": "Person", "@id": "https://metehanariturk.com/#mete", "name": "Mete Han Arıtürk", "url": "https://metehanariturk.com/" + ("" if lang == "tr" else "en/")}
+                      if a == ME else {"@type": "Person", "name": a})
     c, tr = p["cat"], own(p) == "tr"
     baslik = p.get("title") or p.get("title_" + lang)
     x = {"@context": "https://schema.org", "@type": {"makale": "ScholarlyArticle", "bolum": "Chapter", "bildiri": "ScholarlyArticle", "tez": "Thesis"}.get(c, "Book"),
@@ -194,6 +195,8 @@ def pub_page(p, lang):
     scholar_yaml += "ld: " + q(json.dumps(ld(p, lang, d), ensure_ascii=False)) + "\n"
     if lang == "en" and p.get("en_title"):  # İngilizce sayfada Türkçe eserin İngilizce adı (başlığın altında ve listelerde)
         scholar_yaml += f"en_title: {q(p['en_title'])}\nseo:\n  title: {q(p['en_title'] + ' | {brand}')}\n"
+    elif p.get("ozet"):  # aynı adlı makaleyle arama sonuçlarında karışmasın
+        scholar_yaml += f"seo:\n  title: {q(title + (' (Özet Bildiri, ' if lang == 'tr' else ' (Conference Abstract, ') + p['date'][:4] + ') | {brand}')}\n"
     body = []
     oz = OZ.get(p["slug"])
     if oz:

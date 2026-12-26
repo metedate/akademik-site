@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-22
+lastmod: 2026-12-26
 description: "Bu çalışma, Herbert Marcuse’nin “Kültürün Olumlayıcı Karakteri” makalesindeki kuramsal çerçeveyi temel alarak, burjuva kültürünün faşist sanat anlayışına…"
 translationKey: yayin-marcuse-mefisto
 title: "Burjuva Kültürü ve Faşist Sanatın Eleştirisi: Herbert Marcuse'de Kültürün Olumlayıcı Karakteri ve Istvan Szabo'nun Mefisto'su"
@@ -26,7 +26,7 @@ scholar:
   - ["citation_lastpage", "230"]
   - ["citation_doi", "10.31122/sinefilozofi.1758306"]
   - ["citation_pdf_url", "https://metehanariturk.com/yayinlar/marcuse-mefisto/marcuse-mefisto.pdf"]
-ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"Burjuva Kültürü ve Faşist Sanatın Eleştirisi: Herbert Marcuse'de Kültürün Olumlayıcı Karakteri ve Istvan Szabo'nun Mefisto'su\", \"headline\": \"Burjuva Kültürü ve Faşist Sanatın Eleştirisi: Herbert Marcuse'de Kültürün Olumlayıcı Karakteri ve Istvan Szabo'nun Mefisto'su\", \"datePublished\": \"2025\", \"inLanguage\": \"tr\", \"alternateName\": \"Bourgeois Culture and Fascist Art Criticism: The Affirmative Character of Culture in Herbert Marcuse and István Szabó's Mephisto\", \"pagination\": \"210–230\", \"sameAs\": \"https://doi.org/10.31122/sinefilozofi.1758306\", \"author\": [{\"@type\": \"Person\", \"name\": \"Mehmet Büyüktuncay\"}, {\"@type\": \"Person\", \"name\": \"Mete Han Arıtürk\"}], \"isPartOf\": {\"@type\": \"PublicationIssue\", \"issueNumber\": \"2025 10. Yıl Özel Sayısı\", \"isPartOf\": {\"@type\": \"Periodical\", \"name\": \"SineFilozofi\"}}}"
+ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"Burjuva Kültürü ve Faşist Sanatın Eleştirisi: Herbert Marcuse'de Kültürün Olumlayıcı Karakteri ve Istvan Szabo'nun Mefisto'su\", \"headline\": \"Burjuva Kültürü ve Faşist Sanatın Eleştirisi: Herbert Marcuse'de Kültürün Olumlayıcı Karakteri ve Istvan Szabo'nun Mefisto'su\", \"datePublished\": \"2025\", \"inLanguage\": \"tr\", \"alternateName\": \"Bourgeois Culture and Fascist Art Criticism: The Affirmative Character of Culture in Herbert Marcuse and István Szabó's Mephisto\", \"pagination\": \"210–230\", \"sameAs\": \"https://doi.org/10.31122/sinefilozofi.1758306\", \"author\": [{\"@type\": \"Person\", \"name\": \"Mehmet Büyüktuncay\"}, {\"@type\": \"Person\", \"@id\": \"https://metehanariturk.com/#mete\", \"name\": \"Mete Han Arıtürk\", \"url\": \"https://metehanariturk.com/\"}], \"isPartOf\": {\"@type\": \"PublicationIssue\", \"issueNumber\": \"2025 10. Yıl Özel Sayısı\", \"isPartOf\": {\"@type\": \"Periodical\", \"name\": \"SineFilozofi\"}}}"
 links:
   - type: doi
     url: https://doi.org/10.31122/sinefilozofi.1758306

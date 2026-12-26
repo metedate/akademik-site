@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-22
+lastmod: 2026-12-26
 description: "Geçmişte olduğu gibi günümüzde de tanınma hususunda, özellikle politika alanında, tartışmalar önem ve önceliğini artırarak sürmektedir. Tanınma kuramı…"
 translationKey: yayin-honneth-taninma-kavrami-2018
 title: "Axel Honneth'in Toplum ve Politika Felsefesinde Tanınma Kavramı"
@@ -23,7 +23,7 @@ scholar:
   - ["citation_firstpage", "17"]
   - ["citation_lastpage", "18"]
   - ["citation_pdf_url", "https://metehanariturk.com/yayinlar/honneth-taninma-kavrami-2018/honneth-taninma-kavrami-2018.pdf"]
-ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"Axel Honneth'in Toplum ve Politika Felsefesinde Tanınma Kavramı\", \"headline\": \"Axel Honneth'in Toplum ve Politika Felsefesinde Tanınma Kavramı\", \"datePublished\": \"2018\", \"inLanguage\": \"tr\", \"alternateName\": \"The Concept of Recognition in Axel Honneth's Social and Political Philosophy\", \"pagination\": \"17–18\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460913\", \"author\": [{\"@type\": \"Person\", \"name\": \"Mete Han Arıtürk\"}], \"isPartOf\": {\"@type\": \"Book\", \"name\": \"2. Ulusal Çağdaş Siyaset Felsefesi Sempozyumu, MSGSÜ\", \"publisher\": {\"@type\": \"Organization\", \"name\": \"Toplum ve Siyaset Felsefesi Derneği\"}}}"
+ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"Axel Honneth'in Toplum ve Politika Felsefesinde Tanınma Kavramı\", \"headline\": \"Axel Honneth'in Toplum ve Politika Felsefesinde Tanınma Kavramı\", \"datePublished\": \"2018\", \"inLanguage\": \"tr\", \"alternateName\": \"The Concept of Recognition in Axel Honneth's Social and Political Philosophy\", \"pagination\": \"17–18\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460913\", \"author\": [{\"@type\": \"Person\", \"@id\": \"https://metehanariturk.com/#mete\", \"name\": \"Mete Han Arıtürk\", \"url\": \"https://metehanariturk.com/\"}], \"isPartOf\": {\"@type\": \"Book\", \"name\": \"2. Ulusal Çağdaş Siyaset Felsefesi Sempozyumu, MSGSÜ\", \"publisher\": {\"@type\": \"Organization\", \"name\": \"Toplum ve Siyaset Felsefesi Derneği\"}}}"
 links:
   - type: doi
     url: https://doi.org/10.5281/zenodo.25460913

@@ -2,7 +2,9 @@
       Ders ve Açık Arşiv sayfaları genel listede yoktur (list: local), kendi bölümlerinden eklenir. lastmod: sayfanın gerçekten değiştiği gün (_uretici/tarih.py). */ -}}
 {{ printf "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\"?>" | safeHTML }}
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+        xmlns:xhtml="http://www.w3.org/1999/xhtml"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+        xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   {{- range . }}
   {{- $sayfalar := where (where .Pages "Permalink" "!=" "") "Params.private" "ne" true }}
   {{- with .GetPage (cond (eq .Language.Lang "tr") "/ders" "/course") }}{{ $sayfalar = $sayfalar | append .RegularPages }}{{ end }}
@@ -17,6 +19,12 @@
     <xhtml:link rel="alternate" hreflang="{{ .Language.Lang }}" href="{{ .Permalink }}"/>
     {{- end }}
     {{- end }}
+    {{- /* Görsel ve video kayıtları: Google Görseller ve video sonuçları için */ -}}
+    {{- with partialCached "sayfa-gorsel.html" . .RelPermalink }}<image:image><image:loc>{{ .Permalink }}</image:loc></image:image>{{ end }}
+    {{- if and .IsPage .File }}{{ $s := . }}{{ range index (hugo.Data.video | default dict) (path.Base .File.Dir) }}{{ $v := . }}
+    {{- with resources.Get (printf "etkinlik/video/%s.%s.jpg" .kapak $s.Lang) }}
+    <video:video><video:thumbnail_loc>{{ .Permalink }}</video:thumbnail_loc><video:title>{{ $s.Title }}</video:title><video:description>{{ cond (eq $s.Lang "tr") $v.tr $v.en }}. {{ $s.Description }}</video:description><video:content_loc>{{ $v.dosya }}</video:content_loc><video:publication_date>{{ $v.yayin }}</video:publication_date></video:video>
+    {{- end }}{{ end }}{{ end }}
   </url>
   {{- end }}
   {{- end }}

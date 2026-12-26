@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-22
+lastmod: 2026-12-26
 description: "This study aims to clarify the complex and multi-layered relationship between the concepts of ‘political ontology’ and ‘new ontology’ within the context of…"
 translationKey: yayin-politics-of-being
 title: "The Politics of Being, the Being of Politics: A Critical Analysis of Political Ontology and New Ontologies of Becoming"
@@ -25,7 +25,7 @@ scholar:
   - ["citation_lastpage", "302"]
   - ["citation_doi", "10.53844/flsf.1730320"]
   - ["citation_pdf_url", "https://metehanariturk.com/en/publications/politics-of-being/politics-of-being.pdf"]
-ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"The Politics of Being, the Being of Politics: A Critical Analysis of Political Ontology and New Ontologies of Becoming\", \"headline\": \"The Politics of Being, the Being of Politics: A Critical Analysis of Political Ontology and New Ontologies of Becoming\", \"datePublished\": \"2025\", \"inLanguage\": \"en\", \"pagination\": \"281–302\", \"sameAs\": \"https://doi.org/10.53844/flsf.1730320\", \"author\": [{\"@type\": \"Person\", \"name\": \"Mete Han Arıtürk\"}], \"isPartOf\": {\"@type\": \"PublicationIssue\", \"issueNumber\": \"41\", \"isPartOf\": {\"@type\": \"Periodical\", \"name\": \"FLSF Felsefe ve Sosyal Bilimler Dergisi\"}}}"
+ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"The Politics of Being, the Being of Politics: A Critical Analysis of Political Ontology and New Ontologies of Becoming\", \"headline\": \"The Politics of Being, the Being of Politics: A Critical Analysis of Political Ontology and New Ontologies of Becoming\", \"datePublished\": \"2025\", \"inLanguage\": \"en\", \"pagination\": \"281–302\", \"sameAs\": \"https://doi.org/10.53844/flsf.1730320\", \"author\": [{\"@type\": \"Person\", \"@id\": \"https://metehanariturk.com/#mete\", \"name\": \"Mete Han Arıtürk\", \"url\": \"https://metehanariturk.com/en/\"}], \"isPartOf\": {\"@type\": \"PublicationIssue\", \"issueNumber\": \"41\", \"isPartOf\": {\"@type\": \"Periodical\", \"name\": \"FLSF Felsefe ve Sosyal Bilimler Dergisi\"}}}"
 links:
   - type: doi
     url: https://doi.org/10.53844/flsf.1730320

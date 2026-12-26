@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-22
+lastmod: 2026-12-26
 description: "Bu çalışma, Karl Marx’ın “Yahudi Sorunu Üzerine” adlı metnini, Bruno Bauer’e karşı geliştirdiği argümanları siyasal özgürleşmenin doğasındaki sınırların daha…"
 translationKey: yayin-bauer-marx-emancipation
 title: "From Bauer's Critique to Marx's Vision: Redefining Emancipation in \"On the Jewish Question\""
@@ -16,7 +16,7 @@ tags:
   - "Makale"
 featured: true
 apa: "Arıtürk, M. H. (2025). From Bauer's critique to Marx's vision: Redefining emancipation in \"On the Jewish Question\". <i>Beytulhikme An International Journal of Philosophy</i>, <i>15</i>(3), 1155–1174. https://doi.org/10.29228/beytulhikme.82307"
-ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"From Bauer's Critique to Marx's Vision: Redefining Emancipation in \\\"On the Jewish Question\\\"\", \"headline\": \"From Bauer's Critique to Marx's Vision: Redefining Emancipation in \\\"On the Jewish Question\\\"\", \"datePublished\": \"2025\", \"inLanguage\": \"en\", \"pagination\": \"1155–1174\", \"sameAs\": \"https://doi.org/10.29228/beytulhikme.82307\", \"author\": [{\"@type\": \"Person\", \"name\": \"Mete Han Arıtürk\"}], \"isPartOf\": {\"@type\": \"PublicationIssue\", \"issueNumber\": \"3\", \"isPartOf\": {\"@type\": \"PublicationVolume\", \"volumeNumber\": \"15\", \"isPartOf\": {\"@type\": \"Periodical\", \"name\": \"Beytulhikme An International Journal of Philosophy\"}}}}"
+ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"From Bauer's Critique to Marx's Vision: Redefining Emancipation in \\\"On the Jewish Question\\\"\", \"headline\": \"From Bauer's Critique to Marx's Vision: Redefining Emancipation in \\\"On the Jewish Question\\\"\", \"datePublished\": \"2025\", \"inLanguage\": \"en\", \"pagination\": \"1155–1174\", \"sameAs\": \"https://doi.org/10.29228/beytulhikme.82307\", \"author\": [{\"@type\": \"Person\", \"@id\": \"https://metehanariturk.com/#mete\", \"name\": \"Mete Han Arıtürk\", \"url\": \"https://metehanariturk.com/\"}], \"isPartOf\": {\"@type\": \"PublicationIssue\", \"issueNumber\": \"3\", \"isPartOf\": {\"@type\": \"PublicationVolume\", \"volumeNumber\": \"15\", \"isPartOf\": {\"@type\": \"Periodical\", \"name\": \"Beytulhikme An International Journal of Philosophy\"}}}}"
 links:
   - type: doi
     url: https://doi.org/10.29228/beytulhikme.82307

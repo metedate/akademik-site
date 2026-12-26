@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-22
+lastmod: 2026-12-26
 description: "Toplum Sözleşmesi teorisinin kökenlerindeki bazı fikirler Antik Çağ’a, özellikle Sofistlere ve Epikuros’a kadar takip edilebilir. Ancak teorinin tam…"
 translationKey: yayin-toplum-sozlesmesi-leviathan
 title: "Toplum Sözleşmesi Teorisinin Dünü ve Bugünü: Leviathan'dan Minimal Devlete Meşruiyet Arayışı"
@@ -22,7 +22,7 @@ scholar:
   - ["citation_publisher", "Academy Global Publishing House"]
   - ["citation_firstpage", "269"]
   - ["citation_pdf_url", "https://metehanariturk.com/yayinlar/toplum-sozlesmesi-leviathan/toplum-sozlesmesi-leviathan.pdf"]
-ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"Toplum Sözleşmesi Teorisinin Dünü ve Bugünü: Leviathan'dan Minimal Devlete Meşruiyet Arayışı\", \"headline\": \"Toplum Sözleşmesi Teorisinin Dünü ve Bugünü: Leviathan'dan Minimal Devlete Meşruiyet Arayışı\", \"datePublished\": \"2025\", \"inLanguage\": \"tr\", \"alternateName\": \"The Past and Present of Social Contract Theory: The Search for Legitimacy from Leviathan to the Minimal State\", \"pagination\": \"269\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460933\", \"author\": [{\"@type\": \"Person\", \"name\": \"Mete Han Arıtürk\"}], \"isPartOf\": {\"@type\": \"Book\", \"name\": \"Cumhuriyet 15. Uluslararası Sosyal Bilimler Kongresi\", \"publisher\": {\"@type\": \"Organization\", \"name\": \"Academy Global Publishing House\"}}}"
+ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"Toplum Sözleşmesi Teorisinin Dünü ve Bugünü: Leviathan'dan Minimal Devlete Meşruiyet Arayışı\", \"headline\": \"Toplum Sözleşmesi Teorisinin Dünü ve Bugünü: Leviathan'dan Minimal Devlete Meşruiyet Arayışı\", \"datePublished\": \"2025\", \"inLanguage\": \"tr\", \"alternateName\": \"The Past and Present of Social Contract Theory: The Search for Legitimacy from Leviathan to the Minimal State\", \"pagination\": \"269\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460933\", \"author\": [{\"@type\": \"Person\", \"@id\": \"https://metehanariturk.com/#mete\", \"name\": \"Mete Han Arıtürk\", \"url\": \"https://metehanariturk.com/\"}], \"isPartOf\": {\"@type\": \"Book\", \"name\": \"Cumhuriyet 15. Uluslararası Sosyal Bilimler Kongresi\", \"publisher\": {\"@type\": \"Organization\", \"name\": \"Academy Global Publishing House\"}}}"
 links:
   - type: doi
     url: https://doi.org/10.5281/zenodo.25460933

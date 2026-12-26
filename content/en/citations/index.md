@@ -3,6 +3,7 @@ lastmod: 2026-12-26
 show_date: false
 reading_time: false
 share: false
+seo: {"title": "Citations of Published Work | {brand}"}
 description: "Full list of works citing Mete Han Arıtürk's publications, arranged by year in APA 7 style."
 translationKey: atiflar
 title: "Citations"

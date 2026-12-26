@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-22
+lastmod: 2026-12-26
 description: "Bu makale, Jean-Jacques Rousseau’nun düşünce sisteminde sanat, özgürlük ve politika arasındaki karmaşık ve diyalektik ilişkiyi incelemektedir. Rousseau…"
 translationKey: yayin-rousseau-freedom-art
 title: "Political Freedom vs. Art: The Core Conflict in Rousseau's Social Theory"
@@ -15,7 +15,7 @@ tags:
   - "Makale"
 featured: false
 apa: "Arıtürk, M. H. (2025). Political freedom vs. art: The core conflict in Rousseau's social theory. <i>Kilikya Felsefe Dergisi</i>, (2), 358–373."
-ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"Political Freedom vs. Art: The Core Conflict in Rousseau's Social Theory\", \"headline\": \"Political Freedom vs. Art: The Core Conflict in Rousseau's Social Theory\", \"datePublished\": \"2025\", \"inLanguage\": \"en\", \"pagination\": \"358–373\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460855\", \"author\": [{\"@type\": \"Person\", \"name\": \"Mete Han Arıtürk\"}], \"isPartOf\": {\"@type\": \"PublicationIssue\", \"issueNumber\": \"2\", \"isPartOf\": {\"@type\": \"Periodical\", \"name\": \"Kilikya Felsefe Dergisi\"}}}"
+ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"Political Freedom vs. Art: The Core Conflict in Rousseau's Social Theory\", \"headline\": \"Political Freedom vs. Art: The Core Conflict in Rousseau's Social Theory\", \"datePublished\": \"2025\", \"inLanguage\": \"en\", \"pagination\": \"358–373\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460855\", \"author\": [{\"@type\": \"Person\", \"@id\": \"https://metehanariturk.com/#mete\", \"name\": \"Mete Han Arıtürk\", \"url\": \"https://metehanariturk.com/\"}], \"isPartOf\": {\"@type\": \"PublicationIssue\", \"issueNumber\": \"2\", \"isPartOf\": {\"@type\": \"Periodical\", \"name\": \"Kilikya Felsefe Dergisi\"}}}"
 links:
   - type: doi
     url: https://doi.org/10.5281/zenodo.25460855

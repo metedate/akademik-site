@@ -4,3 +4,11 @@
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: camera=(), microphone=(), geolocation=()
+https://akademik-site.pages.dev/*
+  X-Robots-Tag: noindex
+/yayinlar/*.pdf
+  Link: <https://metehanariturk.com/yayinlar/:splat.pdf>; rel="canonical"
+/en/publications/*.pdf
+  Link: <https://metehanariturk.com/en/publications/:splat.pdf>; rel="canonical"
+/acikarsiv/*.pdf
+  Link: <https://metehanariturk.com/acikarsiv/:splat.pdf>; rel="canonical"

@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-22
+lastmod: 2026-12-26
 description: "Nearly five hundred years have passed since the death of Niccolò Machiavelli, and the debate on his works has not died down. The chapter follows two…"
 translationKey: yayin-normatif-felsefeden-real-politige
 title: "Normatif Felsefeden Real-Politiğe: Machiavelli"
@@ -14,7 +14,7 @@ tags:
   - "Book Chapter"
 featured: false
 apa: "Arıtürk, M. H. (2020). Normatif felsefeden real-politiğe: Machiavelli [From normative philosophy to realpolitik: Machiavelli]. In K. Gülenç & K. Mutluer (Eds.), <i>Patikalar ve yollar: Felsefe araştırmaları I</i> (pp. 31–57). Sentez Yayıncılık."
-ld: "{\"@context\": \"https://schema.org\", \"@type\": \"Chapter\", \"name\": \"Normatif Felsefeden Real-Politiğe: Machiavelli\", \"headline\": \"Normatif Felsefeden Real-Politiğe: Machiavelli\", \"datePublished\": \"2020\", \"inLanguage\": \"tr\", \"alternateName\": \"From Normative Philosophy to Realpolitik: Machiavelli\", \"pagination\": \"31–57\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460889\", \"author\": [{\"@type\": \"Person\", \"name\": \"Mete Han Arıtürk\"}], \"isPartOf\": {\"@type\": \"Book\", \"name\": \"Patikalar ve Yollar: Felsefe Araştırmaları I\", \"isbn\": \"978-625-7906-09-8\", \"editor\": [{\"@type\": \"Person\", \"name\": \"K. Gülenç\"}, {\"@type\": \"Person\", \"name\": \"K. Mutluer\"}], \"publisher\": {\"@type\": \"Organization\", \"name\": \"Sentez Yayıncılık\"}}}"
+ld: "{\"@context\": \"https://schema.org\", \"@type\": \"Chapter\", \"name\": \"Normatif Felsefeden Real-Politiğe: Machiavelli\", \"headline\": \"Normatif Felsefeden Real-Politiğe: Machiavelli\", \"datePublished\": \"2020\", \"inLanguage\": \"tr\", \"alternateName\": \"From Normative Philosophy to Realpolitik: Machiavelli\", \"pagination\": \"31–57\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460889\", \"author\": [{\"@type\": \"Person\", \"@id\": \"https://metehanariturk.com/#mete\", \"name\": \"Mete Han Arıtürk\", \"url\": \"https://metehanariturk.com/en/\"}], \"isPartOf\": {\"@type\": \"Book\", \"name\": \"Patikalar ve Yollar: Felsefe Araştırmaları I\", \"isbn\": \"978-625-7906-09-8\", \"editor\": [{\"@type\": \"Person\", \"name\": \"K. Gülenç\"}, {\"@type\": \"Person\", \"name\": \"K. Mutluer\"}], \"publisher\": {\"@type\": \"Organization\", \"name\": \"Sentez Yayıncılık\"}}}"
 en_title: "From Normative Philosophy to Realpolitik: Machiavelli"
 seo:
   title: "From Normative Philosophy to Realpolitik: Machiavelli | {brand}"

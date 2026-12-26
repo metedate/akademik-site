@@ -203,7 +203,7 @@ def yaz(SITE, lang, t, D, kodyaz, KILIT, pencere):
         if k in KILAVUZ and not z:
             aciklama = (f"{kodyaz(k, k2)} {ad}: Felsefe Bölümü yazım kılavuzu, değerlendirme ölçütleri ve ders notları." if tr
                         else f"{kodyaz(k, k2)} {ad}: the Department of Philosophy writing guide, assessment criteria and lecture notes.")
-        fm = ["---", f"title: {json.dumps(ad, ensure_ascii=False)}", f"description: {json.dumps(aciklama, ensure_ascii=False)}",
+        fm = ["---", f"title: {json.dumps(ad, ensure_ascii=False)}", f"seo: {{title: {json.dumps(k + ' ' + ad + ' | {brand}', ensure_ascii=False)}}}", f"description: {json.dumps(aciklama, ensure_ascii=False)}",
               f"translationKey: ders-{k.lower()}", f"url: {l['geri_u']}{k.lower()}/", "date: 2026-12-20",
               "show_date: false", "reading_time: false", "share: false", "---", ""]
         p = os.path.join(SITE, f"content/{lang}/{l['sec']}/{k.lower()}/index.md"); os.makedirs(os.path.dirname(p), exist_ok=True)

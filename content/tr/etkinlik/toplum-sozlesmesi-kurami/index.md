@@ -1,6 +1,8 @@
 ---
-lastmod: 2026-12-22
+lastmod: 2026-12-26
 title: "Toplum Sözleşmesi Kuramının Dünü ve Bugünü"
+seo:
+  title: "Toplum Sözleşmesi Kuramının Dünü ve Bugünü (Konuşma, 2023) | {brand}"
 description: "Devlet doğal bir yapı mı, yoksa insanların anlaşmasıyla kurulmuş bir şey mi? Konferans bu sorunun Protagoras ve Epikuros'a uzanan kökleriyle başladı. Hobbes…"
 translationKey: etkinlik-toplum-sozlesmesi-kurami
 type: etkinlik

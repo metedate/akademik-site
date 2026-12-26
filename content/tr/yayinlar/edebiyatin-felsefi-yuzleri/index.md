@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-22
+lastmod: 2026-12-26
 description: "Edebiyatın Felsefi Yüzleri, felsefe ile edebiyat arasındaki ilişkiyi on dokuz bölümde ele alan bir derlemedir. İlk bölümler bu ilişkinin kuramsal yanını…"
 translationKey: yayin-edebiyatin-felsefi-yuzleri
 title: "Edebiyatın Felsefi Yüzleri"
@@ -13,7 +13,7 @@ tags:
   - "Editörlük"
 featured: false
 apa: "Cengiz, E., & Arıtürk, M. H. (Ed.). (2022). <i>Edebiyatın felsefi yüzleri</i>. Nobel Akademik Yayıncılık."
-ld: "{\"@context\": \"https://schema.org\", \"@type\": \"Book\", \"name\": \"Edebiyatın Felsefi Yüzleri\", \"headline\": \"Edebiyatın Felsefi Yüzleri\", \"datePublished\": \"2022\", \"inLanguage\": \"tr\", \"alternateName\": \"The Philosophical Faces of Literature\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460935\", \"editor\": [{\"@type\": \"Person\", \"name\": \"Emine Cengiz\"}, {\"@type\": \"Person\", \"name\": \"Mete Han Arıtürk\"}], \"publisher\": {\"@type\": \"Organization\", \"name\": \"Nobel Akademik Yayıncılık\"}, \"isbn\": \"978-625-427-728-3\"}"
+ld: "{\"@context\": \"https://schema.org\", \"@type\": \"Book\", \"name\": \"Edebiyatın Felsefi Yüzleri\", \"headline\": \"Edebiyatın Felsefi Yüzleri\", \"datePublished\": \"2022\", \"inLanguage\": \"tr\", \"alternateName\": \"The Philosophical Faces of Literature\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460935\", \"editor\": [{\"@type\": \"Person\", \"name\": \"Emine Cengiz\"}, {\"@type\": \"Person\", \"@id\": \"https://metehanariturk.com/#mete\", \"name\": \"Mete Han Arıtürk\", \"url\": \"https://metehanariturk.com/\"}], \"publisher\": {\"@type\": \"Organization\", \"name\": \"Nobel Akademik Yayıncılık\"}, \"isbn\": \"978-625-427-728-3\"}"
 links:
   - type: site
     url: "https://kasif.mkutup.gov.tr/SonucDetay.aspx?MakId=2841316&MatTip=1639"

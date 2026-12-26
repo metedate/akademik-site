@@ -1,6 +1,8 @@
 ---
-lastmod: 2026-12-22
+lastmod: 2026-12-26
 title: "Felsefede Yeni Yaklaşımlar"
+seo:
+  title: "Felsefede Yeni Yaklaşımlar (Konuşma, 2023) | {brand}"
 description: "Dokuz Eylül Üniversitesi Kariyer Planlama ve Mezunlarla İlişkiler Koordinatörlüğü'nün çevrimiçi buluşmasında öğrenciler ve mezunlarla günümüz felsefesindeki…"
 translationKey: etkinlik-felsefede-yeni-yaklasimlar
 type: etkinlik

@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-22
+lastmod: 2026-12-26
 description: "There is a complex and multifaceted connection between philosophy and machine ethics. Questions about ethics, morality and what constitutes right and wrong…"
 translationKey: yayin-machine-ethics-utilitarianism
 title: "Machine Ethics and Utilitarianism: Social and Philosophical Implications of Artificial Intelligence"
@@ -22,7 +22,7 @@ scholar:
   - ["citation_publisher", "IKSAD"]
   - ["citation_firstpage", "103"]
   - ["citation_pdf_url", "https://metehanariturk.com/en/publications/machine-ethics-utilitarianism/machine-ethics-utilitarianism.pdf"]
-ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"Machine Ethics and Utilitarianism: Social and Philosophical Implications of Artificial Intelligence\", \"headline\": \"Machine Ethics and Utilitarianism: Social and Philosophical Implications of Artificial Intelligence\", \"datePublished\": \"2023\", \"inLanguage\": \"en\", \"pagination\": \"103\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460911\", \"author\": [{\"@type\": \"Person\", \"name\": \"Mete Han Arıtürk\"}], \"isPartOf\": {\"@type\": \"Book\", \"name\": \"Latin American International Congress on Social Sciences and Humanities-V\", \"publisher\": {\"@type\": \"Organization\", \"name\": \"IKSAD\"}}}"
+ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"Machine Ethics and Utilitarianism: Social and Philosophical Implications of Artificial Intelligence\", \"headline\": \"Machine Ethics and Utilitarianism: Social and Philosophical Implications of Artificial Intelligence\", \"datePublished\": \"2023\", \"inLanguage\": \"en\", \"pagination\": \"103\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460911\", \"author\": [{\"@type\": \"Person\", \"@id\": \"https://metehanariturk.com/#mete\", \"name\": \"Mete Han Arıtürk\", \"url\": \"https://metehanariturk.com/en/\"}], \"isPartOf\": {\"@type\": \"Book\", \"name\": \"Latin American International Congress on Social Sciences and Humanities-V\", \"publisher\": {\"@type\": \"Organization\", \"name\": \"IKSAD\"}}}"
 links:
   - type: doi
     url: https://doi.org/10.5281/zenodo.25460911

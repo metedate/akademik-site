@@ -1,6 +1,8 @@
 ---
-lastmod: 2026-12-22
+lastmod: 2026-12-26
 title: "Professional Ethics"
+seo:
+  title: "Professional Ethics (Talk, 2016) | {brand}"
 description: "This seminar for the staff of the State Hydraulic Works began with the question of what makes a job a profession, and it distinguished business ethics, work…"
 translationKey: etkinlik-meslek-etigi
 type: etkinlik

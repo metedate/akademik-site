@@ -1,6 +1,7 @@
 ---
-lastmod: 2026-12-22
+lastmod: 2026-12-26
 title: "Philosophy of Being"
+seo: {title: "FEL207 Philosophy of Being | {brand}"}
 description: "FEL207 Philosophy of Being: syllabus, readings and lecture notes for the course taught by Mete Han Arıtürk at Afyon Kocatepe University."
 translationKey: ders-fel207
 url: /en/courses/fel207/

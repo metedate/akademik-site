@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-22
+lastmod: 2026-12-26
 description: "What do we see when we compare Ibn Khaldun’s political vision with the social contract theories of Hobbes and Locke? The chapter takes up this question with…"
 translationKey: yayin-ibn-haldun-toplum-sozlesmesi
 title: "İbn Haldun'un Politik Vizyonunu Toplum Sözleşmesi Kuramıyla Düşünmek"
@@ -14,7 +14,7 @@ tags:
   - "Book Chapter"
 featured: false
 apa: "Arıtürk, M. H. (2023). İbn Haldun'un politik vizyonunu toplum sözleşmesi kuramıyla düşünmek [Thinking Ibn Khaldun's political vision through social contract theory]. In C. A. Cengiz & T. T. Gözütok (Eds.), <i>İbn Haldun'un düşünce dünyası üzerine incelemeler</i> (rev. 2nd ed., pp. 249–259). Nobel Akademik Yayıncılık."
-ld: "{\"@context\": \"https://schema.org\", \"@type\": \"Chapter\", \"name\": \"İbn Haldun'un Politik Vizyonunu Toplum Sözleşmesi Kuramıyla Düşünmek\", \"headline\": \"İbn Haldun'un Politik Vizyonunu Toplum Sözleşmesi Kuramıyla Düşünmek\", \"datePublished\": \"2023\", \"inLanguage\": \"tr\", \"alternateName\": \"Thinking Ibn Khaldun's Political Vision through Social Contract Theory\", \"pagination\": \"249–259\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460885\", \"author\": [{\"@type\": \"Person\", \"name\": \"Mete Han Arıtürk\"}], \"isPartOf\": {\"@type\": \"Book\", \"name\": \"İbn Haldun'un Düşünce Dünyası Üzerine İncelemeler\", \"isbn\": \"978-625-439-429-4\", \"editor\": [{\"@type\": \"Person\", \"name\": \"C. A. Cengiz\"}, {\"@type\": \"Person\", \"name\": \"T. T. Gözütok\"}], \"publisher\": {\"@type\": \"Organization\", \"name\": \"Nobel Akademik Yayıncılık\"}}}"
+ld: "{\"@context\": \"https://schema.org\", \"@type\": \"Chapter\", \"name\": \"İbn Haldun'un Politik Vizyonunu Toplum Sözleşmesi Kuramıyla Düşünmek\", \"headline\": \"İbn Haldun'un Politik Vizyonunu Toplum Sözleşmesi Kuramıyla Düşünmek\", \"datePublished\": \"2023\", \"inLanguage\": \"tr\", \"alternateName\": \"Thinking Ibn Khaldun's Political Vision through Social Contract Theory\", \"pagination\": \"249–259\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460885\", \"author\": [{\"@type\": \"Person\", \"@id\": \"https://metehanariturk.com/#mete\", \"name\": \"Mete Han Arıtürk\", \"url\": \"https://metehanariturk.com/en/\"}], \"isPartOf\": {\"@type\": \"Book\", \"name\": \"İbn Haldun'un Düşünce Dünyası Üzerine İncelemeler\", \"isbn\": \"978-625-439-429-4\", \"editor\": [{\"@type\": \"Person\", \"name\": \"C. A. Cengiz\"}, {\"@type\": \"Person\", \"name\": \"T. T. Gözütok\"}], \"publisher\": {\"@type\": \"Organization\", \"name\": \"Nobel Akademik Yayıncılık\"}}}"
 en_title: "Thinking Ibn Khaldun's Political Vision through Social Contract Theory"
 seo:
   title: "Thinking Ibn Khaldun's Political Vision through Social Contract Theory | {brand}"

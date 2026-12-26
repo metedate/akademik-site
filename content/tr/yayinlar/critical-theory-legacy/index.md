@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-22
+lastmod: 2026-12-26
 description: "Bu makale, Frankfurt Okulu ve Eleştirel Kuram’ın entelektüel mirasını, kökenlerini, geçirdiği dönüşümleri ve kuşaklararası diyalogları incelemektedir. Okulun…"
 translationKey: yayin-critical-theory-legacy
 title: "The Intellectual Legacy of Critical Theory: Origins, Transformations, and Intergenerational Dialogues"
@@ -16,7 +16,7 @@ tags:
   - "Makale"
 featured: false
 apa: "Arıtürk, M. H. (2025). The intellectual legacy of critical theory: Origins, transformations, and intergenerational dialogues. <i>Dokuz Eylül Üniversitesi Edebiyat Fakültesi Dergisi</i>, <i>12</i>(2), 724–746. https://doi.org/10.69878/deuefad.1687669"
-ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"The Intellectual Legacy of Critical Theory: Origins, Transformations, and Intergenerational Dialogues\", \"headline\": \"The Intellectual Legacy of Critical Theory: Origins, Transformations, and Intergenerational Dialogues\", \"datePublished\": \"2025\", \"inLanguage\": \"en\", \"pagination\": \"724–746\", \"sameAs\": \"https://doi.org/10.69878/deuefad.1687669\", \"author\": [{\"@type\": \"Person\", \"name\": \"Mete Han Arıtürk\"}], \"isPartOf\": {\"@type\": \"PublicationIssue\", \"issueNumber\": \"2\", \"isPartOf\": {\"@type\": \"PublicationVolume\", \"volumeNumber\": \"12\", \"isPartOf\": {\"@type\": \"Periodical\", \"name\": \"Dokuz Eylül Üniversitesi Edebiyat Fakültesi Dergisi\"}}}}"
+ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"The Intellectual Legacy of Critical Theory: Origins, Transformations, and Intergenerational Dialogues\", \"headline\": \"The Intellectual Legacy of Critical Theory: Origins, Transformations, and Intergenerational Dialogues\", \"datePublished\": \"2025\", \"inLanguage\": \"en\", \"pagination\": \"724–746\", \"sameAs\": \"https://doi.org/10.69878/deuefad.1687669\", \"author\": [{\"@type\": \"Person\", \"@id\": \"https://metehanariturk.com/#mete\", \"name\": \"Mete Han Arıtürk\", \"url\": \"https://metehanariturk.com/\"}], \"isPartOf\": {\"@type\": \"PublicationIssue\", \"issueNumber\": \"2\", \"isPartOf\": {\"@type\": \"PublicationVolume\", \"volumeNumber\": \"12\", \"isPartOf\": {\"@type\": \"Periodical\", \"name\": \"Dokuz Eylül Üniversitesi Edebiyat Fakültesi Dergisi\"}}}}"
 links:
   - type: doi
     url: https://doi.org/10.69878/deuefad.1687669

@@ -1,6 +1,8 @@
 ---
 lastmod: 2026-12-26
 title: "Felsefe “Mim”leri"
+seo: {"title": "Felsefe Mimleri: Mim Kelimesi Üzerine | {brand}"}
+yayin: "2026-12-25"
 type: "ayrac"
 show_date: false
 reading_time: false

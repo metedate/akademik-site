@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-22
+lastmod: 2026-12-26
 description: "The relationship between politics and virtue has always played a central role in political theory, and whenever this topic is taken up, Machiavelli is among…"
 translationKey: yayin-yuksek-lisans-tezi-machiavelli
 title: "Siyaset, Erdem ve Özgürlük İlişkisi Bağlamında Niccolò Machiavelli"
@@ -13,7 +13,7 @@ tags:
   - "Thesis"
 featured: false
 apa: "Arıtürk, M. H. (2015). <i>Siyaset, erdem ve özgürlük ilişkisi bağlamında Niccolò Machiavelli</i> [Niccolò Machiavelli in the context of politics, virtue and liberty] [Master's thesis, Dokuz Eylül University]."
-ld: "{\"@context\": \"https://schema.org\", \"@type\": \"Thesis\", \"name\": \"Siyaset, Erdem ve Özgürlük İlişkisi Bağlamında Niccolò Machiavelli\", \"headline\": \"Siyaset, Erdem ve Özgürlük İlişkisi Bağlamında Niccolò Machiavelli\", \"datePublished\": \"2015\", \"inLanguage\": \"tr\", \"alternateName\": \"Niccolò Machiavelli in the Context of Politics, Virtue and Liberty\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460897\", \"author\": [{\"@type\": \"Person\", \"name\": \"Mete Han Arıtürk\"}], \"inSupportOf\": \"MA\", \"sourceOrganization\": {\"@type\": \"CollegeOrUniversity\", \"name\": \"Dokuz Eylül University\"}}"
+ld: "{\"@context\": \"https://schema.org\", \"@type\": \"Thesis\", \"name\": \"Siyaset, Erdem ve Özgürlük İlişkisi Bağlamında Niccolò Machiavelli\", \"headline\": \"Siyaset, Erdem ve Özgürlük İlişkisi Bağlamında Niccolò Machiavelli\", \"datePublished\": \"2015\", \"inLanguage\": \"tr\", \"alternateName\": \"Niccolò Machiavelli in the Context of Politics, Virtue and Liberty\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460897\", \"author\": [{\"@type\": \"Person\", \"@id\": \"https://metehanariturk.com/#mete\", \"name\": \"Mete Han Arıtürk\", \"url\": \"https://metehanariturk.com/en/\"}], \"inSupportOf\": \"MA\", \"sourceOrganization\": {\"@type\": \"CollegeOrUniversity\", \"name\": \"Dokuz Eylül University\"}}"
 en_title: "Niccolò Machiavelli in the Context of Politics, Virtue and Liberty"
 seo:
   title: "Niccolò Machiavelli in the Context of Politics, Virtue and Liberty | {brand}"

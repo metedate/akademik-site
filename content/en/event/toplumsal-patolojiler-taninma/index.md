@@ -1,6 +1,8 @@
 ---
-lastmod: 2026-12-22
+lastmod: 2026-12-26
 title: "Recognition in the Light of Social Pathologies and Experiences of Disregard"
+seo:
+  title: "Recognition in the Light of Social Pathologies and Experiences of Disregard (Talk, 2022) | {brand}"
 description: "What does it mean to say that a society is sick? According to Axel Honneth, the task of social philosophy is to diagnose social pathologies, while Critical…"
 translationKey: etkinlik-toplumsal-patolojiler-taninma
 type: etkinlik

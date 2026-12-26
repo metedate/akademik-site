@@ -26,6 +26,17 @@ for rel, d in D.items():
     p = os.path.join(C, rel)
     if os.path.exists(p): koy(p, d)
     else: print("yok:", rel)
+# Arama sonuçlarındaki başlık (<title>); sayfadaki başlık ve menü değişmez
+BASLIK = {
+ "tr/yayinlar/_index.md": "Yayınlar ve Akademik Faaliyetler", "en/publications/_index.md": "Publications and Academic Work",
+ "tr/dersler/index.md": "Verdiği Dersler ve İzlenceler", "en/courses/index.md": "Courses and Syllabi",
+ "tr/atiflar/index.md": "Yayınlarına Gelen Atıflar", "en/citations/index.md": "Citations of Published Work",
+ "tr/ayrac/_index.md": "Ayraç: Kitap, Film, Dizi ve Oyun Yazıları", "en/bookmark/_index.md": "Bookmark: Notes on Books, Films, Series and Games",
+}
+for rel, b in BASLIK.items():
+    p = os.path.join(C, rel); s = open(p, encoding="utf-8").read()
+    s = re.sub(r"^seo: .*\n", "", s, flags=re.M)
+    open(p, "w", encoding="utf-8").write(s.replace("---\n", f"---\nseo: {json.dumps(dict(title=b + ' | {brand}'), ensure_ascii=False)}\n", 1))
 # Yayın sayfaları: açıklama = özetin başı (o dilde varsa), yoksa kısaltılmış düz APA künyesi
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from ozetler import OZ
@@ -49,6 +60,13 @@ for lang, sec in (("tr", "yayinlar"), ("en", "publications")):
             t = re.search(r'^title: (".*")$', s, flags=re.M); n = re.search(r'^  name: (".*")$', s, flags=re.M)
             apa_txt = json.loads(t.group(1)) + (". " + json.loads(n.group(1)) if n else "")
         koy(p, kisalt(apa_txt))
+# İki dönemi olan dergi görevinin açıklamaları birbirinin aynısı olmasın
+for lang, sec, ekler in (("tr", "yayinlar", {"2017-2019": "Yayın kurulu üyeliği, 2017–2019. ", "2020-2022": "Yardımcı editörlük, 2020–2022. "}),
+                        ("en", "publications", {"2017-2019": "Editorial board member, 2017–2019. ", "2020-2022": "Assistant editor, 2020–2022. "})):
+    for d, ek in ekler.items():
+        p = os.path.join(C, lang, sec, "deu-edebiyat-dergisi-" + d, "index.md")
+        m = re.search(r'^description: (".*")$', open(p, encoding="utf-8").read(), flags=re.M)
+        koy(p, kisalt(ek + json.loads(m.group(1)).rstrip("…")))
 print("ok")
 # Bilgi sayfalarında tarih, okuma süresi ve paylaş düğmeleri olmasın
 for rel in ("tr/iletisim/index.md", "en/contact/index.md", "tr/dersler/index.md", "en/courses/index.md",

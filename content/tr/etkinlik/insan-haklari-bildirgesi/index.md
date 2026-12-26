@@ -1,6 +1,8 @@
 ---
-lastmod: 2026-12-22
+lastmod: 2026-12-26
 title: "İnsan Hakları Bildirgesi'nin Felsefi Temelleri"
+seo:
+  title: "İnsan Hakları Bildirgesi'nin Felsefi Temelleri (Konuşma, 2018) | {brand}"
 description: "İnsan Hakları Günü için hazırlanan bu etkileşimli felsefe atölyesinde İzmir Özel Tevfik Fikret Okulları'nın altıncı sınıf öğrencileriyle İnsan Hakları…"
 translationKey: etkinlik-insan-haklari-bildirgesi
 type: etkinlik

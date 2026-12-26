@@ -1,6 +1,7 @@
 ---
-lastmod: 2026-12-22
+lastmod: 2026-12-26
 title: "Metin Okuma ve Anlama I"
+seo: {title: "SD207 Metin Okuma ve Anlama I | {brand}"}
 description: "SD207 Metin Okuma ve Anlama I: Afyon Kocatepe Üniversitesi Felsefe Bölümü'nde Mete Han Arıtürk'ün verdiği dersin izlencesi, kaynakları ve ders notları."
 translationKey: ders-sd207
 url: /dersler/sd207/

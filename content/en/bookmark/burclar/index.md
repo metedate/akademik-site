@@ -1,6 +1,8 @@
 ---
-lastmod: 2026-12-25
+lastmod: 2026-12-26
 title: "Why Do Horoscopes Always Sound Like Us?"
+seo: {"title": "Why Do Horoscopes Always Sound Like Us? On the Forer Effect | {brand}"}
+yayin: "2026-12-24"
 type: "ayrac"
 show_date: false
 reading_time: false

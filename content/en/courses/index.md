@@ -3,6 +3,7 @@ lastmod: 2026-12-26
 show_date: false
 reading_time: false
 share: false
+seo: {"title": "Courses and Syllabi | {brand}"}
 description: "Courses taught by Mete Han Arıtürk at Afyon Kocatepe University, with syllabi and lecture notes for students."
 translationKey: dersler
 title: "Courses"
