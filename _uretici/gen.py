@@ -29,7 +29,7 @@ def venue(p, lang):
     if p["cat"] == "makale":
         issue = p.get("issue_"+lang, p.get("issue", ""))
         pages = p.get("pages_"+lang, p.get("pages", ""))
-        d = {"name": p["venue"]}
+        d = {"name": p.get("kisa", p["venue"])}  # kisa: sitede görünen ad; künye ve arama verisi resmî adı kullanır
         if p.get("volume"): d["volume"] = p["volume"]
         if issue: d["issue"] = issue
         if pages: d["pages"] = pages

@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-23
+lastmod: 2026-12-26
 description: "Mete Han Arıtürk'ün akademik faaliyetleri: makaleler, kitap çalışmaları, bildiriler, konuşmalar, editörlük, çeviriler, hakemlikler, yönetilen tezler, görevler ve tezler."
 translationKey: yayinlar
 title: "Akademik Faaliyetler"
@@ -99,7 +99,7 @@ sections:
         - *Gaziantep Üniversitesi Sosyal Bilimler Dergisi* (2023–2026; 4 değerlendirme; DOAJ, MLA)
         - *Human Arenas (Springer Nature)* (2026; 1 değerlendirme; ESCI, Scopus)
         - *Humanities and Social Sciences Communications (Springer Nature)* (2026; 1 değerlendirme; SSCI, AHCI, Scopus)
-        - *Karadeniz Araştırmaları* (2025; 1 değerlendirme; TR Dizin)
+        - *KaraM* (2025; 1 değerlendirme; TR Dizin)
         - *Kaygı. Bursa Uludağ Üniversitesi Fen-Edebiyat Fakültesi Felsefe Dergisi* (2023–2024; 2 değerlendirme; TR Dizin, The Philosopher's Index)
         - *Kilikya Felsefe Dergisi* (2024; 1 değerlendirme; TR Dizin, The Philosopher's Index)
         - *Nişantaşı Üniversitesi Sosyal Bilimler Dergisi* (2024; 1 değerlendirme; TR Dizin)
