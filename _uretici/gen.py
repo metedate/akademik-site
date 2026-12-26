@@ -1,5 +1,5 @@
 import html
-import os, sys, shutil, json
+import os, re, sys, shutil, json
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from pubs import PUBS, ME
 import etkinlik, haber, konu
@@ -301,12 +301,17 @@ from faaliyet_veri import HAKEM, YONETILEN, GOREV, YURTDISI, ODUL
 def liste(items):
     return "\n".join("- " + i for i in items)
 def konusmalar(lang, not_):
-    css = "<style>#konusmalar ul{list-style:none!important;padding-left:0!important}#konusmalar li{padding-left:0!important}#konusmalar li::marker{content:none}</style>"
-    return css + "\n\n" + ((not_ + "\n\n") if not_ else "") + "\n".join(etkinlik.liste(lang))
+    """Konuşmalar, yıllara göre öbeklenmiş liste (yıl solda bir kez yazar)."""
+    yillar = {}
+    for l in etkinlik.liste(lang):
+        yil, ad, url, yer = re.fullmatch(r"- \*\*(\d{4})\*\* \[(.+?)\]\((\S+?)\)\. (.+)", l).groups()
+        yillar.setdefault(yil, []).append(f'<li><a href="{url}">{html.escape(ad, quote=False)}</a><span>{html.escape(yer, quote=False)}</span></li>')
+    return ((not_ + "\n\n") if not_ else "") + "\n".join(f'<div class="dergi-yil"><h3>{y}</h3><ul>{"".join(x)}</ul></div>' for y, x in yillar.items())
 def tum_yayinlar(lang, t):
     return f'<p class="secme-tum"><a href="/{"en/" if lang == "en" else ""}{t["pubs_slug"]}/">{html.escape(t["all_pubs"])} →</a></p>'
-def md_block(id_, title, text, kartlar=None, kalan=None):
-    kart = f"      kartlar: {json.dumps(kartlar, ensure_ascii=False)}\n" if kartlar else ""
+def md_block(id_, title, text, kartlar=None, kalan=None, say=0):
+    kart = f"      say: {say}\n" if say else ""
+    kart += f"      kartlar: {json.dumps(kartlar, ensure_ascii=False)}\n" if kartlar else ""
     if kalan: kart += f"      kalan: {json.dumps(kalan, ensure_ascii=False)}\n" + f"      ayrac_ilk: {json.dumps(haber.AYRAC_ILK)}\n"
     ind = "".join("        " + l + "\n" if l else "\n" for l in text.splitlines())
     return f"""  - block: markdown
@@ -392,6 +397,7 @@ sections:
     content:
       title: {q(t['sec'][c])}
       count: 0
+      say: {sum(p["cat"] == c for p in PUBS)}
       filters:
         folders:
           - {t['pubs_slug']}
@@ -402,16 +408,16 @@ sections:
     for c in cats:
         blocks += yayin_blok(c)
         if c == "bildiri":
-            blocks += md_block("konusmalar", t["ek"]["konusma"], konusmalar(lang, t["ek"]["konusma_not"]))
+            blocks += md_block("konusmalar", t["ek"]["konusma"], konusmalar(lang, t["ek"]["konusma_not"]), say=len(etkinlik.liste(lang)))
     E = t["ek"]
     hk = [f"*{tr if lang == 'tr' else en}*" + (f" ({ek})" if (ek := "; ".join(x for x in (yil, (E["hakem_n"].format(n) if n != 1 or lang == "tr" else "1 review") if n else "", dz) if x)) else "")
           for tr, en, yil, n, dz in HAKEM]
     top = sum(h[3] for h in HAKEM)
     ozet = (f"{len(HAKEM)} dergide toplam {top} değerlendirme." if lang == "tr" else f"{top} reviews in total for {len(HAKEM)} journals.")
-    blocks += md_block("hakemlik", E["hakem"], ozet + "\n\n" + liste(hk))
-    blocks += md_block("yonetilen", E["yonetilen"], liste(YONETILEN[lang]))
-    blocks += md_block("gorev", E["gorev"], liste(GOREV[lang]))
-    blocks += md_block("yurtdisi", E["yurtdisi"], liste(YURTDISI[lang]))
+    blocks += md_block("hakemlik", E["hakem"], ozet + "\n\n" + liste(hk), say=len(hk))
+    blocks += md_block("yonetilen", E["yonetilen"], liste(YONETILEN[lang]), say=len(YONETILEN[lang]))
+    blocks += md_block("gorev", E["gorev"], liste(GOREV[lang]), say=len(GOREV[lang]))
+    blocks += md_block("yurtdisi", E["yurtdisi"], liste(YURTDISI[lang]), say=len(YURTDISI[lang]))
     blocks += yayin_blok("tez")
     # Görselli etkinlik kartları yalnız ana sayfadaki akışta (haber.py), burada sade liste var (Bildiriler'in altında)
     # Ödüller bu sayfadan kaldırıldı
@@ -419,6 +425,7 @@ sections:
     w(f"content/{lang}/{t['pubs_slug']}/_index.md", f"""---
 title: {q(t['pubs_title'])}
 type: landing
+dergi: true
 sections:
 {blocks}---
 """)

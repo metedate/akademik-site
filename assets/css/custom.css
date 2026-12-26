@@ -43,12 +43,6 @@ section.hbb-section { padding-top: .75rem !important; padding-bottom: .75rem !im
 .hbb-section .mt-16.sm\:mt-20 { margin-top: .5rem !important; }
 /* Alt bilgideki "Hugo Blox ile yapıldı" satırı gizli */
 footer .powered-by { display: none !important; }
-/* Akademik Faaliyetler: liste bölümleri yayın sütunuyla aynı hizada */
-:is(#konusmalar,#hakemlik,#yonetilen,#gorev,#yurtdisi,#odul) > div { max-width: 67rem !important; }
-:is(#konusmalar,#hakemlik,#yonetilen,#gorev,#yurtdisi,#odul) .prose { width: 100%; max-width: 64rem !important; margin: .5rem auto 0; font-size: 1rem; line-height: 1.75; }
-/* Akademik Faaliyetler: künye listeleri de aynı genişlikte (ana sayfadaki seçilmiş yayınlar dar kalır) */
-section:is(#makale,#bolum,#bildiri,#editorluk,#ceviri,#tez) .container.max-w-3xl { max-width: 64rem; }
-:is(#konusmalar,#hakemlik,#yonetilen,#gorev,#yurtdisi,#odul) .prose li { margin: 0 0 .6rem; }
 
 /* Ana sayfa metni masaüstünde iki yana yaslı (heceleme açık) */
 @media (min-width: 768px) { .bio-text { text-align: justify; hyphens: auto; -webkit-hyphens: auto; } }
@@ -703,3 +697,58 @@ main.ayrac { max-width: 67rem; margin: 0 auto; padding: 2.5rem 1.5rem 3rem; }
 }
 :is(.ayrac, .akis) .soz-alt button:focus-visible { outline-color: #1d4ed8; outline-offset: 0; }
 @media (prefers-reduced-motion: reduce) { .soz-kart * { transition: none !important; } }
+
+/* Akademik Faaliyetler, dergi düzeni: bölüm adı solda sabit, kayıtlar sağda (layouts/_partials/views/citation.html) */
+.dergi-bolumler { max-width: 67rem; margin: .75rem auto 2.5rem; padding: 0 1.5rem; display: flex; flex-wrap: wrap; gap: .5rem; }
+.dergi-bolumler a { padding: .35rem .85rem; border: 1px solid rgba(100,116,139,.32); border-radius: 999px; font-size: .92rem; font-weight: 500; white-space: nowrap; }
+.dergi-bolumler a:hover { border-color: #2563eb; }
+.dark .dergi-bolumler a:hover { border-color: #8ab8ff; }
+.dergi-bolumler span { margin-left: .45rem; font-size: .85rem; color: #475569; }
+.dark .dergi-bolumler span { color: #a9b6ca; }
+.dergi { --yazi: #0f172a; --silik: #475569; --vurgu: #2563eb; --cizgi: rgba(100,116,139,.28); max-width: 67rem; margin: 0 auto; padding: 0 1.5rem 3rem; color: var(--yazi); }
+.dark .dergi { --yazi: #f1f5f9; --silik: #a9b6ca; --vurgu: #8ab8ff; --cizgi: rgba(148,163,184,.2); }
+.dergi section.hbb-section { padding: 1.6rem 0 3.5rem !important; border-top: 1px solid var(--cizgi); }
+/* Künye bölümlerinde başlık ve liste section'ın, metin bölümlerinde iç div'in çocuklarıdır */
+.dergi section:has(.dergi-is), .dergi section:not(:has(.dergi-is)) > div:not(.home-section-bg) { display: grid; grid-template-columns: 215px minmax(0, 1fr); gap: 2.5rem; align-items: start; }
+.dergi section > div:not(.home-section-bg) { max-width: none !important; width: 100%; margin: 0; padding: 0 !important; }
+.dergi section:has(.dergi-is) > div:not(.home-section-bg) { display: block; }
+.dergi section:has(.dergi-is) .container { max-width: none; margin: 0 !important; padding: 0; }
+.dergi section:has(.dergi-is) > div:has(> h2), .dergi section:not(:has(.dergi-is)) h2 { position: sticky; top: 5.5rem; }
+.dergi h2 { margin: 0; font-size: 1.65rem; line-height: 1.2; }
+.dergi-say { display: block; margin-top: .35rem; font-size: 1.05rem; font-weight: 400; color: var(--silik); }
+.dergi-is { display: grid; grid-template-columns: 84px minmax(0, 1fr); gap: 1.4rem; margin: 0 !important; padding: 1.35rem 0; border-bottom: 1px solid var(--cizgi); }
+.dergi-is:first-child { padding-top: 0; }
+.dergi-is:last-child { border-bottom: 0; padding-bottom: 0; }
+.dergi-kapak img { display: block; width: 84px; height: auto; border-radius: 3px; box-shadow: 0 6px 16px -6px rgba(2,8,23,.6); }
+.dergi-is p { margin: 0; }
+.dergi-tarih { font-size: .85rem; font-weight: 600; color: var(--vurgu); }
+.dergi-is h3 { margin: .1rem 0 0; font-size: 1.2rem; font-weight: 700; line-height: 1.3; }
+.dergi-is h3 a:hover, .dergi-yil li a:hover { text-decoration: underline; text-underline-offset: 3px; }
+.dergi-ingilizce, .dergi-yazar, .dergi-yer { margin-top: .25rem !important; font-size: .95rem; line-height: 1.5; color: var(--silik); }
+.dergi-bag { display: flex; flex-wrap: wrap; gap: .1rem .9rem; margin-top: .4rem; }
+.dergi-bag > * { margin: 0 !important; padding: 0 !important; border: 0 !important; background: none !important; font-size: .8rem !important; color: var(--vurgu) !important; }
+.dergi .prose { max-width: none !important; width: 100%; font-size: 1rem; line-height: 1.5; color: var(--yazi); }
+.dergi .prose p { margin: 0 0 .6rem; color: var(--silik); }
+.dergi .prose ul { list-style: none; margin: 0; padding: 0; }
+.dergi .prose li { margin: 0; padding: .6rem 0; border-bottom: 1px solid var(--cizgi); font-size: .98rem; text-align: left; }
+.dergi .prose > ul > li:first-child { padding-top: 0; }
+.dergi .prose > ul > li:last-child { border-bottom: 0; }
+.dergi-yil { display: grid; grid-template-columns: 4.2rem minmax(0, 1fr); padding: 1rem 0; border-bottom: 1px solid var(--cizgi); }
+.dergi-yil:first-child { padding-top: 0; }
+.dergi-yil:last-child { border-bottom: 0; }
+.dergi .dergi-yil h3 { margin: 0; font-size: 1.2rem; line-height: 1.4; color: var(--vurgu); }
+.dergi .prose .dergi-yil li { padding: 0; border: 0; }
+.dergi .prose .dergi-yil li + li { margin-top: .85rem; }
+.dergi .prose .dergi-yil a { display: block; font-size: 1.05rem; font-weight: 600; color: inherit; text-decoration: none; }
+.dergi .prose .dergi-yil a:hover { text-decoration: underline; }
+.dergi-yil span { display: block; font-size: .93rem; color: var(--silik); }
+@media (min-width: 768px) { #hakemlik .prose ul { columns: 2; column-gap: 2.5rem; } #hakemlik .prose li { break-inside: avoid; font-size: .93rem; padding: .6rem 0; } }
+@media (max-width: 767px) {
+  .dergi-bolumler { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin-bottom: 1.75rem; }
+  .dergi section:has(.dergi-is), .dergi section:not(:has(.dergi-is)) > div:not(.home-section-bg) { grid-template-columns: minmax(0, 1fr); gap: 1.3rem; }
+  .dergi section:has(.dergi-is) > div:has(> h2), .dergi section:not(:has(.dergi-is)) h2 { position: static; }
+  .dergi-say { display: inline; margin-left: .4rem; }
+  .dergi-is { grid-template-columns: 68px minmax(0, 1fr); gap: 1rem; }
+  .dergi-kapak img { width: 68px; }
+  .dergi-is h3 { font-size: 1.08rem; }
+}
