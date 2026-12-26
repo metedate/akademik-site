@@ -1,5 +1,5 @@
 ---
-title: "Davetli Konuşmalar & Etkinlikler"
+title: "Konuşmalar ve Etkinlikler"
 kirinti: "/yayinlar/#konusmalar"
 build:
   render: never

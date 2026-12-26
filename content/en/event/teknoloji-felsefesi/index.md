@@ -12,7 +12,6 @@ etkinlik: "Conatus Academy seminar"
 tarih: "13–14 November 2022"
 konu: ""
 yer: "Online"
-kartli: false
 belge: false
 ozgun: "Teknoloji Felsefesi: Temel Problemler ve Tartışmalar"
 ---

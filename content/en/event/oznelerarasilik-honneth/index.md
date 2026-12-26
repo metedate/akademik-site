@@ -12,7 +12,6 @@ etkinlik: "9th Izmir Philosophy Days"
 tarih: "5 June 2021"
 konu: "The Question of the Subject"
 yer: ""
-kartli: false
 belge: false
 ozgun: "Öznelerarasılık Bağlamında Axel Honneth'in Tanınma Kuramı"
 ---

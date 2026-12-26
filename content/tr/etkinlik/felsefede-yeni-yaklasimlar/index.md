@@ -12,7 +12,6 @@ etkinlik: "Dokuz Eylül Üniversitesi Kariyer Koordinatörlüğü"
 tarih: "25 Ocak 2023"
 konu: ""
 yer: "Çevrimiçi"
-kartli: false
 belge: false
 ozgun: ""
 ---

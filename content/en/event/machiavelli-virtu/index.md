@@ -12,7 +12,6 @@ etkinlik: "MA seminars, Dokuz Eylül University"
 tarih: "3 April 2014"
 konu: ""
 yer: "Department Seminar Room, Tınaztepe Campus"
-kartli: false
 belge: false
 ozgun: "Machiavelli'de Virtù Kavramı"
 ---

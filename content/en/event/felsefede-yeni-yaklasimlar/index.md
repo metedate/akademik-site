@@ -12,7 +12,6 @@ etkinlik: "Career Office, Dokuz Eylül University"
 tarih: "25 January 2023"
 konu: ""
 yer: "Online"
-kartli: false
 belge: false
 ozgun: "Felsefede Yeni Yaklaşımlar"
 ---

@@ -12,7 +12,6 @@ etkinlik: "Political Philosophy Days 6: Our Age and Thomas Hobbes, Departments o
 tarih: "20 April 2026"
 konu: ""
 yer: "MSGSÜ Bomonti Conference Hall"
-kartli: true
 belge: false
 ozgun: "Mutlak Ötekiden Trajik Öncüye: Honneth'in Hobbes Okumasında Conatus ve Tanınma Diyalektiği"
 ---
