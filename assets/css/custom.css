@@ -658,6 +658,9 @@ main.ayrac { max-width: 67rem; margin: 0 auto; padding: 2.5rem 1.5rem 3rem; }
 @media (min-width: 761px) {
   .ayrac-yazi p:has(> .ayrac-kare:nth-child(3)) { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; }
   .ayrac-iki:not(.ayrac-tek) .ayrac-yazi p:has(> .ayrac-kare:nth-child(3)) { margin-left: -18.5rem; }
+  /* Izgaranın hemen altına konan ikili sıra da aynı hizada durur */
+  .ayrac-yazi p:has(> .ayrac-kare:nth-child(3)) + p:has(> .ayrac-kare) { gap: 1.25rem; margin-top: -.55rem; }
+  .ayrac-iki:not(.ayrac-tek) .ayrac-yazi p:has(> .ayrac-kare:nth-child(3)) + p:has(> .ayrac-kare) { margin-left: -18.5rem; }
   .ayrac-iki.ayrac-tek:has(.ayrac-kare:nth-child(3)) { max-width: none; }
   .ayrac-tek .ayrac-yazi:has(.ayrac-kare:nth-child(3)) > :not(:has(> .ayrac-kare:nth-child(3))) { max-width: 45rem; }
 }
