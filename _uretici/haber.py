@@ -13,9 +13,9 @@ SECIM = ["wmde-omelas", "p4c-ile-dusunen-siniflar", "marcuse-mefisto",
          "normative-reconstruction-freedom", "yapay-zeka-etik-felsefe", "social-media-democracy-technology",
          "elestirel-teori-zorunlu-goc", "bauer-marx-emancipation", "rousseau-ozgurlugun-boyutlari"]
 
-# Mete'nin ana sayfada istemediği çalışmalar (25 Aralık 2026): ana sayfa akışına girmez, Yayınlar listesinde ve kendi sayfalarında durur
-AKIS_DISI = {"machine-ethics-utilitarianism", "toplum-sozlesmesi-leviathan", "eros-thanatos-state",
-             "machiavelli-prens-soylevler", "honneth-taninma-ugruna-mucadele", "bilimsel-devrimler-politik-devrimler"}
+# Mete'nin ana sayfada istemediği çalışmalar: ana sayfa akışına girmez, Yayınlar listesinde ve kendi sayfalarında durur.
+# Altı kongre bildirisi gravür kapakları yapılınca akışa döndü (Mete, 26 Aralık 2026)
+AKIS_DISI = set()
 # Dikey karta sığarken fotoğrafın hangi yanı kalsın (CSS object-position). Yazılmayan ortadan kırpılır
 ODAK = {"yapay-zeka-etik-felsefe": "0% 50%"}
 AYRAC_ILK = ["aristoteles-okulu", "ilk-satirlar-omelas"]
