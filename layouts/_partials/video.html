@@ -25,4 +25,13 @@
   </figure>
   {{ end }}
 </section>
+{{/* Safari "default" altyazıyı kendiliğinden göstermeyebiliyor; ilk altyazı burada açılır, izleyici sonra kapatabilir. */}}
+<script>
+document.querySelectorAll('.videolar video').forEach(function (v) {
+  var ac = function () { if (v.textTracks.length) v.textTracks[0].mode = 'showing'; };
+  ac();
+  v.addEventListener('loadedmetadata', ac, { once: true });
+  v.addEventListener('playing', ac, { once: true });
+});
+</script>
 {{ end }}
