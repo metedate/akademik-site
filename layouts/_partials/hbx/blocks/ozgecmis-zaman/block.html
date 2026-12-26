@@ -1,0 +1,35 @@
+{{/* Yerel blok: Özgeçmiş'te Deneyim ve Eğitim dışındaki bölümler (_uretici/cv_detay.py). Yediden uzun bölümde ilk beş kart açık, ötekiler düğmeyle açılır */}}
+{{ $tr := eq site.Language.Lang "tr" }}
+{{ $page := .wcPage }}
+<div class="oz">
+  {{ range .wcBlock.content.bolumler }}
+  {{ $b := . }}{{ $ilk := .kartlar }}{{ $kalan := slice }}
+  {{ if gt (len .kartlar) 7 }}{{ $ilk = first 5 .kartlar }}{{ $kalan = after 5 .kartlar }}{{ end }}
+  <div class="oz-bolum" style="--acik:{{ index .renk 0 | safeCSS }};--koyu:{{ index .renk 1 | safeCSS }}">
+    <h2>{{ .baslik }}</h2>
+    <ul class="oz-cizgi">{{ range $ilk }}{{ template "oz-kart" (dict "k" . "simge" $b.simge "page" $page) }}{{ end }}</ul>
+    {{ with $kalan }}
+    <details class="oz-kalan">
+      <summary>{{ if $tr }}Kalan {{ len . }} Kaydı Göster{{ else }}Show {{ len . }} More{{ end }}</summary>
+      <ul class="oz-cizgi">{{ range . }}{{ template "oz-kart" (dict "k" . "simge" $b.simge "page" $page) }}{{ end }}</ul>
+    </details>
+    {{ end }}
+    {{ with .ek }}<p class="oz-ek">{{ . | $page.RenderString }}</p>{{ end }}
+  </div>
+  {{ end }}
+</div>
+{{ define "oz-kart" }}
+<li>
+  <span class="oz-nokta" aria-hidden="true">{{ partial "functions/get_icon" (dict "name" (printf "hero/%s" .simge) "attributes" "") }}</span>
+  <div class="oz-kart">
+    <div class="oz-ust">
+      <div>
+        <h3>{{ .k.baslik | .page.RenderString }}</h3>
+        {{ with .k.yer }}<p class="oz-yer">{{ . | $.page.RenderString }}</p>{{ end }}
+      </div>
+      {{ with .k.tarih }}<span class="oz-tarih"><svg fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>{{ . }}</span>{{ end }}
+    </div>
+    {{ with .k.aciklama }}<p class="oz-aciklama">{{ . }}</p>{{ end }}
+  </div>
+</li>
+{{ end }}
