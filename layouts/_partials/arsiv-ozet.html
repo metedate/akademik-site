@@ -1,13 +1,15 @@
 {{- /* Açık Arşiv: tezin kendi özeti. e: eser, dil: tr/en, ad: İngilizce başlık da yazılsın mı */ -}}
 {{- if eq .dil "tr" }}
-      <section aria-labelledby="ozet" lang="tr"><h2 id="ozet">Özet</h2>
+      {{- /* Portekizce tezde özgün özet "Resumo" diye yazılır; Türkçe özeti olmayan tezde bölüm çıkmaz */ -}}
+      {{ if .e.ozet }}{{ $pt := eq .e.dil "pt" }}
+      <section aria-labelledby="ozet" lang="{{ if $pt }}pt{{ else }}tr{{ end }}"><h2 id="ozet">{{ if $pt }}Resumo{{ else }}Özet{{ end }}</h2>
         {{ range .e.ozet }}<p>{{ . }}</p>{{ end }}
-        <p><b>Anahtar Kelimeler:</b> {{ .e.anahtar }}</p>
-      </section>
+        {{ with .e.anahtar }}<p><b>{{ if $pt }}Palavras-chave{{ else }}Anahtar Kelimeler{{ end }}:</b> {{ . }}</p>{{ end }}
+      </section>{{ end }}
 {{- else }}
       <section aria-labelledby="abstract" lang="en"><h2 id="abstract">Abstract</h2>
         {{ if .ad }}<p class="arsiv-en">{{ .e.en }}</p>{{ end }}
         {{ range .e.abstract }}<p>{{ . }}</p>{{ end }}
-        <p><b>Keywords:</b> {{ .e.keywords }}</p>
+        {{ with .e.keywords }}<p><b>Keywords:</b> {{ . }}</p>{{ end }}
       </section>
 {{- end }}
