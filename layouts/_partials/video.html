@@ -1,5 +1,5 @@
 {{/* Konuşma videosu: data/video.yaml içinde sayfa adıyla kayıtlı videolar; kayıt yoksa çıktı yok. Video sitenin kendi oynatıcısında açılır.
-     Alanlar: dosya (MP4 adresi), kapak (assets/etkinlik/video/ içindeki görsel), dikey (isteğe bağlı), tr, en (açıklama).
+     Alanlar: dosya (MP4 adresi), kapak (assets/etkinlik/video/<kapak>.tr.jpg ve .en.jpg), dikey (isteğe bağlı), tr, en (açıklama).
      Altyazı: assets/etkinlik/video/<video adı>.tr.srt ve .en.srt; varsa WebVTT'ye çevrilip eklenir. Sayfanın dili açık gelir, o dilde yoksa öteki. */}}
 {{ $tr := eq .Lang "tr" }}
 {{ with index (site.Data.video | default dict) (path.Base .File.Dir) }}
@@ -20,7 +20,7 @@
     {{ end }}
   {{ end }}
   <figure class="video{{ if .dikey }} video-dikey{{ end }}">
-    <video controls playsinline preload="none"{{ with .kapak }}{{ with resources.Get (printf "etkinlik/video/%s" .) }} poster="{{ (.Fill $olcu).RelPermalink }}"{{ end }}{{ end }} aria-label="{{ $ad }}"><source src="{{ .dosya }}" type="video/mp4">{{ range $i, $a := $altyazi }}<track kind="subtitles" srclang="{{ .dil }}" label="{{ cond (eq .dil "tr") "Türkçe" "English" }}" src="{{ .adres }}"{{ if eq $i 0 }} default{{ end }}>{{ end }}</video>
+    <video controls playsinline preload="none"{{ with .kapak }}{{ with resources.Get (printf "etkinlik/video/%s.%s.jpg" . (cond $tr "tr" "en")) }} poster="{{ (.Fill $olcu).RelPermalink }}"{{ end }}{{ end }} aria-label="{{ $ad }}"><source src="{{ .dosya }}" type="video/mp4">{{ range $i, $a := $altyazi }}<track kind="subtitles" srclang="{{ .dil }}" label="{{ cond (eq .dil "tr") "Türkçe" "English" }}" src="{{ .adres }}"{{ if eq $i 0 }} default{{ end }}>{{ end }}</video>
     <figcaption>{{ $ad }}</figcaption>
   </figure>
   {{ end }}
