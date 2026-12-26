@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-24
+lastmod: 2026-12-26
 show_date: false
 reading_time: false
 share: false
@@ -89,6 +89,8 @@ Messages sent with this form go directly to my university email address <span cl
 - Thursday 12:00–13:00
 
 You are welcome to visit me in Office 227 at these times. For another time, please write to me by e-mail first.
+
+{{< oda-foto "Office 227, with a desk in front of the windows and a bookcase on the left" >}}
 
 ## Address
 
