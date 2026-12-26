@@ -780,3 +780,12 @@ main.ayrac { max-width: 67rem; margin: 0 auto; padding: 2.5rem 1.5rem 3rem; }
   .oz-kart { padding: 1.1rem 1.25rem; }
   .oz-ust { flex-direction: column; gap: .4rem; }
 }
+
+/* Tür simgeleri: Atıflar (_uretici/atiflar.py) ve Akademik Faaliyetler (_uretici/simge.py) */
+.cit-tur{--koyu:color-mix(in srgb,var(--tur) 62%,#0f172a);display:inline-grid;place-items:center;flex:none;width:1.5rem;height:1.5rem;border-radius:.4rem;color:var(--koyu);background:color-mix(in srgb,var(--tur) 20%,transparent)}
+.dark .cit-tur{color:var(--tur);background:color-mix(in srgb,var(--tur) 16%,transparent)}
+.cit-tur svg{display:block!important;width:1rem!important;height:1rem!important;margin:0!important;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.dergi .prose li:has(> .cit-tur) { position: relative; padding-left: 3.1rem; }
+.dergi .prose li > .cit-tur { position: absolute; left: 0; width: 2rem; height: 2rem; margin-top: -.25rem; border-radius: .5rem; color: var(--vurgu); background: color-mix(in srgb, var(--vurgu) 11%, transparent); }
+.dergi .prose li > .cit-tur svg { width: 1.2rem !important; height: 1.2rem !important; }
+.dergi .prose > ul > li:first-child:has(> .cit-tur) { padding-top: .25rem; }

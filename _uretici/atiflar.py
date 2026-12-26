@@ -27,6 +27,23 @@ LANGS = {"tr": ["Türkçe", "İngilizce", "Portekizce", "Endonezce", "Rusça"],
          "en": ["Turkish", "English", "Portuguese", "Indonesian", "Russian"]}
 TYPES = {"tr": ["Makale", "Yüksek Lisans Tezi", "Doktora Tezi", "Kitap ve Kitap Bölümü", "Bildiri", "Web Sitesi", "Ön Baskı"],
          "en": ["Articles", "Master's Theses", "PhD Theses", "Books and Chapters", "Conference Papers", "Websites", "Preprint"]}
+# Atıf yapan yayının tür simgesi (TYPES sırasıyla; Lucide çizimleri, ISC lisansı)
+TEKIL = {"tr": ["Makale", "Yüksek Lisans Tezi", "Doktora Tezi", "Kitap ya da Kitap Bölümü", "Bildiri", "Web Sitesi", "Ön Baskı"],
+         "en": ["Article", "Master's Thesis", "PhD Thesis", "Book or Chapter", "Conference Paper", "Website", "Preprint"]}
+SIMGE = [
+    '<path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/>',  # file-text
+    '<path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/>',  # graduation-cap
+    '<path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526"/><circle cx="12" cy="8" r="6"/>',  # award
+    '<path d="M12 5v16"/><path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"/>',  # book-open
+    '<g fill="currentColor" stroke="none"><circle cx="12" cy="4" r="3.3"/><path d="M6.4 12.6v-.4a4.2 4.2 0 0 1 3.8-4L12 10l1.8-1.8a4.2 4.2 0 0 1 3.8 4v.4z"/><path d="M3.6 13.7h16.8a.6.6 0 0 1 .6.75l-.7 2.6a.6.6 0 0 1-.6.45h-.9V23h-1.5v-6.8H6.7V23H5.2v-5.5h-.9a.6.6 0 0 1-.6-.45l-.7-2.6a.6.6 0 0 1 .6-.75z"/><path d="M8.6 18.2h6.8v1.3H8.6zM8.6 21.3h6.8v1.3H8.6z"/></g>',  # kürsüde konuşan biri (kendi çizimimiz)
+    '<circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/>',  # globe
+    '<path d="M14.364 13.634a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506l4.013-4.009a1 1 0 0 0-3.004-3.004z"/><path d="M14.487 7.858A1 1 0 0 1 14 7V2"/><path d="M20 19.645V20a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l2.516 2.516"/><path d="M8 18h1"/>',  # file-pen-line
+]
+SIMGELER = '<svg class="cit-simgeler" width="0" height="0" aria-hidden="true">' + "".join(f'<symbol id="ct{i}" viewBox="0 0 24 24">{x}</symbol>' for i, x in enumerate(SIMGE)) + '</svg>'
+def simge(i, renk, ad=""):
+    # Renk "Türe Göre" dağılımındaki dilimin rengidir. Ad verilmezse simge yalnız süstür
+    et = f' role="img" aria-label="{html.escape(ad)}" title="{html.escape(ad)}"' if ad else ' aria-hidden="true"'
+    return f'<span class="cit-tur" style="--tur:{renk}"{et}><svg><use href="#ct{i}"/></svg></span>'
 NITS = {"tr": ["SSCI / AHCI", "ESCI", "Scopus", "TR Dizin", "Doktora Tezi", "Yüksek Lisans Tezi", "Kitap ve Kitap Bölümü", "Diğer"],
         "en": ["SSCI / AHCI", "ESCI", "Scopus", "TR Dizin", "PhD Theses", "Master's Theses", "Books and Chapters", "Other"]}
 def sirala(adlar, sayilar):
@@ -68,12 +85,14 @@ for a in APAS:
 PAL = ["#60a5fa", "#f59e0b", "#34d399", "#f472b6", "#a78bfa", "#ef4444", "#eab308", "#22d3ee", "#94a3b8"]
 def yuzde(x, tr): return f"%{x:.0f}" if tr else f"{x:.0f}%"
 PAL8 = ["#ef4444", "#f59e0b", "#eab308", "#34d399", "#60a5fa", "#a78bfa", "#f472b6", "#94a3b8"]
-def pasta(baslik, adlar, sayilar, PAL=PAL, tr=True):
+TUR_SIRA = sorted(range(7), key=lambda i: -TUR[i])  # sirala() ile aynı sıra
+TUR_RENK = {i: PAL[n] for n, i in enumerate(TUR_SIRA)}
+def pasta(baslik, adlar, sayilar, PAL=PAL, tr=True, simgeler=None):
     tot = sum(sayilar); acc = 0; seg = []
     for i, n in enumerate(sayilar):
         if not n: continue
         seg.append(f"{PAL[i]} {acc/tot*360:.1f}deg {(acc+n)/tot*360:.1f}deg"); acc += n
-    leg = "".join(f'<li><i style="background:{PAL[i]}"></i>{adlar[i]} <b>{n}</b> <span>({yuzde(n/tot*100, tr)})</span></li>' for i, n in enumerate(sayilar) if n)
+    leg = "".join(f'<li>{simgeler[i] if simgeler else f'<i style="background:{PAL[i]}"></i>'}{adlar[i]} <b>{n}</b> <span>({yuzde(n/tot*100, tr)})</span></li>' for i, n in enumerate(sayilar) if n)
     return f'<figure class="cit-pie"><div class="d" style="background:conic-gradient({", ".join(seg)})"><span>{tot}</span></div><figcaption><strong>{baslik}</strong><ul>{leg}</ul></figcaption></figure>'
 
 # Tam metnine ulaşılamayan yayınlar: belge, atıf sayfasının değil dizin kaydının görüntüsü
@@ -111,7 +130,10 @@ CSS = """<style>
 .cit-bars .row a{display:inline-block;padding:.15rem 0;line-height:1.5}
 .cit-bars .bar{height:.8rem;border-radius:.4rem;background:var(--color-primary-500,#3b82f6)}
 .cit-list{list-style:none;padding-left:0}
-.cit-list li{margin:0 0 1.1rem;padding-left:1.5rem;text-indent:-1.5rem;overflow-wrap:anywhere}
+.cit-list li{position:relative;margin:0 0 1.35rem;padding-left:2.9rem;min-height:2rem;overflow-wrap:anywhere}
+.cit-simgeler{position:absolute}
+.cit-list .cit-tur{position:absolute;left:0;top:.15rem;width:2rem;height:2rem;border-radius:.5rem}
+.cit-list .cit-tur svg{width:1.2rem!important;height:1.2rem!important}
 .cit-pies{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2rem 1.75rem;margin:1rem 0 2.5rem;align-items:start}
 @media (max-width:52rem){.cit-pies{grid-template-columns:minmax(0,1fr)}}
 .cit-pie{display:flex;flex-direction:column;gap:1rem;align-items:center;margin:0}
@@ -129,11 +151,11 @@ CSS = """<style>
 .cit-pie li span{opacity:1}
 .cit-list .lnk{white-space:nowrap}
 .cit-list .lnk svg{display:inline-block!important;width:.95em!important;height:.95em!important;vertical-align:-.12em;margin:0 .25em 0 0!important}
-.cit-list .ln{display:block;text-indent:0;font-size:.9em;margin-top:.15rem;line-height:1.9}
-.cit-list .w{display:block;text-indent:0;font-size:.9em;opacity:.75;margin-top:.2rem}
+.cit-list .ln{display:block;font-size:.9em;margin-top:.15rem;line-height:1.9}
+.cit-list .w{display:block;font-size:.9em;opacity:.75;margin-top:.2rem}
 </style>"""
 for lang, t in T.items():
-    out = [f'---\ntitle: "{t["title"]}"\ndate: 2026-12-20\n---\n', CSS, '<div class="cit-stats">']
+    out = [f'---\ntitle: "{t["title"]}"\ndate: 2026-12-20\n---\n', CSS, SIMGELER, '<div class="cit-stats">']
     for lab, val in zip(t["s"], [total, STATS["h"], STATS["i10"], works, pubs]):
         out.append(f'<div><b>{val}</b>{lab}</div>')
     out.append('</div>')
@@ -147,7 +169,7 @@ for lang, t in T.items():
     base = "/yayinlar/" if lang == "tr" else "/en/publications/"
     top = [(x, n) for x, n in WC if n >= 4]; rest = [n for x, n in WC if n < 4]
     wn = [f'<a href="{base}{SLUG[x]}/" title="{html.escape(W[x])}" aria-label="{html.escape(kisa(W[x]) + ": " + W[x])}">{html.escape(kisa(W[x]), quote=False)}</a>' for x, _ in top] + [t["rest"].format(len(rest))]
-    out.append('<div class="cit-pies">' + pasta(t["bylang"], *sirala(LANGS[lang], DIL), tr=lang == "tr") + pasta(t["bytype"], *sirala(TYPES[lang], TUR), tr=lang == "tr")
+    out.append('<div class="cit-pies">' + pasta(t["bylang"], *sirala(LANGS[lang], DIL), tr=lang == "tr") + pasta(t["bytype"], *sirala(TYPES[lang], TUR), tr=lang == "tr", simgeler=[simge(i, TUR_RENK[i]) for i in TUR_SIRA])
                + pasta(t["bywork"], wn, [n for _, n in top] + [sum(rest)], tr=lang == "tr") + '</div>')
     for y in sorted(years, reverse=True):
         out.append(f'\n## {y} ({t["n"](counts[y])}) {{#y{y}}}\n')
@@ -168,7 +190,7 @@ for lang, t in T.items():
             pdfs = [f'<a href="/atif/{k}.pdf" target="_blank" rel="noopener">{t["dizin" if k in DIZIN else "pdf"]}</a>' for k in ks[:1]]
             parts = ([kay] if kay else []) + pdfs
             pdf = ('</span><span class="ln">' + " · ".join(parts)) if parts else ""
-            out.append(f'<li>{linkify(ref)}<span class="w">{t["cited"]}: <em>{ws}</em>{pdf}</span></li>')
+            out.append(f'<li>{simge(tur(apa), TUR_RENK[tur(apa)], TEKIL[lang][tur(apa)])}{linkify(ref)}<span class="w">{t["cited"]}: <em>{ws}</em>{pdf}</span></li>')
         out.append('</ul>')
     out.append('\n<p class="arsiv-baglanti">' + ('<a href="/acikarsiv/">Açık Arşiv</a>' if lang == "tr" else '<a href="/en/openarchive/">Open Archive</a>') + '</p>')
     p = os.path.join(SITE, f"content/{lang}/{t['slug']}/index.md")
