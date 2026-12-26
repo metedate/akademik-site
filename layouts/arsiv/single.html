@@ -15,7 +15,7 @@
       {{ partial "arsiv-ozet.html" (dict "e" $e "dil" "en" "ad" true) }}
       {{ else }}
       <p class="arsiv-kunye">{{ $e.tur_en }}, {{ $e.kurum_en }}, {{ $e.birim_en }}, {{ $e.yil }}{{ with $e.yok }}<br>Council of Higher Education (YÖK) Thesis No. {{ . }}{{ end }}</p>
-      <p><a class="arsiv-pdf" href="{{ .Params.pdf }}">Full Text{{ if ne $e.dil "en" }} in Turkish{{ end }} (PDF, {{ .Params.boy }})</a></p>
+      <p><a class="arsiv-pdf" href="{{ .Params.pdf }}">Full Text{{ if eq $e.dil "pt" }} in Portuguese{{ else if ne $e.dil "en" }} in Turkish{{ end }} (PDF, {{ .Params.boy }})</a></p>
       {{ partial "arsiv-ozet.html" (dict "e" $e "dil" "en" "ad" false) }}
       {{ partial "arsiv-ozet.html" (dict "e" $e "dil" "tr" "ad" false) }}
       {{ end }}
