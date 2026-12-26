@@ -21,7 +21,7 @@ ODAK = {"yapay-zeka-etik-felsefe": "0% 50%"}
 AYRAC_ILK = ["aristoteles-okulu", "ilk-satirlar-omelas"]
 
 def yayin(lang, p):
-    yer = (p.get("venue_en") if lang == "en" else p.get("venue_tr")) or p.get("venue") or (p.get("book_en") if lang == "en" else None) or p["book"]
+    yer = p.get("kisa") or (p.get("venue_en") if lang == "en" else p.get("venue_tr")) or p.get("venue") or (p.get("book_en") if lang == "en" else None) or p["book"]
     return dict(foto=f"kapak/{p['slug']}.jpg", kirp="", kapak=True, dil=lang, belge=p["cat"] == "bildiri", baslik=p.get("title_" + lang, p.get("title")),
                 etkinlik=yer, tarih=f"{TUR.get(p['slug'], {}).get(lang, L[lang][p['cat']])} · {p['date'][:4]}", url=L[lang]["on"] + p["slug"] + "/")
 

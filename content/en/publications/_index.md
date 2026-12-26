@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-23
+lastmod: 2026-12-26
 description: "Academic work of Mete Han Arıtürk: articles, book chapters, conference papers, talks, editorial work, translations, peer review, supervised theses, service and theses."
 translationKey: yayinlar
 title: "Academic Work"
@@ -99,7 +99,7 @@ sections:
         - *Gaziantep University Journal of Social Sciences* (2023–2026; 4 reviews; DOAJ, MLA)
         - *Human Arenas (Springer Nature)* (2026; 1 review; ESCI, Scopus)
         - *Humanities and Social Sciences Communications (Springer Nature)* (2026; 1 review; SSCI, AHCI, Scopus)
-        - *Journal of Black Sea Studies* (2025; 1 review; TR Dizin)
+        - *KaraM* (2025; 1 review; TR Dizin)
         - *Kaygı. Bursa Uludağ University Journal of Philosophy* (2023–2024; 2 reviews; TR Dizin, The Philosopher's Index)
         - *Kilikya Journal of Philosophy* (2024; 1 review; TR Dizin, The Philosopher's Index)
         - *Nişantaşı University Journal of Social Sciences* (2024; 1 review; TR Dizin)

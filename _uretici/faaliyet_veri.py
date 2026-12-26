@@ -16,7 +16,7 @@ HAKEM = [
  ("Gaziantep Üniversitesi Sosyal Bilimler Dergisi", "Gaziantep University Journal of Social Sciences", "2023–2026", 4, "DOAJ, MLA"),
  ("Human Arenas (Springer Nature)", "Human Arenas (Springer Nature)", "2026", 1, "ESCI, Scopus"),
  ("Humanities and Social Sciences Communications (Springer Nature)", "Humanities and Social Sciences Communications (Springer Nature)", "2026", 1, "SSCI, AHCI, Scopus"),
- ("Karadeniz Araştırmaları", "Journal of Black Sea Studies", "2025", 1, "TR Dizin"),
+ ("KaraM", "KaraM", "2025", 1, "TR Dizin"),
  ("Kaygı. Bursa Uludağ Üniversitesi Fen-Edebiyat Fakültesi Felsefe Dergisi", "Kaygı. Bursa Uludağ University Journal of Philosophy", "2023–2024", 2, "TR Dizin, The Philosopher's Index"),
  ("Kilikya Felsefe Dergisi", "Kilikya Journal of Philosophy", "2024", 1, "TR Dizin, The Philosopher's Index"),
  ("Nişantaşı Üniversitesi Sosyal Bilimler Dergisi", "Nişantaşı University Journal of Social Sciences", "2024", 1, "TR Dizin"),

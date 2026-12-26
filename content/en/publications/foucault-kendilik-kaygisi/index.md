@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-22
+lastmod: 2026-12-26
 description: "This study aims to analyze Michel Foucault’s investigation into the intricate relationship between subjectivity, truth, and the practice of ‘care of the…"
 translationKey: yayin-foucault-kendilik-kaygisi
 title: "Öznenin Yorumbilgisi Işığında Foucault'da Özne, Hakikat ve Kendilik Kaygısı: \"Kendini Tanı\"dan \"Kendinle İlgilen\"e"
@@ -8,7 +8,7 @@ authors:
 date: "2025-01-03"
 publication_types: ["article-journal"]
 publication:
-  name: "Karadeniz Araştırmaları"
+  name: "KaraM"
   volume: "22"
   issue: "87"
   pages: "947–962"
