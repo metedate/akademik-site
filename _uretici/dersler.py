@@ -17,6 +17,7 @@ def kodyaz(k, k2): return f"{k} ({k2})" if k2 else k
 T = {
  "tr": dict(slug="dersler", title="Dersler", akts="AKTS",
    lead="2026–2027 güz döneminde Afyon Kocatepe Üniversitesi Felsefe Bölümü'nde verdiğim dersler aşağıda yer almaktadır. Dersin adına tıklayarak izlencesine, haftalık konularına ve kaynaklarına ulaşabilirsiniz. Her dersin notunu, kartındaki düğmeden okul e-posta adresinizle alabilirsiniz.",
+   ek="Bu dönem yüksek lisans programında Uzmanlık Alan Dersi (FEL701) ile Tez Hazırlık Çalışması (FEL705, FEL707 ve FEL708) derslerini de yürütüyorum.",
    h_ders="2026–2027 Güz Dönemi Dersleri", h_not="Ders Notları Nasıl Alınır?", al="Notları Al", ayr="Dersin Ayrıntıları",
    nasil="Notlar yalnız AKÜ öğrencilerine açıktır. Dersin kartındaki **Notları Al** düğmesine basın, okul e-posta adresinizi (ad.soyad<span>@</span>usr.aku.edu.tr) yazın ve adresinize gelen 6 haneli kodu girin. Yalnız o dersin notları açılır. Kod 10 dakika geçerlidir; bu süre içinde başka bir dersin notunu yeniden kod istemeden açabilirsiniz.",
    hesap="Okul e-posta adresiniz yoksa [usrpostakayit.aku.edu.tr](https://usrpostakayit.aku.edu.tr/) adresinden alabilirsiniz. e-Devlet ile giriş yapıp formu doldurduğunuzda sistem ad.soyad<span>@</span>usr.aku.edu.tr biçiminde bir hesap açar; aynı adı taşıyan başka biri varsa adresin sonuna 1, 2 gibi bir sayı eklenir. Bu hesabı yalnız öğrenciliği süren öğrenciler alabilir.",
@@ -28,6 +29,7 @@ T = {
      yedek="Kod hiç gelmezse {kutu} adresine okul e-postanızdan yazabilirsiniz.", kvkk="Adresiniz yalnız kod göndermek için kullanılır.", kvkk_ad="KVKK Aydınlatma Metni", kvkk_url="/kvkk/", dil="tr")),
  "en": dict(slug="courses", title="Courses", akts="ECTS",
    lead="The courses I teach in the Department of Philosophy at Afyon Kocatepe University in the 2026–2027 fall semester are listed below. Click a course title to see its syllabus, weekly topics and readings. Students can get the notes for each course from the button on its card, using their university e-mail address.",
+   ek="This semester I also teach Supervised Research (FEL701) and Thesis Preparation (FEL705, FEL707 and FEL708) in the MA programme.",
    h_ders="2026–2027 Fall Semester Courses", h_not="How to Get the Lecture Notes", al="Get Notes", ayr="Course Details",
    nasil="The notes are open to AKÜ students only. Click the **Get Notes** button on the course card, enter your university e-mail address (name.surname<span>@</span>usr.aku.edu.tr) and type in the 6-digit code you receive. The code opens the notes for that course. It is valid for 10 minutes, and during that time you can open the notes for your other courses without requesting a new one.",
    hesap="If you do not have a university e-mail address yet, you can get one at [usrpostakayit.aku.edu.tr](https://usrpostakayit.aku.edu.tr/). Sign in with e-Devlet and fill in the form, and the system creates an address in the form name.surname<span>@</span>usr.aku.edu.tr. If someone with the same name already has one, a number such as 1 or 2 is added. Only currently enrolled students can get this account.",
@@ -112,6 +114,8 @@ date: 2026-12-20
 ## {t['h_ders']}
 
 {kartlar(lang, t)}
+
+{t['ek']}
 
 ## {t['h_not']}
 

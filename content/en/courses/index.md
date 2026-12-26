@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-22
+lastmod: 2026-12-26
 show_date: false
 reading_time: false
 share: false
@@ -23,6 +23,8 @@ The courses I teach in the Department of Philosophy at Afyon Kocatepe University
 <div class="ders-kart"><span class="ders-kod">FEL709</span><p class="ders-ad"><a href="/en/courses/fel709/">Scientific Research Methods and Publication Ethics</a></p><p class="ders-alt">MA · Compulsory</p><p class="ders-alt ders-akts">3+0 · 5 ECTS</p><div class="ders-dugmeler"><button type="button" class="ders-not" data-kod="FEL709" data-ad="Scientific Research Methods and Publication Ethics"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg><span>Get Notes</span></button><a class="ders-ayr" href="/en/courses/fel709/">Course Details →</a></div></div>
 </div>
 
+This semester I also teach Supervised Research (FEL701) and Thesis Preparation (FEL705, FEL707 and FEL708) in the MA programme.
+
 ## How to Get the Lecture Notes
 
 The notes are open to AKÜ students only. Click the **Get Notes** button on the course card, enter your university e-mail address (name.surname<span>@</span>usr.aku.edu.tr) and type in the 6-digit code you receive. The code opens the notes for that course. It is valid for 10 minutes, and during that time you can open the notes for your other courses without requesting a new one.
@@ -31,41 +33,74 @@ If you do not have a university e-mail address yet, you can get one at [usrposta
 
 ## Courses Taught in Previous Semesters
 
-Courses I have taught at Dokuz Eylül University and Afyon Kocatepe University since 2022 are listed by year. Programmes other than philosophy are given in parentheses.
+Courses I have taught at Dokuz Eylül University and Afyon Kocatepe University since 2022 are listed by semester, starting with the most recent. Programmes other than philosophy are given in parentheses.
 
 <div class="gecmis-ders">
-<section class="gd-yil"><h3>2025–2026 <span class="gd-kurum">· Afyon Kocatepe University</span></h3>
+<section class="gd-yil"><h3>2025–2026 Spring <span class="gd-kurum">· Afyon Kocatepe University</span></h3>
 <p class="gd-duzey">Undergraduate</p><ul class="gd-liste">
-<li><span class="ders-kod">FEL207</span> Philosophy of Being</li>
-<li><span class="ders-kod">SD207</span> Text Reading and Comprehension I</li>
-<li><span class="ders-kod">SD208</span> Text Reading and Comprehension II</li>
-<li><span class="ders-kod">SD104</span> Philosophical Texts II</li>
-<li><span class="ders-kod">FEL307</span> Philosophy Seminar I</li>
 <li><span class="ders-kod">FEL306</span> Philosophy Seminar II</li>
 <li><span class="ders-kod">FEL314</span> Political Philosophy</li>
-<li><span class="ders-kod">FEL423 (SD417)</span> Technology and Philosophy</li>
-<li><span class="ders-kod">FEL403</span> Graduation Project I</li>
 <li><span class="ders-kod">FEL404</span> Graduation Project II</li>
+<li><span class="ders-kod">SD104</span> Philosophical Texts II</li>
+<li><span class="ders-kod">SD208</span> Text Reading and Comprehension II</li>
 <li><span class="ders-kod">PF302</span> Special Teaching Methods</li>
 <li><span class="ders-kod">PF401</span> Teaching Practice</li>
 </ul>
 <p class="gd-duzey">MA</p><ul class="gd-liste">
 <li><span class="ders-kod">FEL709</span> Scientific Research Methods and Publication Ethics</li>
-<li><span class="ders-kod">SOS709</span> Scientific Research Methods and Publication Ethics <span class="gd-prg">(Sociology)</span></li>
+<li><span class="ders-kod">FEL706</span> Thesis Preparation</li>
+<li><span class="ders-kod">SOS701</span> Supervised Research <span class="gd-prg">(Sociology)</span></li>
+<li><span class="ders-kod">SOS803</span> Thesis Research <span class="gd-prg">(Sociology)</span></li>
 </ul>
 </section>
-<section class="gd-yil"><h3>2024–2025 <span class="gd-kurum">· Afyon Kocatepe University</span></h3>
+<section class="gd-yil"><h3>2025–2026 Fall <span class="gd-kurum">· Afyon Kocatepe University</span></h3>
+<p class="gd-duzey">Undergraduate</p><ul class="gd-liste">
+<li><span class="ders-kod">FEL207</span> Philosophy of Being</li>
+<li><span class="ders-kod">FEL307</span> Philosophy Seminar I</li>
+<li><span class="ders-kod">FEL403</span> Graduation Project I</li>
+<li><span class="ders-kod">FEL423 (SD417)</span> Technology and Philosophy</li>
+<li><span class="ders-kod">SD207</span> Text Reading and Comprehension I</li>
+<li><span class="ders-kod">PF401</span> Teaching Practice</li>
+</ul>
+<p class="gd-duzey">MA</p><ul class="gd-liste">
+<li><span class="ders-kod">FEL709</span> Scientific Research Methods and Publication Ethics</li>
+<li><span class="ders-kod">FEL700</span> Seminar</li>
+<li><span class="ders-kod">FEL701</span> Supervised Research</li>
+<li><span class="ders-kod">FEL705</span> Thesis Preparation</li>
+<li><span class="ders-kod">SOS709</span> Scientific Research Methods and Publication Ethics <span class="gd-prg">(Sociology)</span></li>
+<li><span class="ders-kod">SOS700</span> Seminar <span class="gd-prg">(Sociology)</span></li>
+<li><span class="ders-kod">SOS803</span> Thesis Research <span class="gd-prg">(Sociology)</span></li>
+</ul>
+</section>
+<section class="gd-yil"><h3>2024–2025 Spring <span class="gd-kurum">· Afyon Kocatepe University</span></h3>
+<p class="gd-duzey">Undergraduate</p><ul class="gd-liste">
+<li><span class="ders-kod">FEL102</span> History of Ancient Philosophy II</li>
+</ul>
+<p class="gd-duzey">MA</p><ul class="gd-liste">
+<li><span class="ders-kod">FEL700</span> Seminar</li>
+<li><span class="ders-kod">FEL706</span> Thesis Preparation</li>
+<li><span class="ders-kod">SOS709</span> Scientific Research Methods and Publication Ethics <span class="gd-prg">(Sociology)</span></li>
+<li><span class="ders-kod">SOS700</span> Seminar <span class="gd-prg">(Sociology)</span></li>
+<li><span class="ders-kod">SOS701</span> Supervised Research <span class="gd-prg">(Sociology)</span></li>
+<li><span class="ders-kod">SOS803</span> Thesis Research <span class="gd-prg">(Sociology)</span></li>
+</ul>
+<p class="gd-duzey">PhD</p><ul class="gd-liste">
+<li><span class="ders-kod">SOS817</span> Research Methods and Publication Ethics in the Social Sciences <span class="gd-prg">(Sociology)</span></li>
+</ul>
+</section>
+<section class="gd-yil"><h3>2024–2025 Fall <span class="gd-kurum">· Afyon Kocatepe University</span></h3>
 <p class="gd-duzey">Undergraduate</p><ul class="gd-liste">
 <li><span class="ders-kod">FEL103</span> History of Ancient Philosophy I</li>
-<li><span class="ders-kod">FEL102</span> History of Ancient Philosophy II</li>
-<li><span class="ders-kod">FMB103 · OMB103 · TSMB103</span> Philosophy of Education <span class="gd-prg">(Faculty of Education)</span></li>
+<li><span class="ders-kod">FMB103</span> Philosophy of Education <span class="gd-prg">(Science Education)</span></li>
+<li><span class="ders-kod">OMB103</span> Philosophy of Education <span class="gd-prg">(Preschool Education)</span></li>
+<li><span class="ders-kod">TSMB103</span> Philosophy of Education <span class="gd-prg">(Turkish Language Education)</span></li>
 <li><span class="ders-kod">MBG209</span> Anthropology of Education <span class="gd-prg">(Faculty of Education)</span></li>
 </ul>
 <p class="gd-duzey">MA</p><ul class="gd-liste">
 <li><span class="ders-kod">SOS709</span> Scientific Research Methods and Publication Ethics <span class="gd-prg">(Sociology)</span></li>
-</ul>
-<p class="gd-duzey">PhD</p><ul class="gd-liste">
-<li><span class="ders-kod">SOS817</span> Research Methods and Publication Ethics in the Social Sciences <span class="gd-prg">(Sociology)</span></li>
+<li><span class="ders-kod">SOS700</span> Seminar <span class="gd-prg">(Sociology)</span></li>
+<li><span class="ders-kod">SOS701</span> Supervised Research <span class="gd-prg">(Sociology)</span></li>
+<li><span class="ders-kod">SOS802</span> Thesis Preparation <span class="gd-prg">(Sociology)</span></li>
 </ul>
 </section>
 <section class="gd-yil"><h3>2023–2024 Spring <span class="gd-kurum">· Afyon Kocatepe University</span></h3>
@@ -74,6 +109,8 @@ Courses I have taught at Dokuz Eylül University and Afyon Kocatepe University s
 </ul>
 <p class="gd-duzey">MA</p><ul class="gd-liste">
 <li><span class="ders-kod">SOS709</span> Scientific Research Methods and Publication Ethics <span class="gd-prg">(Sociology)</span></li>
+<li><span class="ders-kod">SOS701</span> Supervised Research <span class="gd-prg">(Sociology)</span></li>
+<li><span class="ders-kod">SOS803</span> Thesis Research <span class="gd-prg">(Sociology)</span></li>
 </ul>
 </section>
 <section class="gd-yil"><h3>2023–2024 Fall <span class="gd-kurum">· Dokuz Eylül University</span></h3>
@@ -90,25 +127,31 @@ Courses I have taught at Dokuz Eylül University and Afyon Kocatepe University s
 <li><span class="ders-kod">SBE6027</span> History of Science and Philosophy <span class="gd-prg">(Medical Education)</span></li>
 </ul>
 </section>
-<section class="gd-yil"><h3>2022–2023 <span class="gd-kurum">· Dokuz Eylül University</span></h3>
+<section class="gd-yil"><h3>2022–2023 Spring <span class="gd-kurum">· Dokuz Eylül University</span></h3>
 <p class="gd-duzey">Undergraduate</p><ul class="gd-liste">
 <li><span class="ders-kod">FEL1006</span> Modern Logic</li>
-<li><span class="ders-kod">FEL1009</span> Introduction to Philosophy <span class="gd-prg">(Sociology)</span></li>
 <li><span class="ders-kod">FEL1010</span> History of Philosophy <span class="gd-prg">(Sociology)</span></li>
 <li><span class="ders-kod">FEL2008</span> Symbolic Logic <span class="gd-prg">(Sociology)</span></li>
-<li><span class="ders-kod">FEL3005</span> Contemporary Philosophical Theories <span class="gd-prg">(Sociology)</span></li>
 </ul>
 <p class="gd-duzey">MA</p><ul class="gd-liste">
 <li><span class="ders-kod">SBE5000</span> Scientific Research Techniques and Publication Ethics</li>
-<li><span class="ders-kod">STR5013</span> The Problem of Method in Philosophy <span class="gd-prg">(Strategic Studies)</span></li>
+<li><span class="ders-kod">FEL5198</span> Supervised Research</li>
+<li><span class="ders-kod">FEL5099</span> Thesis Research</li>
 </ul>
 <p class="gd-duzey">PhD</p><ul class="gd-liste">
 <li><span class="ders-kod">SBE6000</span> Philosophy of Science and Ethics</li>
 </ul>
 </section>
+<section class="gd-yil"><h3>2022–2023 Fall <span class="gd-kurum">· Dokuz Eylül University</span></h3>
+<p class="gd-duzey">Undergraduate</p><ul class="gd-liste">
+<li><span class="ders-kod">FEL1009</span> Introduction to Philosophy <span class="gd-prg">(Sociology)</span></li>
+<li><span class="ders-kod">FEL3005</span> Contemporary Philosophical Theories <span class="gd-prg">(Sociology)</span></li>
+</ul>
+<p class="gd-duzey">MA</p><ul class="gd-liste">
+<li><span class="ders-kod">STR5013</span> The Problem of Method in Philosophy <span class="gd-prg">(Strategic Studies)</span></li>
+</ul>
+</section>
 </div>
-
-Every year I also teach supervised research, seminar and thesis courses in the MA and PhD programmes.
 
 <dialog id="not-pencere" class="not-pencere">
 <div class="np-ust"><p class="np-baslik" id="np-ad"></p><button type="button" class="np-kapat" aria-label="Close">&times;</button></div>

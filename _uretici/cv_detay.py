@@ -9,7 +9,7 @@ SITE = sys.argv[1]
 S = {
  "tr": dict(baslik="Ayrıntılı Özgeçmiş", pdf="Özgeçmişi PDF Olarak İndir", dosya="Mete_Han_Ariturk_Ozgecmis.pdf", bolumler=[
   ("Akademik Görevler", [
-    "Doçent, Afyon Kocatepe Üniversitesi, Fen-Edebiyat Fakültesi, Felsefe Bölümü (2026–)",
+    "Doçent, Afyon Kocatepe Üniversitesi, Fen-Edebiyat Fakültesi, Felsefe Bölümü (2026–Günümüz)",
     "Doktor Öğretim Üyesi, Afyon Kocatepe Üniversitesi, Fen-Edebiyat Fakültesi, Felsefe Bölümü (2024–2026)",
     "Doktor Öğretim Üyesi, Dokuz Eylül Üniversitesi, Edebiyat Fakültesi, Felsefe Bölümü (2022–2024)",
     "Araştırma Görevlisi, Dokuz Eylül Üniversitesi, Edebiyat Fakültesi, Felsefe Bölümü (2012–2022)"]),
@@ -31,9 +31,11 @@ S = {
     "Betül Zehra Akkoç, *Çocukluk Felsefesi Çerçevesinde Bilişsel Gelişim ve Dil İlişkisi: Matthews ve Piaget'nin Perspektifleriyle Bir Analiz*, Yüksek Lisans, Afyon Kocatepe Üniversitesi Felsefe (Sürüyor)",
     "Yücel Emre Er, *Merleau-Ponty'nin Felsefesinde Diyalektik İnsan ve Diyalektik Doğa: İnsan-Doğa İlişkisi*, Yüksek Lisans, Afyon Kocatepe Üniversitesi Felsefe (Sürüyor)"]),
   ("Verilen Dersler", [
-    "Lisans: Varlık Felsefesi; Felsefede Ütopyalar ve Distopyalar; Teknoloji ve Felsefe; Siyaset Felsefesi; İlkçağ Felsefe Tarihi I–II; Metin Okuma ve Anlama I–II; Felsefe Metinleri II; Felsefe Semineri I–II; Bitirme Projesi I–II",
-    "Öğretmenlik ve Pedagojik Formasyon: Eğitim Felsefesi; Eğitim Antropolojisi; Özel Öğretim Yöntemleri; Öğretmenlik Uygulaması",
-    "Lisansüstü: Bilimsel Araştırma Yöntemleri ve Yayın Etiği; Uzmanlık Alan Dersi; Seminer; Sosyal Bilimlerde Araştırma Yöntemleri ve Yayın Etiği (Doktora)"]),
+    "Lisans | Afyon Kocatepe Üniversitesi: Varlık Felsefesi; Felsefede Ütopyalar ve Distopyalar; Teknoloji ve Felsefe; Siyaset Felsefesi; İlkçağ Felsefe Tarihi I–II; Metin Okuma ve Anlama I–II; Felsefe Metinleri II; Felsefe Semineri I–II; Bitirme Projesi I–II (2024–Günümüz)",
+    "Öğretmenlik ve Pedagojik Formasyon | Afyon Kocatepe Üniversitesi: Eğitim Felsefesi; Eğitim Antropolojisi; Özel Öğretim Yöntemleri; Öğretmenlik Uygulaması (2024–2026)",
+    "Lisansüstü | Afyon Kocatepe Üniversitesi: Bilimsel Araştırma Yöntemleri ve Yayın Etiği; Sosyal Bilimlerde Araştırma Yöntemleri ve Yayın Etiği (Doktora); Uzmanlık Alan Dersi; Seminer; Tez Hazırlık Çalışması; Tez Çalışması (2024–Günümüz)",
+    "Lisans | Dokuz Eylül Üniversitesi: Felsefeye Giriş; Felsefe Tarihi; Klasik Mantık; Modern Mantık; Sembolik Mantık; Bilim Felsefesi; Çağdaş Felsefe Teorileri (2022–2024)",
+    "Lisansüstü | Dokuz Eylül Üniversitesi: Felsefede Yöntem Sorunu; Bilimsel Araştırma Teknikleri ve Yayın Etiği; Bilim Felsefesi ve Etiği (Doktora); Doğa, İnsan ve Teknoloji (Doktora); Bilim Tarihi ve Felsefe (Doktora); Uzmanlık Alanı; Tez Çalışması (2022–2024)"]),
   ("Bildiriler", [
     "Eleştirel Teori ve Sosyal Eşitsizlikler: Zorunlu Göçün Kapitalizm Tarafından Derinleştirilmesi (Ceren Boyacı ile) | 3. Uluslararası Sosyal Bilimler Kongresi (2026)",
     "Bilimsel Devrimleri Politik Devrimlerin Gölgesinde Yeniden Düşünmek | Efes International Scientific Research and Innovation Congress-III (2025)",
@@ -74,7 +76,7 @@ S = {
  ]),
  "en": dict(baslik="Detailed CV", pdf="Download the CV (PDF)", dosya="Mete_Han_Ariturk_CV.pdf", bolumler=[
   ("Academic Positions", [
-    "Associate Professor, Afyon Kocatepe University, Faculty of Science and Letters, Department of Philosophy (2026–)",
+    "Associate Professor, Afyon Kocatepe University, Faculty of Science and Letters, Department of Philosophy (2026–Günümüz)",
     "Assistant Professor, Afyon Kocatepe University, Faculty of Science and Letters, Department of Philosophy (2024–2026)",
     "Assistant Professor, Dokuz Eylül University, Faculty of Letters, Department of Philosophy (2022–2024)",
     "Research Assistant, Dokuz Eylül University, Faculty of Letters, Department of Philosophy (2012–2022)"]),
@@ -96,9 +98,11 @@ S = {
     "Betül Zehra Akkoç, *Cognitive Development and Language in the Philosophy of Childhood: An Analysis through Matthews and Piaget*, MA, Afyon Kocatepe University, Philosophy (In Progress)",
     "Yücel Emre Er, *Dialectical Human and Dialectical Nature in Merleau-Ponty's Philosophy: The Human–Nature Relation*, MA, Afyon Kocatepe University, Philosophy (In Progress)"]),
   ("Teaching", [
-    "Undergraduate: Philosophy of Being; Utopias and Dystopias in Philosophy; Technology and Philosophy; Political Philosophy; History of Ancient Philosophy I–II; Text Reading and Comprehension I–II; Philosophical Texts II; Philosophy Seminar I–II; Graduation Project I–II",
-    "Teacher Education: Philosophy of Education; Anthropology of Education; Special Teaching Methods; Teaching Practice",
-    "Graduate: Scientific Research Methods and Publication Ethics; Supervised Research (Uzmanlık Alan Dersi); Seminar; Research Methods and Publication Ethics in Social Sciences (PhD)"]),
+    "Undergraduate | Afyon Kocatepe University: Philosophy of Being; Utopias and Dystopias in Philosophy; Technology and Philosophy; Political Philosophy; History of Ancient Philosophy I–II; Text Reading and Comprehension I–II; Philosophical Texts II; Philosophy Seminar I–II; Graduation Project I–II (2024–Present)",
+    "Teacher Education | Afyon Kocatepe University: Philosophy of Education; Anthropology of Education; Special Teaching Methods; Teaching Practice (2024–2026)",
+    "Graduate | Afyon Kocatepe University: Scientific Research Methods and Publication Ethics; Research Methods and Publication Ethics in the Social Sciences (PhD); Supervised Research; Seminar; Thesis Preparation; Thesis Research (2024–Present)",
+    "Undergraduate | Dokuz Eylül University: Introduction to Philosophy; History of Philosophy; Classical Logic; Modern Logic; Symbolic Logic; Philosophy of Science; Contemporary Philosophical Theories (2022–2024)",
+    "Graduate | Dokuz Eylül University: The Problem of Method in Philosophy; Scientific Research Techniques and Publication Ethics; Philosophy of Science and Ethics (PhD); Nature, Human and Technology (PhD); History of Science and Philosophy (PhD); Supervised Research; Thesis Research (2022–2024)"]),
   ("Conference Papers", [
     "Critical Theory and Social Inequalities: The Deepening of Forced Migration by Capitalism (with Ceren Boyacı) | 3rd International Congress of Social Sciences (2026)",
     "Rethinking Scientific Revolutions in the Shadow of Political Revolutions | Efes International Scientific Research and Innovation Congress-III (2025)",
@@ -185,9 +189,12 @@ def kart(n, i):
     if n == 3:  # tezler: öğrenci, *başlık*, derece, kurum
         ad, tez, derece = re.fullmatch(r"(.+?), \*(.+)\*, (.+)", i).groups()
         return dict(baslik=tez, yer=ad, tarih=tarih, aciklama=derece + ".")
-    if n in (4, 7):  # dersler ve diller: "ad: ayrıntı"
+    if n == 4:  # dersler: "düzey | üniversite: dersler"
+        ad, _, ayrinti = i.partition(": "); ad, _, yer = ad.partition(" | ")
+        return dict(baslik=ad, yer=yer, tarih=tarih, aciklama=ayrinti + ".")
+    if n == 7:  # diller: "ad: ayrıntı"
         ad, _, ayrinti = i.partition(": ")
-        return dict(baslik=ad, yer="" if n == 4 else ayrinti, tarih=tarih, aciklama=ayrinti + "." if n == 4 else "")
+        return dict(baslik=ad, yer=ayrinti, tarih=tarih, aciklama="")
     ad, _, yer = i.partition(" | ")
     if n == 2 and re.search(r"Dergisi$|Kongresi$|\(JOAPOE\)$", ad):  # Türkçede görev öne alınır
         gorev, _, kalan = yer.partition(", "); ad, yer = gorev, ad + (", " + kalan if kalan else "")
@@ -218,6 +225,8 @@ def pdf_bolumleri(lang):
             if len(koor) > 1:  # Bologna ve Erasmus koordinatörlükleri ayrı satır
                 ks += [K(ad, i.split(" | ")[1], yil) for ad, yil in koor]; continue
             k = kart(n, i); aciklama = k["aciklama"].rstrip("."); tur, _, yil = k["tarih"].rpartition(" · ")
+            if n == 4: k["baslik"], k["yer"] = f"{k['baslik']}, {k['yer']}", ""  # dersler: düzey ve üniversite tek satırda
+            yil = re.sub("–(Günümüz|Present)$", "–", yil)  # PDF'te açık uçlu yıl "2024–" yazılır
             yer = k["yer"].replace("\\.", ".") + (f"\u00a0·\u00a0{tur}" if tur else "")
             ks.append(K(f"*{k['baslik']}*", f"{yer}, {aciklama}", yil) if n == 3 else K(k["baslik"], yer or aciklama, yil))
         out.append(B(h, ks))
