@@ -509,6 +509,21 @@ main#icerik.max-w-6xl { max-width: 67rem; padding-left: 1.5rem; padding-right: 1
 .serit-kucukler button:hover { opacity: 1; }
 .serit-kucukler button:focus-visible { outline: 3px solid #60a5fa; outline-offset: -3px; }
 .serit-kucukler img { display: block; width: 100%; height: auto; margin: 0; }
+/* Çalışma Odalarım: oda düğmeleri ve fotoğrafların yumuşak geçişi */
+.ayrac-iki .odalar { max-width: 52rem; margin-top: 1.75rem; }
+.ayrac-iki.ayrac-tek:has(.odalar) { max-width: none; }
+.odalar .serit-buyuk { position: relative; width: 100%; padding: 0; border: 0; }
+.odalar .serit-buyuk img { position: absolute; inset: 0; transition: opacity .6s ease; }
+.odalar .serit-buyuk :is(.oda-gelen, .oda-giden) { opacity: 0; }
+.odalar .serit-buyuk:focus-visible, .oda-sec button:focus-visible { outline: 3px solid #60a5fa; outline-offset: 2px; }
+.odalar .serit-kucukler[hidden] { display: none; }
+.oda-sec { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .5rem; margin-bottom: 1rem; }
+.oda-sec button { padding: .55rem .8rem; border: 1px solid var(--cizgi); border-radius: .6rem; text-align: left; line-height: 1.3; cursor: pointer; }
+.oda-sec button[aria-current] { border-color: #60a5fa; background: rgba(96, 165, 250, .12); }
+.oda-sec b { display: block; color: var(--koyu); }
+.oda-sec span { font-size: .9rem; color: var(--soluk); }
+@media (max-width: 760px) { .oda-sec { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (prefers-reduced-motion: reduce) { .odalar .serit-buyuk img { transition: none; } }
 /* Ana sayfa biyografisi: paragraflar arasında boşluk yok */
 .bio-text p { margin-top: 0 !important; margin-bottom: 0 !important; }
 

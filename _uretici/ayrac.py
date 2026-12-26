@@ -18,6 +18,8 @@
 #   Art arda satırlardaki (arada boş satır yok) iki görsel yan yana, üç ve fazlası ikişerli dizilir.
 # Felsefe Mimleri: yeni mim için görsel (Türkçesi -tr, İngilizcesi -en) assets/ayrac içine konur, 3:2 hazırlanır, ayrac_yazi/felsefe-mimleri.*.md sonuna boş satır bırakmadan bir görsel satırı eklenir.
 # Karttaki tanıtım ("metin") üç satırı geçmesin, yaklaşık 150 karakter. Bütün kartlar en uzununa göre boylanır.
+# Fotoğraf slaytı (Çalışma Odalarım): tr ve en içine "odalar": [{"ad": "düğme yazısı", "alt": "yer, yıl", "foto": [["odalar/dosya.jpg", "sözlü karşılığı"], ...]}, ...] yazılır, sayfada yazının altında slayt açılır (layouts/_partials/ayrac-odalar.html).
+#   Dosyalar assets/ayrac içinde, 3:2 ya da 2:3 kırpılmış ve konum bilgisi silinmiş olarak durur.
 # Dili olmayan kayıt o dilin sayfasında görünmez. Metinde Markdown kullanılabilir.
 # Sıra karışıktır: en yeni kayıt başta durur, sonra türler dönüşümlü gelir, her türün içinde yeni olan öndedir (karistir). Yeni kaydı listenin başına ekle.
 import os, re, json, shutil, datetime
@@ -60,6 +62,8 @@ def denetle(site, veri):
             assert k["tur"] != "soz" or k[dil].get("kaynak"), f"Ayraç: {ad} ({dil}) sözün kaynağı yok"
             assert k.get("film") or k["tur"] in ("soz", "not") or k[dil].get("baslik"), f"Ayraç: {ad} ({dil}) başlığı yok"
             assert not k[dil].get("kart_kapak") or os.path.exists(os.path.join(site, "assets/ayrac", k[dil]["kart_kapak"])), f"Ayraç: {ad} ({dil}) kart kapağı assets/ayrac içinde yok"
+            for o in k[dil].get("odalar", []):
+                for f, alt in o["foto"]: assert alt and os.path.exists(os.path.join(site, "assets/ayrac", f)), f"Ayraç: {f} yok ya da sözlü karşılığı boş"
             gorsel = k[dil].get("gorsel") or k.get("gorsel")
             assert gorsel or k["tur"] != "infografik", f"Ayraç: {ad} ({dil}) görseli yok"
             if gorsel:
@@ -113,7 +117,7 @@ def yaz(site):
                       "\n" + open(yazi, encoding="utf-8").read().strip() + "\n")
                 p = p | dict(sayfa=True); sayfa += 1
             if p.get("kart_kapak"): p = p | dict(kapak=p["kart_kapak"])
-            parcalar.append({a: b for a, b in p.items() if a not in ("kunye", "kart_kapak", "kapak_aciklama")})
+            parcalar.append({a: b for a, b in p.items() if a not in ("kunye", "kart_kapak", "kapak_aciklama", "odalar")})
         if not parcalar: continue  # boş bölüm yayımlanmaz, menüye de girmez
         # menüde Sinema ile Özgeçmiş arasında
         dosya(f"{K}/_index.md", dict(title=ad, **ortak, translationKey="ayrac", outputs=["HTML"], description=tanim, menus=dict(main=dict(name=ad, weight=38)), giris=giris, notu=notu, parcalar=karistir(parcalar)))

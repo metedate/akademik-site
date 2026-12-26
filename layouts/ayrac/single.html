@@ -15,6 +15,7 @@
       {{ with $p.film }}<p><a href="{{ if eq $.Lang "tr" }}/sinema/{{ else }}/en/cinema/{{ end }}?film={{ . }}">{{ if eq $.Lang "tr" }}Sinema Sayfasında Aç{{ else }}Open on the Cinema Page{{ end }}</a></p>{{ end }}
     </aside>{{ end }}
     <div class="ayrac-yazi">{{ .Content }}</div>
+    {{ with $p.odalar }}{{ partial "ayrac-odalar.html" (dict "odalar" . "tr" (eq $.Lang "tr")) }}{{ end }}
   </div>
 </main>
 {{ end }}

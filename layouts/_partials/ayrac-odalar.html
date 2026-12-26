@@ -1,0 +1,74 @@
+{{/* Oda oda fotoğraf slaytı (Çalışma Odalarım). Üstte oda düğmeleri, altta yumuşak geçişli büyük fotoğraf ve küçükler. Odanın son fotoğrafından sonra öteki odaya geçer.
+     Girdi: odalar (_uretici/ayrac_veri.json), tr. Görünüm .serit ile ortak, ekleri custom.css'te .odalar altında */}}
+{{ $tr := .tr }}
+<section class="serit odalar" aria-label="{{ cond $tr "Oda fotoğrafları" "Office photographs" }}" data-pagefind-ignore>
+  <div class="oda-sec">
+    {{ range $i, $o := .odalar }}<button type="button"{{ if not $i }} aria-current="true"{{ end }}><b>{{ .ad }}</b><span>{{ replace .alt "–" "\u2060–\u2060" }}</span></button>{{ end }}
+  </div>
+  <div class="serit-sahne">
+    {{ $f := index (index .odalar 0).foto 0 }}{{ $r := resources.Get (printf "ayrac/%s" (index $f 0)) }}{{ $b := $r.Resize (printf "%dx webp q84" (math.Min $r.Width 1400 | int)) }}
+    <button type="button" class="serit-buyuk" aria-label="{{ cond $tr "Fotoğrafı büyüt" "Enlarge photo" }}"><img src="{{ $b.RelPermalink }}" width="{{ $b.Width }}" height="{{ $b.Height }}" alt="{{ index $f 1 }}"></button>
+    <button type="button" class="kapak-ok kapak-geri oda-geri" aria-label="{{ cond $tr "Önceki fotoğraf" "Previous photo" }}">‹</button>
+    <button type="button" class="kapak-ok kapak-ileri oda-ileri" aria-label="{{ cond $tr "Sonraki fotoğraf" "Next photo" }}">›</button>
+  </div>
+  {{ range $i, $o := .odalar }}
+  <div class="serit-kucukler"{{ if $i }} hidden{{ end }}>
+    {{ range $n, $f := .foto }}{{ $r := resources.Get (printf "ayrac/%s" (index $f 0)) }}
+    {{ $b := $r.Resize (printf "%dx webp q84" (math.Min $r.Width 1400 | int)) }}{{ $k := $r.Fill "200x150 webp q75" }}
+    <button type="button" data-buyuk="{{ $b.RelPermalink }}" data-alt="{{ index $f 1 }}" aria-label="{{ $o.ad }} {{ add $n 1 }}/{{ len $o.foto }}"{{ if not (or $i $n) }} aria-current="true"{{ end }}><img src="{{ $k.RelPermalink }}" width="200" height="150" loading="lazy" decoding="async" alt=""></button>
+    {{ end }}
+  </div>
+  {{ end }}
+  <dialog class="kareler-buyuk" aria-label="{{ cond $tr "Oda fotoğrafları" "Office photographs" }}">
+    <img alt="">
+    <button type="button" class="kb-kapat" aria-label="{{ cond $tr "Kapat" "Close" }}">×</button>
+    <button type="button" class="kb-geri" aria-label="{{ cond $tr "Önceki" "Previous" }}">‹</button>
+    <button type="button" class="kb-ileri" aria-label="{{ cond $tr "Sonraki" "Next" }}">›</button>
+    <span class="kb-say"></span>
+  </dialog>
+</section>
+<script>
+(() => {
+  const s = document.querySelector('.odalar'), d = s.querySelector('dialog'), sahne = s.querySelector('.serit-buyuk'), g = d.querySelector('img'), say = d.querySelector('.kb-say'),
+        sec = [...s.querySelectorAll('.oda-sec button')], serit = [...s.querySelectorAll('.serit-kucukler')],
+        hepsi = serit.flatMap((x, o) => [...x.children].map((b) => ({ b, o })));
+  let i = 0, x0 = null, kaydi = false;
+  const git = (n) => {
+    n = (n + hepsi.length) % hepsi.length;
+    if (n === i) return;
+    const eski = hepsi[i], { b, o } = hepsi[n];
+    i = n;
+    eski.b.removeAttribute('aria-current'); b.setAttribute('aria-current', 'true');
+    if (eski.o !== o) {
+      sec[eski.o].removeAttribute('aria-current'); sec[o].setAttribute('aria-current', 'true');
+      serit.forEach((x, k) => { x.hidden = k !== o; });
+    }
+    serit[o].scrollTo({ left: b.offsetLeft - (serit[o].clientWidth - b.offsetWidth) / 2, behavior: 'smooth' });
+    const yeni = new Image(), src = b.dataset.buyuk;
+    yeni.alt = b.dataset.alt; yeni.className = 'oda-gelen'; yeni.src = src;
+    // Yeni fotoğraf inince eskisinin üstünde belirir. Bu arada başka fotoğrafa geçildiyse bırakılır
+    yeni.decode().catch(() => {}).then(() => {
+      if (hepsi[i].b !== b) return;
+      const onceki = [...sahne.children];
+      sahne.append(yeni); yeni.offsetWidth; yeni.classList.remove('oda-gelen'); onceki.forEach((e) => { e.classList.add('oda-giden'); e.alt = ''; });
+      setTimeout(() => onceki.forEach((e) => e.remove()), 650);
+    });
+    if (d.open) goster();
+  };
+  const goster = () => { const { b, o } = hepsi[i]; g.src = b.dataset.buyuk; g.alt = b.dataset.alt; say.textContent = ([...serit[o].children].indexOf(b) + 1) + ' / ' + serit[o].children.length; };
+  hepsi.forEach((h, n) => h.b.addEventListener('click', () => git(n)));
+  sec.forEach((b, o) => b.addEventListener('click', () => git(hepsi.findIndex((h) => h.o === o))));
+  s.querySelector('.oda-geri').addEventListener('click', () => git(i - 1));
+  s.querySelector('.oda-ileri').addEventListener('click', () => git(i + 1));
+  sahne.addEventListener('click', () => { if (kaydi) { kaydi = false; return; } d.showModal(); goster(); });
+  d.addEventListener('click', (e) => {
+    const c = e.target.className;
+    if (c === 'kb-geri') git(i - 1); else if (c === 'kb-ileri') git(i + 1); else if (e.target !== g) d.close();
+  });
+  s.addEventListener('keydown', (e) => { if (e.key === 'ArrowLeft') git(i - 1); if (e.key === 'ArrowRight') git(i + 1); });
+  [sahne, d].forEach((el) => {
+    el.addEventListener('touchstart', (e) => { x0 = e.touches[0].clientX; kaydi = false; }, { passive: true });
+    el.addEventListener('touchend', (e) => { if (x0 === null) return; const f = e.changedTouches[0].clientX - x0; x0 = null; if (Math.abs(f) > 50) { e.preventDefault(); git(i + (f < 0 ? 1 : -1)); } });
+  });
+})();
+</script>
