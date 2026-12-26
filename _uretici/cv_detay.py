@@ -136,7 +136,7 @@ S = {
     "Latin: Basic (Two Semesters of Language Study)"]),
  ]),
 }
-# Yalnız PDF'e giren bölümler: eğitim (sayfada zaman çizelgesi olarak zaten var; kaynağı data/authors/me.yaml) ve
+# Yalnız PDF'e giren bölümler: hakemlikler (aşağıda), eğitim (sayfada zaman çizelgesi olarak zaten var; kaynağı data/authors/me.yaml) ve
 # yayınlar (pubs.py'den APA 7 künyesiyle; yeni yayın kendiliğinden girer). Bildiriler ayrı bölümde.
 EGITIM = {
  "tr": ("Eğitim", [
@@ -164,6 +164,13 @@ def yayinlar(lang):
         ps = sorted((p for p in PUBS if p["cat"] == cat and not p.get("dergi")), key=lambda p: p["date"], reverse=True)
         out.append((ad, [re.sub(r"(https://\S+)$", r"<\1>", re.sub(r"</?i>", "*", apa(p, lang))) for p in ps]))
     return out
+def hakemlik(lang):
+    """Yalnız PDF'e giren Hakemlikler bölümü; kaynağı Akademik Faaliyetler'dekiyle aynı (faaliyet_veri.py)."""
+    from faaliyet_veri import HAKEM
+    tr = lang == "tr"
+    n = lambda k: f"{k} değerlendirme" if tr else f"{k} review" + ("s" if k > 1 else "")
+    return ("Hakemlikler" if tr else "Peer Review",
+            [f"*{a if tr else b}*" + (f" ({ic})" if (ic := "; ".join(x for x in (yil, n(k) if k else "", dizin) if x)) else "") for a, b, yil, k, dizin in HAKEM])
 EK = {"Bildiriler": "Bildirilerin tam listesi ve PDF'leri [Akademik Faaliyetler](/yayinlar/#bildiri) sayfasındadır.",
       "Conference Papers": "The full list of papers, with PDFs, is on the [Academic Work](/en/publications/#bildiri) page.",
       "Konuşmalar, Seminerler ve Atölyeler": "Ayrıntılar [Akademik Faaliyetler](/yayinlar/#konusmalar) sayfasındadır.",
@@ -211,7 +218,7 @@ for lang, s in S.items():
     name = "Mete Han Arıtürk"
     doc = [f"# {name}", "Doç. Dr., Felsefe Bölümü, Afyon Kocatepe Üniversitesi" if lang == "tr" else "Associate Professor of Philosophy, Afyon Kocatepe University",
            "", f"![]({os.path.join(os.path.dirname(os.path.abspath(__file__)), 'eposta.png')}){{width=1.461in height=0.140in}} · metehanariturk.com · ORCID 0000-0003-3773-9610", ""]  # e-posta resim olarak (botlar okumasın)
-    for h, items in s["bolumler"][:1] + [EGITIM[lang]] + yayinlar(lang) + s["bolumler"][1:]:
+    for h, items in s["bolumler"][:1] + [EGITIM[lang]] + yayinlar(lang) + s["bolumler"][1:3] + [hakemlik(lang)] + s["bolumler"][3:]:
         doc.append(f"## {h}"); doc += ["- " + i.replace(" | ", ", ") for i in items]; doc.append("")
     out = os.path.join(SITE, "static", "cv"); os.makedirs(out, exist_ok=True)
     with tempfile.TemporaryDirectory() as d:
