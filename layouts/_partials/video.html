@@ -8,18 +8,29 @@
   {{ range . }}
   {{ $ad := cond $tr .tr .en }}
   <figure class="video{{ if .dikey }} video-dikey{{ end }}">
-    {{ partial "video-etiket.html" (dict "v" . "tr" $tr) }}
+    <div class="video-ekran">{{ partial "video-etiket.html" (dict "v" . "tr" $tr) }}<button type="button" class="vk-oynat" aria-label="{{ if $tr }}Oynat{{ else }}Play{{ end }}: {{ $ad }}" hidden><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.2v13.6L19 12z"/></svg></span></button></div>
     <figcaption>{{ $ad }}</figcaption>
   </figure>
   {{ end }}
 </section>
-{{/* Safari "default" altyazıyı kendiliğinden göstermeyebiliyor; ilk altyazı burada açılır, izleyici sonra kapatabilir. */}}
+{{/* Safari "default" altyazıyı kendiliğinden göstermeyebiliyor; ilk altyazı burada açılır, izleyici sonra kapatabilir.
+     Kapağın ortasındaki tuş ana sayfadakiyle aynıdır (Mete istedi, 26 Aralık 2026); basılana kadar tarayıcının denetimleri gizli durur. */}}
 <script>
 document.querySelectorAll('.videolar video').forEach(function (v) {
   var ac = function () { if (v.textTracks.length) v.textTracks[0].mode = 'showing'; };
   ac();
   v.addEventListener('loadedmetadata', ac, { once: true });
   v.addEventListener('playing', ac, { once: true });
+  var tus = v.parentNode.querySelector('.vk-oynat');
+  v.controls = false;
+  tus.hidden = false;
+  tus.addEventListener('click', function () {
+    tus.hidden = true;
+    v.controls = true;
+    v.focus();
+    var s = v.play();
+    if (s) s.catch(function () {});
+  });
 });
 </script>
 {{ end }}

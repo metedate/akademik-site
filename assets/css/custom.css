@@ -193,8 +193,9 @@ dialog.not-pencere::backdrop { background: rgba(2,8,23,.65); }
 .videolar h2 { margin: 0 0 1.25rem; font-size: 1.6rem; font-weight: 700; line-height: 1.3; }
 .video { margin: 0 0 1.75rem; }
 .video-dikey { max-width: 22rem; }
-.video video { display: block; width: 100%; aspect-ratio: 16 / 9; border-radius: .5rem; background: #0f172a; box-shadow: 0 12px 30px -10px rgba(2,6,23,.45); }
+.video video { display: block; width: 100%; aspect-ratio: 16 / 9; border-radius: .5rem; background: #0f172a; }
 .video-dikey video { aspect-ratio: 9 / 16; }
+.video-ekran { position: relative; overflow: hidden; border-radius: .5rem; box-shadow: 0 12px 30px -10px rgba(2,6,23,.45); }
 .video figcaption { margin-top: .7rem; font-size: .9rem; opacity: .75; }
 /* Ana sayfa akışındaki video kutucukları (akis-video.html): 16:9 ekran ve altındaki satırla kutucuk 3:2 eder */
 .vk { display: flex; flex-direction: column; overflow: hidden; border: 1px solid var(--cizgi); border-radius: 1rem; background: var(--kart); }
@@ -203,10 +204,10 @@ dialog.not-pencere::backdrop { background: rgba(2,8,23,.65); }
 .vk-ekran { position: relative; flex: none; aspect-ratio: 16 / 9; background: #0b1730; }
 .vk-oynat { position: absolute; inset: 0; width: 100%; padding: 0; border: 0; cursor: pointer; }
 .vk-oynat img { width: 100%; height: 100%; object-fit: cover; }
-/* Tuş saydam ve kapağın tam ortasında (Mete istedi, 26 Aralık 2026) */
-.vk-oynat span { position: absolute; left: 50%; top: 50%; display: grid; place-items: center; height: 21%; aspect-ratio: 1; translate: -50% -50%; border: 1.5px solid rgba(255,255,255,.75); border-radius: 50%; background: rgba(19,38,74,.45); color: #fff; transition: scale .15s ease, background-color .15s ease; }
-.vk-oynat:hover span { background: rgba(19,38,74,.65); }
-.vk-oynat span svg { width: 56%; translate: 4% 0; }
+/* Tuş saydam ve kapağın tam ortasında, konuşma sayfalarında da aynısı (video.html). Mete istedi, 26 Aralık 2026 */
+.vk-oynat span { position: absolute; left: 50%; top: 50%; display: grid; place-items: center; height: min(21%, 4.75rem); aspect-ratio: 1; translate: -50% -50%; border: 1.5px solid rgba(255,255,255,.85); border-radius: 50%; background: rgba(19,38,74,.3); color: #fff; transition: scale .15s ease, background-color .15s ease; }
+.vk-oynat:hover span { background: rgba(19,38,74,.5); }
+.vk-oynat span svg { width: 56%; translate: 4% 0; filter: drop-shadow(0 1px 3px rgba(2,6,23,.55)); }
 .vk-oynat:hover span { scale: 1.1; }
 .vk-yuva { position: absolute; inset: 0; }
 :is(.vk-yuva, .vk-sahne) video { display: block; width: 100%; height: 100%; object-fit: contain; background: #0b1730; }
@@ -217,7 +218,7 @@ dialog.not-pencere::backdrop { background: rgba(2,8,23,.65); }
 .dark .vk-buyut { color: var(--color-primary-300); }
 .vk-buyut:hover { text-decoration: underline; text-underline-offset: .2em; }
 .vk-buyut svg { width: 1.1rem; height: 1.1rem; }
-.vk :is(a, button):focus-visible, .vk-kapat:focus-visible { outline: 3px solid #60a5fa; outline-offset: -3px; }
+:is(.vk, .video-ekran) :is(a, button):focus-visible, .vk-kapat:focus-visible { outline: 3px solid #60a5fa; outline-offset: -3px; }
 .vk-pencere { width: min(94vw, 80rem, (100dvh - 6rem) * 16 / 9); max-width: none; max-height: none; margin: auto; padding: 0; overflow: hidden; border: 0; border-radius: .75rem; background: #0b1730; color: #f1f5f9; }
 .vk-pencere::backdrop { background: rgba(2,6,23,.85); }
 .vk-ust { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-left: 1rem; }
