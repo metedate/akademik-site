@@ -1,6 +1,7 @@
 <script>
-/* Söz kartı: tık, ok düğmesi, sağ/sol ok tuşu ve parmakla kaydırma. Sondan başa döner */
-document.querySelectorAll('.soz-kart').forEach((kart) => {
+/* Söz kartı: tık, ok düğmesi, sağ/sol ok tuşu ve parmakla kaydırma. Sondan başa döner.
+   Ana sayfa akışı sonradan eklenen öbeklerdeki kartlar için yeniden çağırır */
+window.sozKartlariniKur = () => document.querySelectorAll('.soz-kart:not(.soz-hazir)').forEach((kart) => {
   const sozler = [...kart.querySelectorAll('li')], alt = kart.querySelector('.soz-alt'), sayi = alt.querySelector('span'), dugmeler = alt.querySelectorAll('button');
   let i = 0, x = null, y = 0, kaydi = 0;
   const git = (n) => {
@@ -33,4 +34,5 @@ document.querySelectorAll('.soz-kart').forEach((kart) => {
     if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy)) { kaydi = Date.now(); git(i + (dx < 0 ? 1 : -1)); }
   });
 });
+sozKartlariniKur();
 </script>
