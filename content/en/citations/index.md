@@ -21,9 +21,6 @@ date: 2026-12-20
 .cit-list{list-style:none;padding-left:0}
 .cit-list li{position:relative;margin:0 0 1.35rem;padding-left:2.9rem;min-height:2rem;overflow-wrap:anywhere}
 .cit-simgeler{position:absolute}
-.cit-tur{--koyu:color-mix(in srgb,var(--tur) 62%,#0f172a);display:inline-grid;place-items:center;flex:none;width:1.5rem;height:1.5rem;border-radius:.4rem;color:var(--koyu);background:color-mix(in srgb,var(--tur) 20%,transparent)}
-.dark .cit-tur{color:var(--tur);background:color-mix(in srgb,var(--tur) 16%,transparent)}
-.cit-tur svg{display:block!important;width:1rem!important;height:1rem!important;margin:0!important;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .cit-list .cit-tur{position:absolute;left:0;top:.15rem;width:2rem;height:2rem;border-radius:.5rem}
 .cit-list .cit-tur svg{width:1.2rem!important;height:1.2rem!important}
 .cit-pies{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2rem 1.75rem;margin:1rem 0 2.5rem;align-items:start}

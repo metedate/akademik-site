@@ -298,6 +298,7 @@ T = {
 }
 
 from faaliyet_veri import HAKEM, YONETILEN, GOREV, YURTDISI, ODUL
+from simge import simge, simgeli
 def liste(items):
     return "\n".join("- " + i for i in items)
 def konusmalar(lang):
@@ -412,9 +413,9 @@ sections:
     top = sum(h[3] for h in HAKEM)
     ozet = (f"{len(HAKEM)} dergide toplam {top} değerlendirme." if lang == "tr" else f"{top} reviews in total for {len(HAKEM)} journals.")
     blocks += md_block("hakemlik", E["hakem"], ozet + "\n\n" + liste(hk), say=len(hk))
-    blocks += md_block("yonetilen", E["yonetilen"], liste(YONETILEN[lang]), say=len(YONETILEN[lang]))
-    blocks += md_block("gorev", E["gorev"], liste(GOREV[lang]), say=len(GOREV[lang]))
-    blocks += md_block("yurtdisi", E["yurtdisi"], liste(YURTDISI[lang]), say=len(YURTDISI[lang]))
+    blocks += md_block("yonetilen", E["yonetilen"], liste([simge("tez") + x for x in YONETILEN[lang]]), say=len(YONETILEN[lang]))
+    blocks += md_block("gorev", E["gorev"], liste([simgeli(x) for x in GOREV[lang]]), say=len(GOREV[lang]))
+    blocks += md_block("yurtdisi", E["yurtdisi"], liste([simgeli(x) for x in YURTDISI[lang]]), say=len(YURTDISI[lang]))
     blocks += yayin_blok("tez")
     # Görselli etkinlik kartları yalnız ana sayfadaki akışta (haber.py), burada küçük afişli liste var (Bildiriler'in altında)
     # Ödüller bu sayfadan kaldırıldı
