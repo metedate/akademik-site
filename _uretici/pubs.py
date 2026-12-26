@@ -15,7 +15,7 @@ PUBS = [
       venue="Synesis", volume="17", issue="2", pages="72–95"),
  dict(slug="foucault-kendilik-kaygisi", en_title="In Light of the Hermeneutics of the Subject: Subject, Truth, and Care of the Self in Foucault – From 'Know Thyself' to 'Care for Thyself'", cat="makale", date="2025-01-03", authors=[ME],
       title="Öznenin Yorumbilgisi Işığında Foucault'da Özne, Hakikat ve Kendilik Kaygısı: \"Kendini Tanı\"dan \"Kendinle İlgilen\"e",
-      venue="Karadeniz Araştırmaları", volume="22", issue="87", pages="947–962", doi="10.56694/karadearas.1678947", cites=1),
+      venue="Karadeniz Araştırmaları", kisa="KaraM", volume="22", issue="87", pages="947–962", doi="10.56694/karadearas.1678947", cites=1),
  dict(slug="politics-of-being", cat="makale", date="2025-01-04", authors=[ME],
       title="The Politics of Being, the Being of Politics: A Critical Analysis of Political Ontology and New Ontologies of Becoming",
       venue="FLSF Felsefe ve Sosyal Bilimler Dergisi", issue="41", pages="281–302", doi="10.53844/flsf.1730320"),
