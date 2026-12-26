@@ -1,5 +1,6 @@
 {{/* Konuşma videosu: data/video.yaml içinde sayfa adıyla kayıtlı videolar; kayıt yoksa çıktı yok. Video sitenin kendi oynatıcısında açılır.
-     Alanlar: dosya (MP4 adresi), kapak (assets/etkinlik/video/ içindeki görsel), dikey (isteğe bağlı), tr, en (açıklama). */}}
+     Alanlar: dosya (MP4 adresi), kapak (assets/etkinlik/video/ içindeki görsel), dikey (isteğe bağlı), tr, en (açıklama).
+     Altyazı: assets/etkinlik/video/<video adı>.tr.srt ve .en.srt; varsa WebVTT'ye çevrilip eklenir. Sayfanın dili açık gelir, o dilde yoksa öteki. */}}
 {{ $tr := eq .Lang "tr" }}
 {{ with index (site.Data.video | default dict) (path.Base .File.Dir) }}
 <section class="videolar" aria-labelledby="video-baslik" data-pagefind-ignore>
@@ -7,8 +8,19 @@
   {{ range . }}
   {{ $ad := cond $tr .tr .en }}
   {{ $olcu := cond (eq .dikey true) "720x1280 webp q82" "1280x720 webp q82" }}
+  {{ $kok := strings.TrimSuffix ".mp4" (path.Base .dosya) }}
+  {{ $diller := cond $tr (slice "tr" "en") (slice "en" "tr") }}
+  {{ $altyazi := slice }}
+  {{ range $diller }}
+    {{ $dil := . }}
+    {{ with resources.Get (printf "etkinlik/video/%s.%s.srt" $kok $dil) }}
+      {{ $metin := strings.TrimPrefix "\uFEFF" .Content | replaceRE `\r` "" | replaceRE `(\d{2}:\d{2}:\d{2}),(\d{3})` "$1.$2" }}
+      {{ $vtt := resources.FromString (printf "etkinlik/video/%s.%s.vtt" $kok $dil) (printf "WEBVTT\n\n%s" $metin) | fingerprint }}
+      {{ $altyazi = $altyazi | append (dict "dil" $dil "adres" $vtt.RelPermalink) }}
+    {{ end }}
+  {{ end }}
   <figure class="video{{ if .dikey }} video-dikey{{ end }}">
-    <video controls playsinline preload="none"{{ with .kapak }}{{ with resources.Get (printf "etkinlik/video/%s" .) }} poster="{{ (.Fill $olcu).RelPermalink }}"{{ end }}{{ end }} aria-label="{{ $ad }}"><source src="{{ .dosya }}" type="video/mp4"></video>
+    <video controls playsinline preload="none"{{ with .kapak }}{{ with resources.Get (printf "etkinlik/video/%s" .) }} poster="{{ (.Fill $olcu).RelPermalink }}"{{ end }}{{ end }} aria-label="{{ $ad }}"><source src="{{ .dosya }}" type="video/mp4">{{ range $i, $a := $altyazi }}<track kind="subtitles" srclang="{{ .dil }}" label="{{ cond (eq .dil "tr") "Türkçe" "English" }}" src="{{ .adres }}"{{ if eq $i 0 }} default{{ end }}>{{ end }}</video>
     <figcaption>{{ $ad }}</figcaption>
   </figure>
   {{ end }}
