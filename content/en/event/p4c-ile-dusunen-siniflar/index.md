@@ -12,7 +12,6 @@ etkinlik: "In-service training seminar for preschool teachers, Afyonkarahisar Pr
 tarih: "23–27 November 2026"
 konu: ""
 yer: ""
-kartli: true
 belge: false
 ozgun: "P4C ile Düşünen Sınıflar"
 ---

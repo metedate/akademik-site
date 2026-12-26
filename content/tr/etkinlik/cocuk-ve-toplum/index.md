@@ -12,7 +12,6 @@ etkinlik: "Çocukluğun 100 Yılı Çalıştayı, TÜBİTAK 1001 projesi, Sakary
 tarih: "3–4 Aralık 2026"
 konu: ""
 yer: ""
-kartli: false
 belge: true
 ozgun: ""
 ---

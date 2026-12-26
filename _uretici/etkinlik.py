@@ -29,8 +29,8 @@ KAYIT = [
 ]
 AY = {a: i + 1 for d in ("Ocak Şubat Mart Nisan Mayıs Haziran Temmuz Ağustos Eylül Ekim Kasım Aralık",
       "January February March April May June July August September October November December") for i, a in enumerate(d.split())}
-L = {"tr": dict(sec="etkinlik", on="/etkinlik/", ad="Davetli Konuşmalar & Etkinlikler", ust="/yayinlar/#konusmalar", ozet="Özet"),
-     "en": dict(sec="event", on="/en/event/", ad="Invited Talks & Events", ust="/en/publications/#konusmalar", ozet="Summary")}
+L = {"tr": dict(sec="etkinlik", on="/etkinlik/", ad="Diğer Konuşmalar ve Etkinlikler", ust="/yayinlar/#konusmalar", ozet="Özet"),
+     "en": dict(sec="event", on="/en/event/", ad="Other Talks and Events", ust="/en/publications/#konusmalar", ozet="Summary")}
 
 def oku(lang):
     t = open(os.path.join(BURA, f"talks_{lang}.md"), encoding="utf-8").read()
@@ -77,20 +77,9 @@ def kartlar(lang):
         f, kirp = foto(ad); r.append(dict(foto=f, kirp=kirp, baslik=baslik, etkinlik=etk, tarih=tarih, url=url))
     return r
 
-# Kartlardaki tarih yanına yazılan etkinlik türü (yalnız Akademik Faaliyetler; kongre bildirisinde tür zaten yazılı)
-TUR = {"p4c-ile-dusunen-siniflar": ("Seminer", "Seminar"), "mutlak-otekiden-trajik-oncuye": ("Davetli Konuşma", "Invited Talk"),
-       "yapay-zeka-etik-felsefe": ("Panel", "Panel"), "hayata-felsefeyle-bakmak": ("Konuşma", "Talk"), "insan-haklari-bildirgesi": ("Çalıştay", "Workshop"),
-       "machiavelli-guvenlik-ozgurluk": ("Konuşma", "Talk"), "meslek-etigi": ("Seminer", "Seminar"), "omelas": ("Konuşma", "Talk")}
-def turlu_kartlar(lang):
-    r = kartlar(lang)
-    for k in r:
-        ad = k["url"].rstrip("/").rsplit("/", 1)[1]
-        if ad in TUR: k["tarih"] += " · " + TUR[ad][0 if lang == "tr" else 1]
-    return r
-
 def liste(lang):
     x = L[lang]
-    return [f"- **{e['yil']}** [{e['baslik']}]({x['on'] + e['ad']}/). {e['etkinlik']}, {e['tarih']}." for e in oku(lang) if not foto(e["ad"])]
+    return [f"- **{e['yil']}** [{e['baslik']}]({x['on'] + e['ad']}/). {e['etkinlik']}, {e['tarih']}." for e in oku(lang)]
 
 def sayfalar(site, lang):
     x = L[lang]; kok = os.path.join(site, "content", lang, x["sec"]); j = lambda s: json.dumps(s, ensure_ascii=False)
@@ -107,4 +96,4 @@ def sayfalar(site, lang):
         with open(os.path.join(d, "index.md"), "w", encoding="utf-8") as f:
             f.write(f"---\ntitle: {j(e['baslik'])}\ndescription: {j(ac)}\ntranslationKey: etkinlik-{e['ad']}\ntype: etkinlik\ndate: {e['iso']}\n"
                     f"show_date: false\nreading_time: false\nshare: false\netkinlik: {j(e['etkinlik'])}\ntarih: {j(e['tarih'])}\nkonu: {j(e['konu'])}\nyer: {j(e['yer'])}\n"
-                    f"kartli: {str(bool(foto(e['ad']))).lower()}\nbelge: {str(e['ad'] in BELGE).lower()}\nozgun: {j(ozgun)}\n---\n\n{oz}\n")
+                    f"belge: {str(e['ad'] in BELGE).lower()}\nozgun: {j(ozgun)}\n---\n\n{oz}\n")

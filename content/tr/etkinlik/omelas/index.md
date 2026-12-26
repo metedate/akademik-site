@@ -12,7 +12,6 @@ etkinlik: "82. Dil Bayramı"
 tarih: "29 Eylül 2014"
 konu: ""
 yer: "İzmir Özel Çamlaraltı Koleji"
-kartli: true
 belge: false
 ozgun: ""
 ---

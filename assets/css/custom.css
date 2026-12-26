@@ -44,11 +44,11 @@ section.hbb-section { padding-top: .75rem !important; padding-bottom: .75rem !im
 /* Alt bilgideki "Hugo Blox ile yapıldı" satırı gizli */
 footer .powered-by { display: none !important; }
 /* Akademik Faaliyetler: liste bölümleri yayın sütunuyla aynı hizada */
-:is(#konusmalar,#hakemlik,#yonetilen,#gorev,#yurtdisi,#odul,#diger-konusmalar) > div { max-width: 67rem !important; }
-:is(#konusmalar,#hakemlik,#yonetilen,#gorev,#yurtdisi,#odul,#diger-konusmalar) .prose { width: 100%; max-width: 64rem !important; margin: .5rem auto 0; font-size: 1rem; line-height: 1.75; }
+:is(#konusmalar,#hakemlik,#yonetilen,#gorev,#yurtdisi,#odul) > div { max-width: 67rem !important; }
+:is(#konusmalar,#hakemlik,#yonetilen,#gorev,#yurtdisi,#odul) .prose { width: 100%; max-width: 64rem !important; margin: .5rem auto 0; font-size: 1rem; line-height: 1.75; }
 /* Akademik Faaliyetler: künye listeleri de aynı genişlikte (ana sayfadaki seçilmiş yayınlar dar kalır) */
 section:is(#makale,#bolum,#bildiri,#editorluk,#ceviri,#tez) .container.max-w-3xl { max-width: 64rem; }
-:is(#konusmalar,#hakemlik,#yonetilen,#gorev,#yurtdisi,#odul,#diger-konusmalar) .prose li { margin: 0 0 .6rem; }
+:is(#konusmalar,#hakemlik,#yonetilen,#gorev,#yurtdisi,#odul) .prose li { margin: 0 0 .6rem; }
 
 /* Ana sayfa metni masaüstünde iki yana yaslı (heceleme açık) */
 @media (min-width: 768px) { .bio-text { text-align: justify; hyphens: auto; -webkit-hyphens: auto; } }

@@ -1,5 +1,5 @@
 ---
-title: "Invited Talks & Events"
+title: "Other Talks and Events"
 kirinti: "/en/publications/#konusmalar"
 build:
   render: never

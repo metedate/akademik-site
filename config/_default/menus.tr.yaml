@@ -10,7 +10,7 @@ main:
   - {name: "Makaleler", parent: akademik, url: "yayinlar/#makale", weight: 1}
   - {name: "Kitap Çalışmaları", parent: akademik, url: "yayinlar/#bolum", weight: 2}
   - {name: "Bildiriler", parent: akademik, url: "yayinlar/#bildiri", weight: 3}
-  - {name: "Diğer Konuşmalar ve Etkinlikler", parent: akademik, url: "yayinlar/#diger-konusmalar", weight: 4}
+  - {name: "Diğer Konuşmalar ve Etkinlikler", parent: akademik, url: "yayinlar/#konusmalar", weight: 4}
   - {name: "Editörlük", parent: akademik, url: "yayinlar/#editorluk", weight: 5}
   - {name: "Çeviriler", parent: akademik, url: "yayinlar/#ceviri", weight: 6}
   - {name: "Hakemlikler", parent: akademik, url: "yayinlar/#hakemlik", weight: 7}
@@ -18,7 +18,6 @@ main:
   - {name: "Görevler", parent: akademik, url: "yayinlar/#gorev", weight: 9}
   - {name: "Yurt Dışı Akademik Faaliyetler", parent: akademik, url: "yayinlar/#yurtdisi", weight: 10}
   - {name: "Tezler", parent: akademik, url: "yayinlar/#tez", weight: 11}
-  - {name: "Davetli Konuşmalar & Etkinlikler", parent: akademik, url: "yayinlar/#konusmalar", weight: 12}
 
 # Alt bilgi
 footer:

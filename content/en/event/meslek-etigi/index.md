@@ -12,7 +12,6 @@ etkinlik: "State Hydraulic Works, 2nd Regional Directorate"
 tarih: "7 April 2016"
 konu: ""
 yer: "Meeting Hall, Izmir"
-kartli: true
 belge: false
 ozgun: "Meslek Etiği"
 ---
