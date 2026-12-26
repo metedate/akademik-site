@@ -1,0 +1,18 @@
+{{/* Akademik Faaliyetler: başlığın altındaki bölüm düğmeleri (ad ve kayıt sayısı) */}}
+<nav class="dergi-bolumler" aria-label="{{ if eq site.Language.Lang "tr" }}Bölümler{{ else }}Sections{{ end }}">
+  {{ range .Params.sections }}<a href="#{{ .id }}">{{ .content.title }}<span>{{ .content.say }}</span></a>{{ end }}
+</nav>
+{{/* Menüden bölüme gelince yazı tipi sonradan yüklenip satırlar kayarsa yer yeniden tutturulur (ziyaretçi kendi kaydırana ya da dört saniye dolana kadar) */}}
+<script>
+(function () {
+  if (!location.hash || !window.ResizeObserver) return;
+  var o = new ResizeObserver(tuttur);
+  function tuttur() {
+    var b = document.getElementById(location.hash.slice(1));
+    if (b) b.scrollIntoView({ behavior: 'instant' });
+  }
+  function birak() { o.disconnect(); }
+  addEventListener('load', function () { o.observe(document.body); setTimeout(birak, 4000); });
+  ['wheel', 'touchstart', 'keydown', 'mousedown'].forEach(function (x) { addEventListener(x, birak, { once: true, passive: true }); });
+})();
+</script>

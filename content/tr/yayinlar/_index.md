@@ -4,12 +4,14 @@ description: "Mete Han Arıtürk'ün akademik faaliyetleri: makaleler, kitap ça
 translationKey: yayinlar
 title: "Akademik Faaliyetler"
 type: landing
+dergi: true
 sections:
   - block: collection
     id: makale
     content:
       title: "Makaleler"
       count: 0
+      say: 16
       filters:
         folders:
           - yayinlar
@@ -21,6 +23,7 @@ sections:
     content:
       title: "Kitap Çalışmaları"
       count: 0
+      say: 10
       filters:
         folders:
           - yayinlar
@@ -32,6 +35,7 @@ sections:
     content:
       title: "Bildiriler"
       count: 0
+      say: 11
       filters:
         folders:
           - yayinlar
@@ -43,28 +47,15 @@ sections:
     content:
       title: "Konuşmalar ve Etkinlikler"
       text: |-
-        <style>#konusmalar ul{list-style:none!important;padding-left:0!important}#konusmalar li{padding-left:0!important}#konusmalar li::marker{content:none}</style>
-
-        - **2026** [Çocuk ve Toplum: Çocuk, Politika ve Hukuk](/etkinlik/cocuk-ve-toplum/). Çocukluğun 100 Yılı Çalıştayı, TÜBİTAK 1001 projesi, Sakarya Üniversitesi (çevrimiçi), 3–4 Aralık 2026.
-        - **2026** [P4C ile Düşünen Sınıflar](/etkinlik/p4c-ile-dusunen-siniflar/). Okul öncesi öğretmenlerine hizmet içi eğitim semineri, Afyonkarahisar İl Millî Eğitim Müdürlüğü, 23–27 Kasım 2026.
-        - **2026** [Mutlak Ötekiden Trajik Öncüye: Honneth'in Hobbes Okumasında Conatus ve Tanınma Diyalektiği](/etkinlik/mutlak-otekiden-trajik-oncuye/). Politik Felsefe Günleri 6: Çağımız ve Thomas Hobbes, MSGSÜ ve İstanbul Üniversitesi Felsefe Bölümleri, İstanbul, 20 Nisan 2026.
-        - **2023** [Toplum Sözleşmesi Kuramının Dünü ve Bugünü](/etkinlik/toplum-sozlesmesi-kurami/). Afyon Kocatepe Üniversitesi Fen-Edebiyat Fakültesi konferansı, 16 Kasım 2023.
-        - **2023** [Yapay Zekâ, Etik ve Felsefeye Düşen Görev](/etkinlik/yapay-zeka-etik-felsefe/). 14. Tıp Bilişimi Kongresi paneli, İzmir Ekonomi Üniversitesi, 17 Mart 2023.
-        - **2023** [Felsefede Yeni Yaklaşımlar](/etkinlik/felsefede-yeni-yaklasimlar/). Dokuz Eylül Üniversitesi Kariyer Koordinatörlüğü, 25 Ocak 2023.
-        - **2022** [Teknoloji Felsefesi: Temel Problemler ve Tartışmalar](/etkinlik/teknoloji-felsefesi/). Conatus Academy semineri, 13–14 Kasım 2022.
-        - **2022** [Social Media in the Context of the Relationship between Democracy and Technology](/etkinlik/social-media-democracy-technology/). Yale Global Justice Program Annual Conference: Justice and Technology (çevrimiçi), 12 Kasım 2022.
-        - **2022** [Antikçağdan Günümüze Politika Felsefesi](/etkinlik/antikcagdan-gunumuze-politika-felsefesi/). Ege 3. Yaş Üniversitesi, 16 Mayıs 2022.
-        - **2022** [Toplumsal Patolojiler ve Sayılmama Deneyimleri Işığında Tanınma](/etkinlik/toplumsal-patolojiler-taninma/). 10. İzmir Felsefe Günleri, 12 Mayıs 2022.
-        - **2022** [Joel Feinberg'in Nowheresville'i Üzerinden Bir Adalet Tartışması](/etkinlik/nowheresville-adalet/). Karşıyaka 3. Yaş Üniversitesi, 11 Mart 2022.
-        - **2021** [Hegelian Roots of Axel Honneth's Theory of Recognition](/etkinlik/hegelian-roots-batumi/). Problems of Modern Philosophy, Batumi Shota Rustaveli State University (çevrimiçi), 26 Kasım 2021.
-        - **2021** [Axel Honneth'in Tanınma Teorisi ve Hegelci Kökenleri](/etkinlik/honneth-hegelci-kokenler/). Dokuz Eylül Üniversitesi Felsefe Bölümü çevrimiçi semineri, 10 Haziran 2021.
-        - **2021** [Öznelerarasılık Bağlamında Axel Honneth'in Tanınma Kuramı](/etkinlik/oznelerarasilik-honneth/). 9. İzmir Felsefe Günleri, 5 Haziran 2021.
-        - **2019** [Hayata Felsefeyle Bakmak](/etkinlik/hayata-felsefeyle-bakmak/). TED İzmir Koleji, 15 Kasım 2019.
-        - **2018** [İnsan Hakları Bildirgesi'nin Felsefi Temelleri](/etkinlik/insan-haklari-bildirgesi/). Tevfik Fikret Okulları çalıştayı, 11 Aralık 2018.
-        - **2018** [Machiavelli'nin Politika Felsefesinde Güvenlik ve Özgürlük Dikotomisi](/etkinlik/machiavelli-guvenlik-ozgurluk/). 2. Aeneas Sanat ve Felsefe Günleri, 20 Mayıs 2018.
-        - **2016** [Meslek Etiği](/etkinlik/meslek-etigi/). DSİ 2. Bölge Müdürlüğü, 7 Nisan 2016.
-        - **2014** [Bir Masalla Düşünmek: Omelas'ı Bırakıp Gidenler](/etkinlik/omelas/). 82. Dil Bayramı, 29 Eylül 2014.
-        - **2014** [Machiavelli'de Virtù Kavramı](/etkinlik/machiavelli-virtu/). Dokuz Eylül Üniversitesi yüksek lisans seminerleri, 3 Nisan 2014.
+        <div class="dergi-yil"><h3>2026</h3><ul><li><a href="/etkinlik/cocuk-ve-toplum/">Çocuk ve Toplum: Çocuk, Politika ve Hukuk</a><span>Çocukluğun 100 Yılı Çalıştayı, TÜBİTAK 1001 projesi, Sakarya Üniversitesi (çevrimiçi), 3–4 Aralık 2026.</span></li><li><a href="/etkinlik/p4c-ile-dusunen-siniflar/">P4C ile Düşünen Sınıflar</a><span>Okul öncesi öğretmenlerine hizmet içi eğitim semineri, Afyonkarahisar İl Millî Eğitim Müdürlüğü, 23–27 Kasım 2026.</span></li><li><a href="/etkinlik/mutlak-otekiden-trajik-oncuye/">Mutlak Ötekiden Trajik Öncüye: Honneth'in Hobbes Okumasında Conatus ve Tanınma Diyalektiği</a><span>Politik Felsefe Günleri 6: Çağımız ve Thomas Hobbes, MSGSÜ ve İstanbul Üniversitesi Felsefe Bölümleri, İstanbul, 20 Nisan 2026.</span></li></ul></div>
+        <div class="dergi-yil"><h3>2023</h3><ul><li><a href="/etkinlik/toplum-sozlesmesi-kurami/">Toplum Sözleşmesi Kuramının Dünü ve Bugünü</a><span>Afyon Kocatepe Üniversitesi Fen-Edebiyat Fakültesi konferansı, 16 Kasım 2023.</span></li><li><a href="/etkinlik/yapay-zeka-etik-felsefe/">Yapay Zekâ, Etik ve Felsefeye Düşen Görev</a><span>14. Tıp Bilişimi Kongresi paneli, İzmir Ekonomi Üniversitesi, 17 Mart 2023.</span></li><li><a href="/etkinlik/felsefede-yeni-yaklasimlar/">Felsefede Yeni Yaklaşımlar</a><span>Dokuz Eylül Üniversitesi Kariyer Koordinatörlüğü, 25 Ocak 2023.</span></li></ul></div>
+        <div class="dergi-yil"><h3>2022</h3><ul><li><a href="/etkinlik/teknoloji-felsefesi/">Teknoloji Felsefesi: Temel Problemler ve Tartışmalar</a><span>Conatus Academy semineri, 13–14 Kasım 2022.</span></li><li><a href="/etkinlik/social-media-democracy-technology/">Social Media in the Context of the Relationship between Democracy and Technology</a><span>Yale Global Justice Program Annual Conference: Justice and Technology (çevrimiçi), 12 Kasım 2022.</span></li><li><a href="/etkinlik/antikcagdan-gunumuze-politika-felsefesi/">Antikçağdan Günümüze Politika Felsefesi</a><span>Ege 3. Yaş Üniversitesi, 16 Mayıs 2022.</span></li><li><a href="/etkinlik/toplumsal-patolojiler-taninma/">Toplumsal Patolojiler ve Sayılmama Deneyimleri Işığında Tanınma</a><span>10. İzmir Felsefe Günleri, 12 Mayıs 2022.</span></li><li><a href="/etkinlik/nowheresville-adalet/">Joel Feinberg'in Nowheresville'i Üzerinden Bir Adalet Tartışması</a><span>Karşıyaka 3. Yaş Üniversitesi, 11 Mart 2022.</span></li></ul></div>
+        <div class="dergi-yil"><h3>2021</h3><ul><li><a href="/etkinlik/hegelian-roots-batumi/">Hegelian Roots of Axel Honneth's Theory of Recognition</a><span>Problems of Modern Philosophy, Batumi Shota Rustaveli State University (çevrimiçi), 26 Kasım 2021.</span></li><li><a href="/etkinlik/honneth-hegelci-kokenler/">Axel Honneth'in Tanınma Teorisi ve Hegelci Kökenleri</a><span>Dokuz Eylül Üniversitesi Felsefe Bölümü çevrimiçi semineri, 10 Haziran 2021.</span></li><li><a href="/etkinlik/oznelerarasilik-honneth/">Öznelerarasılık Bağlamında Axel Honneth'in Tanınma Kuramı</a><span>9. İzmir Felsefe Günleri, 5 Haziran 2021.</span></li></ul></div>
+        <div class="dergi-yil"><h3>2019</h3><ul><li><a href="/etkinlik/hayata-felsefeyle-bakmak/">Hayata Felsefeyle Bakmak</a><span>TED İzmir Koleji, 15 Kasım 2019.</span></li></ul></div>
+        <div class="dergi-yil"><h3>2018</h3><ul><li><a href="/etkinlik/insan-haklari-bildirgesi/">İnsan Hakları Bildirgesi'nin Felsefi Temelleri</a><span>Tevfik Fikret Okulları çalıştayı, 11 Aralık 2018.</span></li><li><a href="/etkinlik/machiavelli-guvenlik-ozgurluk/">Machiavelli'nin Politika Felsefesinde Güvenlik ve Özgürlük Dikotomisi</a><span>2. Aeneas Sanat ve Felsefe Günleri, 20 Mayıs 2018.</span></li></ul></div>
+        <div class="dergi-yil"><h3>2016</h3><ul><li><a href="/etkinlik/meslek-etigi/">Meslek Etiği</a><span>DSİ 2. Bölge Müdürlüğü, 7 Nisan 2016.</span></li></ul></div>
+        <div class="dergi-yil"><h3>2014</h3><ul><li><a href="/etkinlik/omelas/">Bir Masalla Düşünmek: Omelas'ı Bırakıp Gidenler</a><span>82. Dil Bayramı, 29 Eylül 2014.</span></li><li><a href="/etkinlik/machiavelli-virtu/">Machiavelli'de Virtù Kavramı</a><span>Dokuz Eylül Üniversitesi yüksek lisans seminerleri, 3 Nisan 2014.</span></li></ul></div>
+      say: 20
     design:
       columns: '2'
   - block: collection
@@ -72,6 +63,7 @@ sections:
     content:
       title: "Editörlük"
       count: 0
+      say: 3
       filters:
         folders:
           - yayinlar
@@ -83,6 +75,7 @@ sections:
     content:
       title: "Çeviriler"
       count: 0
+      say: 2
       filters:
         folders:
           - yayinlar
@@ -116,6 +109,7 @@ sections:
         - *Temaşa Felsefe Dergisi* (2026; 1 değerlendirme; TR Dizin, The Philosopher's Index)
         - *Uluslararası İnsan Çalışmaları Dergisi* (2022; 1 değerlendirme; ERIH PLUS, MLA)
         - *ViraVerita E-Dergi* (2026; 1 değerlendirme; TR Dizin, The Philosopher's Index)
+      say: 20
     design:
       columns: '2'
   - block: markdown
@@ -126,6 +120,7 @@ sections:
         - Ceren Boyacı, *Dijitalleşme Ekseninde Ebeveynlik Stilleri ve Çocuğun Kimlik Gelişimi Üzerine Bir İnceleme*. Yüksek lisans tezi, Afyon Kocatepe Üniversitesi Sosyal Bilimler Enstitüsü, Sosyoloji (2026).
         - Yücel Emre Er, *Merleau-Ponty'nin Felsefesinde Diyalektik İnsan ve Diyalektik Doğa: İnsan-Doğa İlişkisi*. Yüksek lisans tezi, Afyon Kocatepe Üniversitesi Sosyal Bilimler Enstitüsü, Felsefe (sürüyor).
         - Betül Zehra Akkoç, *Çocukluk Felsefesi Çerçevesinde Bilişsel Gelişim ve Dil İlişkisi: Matthews ve Piaget'nin Perspektifleriyle Bir Analiz*. Yüksek lisans tezi, Afyon Kocatepe Üniversitesi Sosyal Bilimler Enstitüsü, Felsefe (sürüyor).
+      say: 3
     design:
       columns: '2'
   - block: markdown
@@ -139,6 +134,7 @@ sections:
         - Bologna Koordinatörü, Dokuz Eylül Üniversitesi Felsefe Bölümü (2017–2022)
         - Erasmus Koordinatörü, Dokuz Eylül Üniversitesi Felsefe Bölümü (2012–2017)
         - Yayın Kurulu Üyesi, *Journal of Applied Philosophy of Education* (JOAPOE)
+      say: 6
     design:
       columns: '2'
   - block: markdown
@@ -152,6 +148,7 @@ sections:
         - Misafir Araştırmacı, Universität Stuttgart, Institut für Philosophie, Stuttgart, Almanya (2018)
         - Misafir Araştırmacı, Immunity and Modernity: Picturing Threat and Protection Konferansı, KU Leuven, Belçika (2015)
         - Bildiri Sunumu, 23rd Days of Frane Petrić, The Man-Made World Symposium, Cres, Hırvatistan (2014)
+      say: 6
     design:
       columns: '2'
   - block: collection
@@ -159,6 +156,7 @@ sections:
     content:
       title: "Tezler"
       count: 0
+      say: 3
       filters:
         folders:
           - yayinlar
