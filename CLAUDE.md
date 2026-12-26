@@ -35,6 +35,7 @@ rm -rf _uretici/__pycache__; for x in gen iletisim dersler atiflar arsiv cv_deta
 - Ayraç yazılarının içindeki görsellerin oranı sabittir: yatay görsel 3:2, dikey görsel 2:3, film, dizi ve anime sahnesi 16:9. Kitap sayfası, çizgi roman, tablo ve yazılı görseller kesilmez, zemin rengiyle çerçeveye sığdırılır (`sigdir`). Ayarlar `_uretici/ayrac.py` başında yazar.
 - Akademik Faaliyetler dergi düzenindedir (Mete seçti, 26 Aralık 2026): bölüm adı ve kayıt sayısı solda, küçük kapaklı künyeler sağda, bütün kayıtlar aynı boyda, en yenisi öne çıkarılmaz. Yeni yayının kapağı yoksa derleme durur.
 - Akademik Faaliyetler'de büyük etkinlik kartı yoktur, etkinlikler küçük afişleriyle (`assets/etkinlik/<ad>.jpg`) aynı dergi düzeninde Bildiriler'in altında, tezler en sonda durur. Kartlar yalnız ana sayfadadır.
+- Ana sayfada her Ayraç sırasının altında iki konuşma videosu durur (Mete onayladı, 26 Aralık 2026), `data/video.yaml`'dan yeniden eskiye gelir. Kutucuk bilgisayarda 500 × 333, telefonda boyu içeriğe göredir. Video basılmadan inmez.
 - Özgeçmiş'te Deneyim ve Eğitim dışındaki bölümler de aynı zaman çizgisi görünümündedir, her biri ayrı renkte (`_uretici/cv_detay.py` RENK). Akademik Görevler yalnız PDF'tedir, sayfada aynı kayıtlar Deneyim'de durur.
 - PDF özgeçmişin tasarımı `_uretici/cv_pdf.py` dosyasındadır (Mete seçti, 26 Aralık 2026): Garamond, solda mavi yıllar, sağ üstte yuvarlak profil fotoğrafı, üstte renkli bar yok. Chromium ile basılır. Hakemlikler PDF'te de durur.
 - Ders notları sistemi Mete açana kadar bekler. O istemeden etkinleştirilmez.
