@@ -15,8 +15,7 @@ SECIM = ["wmde-omelas", "p4c-ile-dusunen-siniflar", "marcuse-mefisto",
 
 # Mete'nin ana sayfada istemediği çalışmalar (25 Aralık 2026): ana sayfa akışına girmez, Yayınlar listesinde ve kendi sayfalarında durur
 AKIS_DISI = {"machine-ethics-utilitarianism", "toplum-sozlesmesi-leviathan", "eros-thanatos-state",
-             "machiavelli-prens-soylevler", "honneth-taninma-ugruna-mucadele", "bilimsel-devrimler-politik-devrimler",
-             "foucault-kendilik-kaygisi", "hoover-machiavelli-mansfield"}
+             "machiavelli-prens-soylevler", "honneth-taninma-ugruna-mucadele", "bilimsel-devrimler-politik-devrimler"}
 # Dikey karta sığarken fotoğrafın hangi yanı kalsın (CSS object-position). Yazılmayan ortadan kırpılır
 ODAK = {"yapay-zeka-etik-felsefe": "0% 50%"}
 AYRAC_ILK = ["aristoteles-okulu", "ilk-satirlar-omelas"]

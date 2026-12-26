@@ -1,7 +1,7 @@
 {
 "en/_index.md": [
-"21b9dad230c8e955",
-"2026-12-25"
+"7172f17ae07ca863",
+"2026-12-26"
 ],
 "en/bookmark/_index.md": [
 "d6203f602c6efc3b",
@@ -48,7 +48,7 @@
 "2026-12-23"
 ],
 "en/citations/index.md": [
-"352836721a1982ae",
+"a8c933a4d272b41e",
 "2026-12-26"
 ],
 "en/contact/index.md": [
@@ -179,9 +179,21 @@
 "813a90d3b9eb5930",
 "2026-12-23"
 ],
+"en/openarchive/agar-2024/index.md": [
+"75087452881922be",
+"2026-12-26"
+],
+"en/openarchive/aktan-2022/index.md": [
+"fe835699bf494792",
+"2026-12-26"
+],
 "en/openarchive/araman-2023/index.md": [
 "4c737fa53e05877c",
 "2026-12-25"
+],
+"en/openarchive/ataie-2019/index.md": [
+"b7b2d5356f3be029",
+"2026-12-26"
 ],
 "en/openarchive/ayaz-2019/index.md": [
 "4922cf8c93265c66",
@@ -191,9 +203,17 @@
 "04d48f937a804af9",
 "2026-12-25"
 ],
+"en/openarchive/aygun-2020/index.md": [
+"0bc854f7cd878ce0",
+"2026-12-26"
+],
 "en/openarchive/aygun-yilmaz-2026/index.md": [
 "47b8a2f392f28485",
 "2026-12-25"
+],
+"en/openarchive/ayivie-2022/index.md": [
+"e3afec0e10dd85dc",
+"2026-12-26"
 ],
 "en/openarchive/bardakci-2025/index.md": [
 "1e213af3932e325a",
@@ -207,6 +227,10 @@
 "92166e2266cc1eab",
 "2026-12-25"
 ],
+"en/openarchive/berber-2020/index.md": [
+"04ea5ba252d203a9",
+"2026-12-26"
+],
 "en/openarchive/boyaci-2026/index.md": [
 "c45937ad4c5d83d1",
 "2026-12-23"
@@ -214,6 +238,10 @@
 "en/openarchive/bulut-2019/index.md": [
 "e135e4baa95081f5",
 "2026-12-25"
+],
+"en/openarchive/cakmakci-yildiz-2019/index.md": [
+"c2ef41c5fec799c6",
+"2026-12-26"
 ],
 "en/openarchive/celep-2018/index.md": [
 "71acc2c491141561",
@@ -255,9 +283,17 @@
 "b716142385ba26e2",
 "2026-12-25"
 ],
+"en/openarchive/guvencoglu-2022/index.md": [
+"a71a4f0140e97619",
+"2026-12-26"
+],
 "en/openarchive/hafizoglu-2020/index.md": [
 "0649f7238c1e11bf",
 "2026-12-25"
+],
+"en/openarchive/hallac-2021/index.md": [
+"4c4e7a5fbdda6a68",
+"2026-12-26"
 ],
 "en/openarchive/hamut-2019/index.md": [
 "e4272b63134c0fec",
@@ -279,6 +315,10 @@
 "a45577e95e14c7b0",
 "2026-12-25"
 ],
+"en/openarchive/ishakbeyoglu-2023/index.md": [
+"585728634454f25d",
+"2026-12-26"
+],
 "en/openarchive/kartal-2021/index.md": [
 "082d57ee6d31ae71",
 "2026-12-25"
@@ -290,6 +330,10 @@
 "en/openarchive/kazancioglu-2019/index.md": [
 "8879b467feb8dcc1",
 "2026-12-25"
+],
+"en/openarchive/keskin-2024/index.md": [
+"45333b9fd745cf01",
+"2026-12-26"
 ],
 "en/openarchive/kilic-2022/index.md": [
 "e471bf004b3c164b",
@@ -307,9 +351,21 @@
 "607bcb050143e6b6",
 "2026-12-25"
 ],
+"en/openarchive/otluoglu-kisa-2019/index.md": [
+"5fbb59a6659b090d",
+"2026-12-26"
+],
+"en/openarchive/palanci-2024/index.md": [
+"c0bba498d7455b10",
+"2026-12-26"
+],
 "en/openarchive/parmaksiz-2023/index.md": [
 "350fbe27e029be8a",
 "2026-12-25"
+],
+"en/openarchive/risso-2025/index.md": [
+"20a25ae8f6b9ce44",
+"2026-12-26"
 ],
 "en/openarchive/sahinoglu-2021/index.md": [
 "ce40aa98d95bf45f",
@@ -318,6 +374,10 @@
 "en/openarchive/savas-asik-2020/index.md": [
 "080dca10df08cd41",
 "2026-12-25"
+],
+"en/openarchive/saylak-2025/index.md": [
+"42532d2b38ab4f3c",
+"2026-12-26"
 ],
 "en/openarchive/sengun-2025/index.md": [
 "58d07f37f3258841",
@@ -331,9 +391,33 @@
 "28d69f6bc19dc465",
 "2026-12-25"
 ],
+"en/openarchive/shirinzada-2021/index.md": [
+"dfe1168411116a75",
+"2026-12-26"
+],
 "en/openarchive/simsek-2025/index.md": [
 "3fe9b1b2303850ee",
 "2026-12-25"
+],
+"en/openarchive/subasi-2025/index.md": [
+"7c92802793669d96",
+"2026-12-26"
+],
+"en/openarchive/talay-2018/index.md": [
+"e646a88d10bd2ca1",
+"2026-12-26"
+],
+"en/openarchive/teker-2018/index.md": [
+"2cf5d75207498533",
+"2026-12-26"
+],
+"en/openarchive/teker-koksa-2023/index.md": [
+"fcef9aa09f1eaffe",
+"2026-12-26"
+],
+"en/openarchive/tuna-2022/index.md": [
+"bdc53f9438c1a5b2",
+"2026-12-26"
 ],
 "en/openarchive/turkeli-2025/index.md": [
 "34a874fa64f08278",
@@ -351,6 +435,10 @@
 "22000c86491c7b99",
 "2026-12-25"
 ],
+"en/openarchive/ustundag-2017/index.md": [
+"72a6a934e855fb71",
+"2026-12-26"
+],
 "en/openarchive/uygun-2022/index.md": [
 "c30a15a2776d802c",
 "2026-12-25"
@@ -358,6 +446,14 @@
 "en/openarchive/vakif-2018/index.md": [
 "0191089a8b2a40d0",
 "2026-12-23"
+],
+"en/openarchive/vorajee-2025/index.md": [
+"631c41b123ebcf27",
+"2026-12-26"
+],
+"en/openarchive/yilmaz-2020/index.md": [
+"cbad135c33b93761",
+"2026-12-26"
 ],
 "en/openarchive/yuksel-2025/index.md": [
 "3aac3d0a1e3e4062",
@@ -572,8 +668,8 @@
 "2026-12-22"
 ],
 "tr/_index.md": [
-"2aa7228a2e6adc37",
-"2026-12-25"
+"f3d1d83813fbec3b",
+"2026-12-26"
 ],
 "tr/acikarsiv/_index.md": [
 "fbdf93843f7569d8",
@@ -583,9 +679,21 @@
 "cda59626112497e9",
 "2026-12-23"
 ],
+"tr/acikarsiv/agar-2024/index.md": [
+"8f9f72d18d6c5bbd",
+"2026-12-26"
+],
+"tr/acikarsiv/aktan-2022/index.md": [
+"28ce707b9841b9c9",
+"2026-12-26"
+],
 "tr/acikarsiv/araman-2023/index.md": [
 "f54aea0209b180f3",
 "2026-12-25"
+],
+"tr/acikarsiv/ataie-2019/index.md": [
+"a69a66eb52af4336",
+"2026-12-26"
 ],
 "tr/acikarsiv/ayaz-2019/index.md": [
 "11d645444be2b39c",
@@ -595,9 +703,17 @@
 "dbd93d26789f9311",
 "2026-12-25"
 ],
+"tr/acikarsiv/aygun-2020/index.md": [
+"a4e03363457c6721",
+"2026-12-26"
+],
 "tr/acikarsiv/aygun-yilmaz-2026/index.md": [
 "6741c755e03f7fd9",
 "2026-12-25"
+],
+"tr/acikarsiv/ayivie-2022/index.md": [
+"4f432922293f7b1b",
+"2026-12-26"
 ],
 "tr/acikarsiv/bardakci-2025/index.md": [
 "7a504c53d8fbc108",
@@ -611,6 +727,10 @@
 "dd6ff0f6fe37087a",
 "2026-12-25"
 ],
+"tr/acikarsiv/berber-2020/index.md": [
+"c523810c48956ee0",
+"2026-12-26"
+],
 "tr/acikarsiv/boyaci-2026/index.md": [
 "e0d0de43ea99ec69",
 "2026-12-23"
@@ -618,6 +738,10 @@
 "tr/acikarsiv/bulut-2019/index.md": [
 "2112eca926bafb67",
 "2026-12-25"
+],
+"tr/acikarsiv/cakmakci-yildiz-2019/index.md": [
+"b7227b88675b7f37",
+"2026-12-26"
 ],
 "tr/acikarsiv/celep-2018/index.md": [
 "7f4af3e7750728c4",
@@ -659,9 +783,17 @@
 "ef25c9bbb6e46e9f",
 "2026-12-25"
 ],
+"tr/acikarsiv/guvencoglu-2022/index.md": [
+"288b5059e6076dfa",
+"2026-12-26"
+],
 "tr/acikarsiv/hafizoglu-2020/index.md": [
 "e38901c872579cd3",
 "2026-12-25"
+],
+"tr/acikarsiv/hallac-2021/index.md": [
+"e23ed86c5f38b10f",
+"2026-12-26"
 ],
 "tr/acikarsiv/hamut-2019/index.md": [
 "8e26ace277efaef6",
@@ -683,6 +815,10 @@
 "35e4b2bfe61d3286",
 "2026-12-25"
 ],
+"tr/acikarsiv/ishakbeyoglu-2023/index.md": [
+"861e314322b89bb3",
+"2026-12-26"
+],
 "tr/acikarsiv/kartal-2021/index.md": [
 "449045a81e169e7e",
 "2026-12-25"
@@ -694,6 +830,10 @@
 "tr/acikarsiv/kazancioglu-2019/index.md": [
 "b27263491e0fa5a7",
 "2026-12-25"
+],
+"tr/acikarsiv/keskin-2024/index.md": [
+"075e000aea8a868b",
+"2026-12-26"
 ],
 "tr/acikarsiv/kilic-2022/index.md": [
 "5dada79c73510f19",
@@ -711,9 +851,21 @@
 "4f2be4d0ab00cce8",
 "2026-12-25"
 ],
+"tr/acikarsiv/otluoglu-kisa-2019/index.md": [
+"46715fa1065e7860",
+"2026-12-26"
+],
+"tr/acikarsiv/palanci-2024/index.md": [
+"187dcb245f8590bd",
+"2026-12-26"
+],
 "tr/acikarsiv/parmaksiz-2023/index.md": [
 "dfa2752e67030d70",
 "2026-12-25"
+],
+"tr/acikarsiv/risso-2025/index.md": [
+"3b5bfe069d7d5d18",
+"2026-12-26"
 ],
 "tr/acikarsiv/sahinoglu-2021/index.md": [
 "ac14dc83ae94e2df",
@@ -722,6 +874,10 @@
 "tr/acikarsiv/savas-asik-2020/index.md": [
 "709c5c09861fcfef",
 "2026-12-25"
+],
+"tr/acikarsiv/saylak-2025/index.md": [
+"6fce12ee61b2451a",
+"2026-12-26"
 ],
 "tr/acikarsiv/sengun-2025/index.md": [
 "ef93b6add3d3afd2",
@@ -735,9 +891,33 @@
 "10b6ee2017499a96",
 "2026-12-25"
 ],
+"tr/acikarsiv/shirinzada-2021/index.md": [
+"9f39ad32f64e825a",
+"2026-12-26"
+],
 "tr/acikarsiv/simsek-2025/index.md": [
 "5b599b925e1ea19e",
 "2026-12-25"
+],
+"tr/acikarsiv/subasi-2025/index.md": [
+"079553aded3f9559",
+"2026-12-26"
+],
+"tr/acikarsiv/talay-2018/index.md": [
+"bb52ff85402cbda4",
+"2026-12-26"
+],
+"tr/acikarsiv/teker-2018/index.md": [
+"448fab9bf0f2f81f",
+"2026-12-26"
+],
+"tr/acikarsiv/teker-koksa-2023/index.md": [
+"45748369c60c88f9",
+"2026-12-26"
+],
+"tr/acikarsiv/tuna-2022/index.md": [
+"95c3c1ed64380a9b",
+"2026-12-26"
 ],
 "tr/acikarsiv/turkeli-2025/index.md": [
 "93c4f7d35ff92545",
@@ -755,6 +935,10 @@
 "920af824751e4b6b",
 "2026-12-25"
 ],
+"tr/acikarsiv/ustundag-2017/index.md": [
+"62373f8fcabe35a9",
+"2026-12-26"
+],
 "tr/acikarsiv/uygun-2022/index.md": [
 "3a05bd9f3849f67f",
 "2026-12-25"
@@ -762,6 +946,14 @@
 "tr/acikarsiv/vakif-2018/index.md": [
 "b40a4a75ecbeb291",
 "2026-12-23"
+],
+"tr/acikarsiv/vorajee-2025/index.md": [
+"8c382b38ea7561ae",
+"2026-12-26"
+],
+"tr/acikarsiv/yilmaz-2020/index.md": [
+"bf1a2d3e5ada1697",
+"2026-12-26"
 ],
 "tr/acikarsiv/yuksel-2025/index.md": [
 "b52cb4a7924fcf0b",
@@ -772,7 +964,7 @@
 "2026-12-25"
 ],
 "tr/atiflar/index.md": [
-"c02ffae1bc70c491",
+"32e74be7a352d4d2",
 "2026-12-26"
 ],
 "tr/ayrac/_index.md": [

@@ -25,7 +25,7 @@ for dil, (bolum, ad, tanim) in DIL.items():
         mb = f"{boy/1e6:.1f} MB"; baslik = m["baslik"] if tr else m["en"]
         a = dict(title=baslik, type="arsiv", translationKey="acikarsiv-" + k, seo=dict(title=baslik), date=f'{m["yil"]}-01-01', show_date=False,
                  build=dict(list="local"),  # RSS ve genel listelere girmez; site haritasına sitemapindex.xml ekler
-                 description=kisalt(m["ozet" if tr else "abstract"][0]), yazar=f'{m["ad"]} {m["soyad"]}', eser=m, pdf=pdf, boy=mb.replace(".", ",") if tr else mb)
+                 description=kisalt((m["ozet" if tr else "abstract"] or m["abstract"])[0]), yazar=f'{m["ad"]} {m["soyad"]}', eser=m, pdf=pdf, boy=mb.replace(".", ",") if tr else mb)
         # "scholar" alanı akademik-meta.html ile citation_* etiketlerine dönüşür. Aynı tez Akademik'te iki kayıt olmasın diye yalnız Türkçe sayfada var
         if tr:
             a["scholar"] = [["citation_title", m["baslik"]], ["citation_author", f'{m["soyad"]}, {m["ad"]}'], ["citation_publication_date", str(m["yil"])],

@@ -161,7 +161,7 @@ R = [
 ("2018","tek","Talay, Ö. (2018). Mobil ortam reklamlarında dijital gözetim algısı: Dijital göçmenler ve dijital yerlilerin karşılaştırmalı analizi [Yüksek lisans tezi, Akdeniz Üniversitesi]."),
 ("2018","tek","Teker, S. (2018). Frankfurt Ekolü ve İngiliz Kültürel Çalışmalar Okulunun karşılaştırılmalı bir okunması [Yüksek lisans tezi, İstanbul Arel Üniversitesi]. https://dspace.arel.edu.tr/xmlui/handle/20.500.12294/1319"),
 ("2018","tek","Turan, H. (2018). Sıradanlaşan teknoloji: Bir kötülük deneyimine doğru. Kilikya Felsefe Dergisi, (2), 52–66. https://dergipark.org.tr/tr/pub/kilikya/article/467105"),
-("2017","pla","Ünlü, B. (2017). Misogynistic tendencies of the heroes in Yusuf Atılgan’s novels. In W. Sayers (Ed.), Contemporary issues in social sciences and humanities. AGP Research."),
+("2017","pla","Ünlü, B. (2017). Misogynistic tendencies of the heroes in Yusuf Atılgan’s novels. In W. Sayers (Ed.), Contemporary issues in social sciences and humanities (pp. 42–50). AGP Research."),
 ("2017","pla","Üstündağ, İ. (2017). Toplumsal cinsiyet eşitliğinin ortaöğretim düzeyinde sosyolojik öğretimi [Yüksek lisans tezi, Gazi Üniversitesi]."),
 ("2015","tek","Özçınar, Ş. (2015). Herbert Marcuse’nin eleştirel toplum kuramında özgürlük ve devrimci başkaldırı. III. Uluslararası Felsefe Kongresi: Gelenek, demokrasi ve felsefe kongre bildiri kitabı içinde. Uludağ Üniversitesi."),
 ]

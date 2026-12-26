@@ -77,7 +77,7 @@ def pasta(baslik, adlar, sayilar, PAL=PAL, tr=True):
     return f'<figure class="cit-pie"><div class="d" style="background:conic-gradient({", ".join(seg)})"><span>{tot}</span></div><figcaption><strong>{baslik}</strong><ul>{leg}</ul></figcaption></figure>'
 
 # Tam metnine ulaşılamayan yayınlar: belge, atıf sayfasının değil dizin kaydının görüntüsü
-DIZIN = set("A015 A017 A019 A021 A025 A031 A038 A053 A072 A076 A081 A083 A084 A090 A091 A093 A101 A111 A114".split())
+DIZIN = set("A076".split())
 # Künyedeki adresi açılmayan yayınların çalışan adresi
 YENI = {"https://doi.org/10.18491/beytulhikme.1950": "https://isamveri.org/pdfdrg/G00008/2022_3/2022_3_CENGIZ_GOKALP.pdf",
         "https://doi.org/10.21798/kadem.2020162323": "https://dergipark.org.tr/tr/pub/kademkad/article/879821",
