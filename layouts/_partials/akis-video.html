@@ -1,0 +1,11 @@
+{{/* Ana sayfa akışındaki konuşma videosu kutucuğu. Girdi: v (data/video.yaml kaydı), tr, url (konuşmanın sayfası), baslik.
+     Kapağa basınca video kutucukta oynar, büyütme düğmesi aynı videoyu açılır pencerede sürdürür (akis-video-pencere.html). Video basılmadan inmez. */}}
+{{ $ad := cond .tr .v.tr .v.en }}
+{{ $kapak := (resources.Get (printf "etkinlik/video/%s.%s.jpg" .v.kapak (cond .tr "tr" "en"))).Fill "1280x720 Center webp q82" }}
+<article class="vk">
+  <div class="vk-ekran">
+    <button type="button" class="vk-oynat" aria-label="{{ if .tr }}Oynat{{ else }}Play{{ end }}: {{ .baslik }}, {{ $ad }}"><img src="{{ $kapak.RelPermalink }}" width="1280" height="720" alt="" loading="lazy" decoding="async"><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.2v13.6L19 12z"/></svg></span></button>
+    <div class="vk-yuva" hidden>{{ partial "video-etiket.html" (dict "v" .v "tr" .tr "tembel" true) }}</div>
+  </div>
+  <div class="vk-alt"><a href="{{ .url }}" title="{{ .baslik }}">{{ $ad }}</a><button type="button" class="vk-buyut" aria-haspopup="dialog" aria-label="{{ if .tr }}Büyük pencerede izle{{ else }}Watch in a large window{{ end }}: {{ $ad }}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-7 7M10 20H4v-6M4 20l7-7"/></svg>{{ if .tr }}Büyüt{{ else }}Enlarge{{ end }}</button></div>
+</article>
