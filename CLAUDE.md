@@ -34,7 +34,7 @@ rm -rf _uretici/__pycache__; for x in gen iletisim dersler atiflar arsiv cv_deta
 - Ayraç kartlarının boyu sabittir: genişlik 500 piksel, oran bilgisayarda 3:2 (500 × 333), telefonda 4:5. Metin karta uyar, kart metne göre büyümez. Sığmayan alıntı kısaltılır. Bu oran ve kartların görünümü Mete'ye sorulmadan değiştirilmez.
 - Ayraç yazılarının içindeki görsellerin oranı sabittir: yatay görsel 3:2, dikey görsel 2:3, film, dizi ve anime sahnesi 16:9. Kitap sayfası, çizgi roman, tablo ve yazılı görseller kesilmez, zemin rengiyle çerçeveye sığdırılır (`sigdir`). Ayarlar `_uretici/ayrac.py` başında yazar.
 - Akademik Faaliyetler dergi düzenindedir (Mete seçti, 26 Aralık 2026): bölüm adı ve kayıt sayısı solda, küçük kapaklı künyeler sağda, bütün kayıtlar aynı boyda, en yenisi öne çıkarılmaz. Yeni yayının kapağı yoksa derleme durur.
-- Akademik Faaliyetler'de görselli etkinlik kartı yoktur, etkinlikler sade liste olarak Bildiriler'in altında, tezler en sonda durur. Kartlar yalnız ana sayfadadır.
+- Akademik Faaliyetler'de büyük etkinlik kartı yoktur, etkinlikler küçük afişleriyle (`assets/etkinlik/<ad>.jpg`) aynı dergi düzeninde Bildiriler'in altında, tezler en sonda durur. Kartlar yalnız ana sayfadadır.
 - Ders notları sistemi Mete açana kadar bekler. O istemeden etkinleştirilmez.
 
 ## Sinema / Cinema

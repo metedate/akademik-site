@@ -29,6 +29,8 @@
   </ul>
   {{ end }}
   {{ end }}
+  {{/* Yerel: Akademik Faaliyetler'deki küçük afişli konuşmalar (_uretici/gen.py konusmalar()) */}}
+  {{ with index $content "etkinlikler" }}<div>{{ range . }}{{ partial "dergi-etkinlik.html" . }}{{ end }}</div>{{ end }}
   {{/* We use DIV rather than P to support `prose` class and multiple paragraphs */}}
   {{ with $text }}<div class="prose prose-slate lg:prose-xl dark:prose-invert max-w-prose">{{ . }}</div>{{ end }}
 </div>

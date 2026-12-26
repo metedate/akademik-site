@@ -1,0 +1,12 @@
+{{/* Akademik Faaliyetler: afişli konuşma satırı, künye satırlarıyla aynı düzende (views/citation.html). Afiş kesilmez */}}
+{{ $f := resources.Get .foto }}
+{{ if not $f }}{{ errorf "Akademik Faaliyetler: %s bulunamadı" .foto }}{{ end }}
+{{ $k := $f.Fit "200x300 webp q85" }}
+<article class="dergi-is">
+  <a class="dergi-kapak" href="{{ .url }}" tabindex="-1" aria-hidden="true"><img src="{{ $k.RelPermalink }}" width="{{ $k.Width }}" height="{{ $k.Height }}" alt="" loading="lazy" decoding="async"></a>
+  <div>
+    <p class="dergi-tarih">{{ .yil }}</p>
+    <h3><a href="{{ .url }}">{{ .baslik }}</a></h3>
+    <p class="dergi-yer">{{ .yer }}</p>
+  </div>
+</article>
