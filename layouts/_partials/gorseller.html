@@ -1,7 +1,9 @@
-{{- /* Bir yayının görselleri, sırayla: kongre afişi ya da kongre kitabının kapağı, kapak ya da katılım belgesi, ilk sayfa.
+{{- /* Bir yayının görselleri, sırayla: gravür portreli kapağımız (assets/gravur, İngilizcesi <slug>.en.jpg), kongre afişi ya da kongre kitabının kapağı, kapak ya da katılım belgesi, ilk sayfa.
        Girdi: slug, lang, cat. Çıktı: (slice (dict "r" kaynak "ad" etiket)) */ -}}
 {{- $tr := eq .lang "tr" -}}
 {{- $out := slice -}}
+{{- $gr := resources.Get (printf "gravur/%s.jpg" .slug) -}}{{- if not $tr }}{{ with resources.Get (printf "gravur/%s.en.jpg" .slug) }}{{ $gr = . }}{{ end }}{{ end -}}
+{{- with $gr }}{{ $out = $out | append (dict "r" . "ad" (cond $tr "Gravür" "Engraving")) }}{{ end -}}
 {{- with resources.Get (printf "afis/%s.jpg" .slug) }}{{ $out = $out | append (dict "r" . "ad" (cond $tr "Afiş" "Poster")) }}{{ end -}}
 {{- with resources.Get (printf "kongre-kitabi/%s.jpg" .slug) }}{{ $out = $out | append (dict "r" . "ad" (cond $tr "Kongre Kitabı" "Congress Book")) }}{{ end -}}
 {{- with resources.Get (printf "kapak/%s.jpg" .slug) }}{{ $out = $out | append (dict "r" . "ad" (cond $.belge (cond $tr "Katılım Belgesi" "Certificate") (cond $tr "Kapak" "Cover"))) }}{{ end -}}
