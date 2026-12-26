@@ -749,6 +749,6 @@ main.ayrac { max-width: 67rem; margin: 0 auto; padding: 2.5rem 1.5rem 3rem; }
 .dark .cit-tur{color:var(--tur);background:color-mix(in srgb,var(--tur) 16%,transparent)}
 .cit-tur svg{display:block!important;width:1rem!important;height:1rem!important;margin:0!important;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .dergi .prose li:has(> .cit-tur) { position: relative; padding-left: 3.1rem; }
-.dergi .prose li > .cit-tur { position: absolute; left: 0; width: 2rem; height: 2rem; margin-top: -.25rem; border-radius: .5rem; }
+.dergi .prose li > .cit-tur { position: absolute; left: 0; width: 2rem; height: 2rem; margin-top: -.25rem; border-radius: .5rem; color: var(--vurgu); background: color-mix(in srgb, var(--vurgu) 11%, transparent); }
 .dergi .prose li > .cit-tur svg { width: 1.2rem !important; height: 1.2rem !important; }
 .dergi .prose > ul > li:first-child:has(> .cit-tur) { padding-top: .25rem; }
