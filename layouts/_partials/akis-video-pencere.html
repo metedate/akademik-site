@@ -1,0 +1,53 @@
+{{/* Ana sayfadaki video kutucuklarının (akis-video.html) büyük penceresi ve betiği. Girdi: tr.
+     Aynı <video> pencereye taşınır, böylece kaldığı yerden sürer ve ikinci kez inmez. Kapanınca durur ve kutucuğuna döner. */}}
+<dialog class="vk-pencere" aria-labelledby="vk-ad">
+  <div class="vk-ust"><p id="vk-ad"></p><button type="button" class="vk-kapat" aria-label="{{ if .tr }}Kapat{{ else }}Close{{ end }}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+  <div class="vk-sahne"></div>
+</dialog>
+<script>
+(function () {
+  var akis = document.querySelector('.akis'), pencere = document.querySelector('.vk-pencere');
+  var sahne = pencere.querySelector('.vk-sahne'), acik = null;
+  function oynat(v) {
+    if (v.dataset.kapak) { v.poster = v.dataset.kapak; delete v.dataset.kapak; }
+    /* Safari "default" altyazıyı kendiliğinden göstermeyebiliyor; ilk oynatışta açılır, izleyici sonra kapatabilir */
+    if (!v.dataset.altyazi && v.textTracks.length) { v.dataset.altyazi = '1'; v.textTracks[0].mode = 'showing'; }
+    var s = v.play();
+    if (s) s.catch(function () {});
+  }
+  function goster(kart, oynuyor) {
+    kart.querySelector('.vk-oynat').hidden = oynuyor;
+    kart.querySelector('.vk-yuva').hidden = !oynuyor;
+  }
+  akis.addEventListener('click', function (e) {
+    var d = e.target.closest('.vk-oynat, .vk-buyut');
+    if (!d) return;
+    var kart = d.closest('.vk'), v = kart.querySelector('video');
+    if (d.matches('.vk-oynat')) { goster(kart, true); v.focus(); oynat(v); return; }
+    if (!pencere.showModal) { goster(kart, true); oynat(v); if (v.requestFullscreen) v.requestFullscreen(); return; }
+    acik = kart;
+    pencere.querySelector('#vk-ad').textContent = kart.querySelector('.vk-alt a').textContent;
+    goster(kart, false);
+    pencere.showModal();
+    sahne.appendChild(v);
+    v.focus();
+    oynat(v);
+  });
+  pencere.querySelector('.vk-kapat').addEventListener('click', function () { pencere.close(); });
+  pencere.addEventListener('click', function (e) { if (e.target === pencere) pencere.close(); });
+  pencere.addEventListener('close', function () {
+    var v = sahne.querySelector('video');
+    if (!v || !acik) return;
+    v.pause();
+    acik.querySelector('.vk-yuva').appendChild(v);
+    goster(acik, v.currentTime > 0 && !v.ended);
+    var d = acik.querySelector('.vk-buyut');
+    acik = null;
+    d.focus({ preventScroll: true });
+  });
+  /* Aynı anda tek video oynar */
+  document.addEventListener('play', function (e) {
+    document.querySelectorAll('.vk video, .vk-sahne video').forEach(function (v) { if (v !== e.target) v.pause(); });
+  }, true);
+})();
+</script>

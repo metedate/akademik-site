@@ -1,6 +1,7 @@
-{{/* Ana sayfadaki Öne Çıkanlar akışı (_uretici/haber.py): iki sıra çalışma (altı kart), bir sıra Ayraç (iki kart), sonra yine çalışmalar.
+{{/* Ana sayfadaki Öne Çıkanlar akışı (_uretici/haber.py): iki sıra çalışma (altı kart), bir sıra Ayraç (iki kart), bir sıra konuşma videosu (iki kutucuk), sonra yine çalışmalar.
      Girdi: kartlar (seçilenler), kalan (ötekiler, yeniden eskiye), ayrac_ilk (ilk Ayraç sırasındaki parçaların kimlikleri).
      Sonraki Ayraç sıralarına kapağı ve kendi yazısı olan parçalar Ayraç sayfasındaki sırayla gelir; bitince yalnız çalışmalar sürer.
+     Videolar data/video.yaml'dan yeniden eskiye gelir, altısı ilk üç öbeğe dağılır.
      İlk öbek sayfada durur, ötekiler <template> içinde bekler ve akışın sonuna yaklaşıldıkça eklenir (sonsuz kaydırma) */}}
 {{ $tr := eq site.Language.Lang "tr" }}
 {{ $turler := partial "ayrac-tur.html" (dict "Lang" site.Language.Lang) }}
@@ -11,10 +12,18 @@
   {{ if ne (len $ayrac) (len $ilk) }}{{ errorf "Ana sayfa: haber.py AYRAC_ILK içindeki bir parça Ayraç'ta yok: %v" $ilk }}{{ end }}
   {{ range $parcalar }}{{ if and .kapak .sayfa (not (in $ilk .id)) }}{{ $ayrac = $ayrac | append (dict "p" . "kok" $kok "tr" $tr "tur" (index $turler .tur)) }}{{ end }}{{ end }}
 {{ end }}
+{{ $videolar := slice }}
+{{ range $ad, $kayit := site.Data.video }}
+  {{ $s := false }}
+  {{ range cond $tr (slice "/yayinlar/" "/etkinlik/") (slice "/publications/" "/event/") }}{{ with site.GetPage (print . $ad) }}{{ $s = . }}{{ end }}{{ end }}
+  {{ if not $s }}{{ errorf "Ana sayfa: data/video.yaml içindeki %s sayfası bulunamadı" $ad }}{{ else }}
+  {{ range $kayit }}{{ $videolar = $videolar | append (dict "v" . "tr" $tr "url" $s.RelPermalink "baslik" $s.Title "tarih" $s.Date.Unix) }}{{ end }}{{ end }}
+{{ end }}
+{{ $videolar = sort $videolar "tarih" "desc" }}
 {{ $isler := .kartlar | append .kalan }}
 {{ $obekler := slice }}
 {{ range $n := seq 0 (div (sub (len $isler) 1) 6) }}
-  {{ $obekler = $obekler | append (dict "isler" (first 6 (after (mul $n 6) $isler)) "ayrac" (first 2 (after (mul $n 2) $ayrac))) }}
+  {{ $obekler = $obekler | append (dict "isler" (first 6 (after (mul $n 6) $isler)) "ayrac" (first 2 (after (mul $n 2) $ayrac)) "video" (first 2 (after (mul $n 2) $videolar))) }}
 {{ end }}
 <div class="akis">
   {{ range first 1 $obekler }}{{ partial "akis-obek.html" . }}{{ end }}
@@ -22,6 +31,7 @@
 <template class="akis-kalan">{{ range after 1 $obekler }}{{ partial "akis-obek.html" . }}{{ end }}</template>
 <div class="akis-son" aria-hidden="true"></div>
 {{ partial "ayrac-soz-betik.html" . }}
+{{ partial "akis-video-pencere.html" (dict "tr" $tr) }}
 <script>
 (function () {
   if (!('IntersectionObserver' in window)) return;

@@ -1,0 +1,16 @@
+{{/* Konuşma videosunun <video> etiketi. Girdi: v (data/video.yaml kaydı), tr (sayfa Türkçe mi), tembel (kapak ancak oynatılınca yüklensin).
+     Altyazı: assets/etkinlik/video/<video adı>.tr.srt ve .en.srt; varsa WebVTT'ye çevrilip eklenir. Sayfanın dili açık gelir, o dilde yoksa öteki. */}}
+{{- $tr := .tr }}{{ $v := .v }}
+{{- $kok := strings.TrimSuffix ".mp4" (path.Base $v.dosya) }}
+{{- $altyazi := slice }}
+{{- range cond $tr (slice "tr" "en") (slice "en" "tr") }}
+  {{- $dil := . }}
+  {{- with resources.Get (printf "etkinlik/video/%s.%s.srt" $kok $dil) }}
+    {{- $metin := strings.TrimPrefix "\uFEFF" .Content | replaceRE `\r` "" | replaceRE `(\d{2}:\d{2}:\d{2}),(\d{3})` "$1.$2" }}
+    {{- $vtt := resources.FromString (printf "etkinlik/video/%s.%s.vtt" $kok $dil) (printf "WEBVTT\n\n%s" $metin) | fingerprint }}
+    {{- $altyazi = $altyazi | append (dict "dil" $dil "adres" $vtt.RelPermalink) }}
+  {{- end }}
+{{- end }}
+{{- $kapak := "" }}
+{{- with $v.kapak }}{{ with resources.Get (printf "etkinlik/video/%s.%s.jpg" . (cond $tr "tr" "en")) }}{{ $kapak = (.Fill (cond (eq $v.dikey true) "720x1280 Center webp q82" "1280x720 Center webp q82")).RelPermalink }}{{ end }}{{ end -}}
+<video controls playsinline preload="none"{{ with $kapak }}{{ if $.tembel }} data-kapak="{{ . }}"{{ else }} poster="{{ . }}"{{ end }}{{ end }} aria-label="{{ cond $tr $v.tr $v.en }}"><source src="{{ $v.dosya }}" type="video/mp4">{{ range $i, $a := $altyazi }}<track kind="subtitles" srclang="{{ .dil }}" label="{{ cond (eq .dil "tr") "Türkçe" "English" }}" src="{{ .adres }}"{{ if eq $i 0 }} default{{ end }}>{{ end }}</video>
