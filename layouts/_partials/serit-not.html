@@ -1,0 +1,3 @@
+{{/* Slayttaki fotoğrafın notu: bilgisayarda üzerine gelince, dokunmatik ekranda "i" düğmesiyle açılır. Girdi: tr, not */}}
+<p class="ayrac-aciklama serit-aciklama">{{ .not }}</p>
+<button type="button" class="serit-i" aria-label="{{ cond .tr "Fotoğrafın notu" "Photo note" }}" aria-expanded="false" onclick="this.setAttribute('aria-expanded', this.parentNode.classList.toggle('not-acik'))">i</button>

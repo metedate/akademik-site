@@ -103,7 +103,7 @@ document.querySelector(".eposta-kopyala").addEventListener("click", function () 
 
 You are welcome to visit me in Office 227 at these times. For another time, please write to me by e-mail first.
 
-{{< oda-foto "Office 227, with a desk in front of the windows and a bookcase on the left" >}}
+{{< oda-foto "Office 227, with a desk in front of the windows and a bookcase on the left" "My office, room 227, where I hold my office hours." >}}
 
 ## Address
 

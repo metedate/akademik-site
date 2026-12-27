@@ -1,15 +1,21 @@
-{{/* "Etkinlikten Kareler": büyük fotoğraf, altta küçük görseller. assets/etkinlik/kareler/<sayfa adı>/<satır>-<sıra>.jpg; fotoğraf yoksa çıktı yok */}}
+{{/* "Etkinlikten Kareler": büyük fotoğraf, altta küçük görseller. assets/etkinlik/kareler/<sayfa adı>/<satır>-<sıra>.jpg; fotoğraf yoksa çıktı yok. Notlar data/kareler.yaml dosyasından gelir */}}
 {{ $tr := eq .Lang "tr" }}
 {{ $foto := resources.Match (printf "etkinlik/kareler/%s/*.jpg" (path.Base .File.Dir)) }}
 {{ with $foto }}
 {{ $baslik := cond $tr "Etkinlikten Kareler" "Moments from the Event" }}
 {{ $ad := cond $tr "fotoğraf" "photo" }}
 {{ $n := len . }}
+{{ $kod := path.Base $.File.Dir }}
+{{ $not := slice }}{{ range . }}
+  {{ $k := index hugo.Data.kareler $kod (path.BaseName .Name) $.Lang }}
+  {{ if not $k }}{{ errorf "data/kareler.yaml: %s fotoğrafının %s notu yok" .Name $.Lang }}{{ end }}{{ $not = $not | append $k }}
+{{ end }}
 <section class="kareler serit" aria-labelledby="kareler-baslik" data-pagefind-ignore>
   <h2 id="kareler-baslik">{{ $baslik }}</h2>
   <div class="serit-sahne">
     {{ $ilk := index . 0 }}{{ $o := $ilk.Resize (printf "%dx webp q84" (math.Min $ilk.Width 1400 | int)) }}
     <a class="serit-buyuk" href="{{ $o.RelPermalink }}" aria-label="{{ cond $tr "Fotoğrafı büyüt" "Enlarge photo" }}"><img src="{{ $o.RelPermalink }}" width="{{ $o.Width }}" height="{{ $o.Height }}" alt="{{ $.Title }}, {{ $ad }} 1"></a>
+    {{ partial "serit-not.html" (dict "tr" $tr "not" (index $not 0)) }}
     {{ if gt $n 1 }}<button type="button" class="kapak-ok kapak-geri serit-geri" aria-label="{{ cond $tr "Önceki fotoğraf" "Previous photo" }}">‹</button>
     <button type="button" class="kapak-ok kapak-ileri serit-ileri" aria-label="{{ cond $tr "Sonraki fotoğraf" "Next photo" }}">›</button>{{ end }}
   </div>
@@ -17,7 +23,7 @@
     {{ range $i, $f := . }}
     {{ $b := $f.Resize (printf "%dx webp q84" (math.Min $f.Width 1400 | int)) }}
     {{ $k := $f.Fill "200x150 webp q75" }}
-    <button type="button" data-buyuk="{{ $b.RelPermalink }}" aria-label="{{ $baslik }} {{ add $i 1 }}/{{ $n }}"{{ if not $i }} aria-current="true"{{ end }}><img src="{{ $k.RelPermalink }}" width="200" height="150" loading="lazy" decoding="async" alt="{{ $.Title }}, {{ $ad }} {{ add $i 1 }}"></button>
+    <button type="button" data-buyuk="{{ $b.RelPermalink }}" data-not="{{ index $not $i }}" aria-label="{{ $baslik }} {{ add $i 1 }}/{{ $n }}"{{ if not $i }} aria-current="true"{{ end }}><img src="{{ $k.RelPermalink }}" width="200" height="150" loading="lazy" decoding="async" alt="{{ $.Title }}, {{ $ad }} {{ add $i 1 }}"></button>
     {{ end }}
   </div>{{ end }}
   <dialog class="kareler-buyuk" aria-label="{{ $baslik }}">
@@ -26,21 +32,23 @@
     {{ if gt $n 1 }}<button type="button" class="kb-geri" aria-label="{{ if $tr }}Önceki{{ else }}Previous{{ end }}">‹</button>
     <button type="button" class="kb-ileri" aria-label="{{ if $tr }}Sonraki{{ else }}Next{{ end }}">›</button>
     <span class="kb-say"></span>{{ end }}
+    <p class="kb-not"></p>
   </dialog>
 </section>
 <script>
 (function () {
   var s = document.querySelector('.serit'), d = s.querySelector('dialog'), buyuk = s.querySelector('.serit-buyuk'), img = buyuk.querySelector('img'),
       k = [].slice.call(s.querySelectorAll('.serit-kucukler button')), g = d.querySelector('img'), say = d.querySelector('.kb-say'),
-      serit = s.querySelector('.serit-kucukler'), ad = img.alt.replace(/ 1$/, ''), i = 0, x0 = null;
+      serit = s.querySelector('.serit-kucukler'), ad = img.alt.replace(/ 1$/, ''), i = 0, x0 = null,
+      yazi = s.querySelector('.serit-aciklama'), kbNot = d.querySelector('.kb-not');
   function git(n) {
     if (!k.length) return;
     k[i].removeAttribute('aria-current'); i = (n + k.length) % k.length; k[i].setAttribute('aria-current', 'true');
-    img.src = buyuk.href = k[i].dataset.buyuk; img.alt = ad + ' ' + (i + 1);
+    img.src = buyuk.href = k[i].dataset.buyuk; img.alt = ad + ' ' + (i + 1); yazi.textContent = k[i].dataset.not;
     serit.scrollTo({ left: k[i].offsetLeft - (serit.clientWidth - k[i].offsetWidth) / 2, behavior: 'smooth' });
     if (d.open) goster();
   }
-  function goster() { g.src = buyuk.href; g.alt = img.alt; if (say) say.textContent = (i + 1) + ' / ' + k.length; }
+  function goster() { g.src = buyuk.href; g.alt = img.alt; kbNot.textContent = yazi.textContent; if (say) say.textContent = (i + 1) + ' / ' + k.length; }
   k.forEach(function (e, n) { e.addEventListener('click', function () { git(n); }); });
   s.querySelectorAll('.serit-geri, .serit-ileri').forEach(function (b) { b.addEventListener('click', function () { git(i + (b.classList.contains('serit-ileri') ? 1 : -1)); }); });
   buyuk.addEventListener('click', function (o) { if (!d.showModal || o.ctrlKey || o.metaKey || o.shiftKey) return; o.preventDefault(); d.showModal(); goster(); });

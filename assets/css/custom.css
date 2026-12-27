@@ -545,7 +545,8 @@ main#icerik.max-w-6xl { max-width: 67rem; padding-left: 1.5rem; padding-right: 1
 /* İletişim: mesaj formu, görüşme saatleri ve adres ortada ve daha büyük */
 .iletisim-orta { text-align: center; font-size: 1.15rem; }
 .iletisim-orta p, .iletisim-orta li, .iletisim-orta h2, .iletisim-orta ~ h2 { text-align: center !important; }
-.iletisim-orta .oda-foto { display: block; width: 100%; max-width: 42rem; height: auto; aspect-ratio: 3 / 2; object-fit: cover; margin: 1.5rem auto 0; border-radius: .75rem; }
+.iletisim-orta .oda-foto { width: 100%; max-width: 42rem; margin: 1.5rem auto 0; border: 0; border-radius: .75rem; text-align: left; }
+.iletisim-orta .oda-foto img { aspect-ratio: 3 / 2; object-fit: cover; margin: 0; }
 .iletisim-orta ul { list-style: none; padding-left: 0; }
 .iletisim-orta li { padding-left: 0; }
 .iletisim-orta .mesaj-form { max-width: 42rem; margin: 1.5rem auto; text-align: left; gap: 1rem; }
@@ -589,6 +590,16 @@ main#icerik.max-w-6xl { max-width: 67rem; padding-left: 1.5rem; padding-right: 1
 .serit-kucukler button:hover { opacity: 1; }
 .serit-kucukler button:focus-visible { outline: 3px solid #60a5fa; outline-offset: -3px; }
 .serit-kucukler img { display: block; width: 100%; height: auto; margin: 0; }
+/* Slayttaki fotoğrafların notu: üzerine gelince, telefonda "i" düğmesiyle; büyütülünce altta */
+.serit-aciklama { margin: 0; border-radius: 0 0 .75rem .75rem; z-index: 1; }
+.serit-sahne:is(:hover, .not-acik) .serit-aciklama, .serit-sahne:has(:focus-visible) .serit-aciklama { opacity: 1; }
+.serit-sahne .kapak-ok { z-index: 2; }
+.serit-i { display: none; position: absolute; right: .6rem; bottom: .6rem; z-index: 2; width: 1.7rem; height: 1.7rem; padding: 0; border: 0; border-radius: 50%; background: rgba(11,23,48,.85); color: #fff; font: 700 1rem/1.7rem "Playfair Display", Georgia, serif; text-align: center; cursor: pointer; }
+.serit-i::before { content: ""; position: absolute; inset: -.5rem; }
+@media (hover: none) { .serit-i { display: block; } .serit-sahne:not(.not-acik) .serit-aciklama { opacity: 0; } .serit-aciklama { padding-right: 3rem; } }
+.kb-not { position: absolute; inset: auto 0 0; margin: 0; padding: .8rem max(1rem, calc(50vw - 24rem)) 2.8rem; background: rgba(2,6,23,.8); color: #f1f5f9; font-size: 1rem; line-height: 1.5; text-align: center; pointer-events: none; }
+.kb-say { z-index: 1; }
+.kareler-buyuk:has(.kb-not) img { max-height: calc(100dvh - 9rem); margin-bottom: 5rem; }
 /* Çalışma Odalarım: oda düğmeleri ve fotoğrafların yumuşak geçişi */
 .ayrac-iki .odalar { max-width: 52rem; margin-top: 1.75rem; }
 .ayrac-iki.ayrac-tek:has(.odalar) { max-width: none; }
@@ -945,7 +956,7 @@ main.ayrac { max-width: 67rem; margin: 0 auto; padding: 2.5rem 1.5rem 3rem; }
 @page { size: A4; margin: 18mm 16mm; }
 @media print {
   html, body, #page-bg, .page-wrapper, .page-body, main, article { background: #fff !important; color: #000 !important; }
-  .page-header, #site-header, .site-footer, footer, .atla, .mobil-menu, .ders-sayfa-not, .ders-dugmeler, .ders-geri, .hb-attachment-link, .kilavuz-pdf, .page-footer, dialog, iframe, video, .iletisim-form, .etkinlik-geri, .kapak-ok, .serit-kucukler, .dergi-bolumler, .konu-dugme, .hb-sidebar-container, .arsiv-ust { display: none !important; }
+  .page-header, #site-header, .site-footer, footer, .atla, .mobil-menu, .ders-sayfa-not, .ders-dugmeler, .ders-geri, .hb-attachment-link, .kilavuz-pdf, .page-footer, dialog, iframe, video, .iletisim-form, .etkinlik-geri, .kapak-ok, .serit-i, .serit-kucukler, .dergi-bolumler, .konu-dugme, .hb-sidebar-container, .arsiv-ust { display: none !important; }
   .prose, .prose :is(p, li, dt, dd, td, th, h1, h2, h3, h4, strong), .ders-bilgi, .ders-bilgi dt { color: #000 !important; opacity: 1 !important; }
   .prose a, article a { color: #000 !important; }
   .pub-hero, .pub-hero *:not(img) { color: #000 !important; background: none !important; box-shadow: none !important; opacity: 1 !important; }
