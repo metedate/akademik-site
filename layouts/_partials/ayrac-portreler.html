@@ -6,8 +6,11 @@
     <div class="portre"><img src="{{ $g.RelPermalink }}" width="{{ $g.Width }}" height="{{ $g.Height }}" loading="lazy" decoding="async" alt="{{ .ad }}"></div>
     <h2>{{ .ad }}</h2><p class="portre-yil">{{ .yil }}</p>
     <blockquote>{{ .soz }}</blockquote><p class="portre-yer">{{ .yer }}</p>
-    {{ with .yayin }}{{ $y := $s.Site.GetPage (printf "/%s/%s" (cond $tr "yayinlar" "publications") .) }}{{ if not $y }}{{ errorf "Gravür Galerisi: %s yayını yok" . }}{{ end }}<p class="portre-bag"><a href="{{ $y.RelPermalink }}">{{ cond $tr "İlgili Çalışmam" "My Related Work" }}</a></p>
-    {{ else }}<p class="portre-bag"><a href="{{ $s.Parent.RelPermalink }}#{{ .ayrac }}">{{ cond $tr "Söz Kartı" "Quotation Card" }}</a></p>{{ end }}
+    {{/* Düşünürün etiketi varsa portre sitedeki bütün içeriğine bağlanır, yoksa tek bir yazıya ya da söz kartına */}}
+    {{ $et := where (where $s.Site.RegularPages "Type" "etiket") "Params.gravur" .gravur }}
+    {{ with $et }}<p class="portre-bag"><a href="{{ (index . 0).RelPermalink }}">{{ cond $tr "Sitedeki Bütün İçerikler" "Everything on This Site" }}</a></p>
+    {{ else }}{{ with .yayin }}{{ $y := $s.Site.GetPage (printf "/%s/%s" (cond $tr "yayinlar" "publications") .) }}{{ if not $y }}{{ errorf "Gravür Galerisi: %s yayını yok" . }}{{ end }}<p class="portre-bag"><a href="{{ $y.RelPermalink }}">{{ cond $tr "İlgili Çalışmam" "My Related Work" }}</a></p>
+    {{ else }}<p class="portre-bag"><a href="{{ $s.Parent.RelPermalink }}#{{ .ayrac }}">{{ cond $tr "Söz Kartı" "Quotation Card" }}</a></p>{{ end }}{{ end }}
   </li>
   {{ end }}
 </ul>

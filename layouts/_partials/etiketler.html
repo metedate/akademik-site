@@ -1,0 +1,6 @@
+{{/* İçeriğin etiketleri: tıklayınca aynı etiketi taşıyan bütün içerikler açılır. Veri _uretici/etiket.py'den gelir */}}
+{{ with .Params.etiketler }}
+<nav class="etiketler" aria-label="{{ if eq $.Lang "tr" }}Etiketler{{ else }}Tags{{ end }}" data-pagefind-ignore>
+  <ul>{{ range . }}<li><a href="{{ .url }}">{{ .ad }}</a></li>{{ end }}</ul>
+</nav>
+{{ end }}

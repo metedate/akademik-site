@@ -33,6 +33,7 @@
           {{ . }}
         </section>
         {{ end }}
+        {{ partial "etiketler.html" . }}
         {{/* Afişi olan etkinliğin belgesi: assets/etkinlik/belge/<sayfa adı>.jpg */}}
         {{ with resources.Get (printf "etkinlik/belge/%s.jpg" (path.Base .File.Dir)) }}
         {{ $b := .Resize (printf "%dx webp q88" .Width) }}

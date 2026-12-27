@@ -68,7 +68,7 @@
         var d = await r.data(), bas = sade(d.meta.title + " " + (d.meta.ceviri || "")), metin = bas + " " + sade(d.content);
         if (acik.includes(yol(d.url)) || !t.every(function (x) { return var_mi(metin, x); })) return null;
         var baslikta = t.every(function (x) { return var_mi(bas, x); });
-        return { d: d, puan: r.score * (baslikta ? (/\/(konular|topics)\//.test(d.url) ? 3 : 1.6) : 1) };
+        return { d: d, puan: r.score * (baslikta ? (/\/(konular|topics|etiket|tag)\//.test(d.url) ? 3 : 1.6) : 1) };
       }));
       if (no !== sira) return;
       sonuclar = s.filter(Boolean).sort(function (a, b) { return b.puan - a.puan; }).map(function (x) { return x.d; });

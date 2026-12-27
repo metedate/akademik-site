@@ -1,0 +1,12 @@
+{{ define "main" }}
+{{/* Bütün etiketler, gruplar hâlinde */}}
+<main id="icerik" class="etiket-sayfa etiket-hepsi w-full min-w-0">
+  <h1 data-pagefind-body data-pagefind-meta="title">{{ .Title }}</h1>
+  <p class="etiket-giris">{{ .Params.giris }}</p>
+  {{ range $i, $g := .Params.gruplar }}
+  <section class="etiket-bolum" aria-labelledby="g{{ $i }}"><h2 id="g{{ $i }}">{{ .ad }}</h2>
+    <ul class="etiket-bulut">{{ range .liste }}<li><a href="{{ .url }}">{{ .ad }} <span>{{ .sayi }}</span></a></li>{{ end }}</ul>
+  </section>
+  {{ end }}
+</main>
+{{ end }}

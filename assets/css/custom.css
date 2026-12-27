@@ -922,11 +922,59 @@ main.ayrac { max-width: 67rem; margin: 0 auto; padding: 2.5rem 1.5rem 3rem; }
 .yok li a, .yok li button { display: inline-flex; align-items: center; min-height: 2.75rem; padding: .4rem 1.1rem; border: 1px solid rgba(100,116,139,.45); border-radius: .6rem; background: none; color: inherit; font: inherit; font-weight: 600; text-decoration: none; cursor: pointer; }
 .yok li a:hover, .yok li button:hover { border-color: currentColor; }
 
+/* Etiketler: içerik sayfalarındaki küçük etiketler ve etiket sayfaları (layouts/etiket). Satırlar dergi düzeninden (.dergi-is) gelir */
+.etiketler { margin: 1.4rem 0 0; }
+.etiketler ul, .etiket-bulut { display: flex; flex-wrap: wrap; gap: .5rem; margin: 0 !important; padding: 0 !important; list-style: none !important; }
+.etiketler li, .etiket-bulut li { margin: 0 !important; padding: 0 !important; }
+.etiketler a, .etiket-bulut a { display: inline-block; padding: .3rem .8rem; border: 1px solid rgba(100,116,139,.45); border-radius: 999px; font-size: .9rem; font-weight: 500; line-height: 1.45; color: inherit; text-decoration: none; }
+.etiketler a:hover, .etiket-bulut a:hover { border-color: #2563eb; text-decoration: underline; text-underline-offset: 3px; }
+.dark :is(.etiketler, .etiket-bulut) a:hover { border-color: #8ab8ff; }
+:is(.etiketler, .etiket-bulut, .etiket-sayfa) a:focus-visible { outline: 3px solid #60a5fa; outline-offset: 3px; }
+.pub-hero .etiketler a { color: #e2e8f0; border-color: rgba(226,232,240,.35); }
+.pub-hero .etiketler a:hover { border-color: #e2e8f0; }
+.etiket-sayfa { --silik: #475569; --vurgu: #2563eb; --cizgi: rgba(100,116,139,.28); max-width: 67rem; margin: 0 auto; padding: 1rem 1.5rem 3rem; }
+.dark .etiket-sayfa { --silik: #a9b6ca; --vurgu: #8ab8ff; --cizgi: rgba(148,163,184,.2); }
+.etiket-sayfa h1 { margin: 0; font-size: clamp(2.1rem, 1.4rem + 2.2vw, 2.85rem); font-weight: 700; line-height: 1.15; text-wrap: balance; }
+.etiket-geri { margin: 0 0 1.5rem; font-size: .95rem; }
+.etiket-geri a, .etiket-rehber a, .etiket-video a { color: var(--vurgu); text-decoration: underline; text-underline-offset: 3px; }
+.etiket-ust { margin: 0 0 2.75rem; }
+.etiket-portreli { display: grid; grid-template-columns: 215px minmax(0, 1fr); gap: 2.5rem; align-items: center; }
+.etiket-portre { position: relative; padding: .95rem .95rem .7rem; background: #f3ead6; }
+.dark .etiket-portre { background: #e8dcc0; }
+.etiket-portre::before { content: ""; position: absolute; inset: .4rem; border: 3px double #4a3d28; pointer-events: none; }
+.etiket-portre img { display: block; width: 100%; height: auto; }
+.etiket-tur { margin: 0 0 .35rem; font-weight: 600; color: var(--vurgu); }
+.etiket-ozet { margin: .9rem 0 0; font-size: 1.1rem; color: var(--silik); }
+.etiket-rehber { margin: .6rem 0 0; font-weight: 600; }
+.etiket-giris { margin: .9rem 0 0; font-size: 1.12rem; }
+.etiket-hepsi .etiket-bolum { margin-top: 2.5rem; }
+.etiket-hepsi h2 { margin: 0 0 1rem; font-size: 1.65rem; }
+.etiket-hepsi .etiket-bulut a { padding: .42rem 1rem; font-size: 1rem; }
+.etiket-hepsi .etiket-bulut span { margin-left: .35rem; font-size: .88rem; color: #475569; }
+.dark .etiket-hepsi .etiket-bulut span { color: #a9b6ca; }
+.etiket-tek .etiket-bolum { display: grid; grid-template-columns: 215px minmax(0, 1fr); gap: 2.5rem; align-items: start; padding: 1.6rem 0 2.75rem; border-top: 1px solid var(--cizgi); }
+.etiket-tek h2 { margin: 0; font-size: 1.65rem; line-height: 1.2; }
+.etiket-bas { position: sticky; top: 5.5rem; }
+.etiket-bas p { margin: .35rem 0 0; }
+.etiket-not { font-size: .92rem; line-height: 1.45; color: var(--silik); }
+.dergi-is.etiket-kapaksiz { grid-template-columns: minmax(0, 1fr); }
+.etiket-video { margin-top: .3rem !important; font-size: .92rem; }
+.dergi-kapak.etiket-gravur { align-self: start; padding: 4px; background: #f3ead6; border-radius: 3px; }
+.dark .dergi-kapak.etiket-gravur { background: #e8dcc0; }
+.dergi-kapak.etiket-gravur img { width: 100%; box-shadow: none; }
+@media (max-width: 860px) {
+  .etiket-tek .etiket-bolum { grid-template-columns: minmax(0, 1fr); gap: 1.3rem; }
+  .etiket-bas { position: static; }
+  .etiket-bas h2 { display: inline; }
+  .etiket-bas .dergi-say { display: inline; margin-left: .4rem; }
+}
+@media (max-width: 640px) { .etiket-portreli { grid-template-columns: 118px minmax(0, 1fr); gap: 1.2rem; } .etiket-portre { padding: .6rem .6rem .45rem; } .etiket-portre::before { inset: .25rem; } }
+
 /* Yazdırma: her zaman beyaz zemin ve siyah yazı. Koyu görünümü head içindeki küçük betik kaldırır (site_head.html) */
 @page { size: A4; margin: 18mm 16mm; }
 @media print {
   html, body, #page-bg, .page-wrapper, .page-body, main, article { background: #fff !important; color: #000 !important; }
-  .page-header, #site-header, .site-footer, footer, .atla, .mobil-menu, .ders-sayfa-not, .ders-dugmeler, .ders-geri, .hb-attachment-link, .kilavuz-pdf, .page-footer, dialog, iframe, video, .iletisim-form, .etkinlik-geri, .kapak-ok, .serit-kucukler, .dergi-bolumler, .konu-dugme, .hb-sidebar-container, .arsiv-ust { display: none !important; }
+  .page-header, #site-header, .site-footer, footer, .atla, .mobil-menu, .ders-sayfa-not, .ders-dugmeler, .ders-geri, .hb-attachment-link, .kilavuz-pdf, .page-footer, dialog, iframe, video, .iletisim-form, .etkinlik-geri, .kapak-ok, .serit-kucukler, .dergi-bolumler, .konu-dugme, .hb-sidebar-container, .arsiv-ust, .etiketler, .etiket-geri { display: none !important; }
   .prose, .prose :is(p, li, dt, dd, td, th, h1, h2, h3, h4, strong), .ders-bilgi, .ders-bilgi dt { color: #000 !important; opacity: 1 !important; }
   .prose a, article a { color: #000 !important; }
   .pub-hero, .pub-hero *:not(img) { color: #000 !important; background: none !important; box-shadow: none !important; opacity: 1 !important; }

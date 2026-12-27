@@ -11,6 +11,7 @@
       <section class="etkinlik-ozet" aria-labelledby="ozet-baslik">
         <h2 id="ozet-baslik">{{ if $tr }}Özet{{ else }}Summary{{ end }}</h2>
         {{ .Content }}
+        {{ partial "etiketler.html" . }}
         <p class="video-bag"><a href="{{ .Params.konusma }}">{{ if $tr }}Konuşmanın Sayfası{{ else }}Page of the Talk{{ end }} →</a></p>
       </section>
     </main>

@@ -19,6 +19,7 @@
       {{ partial "arsiv-ozet.html" (dict "e" $e "dil" "en" "ad" false) }}
       {{ partial "arsiv-ozet.html" (dict "e" $e "dil" "tr" "ad" false) }}
       {{ end }}
+      {{ partial "etiketler.html" . }}
       <section aria-labelledby="atif"><h2 id="atif">{{ if $tr }}Atıf Yapılan Çalışma{{ else }}Cited Work{{ end }}</h2>
         <ul>{{ range $e.atif }}{{ $s := . }}{{ with site.GetPage (printf "/%s/%s" (cond $tr "yayinlar" "publications") $s) }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a> (Mete Han Arıtürk, {{ .Date.Year }})</li>{{ else }}{{ errorf "Açık Arşiv: %s yayını yok" $s }}{{ end }}{{ end }}</ul>
       </section>

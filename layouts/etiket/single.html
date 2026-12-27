@@ -1,0 +1,70 @@
+{{ define "main" }}
+{{/* Bir etiketin sayfası: o düşünür ya da konu üzerine sitedeki bütün içerikler. Veri _uretici/etiket.py'den gelir, ad ve künyeler içeriğin kendi sayfasından */}}
+{{ $tr := eq .Lang "tr" }}{{ $p := .Params }}{{ $s := . }}
+{{ $portre := "" }}{{ with $p.gravur }}{{ $portre = resources.Get (printf "ayrac/gravur/%s.webp" .) }}{{ end }}
+{{ $bolumler := slice
+  (dict "t" "y" "ad" (cond $tr "Yayınlar" "Publications"))
+  (dict "t" "e" "ad" (cond $tr "Konuşmalar ve Etkinlikler" "Talks and Events"))
+  (dict "t" "d" "ad" (cond $tr "Dersler" "Courses"))
+  (dict "t" "a" "ad" (cond $tr "Ayraç" "Bookmark"))
+  (dict "t" "t" "ad" (cond $tr "Açık Arşiv" "Open Archive") "not" (cond $tr "Yayınlarıma atıf yapan tezler" "Theses that cite my publications")) }}
+{{ $ptur := dict "article-journal" (cond $tr "Makale" "Article") "paper-conference" (cond $tr "Bildiri" "Conference paper") "chapter" (cond $tr "Kitap bölümü" "Book chapter") "book" (cond $tr "Kitap" "Book") "thesis" (cond $tr "Tez" "Thesis") }}
+{{ $galeri := site.GetPage (cond $tr "/ayrac/gravur-galerisi" "/bookmark/gravur-galerisi") }}
+<main id="icerik" class="etiket-sayfa etiket-tek w-full min-w-0">
+  <p class="etiket-geri"><a href="{{ .Parent.RelPermalink }}">← {{ if $tr }}Bütün Etiketler{{ else }}All Tags{{ end }}</a></p>
+  <header class="etiket-ust{{ if $portre }} etiket-portreli{{ end }}">
+    {{ with $portre }}{{ $g := .Resize "480x webp q88" }}<div class="etiket-portre"><img src="{{ $g.RelPermalink }}" width="{{ $g.Width }}" height="{{ $g.Height }}" alt="{{ if $tr }}{{ $s.Title }}, gravür portre{{ else }}Engraved portrait of {{ $s.Title }}{{ end }}"></div>{{ end }}
+    <div>
+      <p class="etiket-tur">{{ $p.tur }}</p>
+      <h1 data-pagefind-body data-pagefind-meta="title">{{ .Title }}</h1>
+      <p class="etiket-ozet">{{ if $tr }}Sitede bu etiketi taşıyan {{ $p.sayi }} içerik var.{{ else }}{{ $p.sayi }} {{ cond (eq $p.sayi 1) "item on this site carries" "items on this site carry" }} this tag.{{ end }}</p>
+      {{ with $p.rehber }}<p class="etiket-rehber"><a href="{{ .url }}">{{ if $tr }}Konu Rehberi{{ else }}Topic Guide{{ end }}: {{ .ad }} →</a></p>{{ end }}
+    </div>
+  </header>
+  {{ range $b := $bolumler }}{{ with index $p.isler $b.t }}
+  {{/* Sayfası olanlar yeniden eskiye, söz kartları ve portre sonda */}}
+  {{ $sayfali := slice }}{{ $kart := slice }}
+  {{ range . }}{{ if .sayfa }}{{ $x := site.GetPage .sayfa }}{{ if not $x }}{{ errorf "Etiket %s: %s yok" $s.Title .sayfa }}{{ end }}{{ $sayfali = $sayfali | append (dict "s" $x "tarih" (or $x.Params.yayin ($x.Date.Format "2006-01-02")) "video" .video) }}{{ else }}{{ $kart = $kart | append . }}{{ end }}{{ end }}
+  <section class="etiket-bolum" aria-labelledby="{{ $b.t }}"><div class="etiket-bas"><h2 id="{{ $b.t }}">{{ $b.ad }}</h2><p class="dergi-say">{{ len . }}</p>{{ with $b.not }}<p class="etiket-not">{{ . }}</p>{{ end }}</div>
+    <div>
+    {{ range sort $sayfali "tarih" "desc" }}{{ $x := .s }}{{ $ad := path.Base $x.File.Dir }}
+      {{ $g := "" }}{{ $yer := "" }}{{ $yil := $x.Date.Year }}
+      {{ if eq $b.t "y" }}
+        {{ with partial "gorseller.html" (dict "slug" $ad "lang" $s.Lang "belge" (in $x.Params.publication_types "paper-conference")) }}{{ $g = (index . 0).r }}{{ end }}
+        {{ $pub := $x.Params.publication }}{{ $tur := index $ptur (index $x.Params.publication_types 0) }}{{ $yer = $pub.name }}
+        {{ with $pub.volume }}{{ $yer = printf "%s, %s" $yer . }}{{ with $pub.issue }}{{ $yer = printf "%s(%s)" $yer . }}{{ end }}{{ end }}
+        {{ $yil = printf "%d · %s" $x.Date.Year $tur }}
+      {{ else if eq $b.t "e" }}{{ $g = resources.Get (printf "etkinlik/%s.jpg" $ad) }}{{ $yer = $x.Params.etkinlik }}
+      {{ else if eq $b.t "a" }}
+        {{ $k := $x.Params.parca }}{{ with or $k.kart_kapak $k.kapak }}{{ $g = resources.Get (printf "ayrac/%s" .) }}{{ end }}{{ $yer = $k.alt_baslik }}{{ $yil = index (partial "ayrac-tur.html" $s) $k.tur }}
+      {{ else if eq $b.t "t" }}{{ $e := $x.Params.eser }}{{ $yer = printf "%s, %s, %s" $x.Params.yazar (cond $tr $e.tur $e.tur_en) (cond $tr $e.kurum $e.kurum_en) }}
+      {{ else }}{{ $yil = "" }}{{ end }}
+      <article class="dergi-is{{ if not $g }} etiket-kapaksiz{{ end }}">
+        {{ with $g }}{{ $k := .Fit "200x300 webp q85" }}<a class="dergi-kapak" href="{{ $x.RelPermalink }}" tabindex="-1" aria-hidden="true"><img src="{{ $k.RelPermalink }}" width="{{ $k.Width }}" height="{{ $k.Height }}" alt="" loading="lazy" decoding="async"></a>{{ end }}
+        <div>{{ with $yil }}<p class="dergi-tarih">{{ . }}</p>{{ end }}
+          <h3><a href="{{ $x.RelPermalink }}">{{ $x.Title }}</a></h3>
+          {{ with $x.Params.en_title }}<p class="dergi-ingilizce">{{ . }}</p>{{ end }}
+          {{ with $yer }}<p class="dergi-yer">{{ . }}</p>{{ end }}
+          {{ with .video }}<p class="etiket-video"><a href="{{ . }}">{{ if $tr }}Konuşmanın Videosu{{ else }}Video of the Talk{{ end }}</a></p>{{ end }}
+        </div>
+      </article>
+    {{ end }}
+    {{ range $kart }}
+      {{ $g := "" }}{{ $url := "" }}{{ $ad := .ad }}{{ $tur := cond $tr "Söz Kartı" "Quotation Card" }}
+      {{ if .portre }}{{ $url = printf "%s#%s" $galeri.RelPermalink .portre }}{{ $ad = $galeri.Title }}{{ $tur = cond $tr "Portre" "Portrait" }}{{ $g = resources.Get (printf "ayrac/gravur/%s.webp" .portre) }}
+      {{ else }}{{ $url = printf "%s#%s" $galeri.Parent.RelPermalink .kart }}{{ with .gravur }}{{ $g = resources.Get (printf "ayrac/gravur/%s.webp" .) }}{{ end }}{{ end }}
+      <article class="dergi-is{{ if not $g }} etiket-kapaksiz{{ end }}">
+        {{ with $g }}{{ $k := .Resize "200x webp q85" }}<a class="dergi-kapak etiket-gravur" href="{{ $url }}" tabindex="-1" aria-hidden="true"><img src="{{ $k.RelPermalink }}" width="{{ $k.Width }}" height="{{ $k.Height }}" alt="" loading="lazy" decoding="async"></a>{{ end }}
+        <div><p class="dergi-tarih">{{ $tur }}</p><h3><a href="{{ $url }}">{{ $ad }}</a></h3></div>
+      </article>
+    {{ end }}
+    </div>
+  </section>
+  {{ end }}{{ end }}
+  {{ with $p.yakin }}
+  <nav class="etiket-bolum" aria-labelledby="yakin"><div class="etiket-bas"><h2 id="yakin">{{ if $tr }}Yakın Etiketler{{ else }}Related Tags{{ end }}</h2></div>
+    <ul class="etiket-bulut">{{ range . }}<li><a href="{{ .url }}">{{ .ad }}</a></li>{{ end }}</ul>
+  </nav>
+  {{ end }}
+</main>
+{{ end }}

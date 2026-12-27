@@ -42,3 +42,6 @@ ayrac.yaz(SITE)
 # Konuşma videolarının sayfaları (veri: data/video.yaml)
 import video
 video.yaz(SITE)
+# Etiket sayfaları (veri: etiket_veri.py). Bütün öteki sayfalar hazır olduktan sonra, en sonda
+import etiket
+etiket.yaz(SITE)
