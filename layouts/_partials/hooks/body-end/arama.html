@@ -5,7 +5,7 @@
   data-ariyor="{{ if $tr }}Aranıyor…{{ else }}Searching…{{ end }}"
   data-yok="{{ if $tr }}Sonuç bulunamadı. Daha kısa ya da başka bir sözcük deneyin.{{ else }}No results found. Try a shorter or a different word.{{ end }}"
   data-hata="{{ if $tr }}Arama şu anda açılamıyor. Sayfayı yenileyip yeniden deneyin.{{ else }}Search is not available right now. Reload the page and try again.{{ end }}"
-  data-turler='{{ if $tr }}{"yayinlar":"Yayın","etkinlik":"Etkinlik","dersler":"Ders","konular":"Konu","ayrac":"Ayraç","video":"Video","sinema":"Sinema","":"Sayfa"}{{ else }}{"publications":"Publication","event":"Event","courses":"Course","topics":"Topic","bookmark":"Bookmark","video":"Video","cinema":"Cinema","":"Page"}{{ end }}'>
+  data-turler='{{ if $tr }}{"yayinlar":"Yayın","etkinlik":"Etkinlik","yurt-disi":"Yurt Dışı","dersler":"Ders","konular":"Konu","ayrac":"Ayraç","video":"Video","sinema":"Sinema","":"Sayfa"}{{ else }}{"publications":"Publication","event":"Event","abroad":"Abroad","courses":"Course","topics":"Topic","bookmark":"Bookmark","video":"Video","cinema":"Cinema","":"Page"}{{ end }}'>
   <div class="arama-ust">
     <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m16.5 16.5 5 5"/></svg>
     <input type="search" autofocus autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" aria-label="{{ if $tr }}Aranacak Sözcük{{ else }}Search Term{{ end }}" placeholder="{{ if $tr }}Yayın, konuşma, ders ya da konu{{ else }}Publications, talks, courses, topics{{ end }}">

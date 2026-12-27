@@ -615,8 +615,8 @@ main#icerik.max-w-6xl { max-width: 67rem; padding-left: 1.5rem; padding-right: 1
 .arsiv-baglanti { font-size: .9rem; margin-top: 2.5rem; }
 /* Ayraç (layouts/ayrac): kartların sağ üstünden sarkan kurdele, sayfanın adını taşır */
 main.ayrac { max-width: 67rem; margin: 0 auto; padding: 2.5rem 1.5rem 3rem; }
-:is(main.ayrac, .akis) { --kart: #fff; --cizgi: rgba(148,163,184,.4); --yazi: #334155; --soluk: #526078; --koyu: #0f172a; }
-.dark :is(main.ayrac, .akis) { --kart: rgba(30,41,59,.5); --cizgi: rgba(148,163,184,.3); --yazi: #cbd5e1; --soluk: #a4b4ca; --koyu: #f8fafc; }
+:is(main.ayrac, .akis, .yurtdisi) { --kart: #fff; --cizgi: rgba(148,163,184,.4); --yazi: #334155; --soluk: #526078; --koyu: #0f172a; }
+.dark :is(main.ayrac, .akis, .yurtdisi) { --kart: rgba(30,41,59,.5); --cizgi: rgba(148,163,184,.3); --yazi: #cbd5e1; --soluk: #a4b4ca; --koyu: #f8fafc; }
 .ayrac h1 { margin: 0; color: var(--koyu); font-size: clamp(2.1rem, 1.4rem + 2.2vw, 2.85rem); font-weight: 700; line-height: 1.15; }
 .ayrac-giris { margin: .8rem 0 .7rem; max-width: 48rem; text-wrap: pretty; font-size: 1.2rem; line-height: 1.65; color: var(--yazi); }
 .ayrac-notu { margin: 0 0 1.75rem; max-width: 48rem; text-wrap: pretty; font-size: 1rem; line-height: 1.6; color: var(--soluk); }
@@ -935,3 +935,12 @@ main.ayrac { max-width: 67rem; margin: 0 auto; padding: 2.5rem 1.5rem 3rem; }
   .prose table { display: table; }
   .page-wrapper, .page-body, main { min-height: 0 !important; }
 }
+
+/* Yurt dışı deneyimi sayfaları (layouts/yurtdisi): solda metin, sağda künye, altta notlu fotoğraflar */
+.yurtdisi-ust { display: grid; grid-template-columns: minmax(0, 1fr) 19rem; gap: 3.5rem; margin-bottom: 3rem; }
+.yurtdisi-metin { font-size: 1.12rem; line-height: 1.8; color: var(--yazi); }
+.yurtdisi-metin p { margin: 0 0 1.2rem; text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
+.yurtdisi h2 { margin: 0 0 1.25rem; font-size: 1.6rem; font-weight: 700; line-height: 1.3; }
+.yurtdisi-sira { display: flex; gap: 1.25rem; margin-bottom: 1.25rem; }
+.yurtdisi-sira .ayrac-kare img { margin: 0; aspect-ratio: var(--o); object-fit: cover; }
+@media (max-width: 760px) { .yurtdisi-ust { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; } .yurtdisi-metin { font-size: 1.05rem; } .yurtdisi-sira { flex-direction: column; } }
