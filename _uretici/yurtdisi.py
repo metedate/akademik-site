@@ -98,6 +98,28 @@ I presented the paper I had written with Kurtul Gülenç on the evening of 22 Se
      {"tr": ("Programda Kurtul Gülenç ve Mete Han Arıtürk’ün bildirisinin yer aldığı sayfa", "Kitapçıktaki program. Bildirimiz saat 18.00’de, İngilizce oturumda."),
       "en": ("The programme page that lists the paper by Kurtul Gülenç and Mete Han Arıtürk", "The programme in the booklet. Our paper is listed at 18:00 in the English section.")})],
   ]},
+ {"id": "batum-2021", "tarih": "2021-08-01", "satir": {"tr": "Batum Shota Rustaveli Devlet Üniversitesi, Felsefe Bölümü ve Kütüphanesi, Batum, Gürcistan", "en": "Batumi Shota Rustaveli State University, Department of Philosophy and Library, Batumi, Georgia"},
+  "tr": {"baslik": "Batum: Shota Rustaveli Üniversitesi", "alt": "Batum, Gürcistan, 1 Ağustos–1 Eylül 2021",
+   "kunye": [["Kurum", "Batum Shota Rustaveli Devlet Üniversitesi"], ["Birim", "Felsefe Bölümü ve Üniversite Kütüphanesi"], ["Katılım", "Misafir Araştırmacı"], ["Davet Eden", "Doç. Dr. Vardo Beridze, Felsefe Bölümü Başkanı"]],
+   "metin": """2021 yazında bir ay boyunca Batum Shota Rustaveli Devlet Üniversitesinde misafir araştırmacıydım. Felsefe Bölümünde ve üniversitenin kütüphanesinde doktora tezim için çalıştım.
+
+Aynı yılın kasımında bölümün Dünya Felsefe Günü için düzenlediği çevrimiçi konferansa da katıldım ve Honneth’in tanınma kuramının Hegel’deki köklerini anlattım. Konuşmanın özeti [kendi sayfasında](/etkinlik/hegelian-roots-batumi/). Batum defalarca gittiğim bir şehir."""},
+  "en": {"baslik": "Batumi: Shota Rustaveli State University", "alt": "Batumi, Georgia, 1 August–1 September 2021",
+   "kunye": [["Institution", "Batumi Shota Rustaveli State University"], ["Unit", "Department of Philosophy and University Library"], ["Role", "Visiting Scholar"], ["Invited By", "Assoc. Prof. Vardo Beridze, Head of the Department of Philosophy"]],
+   "metin": """In the summer of 2021 I was a visiting scholar at Batumi Shota Rustaveli State University for a month. I worked on my doctoral thesis in the Department of Philosophy and the university library.
+
+In November of the same year I also took part in the online conference that the department held for World Philosophy Day, where I spoke about the Hegelian roots of Honneth’s theory of recognition. There is a summary on [the page of the talk](/en/event/hegelian-roots-batumi/). Batumi is a city I have visited many times."""},
+  "kareler": [
+   [("batum-arastirma-belgesi", "kesme",
+     {"tr": ("Üniversitenin Mete Han Arıtürk için düzenlediği İngilizce onay yazısı", "Beşeri Bilimler Fakültesinin, kütüphanede ve Felsefe Bölümünde tezim için çalıştığımı bildiren yazısı. Altında dekan Marine Giorgadze’nin imzası var."),
+      "en": ("The university’s letter of confirmation for Mete Han Arıtürk", "The letter from the Faculty of Humanities confirming my thesis research in the library and the Department of Philosophy, signed by the dean, Marine Giorgadze.")}),
+    ("batum-konferans-afisi", "kesme",
+     {"tr": ("Problems of Modern Philosophy konferansının afişi", "Çevrimiçi konferansın afişi, 26 Kasım 2021. Konferans, Gürcü filozof Mikheil Makharadze’nin 75. yaşına adanmıştı."),
+      "en": ("Poster of the conference Problems of Modern Philosophy", "The poster of the online conference, 26 November 2021. The conference was dedicated to the 75th birthday of the Georgian philosopher Mikheil Makharadze.")}),
+    ("batum-konferans-belgesi", "kesme",
+     {"tr": ("Mete Han Arıtürk adına düzenlenmiş konferans katılım belgesi", "Konferansın katılım belgesi. UNESCO programı kapsamında, Dünya Felsefe Günü için düzenlenmişti."),
+      "en": ("The conference certificate issued to Mete Han Arıtürk", "The certificate of participation. The conference was held for World Philosophy Day within the UNESCO programme.")})],
+  ]},
  {"id": "leuven-2015", "tarih": "2015-05-27", "satir": {"tr": "Immunity and Modernity: Picturing Threat and Protection Konferansı, KU Leuven, Belçika", "en": "Immunity and Modernity: Picturing Threat and Protection Conference, KU Leuven, Belgium"},
   "tr": {"baslik": "KU Leuven: Immunity and Modernity Konferansı", "alt": "Leuven, Belçika, 27–29 Mayıs 2015",
    "kunye": [["Etkinlik", "Immunity and Modernity: Picturing Threat and Protection"], ["Katılım", "Misafir Araştırmacı"], ["Yer", "KU Leuven, Edebiyat Fakültesi ve Felsefe Enstitüsü"], ["Davetli Konuşmacılar", "Roberto Esposito, Bracha L. Ettinger, Johannes Türk, Arne De Boever"]],
