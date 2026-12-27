@@ -72,6 +72,198 @@
      "soz": "Toplumsal yaşamın yeniden üretimi, karşılıklı tanınma buyruğuna tabidir.",
      "yer": "Tanınma Uğruna Mücadele, 5. bölüm",
      "yayin": "honneth-taninma-ugruna-mucadele"
+    },
+    {
+     "gravur": "platon",
+     "ad": "Platon",
+     "yil": "MÖ 428/427 – 348/347",
+     "soz": "Yönetmeyi reddedenin en ağır cezası, kendinden kötü birince yönetilmektir.",
+     "yer": "Devlet, 347c",
+     "yayin": "plato-cave-tyranny"
+    },
+    {
+     "gravur": "ibn-haldun",
+     "ad": "İbn Haldun",
+     "yil": "1332–1406",
+     "soz": "Yenilen, her zaman yeneni taklit etmek ister.",
+     "yer": "Mukaddime, 2. bölüm",
+     "yayin": "ibn-haldun-toplum-sozlesmesi"
+    },
+    {
+     "gravur": "john-locke",
+     "ad": "John Locke",
+     "yil": "1632–1704",
+     "soz": "Yasanın amacı özgürlüğü ortadan kaldırmak ya da kısıtlamak değil, korumak ve genişletmektir.",
+     "yer": "Yönetim Üzerine İkinci İnceleme, 57",
+     "yayin": "toplum-sozlesmesi-leviathan"
+    },
+    {
+     "gravur": "jean-jacques-rousseau",
+     "ad": "Jean-Jacques Rousseau",
+     "yil": "1712–1778",
+     "soz": "İnsan özgür doğar, oysa her yerde zincire vurulmuştur.",
+     "yer": "Toplum Sözleşmesi, 1.1",
+     "yayin": "rousseau-freedom-art"
+    },
+    {
+     "gravur": "jeremy-bentham",
+     "ad": "Jeremy Bentham",
+     "yil": "1748–1832",
+     "soz": "Soru, akıl yürütebiliyorlar mı ya da konuşabiliyorlar mı değil, acı çekebiliyorlar mı sorusudur.",
+     "yer": "Ahlak ve Yasama İlkelerine Giriş, 17. bölüm",
+     "yayin": "machine-ethics-utilitarianism"
+    },
+    {
+     "gravur": "georg-wilhelm-friedrich-hegel",
+     "ad": "G. W. F. Hegel",
+     "yil": "1770–1831",
+     "soz": "Minerva’nın baykuşu ancak alacakaranlık çökerken uçmaya başlar.",
+     "yer": "Hukuk Felsefesinin İlkeleri, Önsöz",
+     "yayin": "normative-reconstruction-freedom"
+    },
+    {
+     "gravur": "alexis-de-tocqueville",
+     "ad": "Alexis de Tocqueville",
+     "yil": "1805–1859",
+     "soz": "Geçmiş artık geleceği aydınlatmadığında zihin karanlıkta yürür.",
+     "yer": "Amerika’da Demokrasi, 2. cilt, 4. kısım, 8. bölüm",
+     "yayin": "tocqueville-demokrasi-egitim"
+    },
+    {
+     "gravur": "bruno-bauer",
+     "ad": "Bruno Bauer",
+     "yil": "1809–1882",
+     "soz": "Başkalarını özgürleştirebilmemiz için önce kendimizi özgürleştirmemiz gerekir.",
+     "yer": "Yahudi Sorunu, 1843",
+     "yayin": "bauer-marx-emancipation"
+    },
+    {
+     "gravur": "karl-marx",
+     "ad": "Karl Marx",
+     "yil": "1818–1883",
+     "soz": "Her özgürleşme, insan dünyasının ve ilişkilerinin insanın kendisine geri götürülmesidir.",
+     "yer": "Yahudi Sorunu Üzerine, 1844",
+     "yayin": "bauer-marx-emancipation"
+    },
+    {
+     "gravur": "friedrich-nietzsche",
+     "ad": "Friedrich Nietzsche",
+     "yil": "1844–1900",
+     "soz": "Bunu bir kez daha, sayısız kez daha istiyor musun?",
+     "yer": "Şen Bilim, 341",
+     "yayin": "bulut-atlasi"
+    },
+    {
+     "gravur": "nicolai-hartmann",
+     "ad": "Nicolai Hartmann",
+     "yil": "1882–1950",
+     "soz": "İnsan olmadan da anlamla dolu olan bir dünya, insanı gereksiz kılardı.",
+     "yer": "Estetik, 35. bölüm",
+     "yayin": "politics-of-being"
+    },
+    {
+     "gravur": "martin-heidegger",
+     "ad": "Martin Heidegger",
+     "yil": "1889–1976",
+     "soz": "Tekniğin özü hiçbir biçimde teknik bir şey değildir.",
+     "yer": "Tekniğe İlişkin Soruşturma, 1954",
+     "yayin": "human-emancipation-technology"
+    },
+    {
+     "gravur": "max-horkheimer",
+     "ad": "Max Horkheimer",
+     "yil": "1895–1973",
+     "soz": "Kapitalizmden söz etmek istemeyen, faşizm hakkında da susmalıdır.",
+     "yer": "Yahudiler ve Avrupa, 1939",
+     "yayin": "elestirel-teori-zorunlu-goc"
+    },
+    {
+     "gravur": "herbert-marcuse",
+     "ad": "Herbert Marcuse",
+     "yil": "1898–1979",
+     "soz": "Efendilerin özgürce seçilmesi, efendileri ya da köleleri ortadan kaldırmaz.",
+     "yer": "Tek Boyutlu İnsan, 1. bölüm",
+     "yayin": "marcuse-mefisto"
+    },
+    {
+     "gravur": "hans-georg-gadamer",
+     "ad": "Hans-Georg Gadamer",
+     "yil": "1900–2002",
+     "soz": "Anlaşılabilen varlık dildir.",
+     "yer": "Hakikat ve Yöntem, 3. kısım",
+     "yayin": "habermas-gadamer"
+    },
+    {
+     "gravur": "theodor-w-adorno",
+     "ad": "Theodor W. Adorno",
+     "yil": "1903–1969",
+     "soz": "Yanlış hayat doğru yaşanmaz.",
+     "yer": "Minima Moralia, 18",
+     "yayin": "critical-theory-legacy"
+    },
+    {
+     "gravur": "isaiah-berlin",
+     "ad": "Isaiah Berlin",
+     "yil": "1909–1997",
+     "soz": "Kurtların özgürlüğü çoğu zaman koyunların ölümü demek olmuştur.",
+     "yer": "Özgürlük Üzerine Dört Deneme, Giriş",
+     "yayin": "klu-ansiklopedi-maddeleri"
+    },
+    {
+     "gravur": "john-rawls",
+     "ad": "John Rawls",
+     "yil": "1921–2002",
+     "soz": "Doğruluk düşünce sistemlerinin ilk erdemiyse adalet de toplumsal kurumların ilk erdemidir.",
+     "yer": "Bir Adalet Teorisi, 1",
+     "yayin": "pogge-rawls"
+    },
+    {
+     "gravur": "thomas-kuhn",
+     "ad": "Thomas Kuhn",
+     "yil": "1922–1996",
+     "soz": "Bir devrimden sonra bilim insanları farklı bir dünyaya karşılık verirler.",
+     "yer": "Bilimsel Devrimlerin Yapısı, 10. bölüm",
+     "yayin": "revisiting-kuhn"
+    },
+    {
+     "gravur": "paul-feyerabend",
+     "ad": "Paul Feyerabend",
+     "yil": "1924–1994",
+     "soz": "İlerlemeyi engellemeyen tek ilke şudur: Ne olsa gider.",
+     "yer": "Yönteme Karşı, 1. bölüm",
+     "yayin": "feyerabend-demokratiklesme"
+    },
+    {
+     "gravur": "jurgen-habermas",
+     "ad": "Jürgen Habermas",
+     "yil": "1929–2026",
+     "soz": "Anlaşmaya varmak, insan konuşmasının özünde bulunan ereğidir.",
+     "yer": "İletişimsel Eylem Kuramı, 1. cilt",
+     "yayin": "habermas-gadamer"
+    },
+    {
+     "gravur": "harvey-mansfield",
+     "ad": "Harvey Mansfield",
+     "yil": "1932 doğumlu",
+     "soz": "Siyasetin içinde her zaman ortaya çıkmayı bekleyen bir siyaset felsefesi vardır.",
+     "yer": "Siyaset Felsefesi İçin Öğrenci Kılavuzu, 2001",
+     "yayin": "hoover-machiavelli-mansfield"
+    },
+    {
+     "gravur": "nancy-fraser",
+     "ad": "Nancy Fraser",
+     "yil": "1947 doğumlu",
+     "soz": "Bugün adaletsizliği gidermeye ne tek başına yeniden dağıtım ne de tek başına tanınma yeter.",
+     "yer": "Kimlik Politikaları Çağında Toplumsal Adalet, 1996",
+     "yayin": "doktora-tezi-honneth"
+    },
+    {
+     "gravur": "thomas-pogge",
+     "ad": "Thomas Pogge",
+     "yil": "1953 doğumlu",
+     "soz": "On çocuğu açlıktan acı içinde ölmekten kurtarmak gerçek bir fark yaratır, o çocuklar için bütün farkı yaratır.",
+     "yer": "Küresel Yoksulluk ve İnsan Hakları",
+     "yayin": "pogge-rawls"
     }
    ]
   },
@@ -143,6 +335,198 @@
      "soz": "The reproduction of social life is governed by the imperative of mutual recognition.",
      "yer": "The Struggle for Recognition, Chapter 5",
      "yayin": "honneth-taninma-ugruna-mucadele"
+    },
+    {
+     "gravur": "platon",
+     "ad": "Plato",
+     "yil": "428/427 – 348/347 BC",
+     "soz": "The heaviest penalty for declining to rule is to be ruled by someone worse than oneself.",
+     "yer": "Republic, 347c",
+     "yayin": "plato-cave-tyranny"
+    },
+    {
+     "gravur": "ibn-haldun",
+     "ad": "Ibn Khaldun",
+     "yil": "1332–1406",
+     "soz": "The vanquished always want to imitate the victor.",
+     "yer": "The Muqaddimah, Chapter 2",
+     "yayin": "ibn-haldun-toplum-sozlesmesi"
+    },
+    {
+     "gravur": "john-locke",
+     "ad": "John Locke",
+     "yil": "1632–1704",
+     "soz": "The end of law is not to abolish or restrain, but to preserve and enlarge freedom.",
+     "yer": "Second Treatise of Government, 57",
+     "yayin": "toplum-sozlesmesi-leviathan"
+    },
+    {
+     "gravur": "jean-jacques-rousseau",
+     "ad": "Jean-Jacques Rousseau",
+     "yil": "1712–1778",
+     "soz": "Man is born free, and everywhere he is in chains.",
+     "yer": "The Social Contract, 1.1",
+     "yayin": "rousseau-freedom-art"
+    },
+    {
+     "gravur": "jeremy-bentham",
+     "ad": "Jeremy Bentham",
+     "yil": "1748–1832",
+     "soz": "The question is not, Can they reason? nor, Can they talk? but, Can they suffer?",
+     "yer": "An Introduction to the Principles of Morals and Legislation, Chapter 17",
+     "yayin": "machine-ethics-utilitarianism"
+    },
+    {
+     "gravur": "georg-wilhelm-friedrich-hegel",
+     "ad": "G. W. F. Hegel",
+     "yil": "1770–1831",
+     "soz": "The owl of Minerva begins its flight only with the falling of dusk.",
+     "yer": "Elements of the Philosophy of Right, Preface",
+     "yayin": "normative-reconstruction-freedom"
+    },
+    {
+     "gravur": "alexis-de-tocqueville",
+     "ad": "Alexis de Tocqueville",
+     "yil": "1805–1859",
+     "soz": "When the past no longer illuminates the future, the mind walks in darkness.",
+     "yer": "Democracy in America, Volume 2, Part 4, Chapter 8",
+     "yayin": "tocqueville-demokrasi-egitim"
+    },
+    {
+     "gravur": "bruno-bauer",
+     "ad": "Bruno Bauer",
+     "yil": "1809–1882",
+     "soz": "We must emancipate ourselves before we can emancipate others.",
+     "yer": "The Jewish Question, 1843",
+     "yayin": "bauer-marx-emancipation"
+    },
+    {
+     "gravur": "karl-marx",
+     "ad": "Karl Marx",
+     "yil": "1818–1883",
+     "soz": "All emancipation is a reduction of the human world and relationships to man himself.",
+     "yer": "On the Jewish Question, 1844",
+     "yayin": "bauer-marx-emancipation"
+    },
+    {
+     "gravur": "friedrich-nietzsche",
+     "ad": "Friedrich Nietzsche",
+     "yil": "1844–1900",
+     "soz": "Do you desire this once more and innumerable times more?",
+     "yer": "The Gay Science, 341",
+     "yayin": "bulut-atlasi"
+    },
+    {
+     "gravur": "nicolai-hartmann",
+     "ad": "Nicolai Hartmann",
+     "yil": "1882–1950",
+     "soz": "A world that, without man, was already filled with meaning would render him superfluous.",
+     "yer": "Aesthetics, Section 35",
+     "yayin": "politics-of-being"
+    },
+    {
+     "gravur": "martin-heidegger",
+     "ad": "Martin Heidegger",
+     "yil": "1889–1976",
+     "soz": "The essence of technology is by no means anything technological.",
+     "yer": "The Question Concerning Technology, 1954",
+     "yayin": "human-emancipation-technology"
+    },
+    {
+     "gravur": "max-horkheimer",
+     "ad": "Max Horkheimer",
+     "yil": "1895–1973",
+     "soz": "Whoever is not willing to talk about capitalism should also keep quiet about fascism.",
+     "yer": "The Jews and Europe, 1939",
+     "yayin": "elestirel-teori-zorunlu-goc"
+    },
+    {
+     "gravur": "herbert-marcuse",
+     "ad": "Herbert Marcuse",
+     "yil": "1898–1979",
+     "soz": "Free election of masters does not abolish the masters or the slaves.",
+     "yer": "One-Dimensional Man, Chapter 1",
+     "yayin": "marcuse-mefisto"
+    },
+    {
+     "gravur": "hans-georg-gadamer",
+     "ad": "Hans-Georg Gadamer",
+     "yil": "1900–2002",
+     "soz": "Being that can be understood is language.",
+     "yer": "Truth and Method, Part 3",
+     "yayin": "habermas-gadamer"
+    },
+    {
+     "gravur": "theodor-w-adorno",
+     "ad": "Theodor W. Adorno",
+     "yil": "1903–1969",
+     "soz": "Wrong life cannot be lived rightly.",
+     "yer": "Minima Moralia, 18",
+     "yayin": "critical-theory-legacy"
+    },
+    {
+     "gravur": "isaiah-berlin",
+     "ad": "Isaiah Berlin",
+     "yil": "1909–1997",
+     "soz": "Freedom for the wolves has often meant death to the sheep.",
+     "yer": "Four Essays on Liberty, Introduction",
+     "yayin": "klu-ansiklopedi-maddeleri"
+    },
+    {
+     "gravur": "john-rawls",
+     "ad": "John Rawls",
+     "yil": "1921–2002",
+     "soz": "Justice is the first virtue of social institutions, as truth is of systems of thought.",
+     "yer": "A Theory of Justice, Section 1",
+     "yayin": "pogge-rawls"
+    },
+    {
+     "gravur": "thomas-kuhn",
+     "ad": "Thomas Kuhn",
+     "yil": "1922–1996",
+     "soz": "After a revolution scientists are responding to a different world.",
+     "yer": "The Structure of Scientific Revolutions, Chapter 10",
+     "yayin": "revisiting-kuhn"
+    },
+    {
+     "gravur": "paul-feyerabend",
+     "ad": "Paul Feyerabend",
+     "yil": "1924–1994",
+     "soz": "The only principle that does not inhibit progress is: anything goes.",
+     "yer": "Against Method, Chapter 1",
+     "yayin": "feyerabend-demokratiklesme"
+    },
+    {
+     "gravur": "jurgen-habermas",
+     "ad": "Jürgen Habermas",
+     "yil": "1929–2026",
+     "soz": "Reaching understanding is the inherent telos of human speech.",
+     "yer": "The Theory of Communicative Action, Volume 1",
+     "yayin": "habermas-gadamer"
+    },
+    {
+     "gravur": "harvey-mansfield",
+     "ad": "Harvey Mansfield",
+     "yil": "Born 1932",
+     "soz": "Politics always has political philosophy lying within it, waiting to emerge.",
+     "yer": "A Student’s Guide to Political Philosophy, 2001",
+     "yayin": "hoover-machiavelli-mansfield"
+    },
+    {
+     "gravur": "nancy-fraser",
+     "ad": "Nancy Fraser",
+     "yil": "Born 1947",
+     "soz": "Neither redistribution alone nor recognition alone can suffice to remedy injustice today.",
+     "yer": "Social Justice in the Age of Identity Politics, 1996",
+     "yayin": "doktora-tezi-honneth"
+    },
+    {
+     "gravur": "thomas-pogge",
+     "ad": "Thomas Pogge",
+     "yil": "Born 1953",
+     "soz": "Saving ten children from a painful death by hunger does make a real difference, all the difference for these children.",
+     "yer": "World Poverty and Human Rights",
+     "yayin": "pogge-rawls"
     }
    ]
   }
