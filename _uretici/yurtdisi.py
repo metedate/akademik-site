@@ -2,12 +2,77 @@
 # Yeni sayfa: SAYFALAR'a kayıt eklenir, fotoğraflar assets/yurtdisi/ içine konur (yönü düzeltilmiş, konum bilgisi silinmiş, uzun kenar en çok 2000 piksel).
 #   "satir": faaliyet_veri.py YURTDISI satırında geçen, o deneyime özgü söz. Akademik Faaliyetler'deki satır bu sözden bulunup sayfaya bağlanır.
 #   "kareler": satır satır fotoğraflar. Aynı satırdakiler yan yana ve eşit boyda durur. Yatay 3:2, dikey 2:3 kırpılır.
-#   Her fotoğraf: (dosya, kırpma yönü, sözlü karşılığı, üzerine gelince ya da telefonda "i" düğmesiyle çıkan not). Kırpma boşsa ortadan.
+#   Her fotoğraf: (dosya, kırpma yönü, sözlü karşılığı, üzerine gelince ya da telefonda "i" düğmesiyle çıkan not). Kırpma boşsa ortadan, "kesme" ise fotoğraf kendi oranıyla bütün durur (belge, program gibi yazılı görseller).
 # Notlarda yalnız dayanağı olan bilgi yazılır (dosya tarihi, program, yazıt, Mete'nin söylediği). Kişi adı yüzden tahmin edilmez.
 import os, json, shutil
 L = {"tr": dict(sec="yurt-disi", on="/yurt-disi/", ad="Yurt Dışı Akademik Faaliyetler", ust="/yayinlar/#yurtdisi"),
      "en": dict(sec="abroad", on="/en/abroad/", ad="Academic Activities Abroad", ust="/en/publications/#yurtdisi")}
 SAYFALAR = [
+ {"id": "tiflis-2024", "tarih": "2024-10-02", "satir": {"tr": "35. Uluslararası Hegel Kongresi, International Hegel Society, Tiflis, Gürcistan", "en": "35th International Hegel Congress, International Hegel Society, Tbilisi, Georgia"},
+  "tr": {"baslik": "Tiflis: 35. Uluslararası Hegel Kongresi", "alt": "Tiflis, Gürcistan, 30 Eylül–4 Ekim 2024",
+   "kunye": [["Etkinlik", "35. Uluslararası Hegel Kongresi, International Hegel Society"], ["Tema", "Hegel Felsefesinde İyi İdesi ve Etik Yaşam"], ["Katılım", "Bildiri Sunumu"], ["Yer", "Gürcistan Teknik Üniversitesi"]],
+   "metin": """International Hegel Society’nin 35. kongresi 30 Eylül–4 Ekim 2024 tarihlerinde Tiflis’te, Gürcistan Teknik Üniversitesinde yapıldı. Bildirimi 2 Ekim günü Giorgi Nikoladze Salonunda, tanınma ilkesi üzerine kurulan oturumda sundum. Honneth’in Hegel’in devlet anlayışıyla nasıl hesaplaştığını tartışan bildirinin özetine, metnine ve videosuna [kendi sayfasından](/yayinlar/normative-reconstruction-freedom/) ulaşılabilir.
+
+Bildiride tartıştığım Axel Honneth de kongrenin davetli konuşmacıları arasındaydı. Programda 4 Ekim’deki konuşmasının başlığı “Hegel and Socialism. A Third Current of Hegel’s Political Heritage” olarak geçiyor."""},
+  "en": {"baslik": "Tbilisi: The 35th International Hegel Congress", "alt": "Tbilisi, Georgia, 30 September–4 October 2024",
+   "kunye": [["Event", "35th International Hegel Congress, International Hegel Society"], ["Theme", "The Idea of the Good and Ethical Life in Hegel’s Philosophy"], ["Role", "Paper Presentation"], ["Venue", "Georgian Technical University"]],
+   "metin": """The International Hegel Society held its 35th congress at the Georgian Technical University in Tbilisi from 30 September to 4 October 2024. I gave my paper on 2 October in the Giorgi Nikoladze Hall, in a session on the principle of recognition. It asks how Honneth comes to terms with Hegel’s idea of the state. The abstract, the text and the video are on [the page of the paper](/en/publications/normative-reconstruction-freedom/).
+
+Axel Honneth, whose work I discussed in the paper, was one of the keynote speakers. The programme lists his lecture on 4 October as “Hegel and Socialism. A Third Current of Hegel’s Political Heritage”."""},
+  "kareler": [
+   [("tiflis-universite", "Top",
+     {"tr": ("Mete Han Arıtürk ve yanında bir kişi, sütunlarına kongre afişleri asılmış üniversite binasının önünde", "Gürcistan Teknik Üniversitesinin önünde, kongrenin ilk günü, 30 Eylül 2024. En sağdaki afiş kongrenin, ötekiler üniversitenin."),
+      "en": ("Mete Han Arıtürk and another man in front of the university building, with congress banners between its columns", "In front of the Georgian Technical University on the first day of the congress, 30 September 2024. The banner on the far right is for the congress, the others are the university’s own.")})],
+   [("tiflis-sunum", "",
+     {"tr": ("Tavanı resimli bir salonda kürsüde konuşan Mete Han Arıtürk ve dinleyiciler", "Bildirimi sunarken, 2 Ekim 2024, Giorgi Nikoladze Salonu. Duvardaki GTU, üniversitenin İngilizce adının kısaltması. Çevresinde Latince “bilgi güçtür” yazıyor."),
+      "en": ("Mete Han Arıtürk speaking at the front of a hall with a painted ceiling, seen from the audience", "Giving my paper in the Giorgi Nikoladze Hall, 2 October 2024. GTU on the wall stands for the Georgian Technical University, and the Latin around it means “knowledge is power”.")}),
+    ("tiflis-saat-kulesi", "",
+     {"tr": ("Eğri bir saat kulesinin önünde beş kişi", "Tiflis’in eski şehrindeki eğri saat kulesi. Kuleyi, yanındaki kukla tiyatrosunun kurucusu Rezo Gabriadze yaptı."),
+      "en": ("Five people in front of a leaning clock tower", "The leaning clock tower in Tbilisi’s old town, made by Rezo Gabriadze, the founder of the puppet theatre next to it.")})],
+   [("tiflis-kutuphane-kapisi", "",
+     {"tr": ("Üzerinde Central Library yazan, vitraylı ve oymalı ahşap kapı", "Üniversitenin Merkez Kütüphanesinin kapısı, 30 Eylül 2024. Ahşabı oymalı, camları vitray."),
+      "en": ("A carved wooden door with stained glass and the sign Central Library", "The door of the university’s Central Library, 30 September 2024, with carved wood and stained glass.")}),
+    ("tiflis-kutuphane-koridoru", "",
+     {"tr": ("Kırmızı halılı uzun koridor, solda kitap dolapları ve büstler, sağda vitrinler", "Kütüphanenin koridoru. Solda camlı dolaplarda eski kitaplar ve aralarında büstler, sağda vitrinler ve portreler var."),
+      "en": ("A long corridor with a red carpet, bookcases and busts on the left and display cases on the right", "The library corridor. Old books stand in glass-fronted cases on the left with busts between them, and there are display cases and portraits on the right.")})],
+   [("tiflis-sunumdan-once", "",
+     {"tr": ("Mete Han Arıtürk, şövalelerdeki tabloların önünde", "Sunumumdan yaklaşık bir saat önce, 2 Ekim 2024. Arkamda üniversitede sergilenen resimler var."),
+      "en": ("Mete Han Arıtürk in front of paintings on easels", "About an hour before my talk, 2 October 2024. Behind me are paintings on display at the university.")}),
+    ("tiflis-kart-katalog", "",
+     {"tr": ("Küçük çekmeceli ahşap kart katalog dolapları", "Kütüphanenin eski kart katalogları. Bilgisayardan önce kitaplar bu çekmecelerdeki fişlerden aranırdı."),
+      "en": ("Wooden card catalogue cabinets with small drawers", "The library’s old card catalogues. Before computers, readers looked up books on the cards in these drawers.")})],
+   [("tiflis-program", "kesme",
+     {"tr": ("Kongre programında Mete Han Arıtürk’ün adının geçtiği sayfa", "Kongre programında benim oturumum. Bildirim saat 14.30’da, tanınma ve özgürlüğün gerçekleşmesi üzerine kurulan oturumda."),
+      "en": ("The page of the congress programme with Mete Han Arıtürk’s name", "My session in the congress programme. My paper is listed at 14:30, in the session on recognition and the realization of freedom.")}),
+    ("tiflis-katilim-belgesi", "kesme",
+     {"tr": ("Mete Han Arıtürk adına düzenlenmiş kongre belgesi", "Bildiri sunduğumu gösteren belge. Altında üniversitenin rektörü ile International Hegel Society başkanının imzaları var."),
+      "en": ("The congress certificate issued to Mete Han Arıtürk", "The certificate for my paper, signed by the rector of the university and the chairwoman of the International Hegel Society.")})],
+  ]},
+ {"id": "bochum-2018", "tarih": "2018-06-12", "satir": {"tr": "Ruhr-Universität Bochum, Forschungszentrum für Klassische Deutsche Philosophie / Hegel-Archiv, Bochum, Almanya", "en": "Ruhr-Universität Bochum, Forschungszentrum für Klassische Deutsche Philosophie / Hegel-Archiv, Bochum, Germany"},
+  "tr": {"baslik": "Bochum: Hegel Arşivi", "alt": "Bochum, Almanya, 12 Haziran–12 Ağustos 2018",
+   "kunye": [["Kurum", "Ruhr-Universität Bochum"], ["Birim", "Forschungszentrum für Klassische Deutsche Philosophie / Hegel-Archiv"], ["Katılım", "Misafir Araştırmacı"]],
+   "metin": """2018 yazında iki ay boyunca Ruhr-Universität Bochum’da, Klasik Alman Felsefesi Araştırma Merkezi ile Hegel Arşivinde misafir araştırmacı olarak bulundum. O sırada Dokuz Eylül Üniversitesinde doktora öğrencisiydim. Araştırma sürecimin belgesinde merkezden Birgit Sandkaulen’in imzası var.
+
+Hegel Arşivi 1958’de Bonn’da kuruldu, 1968’de Bochum’a taşındı. Hegel’in toplu eserlerinin tarihsel-eleştirel baskısı burada hazırlandı. Arşivin kitaplığında Hegel’in kendi eserleri, onun okuduğu kitaplar ve dünyanın dört yanından Hegel araştırmaları bir arada duruyor."""},
+  "en": {"baslik": "Bochum: The Hegel Archive", "alt": "Bochum, Germany, 12 June–12 August 2018",
+   "kunye": [["Institution", "Ruhr-Universität Bochum"], ["Unit", "Forschungszentrum für Klassische Deutsche Philosophie / Hegel-Archiv"], ["Role", "Visiting Scholar"]],
+   "metin": """In the summer of 2018 I spent two months as a visiting scholar at the Research Centre for Classical German Philosophy and the Hegel Archive at Ruhr-Universität Bochum. I was a doctoral student at Dokuz Eylül University at the time. Birgit Sandkaulen of the centre signed the certificate for my stay.
+
+The Hegel Archive was founded in Bonn in 1958 and moved to Bochum in 1968. The historical-critical edition of Hegel’s collected works was prepared here. Its library holds Hegel’s own works, the books he read, and research on Hegel from around the world."""},
+  "kareler": [
+   [("bochum-universite", "",
+     {"tr": ("Mete Han Arıtürk, üzerinde Ruhr-Universität Bochum yazan beton bir kulenin önünde", "Ruhr-Universität Bochum kampüsü, 20 Haziran 2018. Üniversitenin adı beton kulenin üzerinde boydan boya yazıyor."),
+      "en": ("Mete Han Arıtürk in front of a concrete tower that reads Ruhr-Universität Bochum", "The campus of Ruhr-Universität Bochum, 20 June 2018. The name of the university runs the full height of the concrete tower.")}),
+    ("bochum-kutuphane", "",
+     {"tr": ("Mete Han Arıtürk, kitap raflarının arasında ayakta kitap okurken", "Üniversitede kitap raflarının arasında, 3 Temmuz 2018 öğleden sonra."),
+      "en": ("Mete Han Arıtürk reading a book, standing between library shelves", "Among the bookshelves at the university on the afternoon of 3 July 2018.")})],
+   [("bochum-hegel-arsivi", "Bottom",
+     {"tr": ("Mete Han Arıtürk bir kitaplığın önünde, masada Hegel üzerine kitaplar", "Bochum’da bir çalışma odası, 3 Temmuz 2018. Masadaki kitapların çoğu Hegel üzerine Almanca, Fransızca ve İngilizce çalışmalar."),
+      "en": ("Mete Han Arıtürk at the shelves, with books on Hegel on the table", "A study room in Bochum, 3 July 2018. Most of the books on the table are studies of Hegel in German, French and English.")}),
+    ("bochum-okurken", "",
+     {"tr": ("Mete Han Arıtürk raflara dönük, elindeki kitabı okurken", "Aynı odada, rafların önünde okurken. Raflarda ciltli eserler ve süreli yayınlar duruyor."),
+      "en": ("Mete Han Arıtürk facing the shelves and reading a book", "Reading at the shelves in the same room. The shelves hold bound volumes and periodicals.")})],
+  ]},
  {"id": "leuven-2015", "tarih": "2015-05-27", "satir": {"tr": "Immunity and Modernity: Picturing Threat and Protection Konferansı, KU Leuven, Belçika", "en": "Immunity and Modernity: Picturing Threat and Protection Conference, KU Leuven, Belgium"},
   "tr": {"baslik": "KU Leuven: Immunity and Modernity Konferansı", "alt": "Leuven, Belçika, 27–29 Mayıs 2015",
    "kunye": [["Etkinlik", "Immunity and Modernity: Picturing Threat and Protection"], ["Katılım", "Misafir Araştırmacı"], ["Yer", "KU Leuven, Edebiyat Fakültesi ve Felsefe Enstitüsü"], ["Davetli Konuşmacılar", "Roberto Esposito, Bracha L. Ettinger, Johannes Türk, Arne De Boever"]],

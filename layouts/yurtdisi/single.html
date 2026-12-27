@@ -24,7 +24,9 @@
           {{ $r := resources.Get .foto }}
           {{ $o := cond (ge $r.Width $r.Height) 1.5 (div 2.0 3) }}
           {{ $w := math.Min (cond (gt $o 1.0) 1600 1000) (math.Min $r.Width (mul $r.Height $o)) }}
-          {{ $k := $r.Fill (printf "%dx%d %s webp q85" (math.Round $w | int) (math.Round (div $w $o) | int) .kirp) }}
+          {{ $k := "" }}
+          {{ if eq .kirp "kesme" }}{{ $o = div (float $r.Width) $r.Height }}{{ $k = $r.Resize (printf "%dx webp q88" (math.Min $r.Width 1400 | int)) }}
+          {{ else }}{{ $k = $r.Fill (printf "%dx%d %s webp q85" (math.Round $w | int) (math.Round (div $w $o) | int) .kirp) }}{{ end }}
           <span class="ayrac-kare" tabindex="0" style="--o: {{ $o }}"><img src="{{ $k.RelPermalink }}" width="{{ $k.Width }}" height="{{ $k.Height }}" alt="{{ .alt }}" loading="lazy" decoding="async"><span class="ayrac-aciklama">{{ .aciklama }}</span></span>
           {{ end }}
         </div>
