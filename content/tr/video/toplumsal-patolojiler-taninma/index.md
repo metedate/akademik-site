@@ -9,7 +9,7 @@ yayin: "2026-12-26"
 show_date: false
 reading_time: false
 share: false
-video: {"dosya": "https://video.metehanariturk.com/2022-izmir-felsefe-gunleri-v3.mp4", "yayin": "2026-12-26", "kapak": "2022-izmir-felsefe-gunleri", "tr": "10. İzmir Felsefe Günleri, 2022", "en": "10th Izmir Philosophy Days, 2022"}
+video: {"dosya": "https://video.metehanariturk.com/2022-izmir-felsefe-gunleri-v3.mp4", "yayin": "2026-12-26", "altyazi": "tr en", "kapak": "2022-izmir-felsefe-gunleri", "tr": "10. İzmir Felsefe Günleri, 2022", "en": "10th Izmir Philosophy Days, 2022"}
 konusma: "/etkinlik/toplumsal-patolojiler-taninma/"
 ---
 

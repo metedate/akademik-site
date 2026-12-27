@@ -1,15 +1,10 @@
 {{/* Konuşma videosunun <video> etiketi. Girdi: v (data/video.yaml kaydı), tr (sayfa Türkçe mi), tembel (kapak ancak oynatılınca yüklensin).
-     Altyazı: assets/etkinlik/video/<video adı>.tr.srt ve .en.srt; varsa WebVTT'ye çevrilip eklenir. Sayfanın dili açık gelir, o dilde yoksa öteki. */}}
+     Altyazı: video.yaml'daki altyazi dilleri için /altyazi/<video adı>.<dil>.vtt (functions/altyazi/[ad].js). Sayfanın dili açık gelir, o dilde yoksa öteki. */}}
 {{- $tr := .tr }}{{ $v := .v }}
 {{- $kok := strings.TrimSuffix ".mp4" (path.Base $v.dosya) }}
 {{- $altyazi := slice }}
 {{- range cond $tr (slice "tr" "en") (slice "en" "tr") }}
-  {{- $dil := . }}
-  {{- with resources.Get (printf "etkinlik/video/%s.%s.srt" $kok $dil) }}
-    {{- $metin := strings.TrimPrefix "\uFEFF" .Content | replaceRE `\r` "" | replaceRE `(\d{2}:\d{2}:\d{2}),(\d{3})` "$1.$2" }}
-    {{- $vtt := resources.FromString (printf "etkinlik/video/%s.%s.vtt" $kok $dil) (printf "WEBVTT\n\n%s" $metin) | fingerprint }}
-    {{- $altyazi = $altyazi | append (dict "dil" $dil "adres" $vtt.RelPermalink) }}
-  {{- end }}
+  {{- if in (split $v.altyazi " ") . }}{{ $altyazi = $altyazi | append (dict "dil" . "adres" (printf "/altyazi/%s.%s.vtt" $kok .)) }}{{ end }}
 {{- end }}
 {{- $kapak := "" }}
 {{- with $v.kapak }}{{ with resources.Get (printf "etkinlik/video/%s.%s.jpg" . (cond $tr "tr" "en")) }}{{ $kapak = (.Fill (cond (eq $v.dikey true) "720x1280 Center webp q82" "1280x720 Center webp q82")).RelPermalink }}{{ end }}{{ end -}}

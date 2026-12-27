@@ -2,6 +2,6 @@ User-agent: *
 Disallow:
 
 User-agent: TurnitinBot
-Disallow: /etkinlik/video/
+Disallow: /altyazi/
 
 Sitemap: {{ "sitemap.xml" | absURL }}

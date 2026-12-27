@@ -12,5 +12,3 @@ https://akademik-site.pages.dev/*
   Link: <https://metehanariturk.com/en/publications/:splat.pdf>; rel="canonical"
 /acikarsiv/*.pdf
   Link: <https://metehanariturk.com/acikarsiv/:splat.pdf>; rel="canonical"
-/etkinlik/video/*.vtt
-  X-Robots-Tag: noindex

@@ -9,7 +9,7 @@ yayin: "2026-12-26"
 show_date: false
 reading_time: false
 share: false
-video: {"dosya": "https://video.metehanariturk.com/2021-izmir-felsefe-gunleri.mp4", "yayin": "2026-12-26", "kapak": "2021-izmir-felsefe-gunleri", "tr": "9. İzmir Felsefe Günleri, 2021", "en": "9th Izmir Philosophy Days, 2021"}
+video: {"dosya": "https://video.metehanariturk.com/2021-izmir-felsefe-gunleri.mp4", "yayin": "2026-12-26", "altyazi": "tr en", "kapak": "2021-izmir-felsefe-gunleri", "tr": "9. İzmir Felsefe Günleri, 2021", "en": "9th Izmir Philosophy Days, 2021"}
 konusma: "/en/event/oznelerarasilik-honneth/"
 ---
 

@@ -9,7 +9,7 @@ yayin: "2026-12-26"
 show_date: false
 reading_time: false
 share: false
-video: {"dosya": "https://video.metehanariturk.com/2014-hirvatistan-frane-petric-v3.mp4", "yayin": "2026-12-26", "kapak": "2014-hirvatistan-frane-petric", "tr": "23rd Days of Frane Petrić, Cres, Hırvatistan, 2014", "en": "23rd Days of Frane Petrić, Cres, Croatia, 2014"}
+video: {"dosya": "https://video.metehanariturk.com/2014-hirvatistan-frane-petric-v3.mp4", "yayin": "2026-12-26", "altyazi": "tr en", "kapak": "2014-hirvatistan-frane-petric", "tr": "23rd Days of Frane Petrić, Cres, Hırvatistan, 2014", "en": "23rd Days of Frane Petrić, Cres, Croatia, 2014"}
 konusma: "/en/publications/human-emancipation-technology-abstract/"
 ---
 

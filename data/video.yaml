@@ -1,39 +1,45 @@
 # Konuşma videoları: sayfa adı (content klasöründeki ad) altında dosya, kapak ve açıklama. layouts/_partials/video.html okur.
-# yayin: videonun siteye konduğu gün (arama motorlarına bildirilir), zorunludur.
+# yayin: videonun siteye konduğu gün (arama motorlarına bildirilir), zorunludur. altyazi: altyazısı olan diller, dosyaları R2'deki konusma-altyazilari deposunda <video adı>.<dil>.vtt adıyla durur.
 # Dosyalar Cloudflare R2'deki konusma-videolari deposundadır; kapaklar assets/etkinlik/video/ içindedir (üstte konuşmanın dili, altta öteki dil).
 human-emancipation-technology-abstract:
   - dosya: https://video.metehanariturk.com/2014-hirvatistan-frane-petric-v3.mp4
     yayin: "2026-12-26"
+    altyazi: "tr en"
     kapak: 2014-hirvatistan-frane-petric
     tr: "23rd Days of Frane Petrić, Cres, Hırvatistan, 2014"
     en: "23rd Days of Frane Petrić, Cres, Croatia, 2014"
 normative-reconstruction-freedom:
   - dosya: https://video.metehanariturk.com/2024-hegel-kongresi-v3.mp4
     yayin: "2026-12-26"
+    altyazi: "tr en"
     kapak: 2024-hegel-kongresi
     tr: "35. Uluslararası Hegel Kongresi, Tiflis, 2024"
     en: "35th International Hegel Congress, Tbilisi, 2024"
 toplumsal-patolojiler-taninma:
   - dosya: https://video.metehanariturk.com/2022-izmir-felsefe-gunleri-v3.mp4
     yayin: "2026-12-26"
+    altyazi: "tr en"
     kapak: 2022-izmir-felsefe-gunleri
     tr: "10. İzmir Felsefe Günleri, 2022"
     en: "10th Izmir Philosophy Days, 2022"
 honneth-hegelci-kokenler:
   - dosya: https://video.metehanariturk.com/2021-deu-seminer.mp4
     yayin: "2026-12-26"
+    altyazi: "tr en"
     kapak: 2021-deu-seminer
     tr: "DEÜ Çevrimiçi Felsefe Tartışmaları 9, 2021"
     en: "DEÜ Online Philosophy Discussions 9, 2021"
 machiavelli-guvenlik-ozgurluk:
   - dosya: https://video.metehanariturk.com/2018-aeneas.mp4
     yayin: "2026-12-26"
+    altyazi: "tr en"
     kapak: 2018-aeneas
     tr: "2. Aeneas Sanat ve Felsefe Günleri, 2018"
     en: "2nd Aeneas Art and Philosophy Days, 2018"
 oznelerarasilik-honneth:
   - dosya: https://video.metehanariturk.com/2021-izmir-felsefe-gunleri.mp4
     yayin: "2026-12-26"
+    altyazi: "tr en"
     kapak: 2021-izmir-felsefe-gunleri
     tr: "9. İzmir Felsefe Günleri, 2021"
     en: "9th Izmir Philosophy Days, 2021"

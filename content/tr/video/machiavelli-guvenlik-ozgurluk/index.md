@@ -9,7 +9,7 @@ yayin: "2026-12-26"
 show_date: false
 reading_time: false
 share: false
-video: {"dosya": "https://video.metehanariturk.com/2018-aeneas.mp4", "yayin": "2026-12-26", "kapak": "2018-aeneas", "tr": "2. Aeneas Sanat ve Felsefe Günleri, 2018", "en": "2nd Aeneas Art and Philosophy Days, 2018"}
+video: {"dosya": "https://video.metehanariturk.com/2018-aeneas.mp4", "yayin": "2026-12-26", "altyazi": "tr en", "kapak": "2018-aeneas", "tr": "2. Aeneas Sanat ve Felsefe Günleri, 2018", "en": "2nd Aeneas Art and Philosophy Days, 2018"}
 konusma: "/etkinlik/machiavelli-guvenlik-ozgurluk/"
 ---
 

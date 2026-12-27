@@ -9,7 +9,7 @@ yayin: "2026-12-26"
 show_date: false
 reading_time: false
 share: false
-video: {"dosya": "https://video.metehanariturk.com/2024-hegel-kongresi-v3.mp4", "yayin": "2026-12-26", "kapak": "2024-hegel-kongresi", "tr": "35. Uluslararası Hegel Kongresi, Tiflis, 2024", "en": "35th International Hegel Congress, Tbilisi, 2024"}
+video: {"dosya": "https://video.metehanariturk.com/2024-hegel-kongresi-v3.mp4", "yayin": "2026-12-26", "altyazi": "tr en", "kapak": "2024-hegel-kongresi", "tr": "35. Uluslararası Hegel Kongresi, Tiflis, 2024", "en": "35th International Hegel Congress, Tbilisi, 2024"}
 konusma: "/en/publications/normative-reconstruction-freedom/"
 ---
 
