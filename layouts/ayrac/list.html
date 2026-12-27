@@ -22,7 +22,8 @@
     {{ range $suzgec }}{{ if intersect .tur $turler }}<button type="button" data-tur="{{ delimit .tur " " }}" aria-pressed="false">{{ index . $.Lang }}</button>{{ end }}{{ end }}
   </div>
   {{ end }}
-  <div class="ayrac-liste">
+  {{/* İki sütunda her ikinci satırın kartları yer değiştirir (custom.css, .ayrac-dama). Böylece sözler dama tahtası gibi dağılır, telefonda da art arda gelmez */}}
+  <div class="ayrac-liste ayrac-dama">
     {{ range .Params.parcalar }}
     {{ if .sozler }}{{/* Söz kartı: tıklayınca sıradaki söze geçer, bir yere gitmez. JavaScript kapalıysa sözler alt alta durur */}}
     {{ partial "ayrac-soz-kart.html" (dict "p" . "tr" $tr) }}
@@ -67,6 +68,7 @@
   const goster = () => {
     const u = uygun(), gor = new Set(u.slice(0, acik));
     kartlar.forEach((k) => { k.hidden = !gor.has(k); });
+    liste.classList.toggle('ayrac-dama', !tur);
     suz?.querySelectorAll('button').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.tur === tur)));
     izle.unobserve(son);
     if (acik < u.length) izle.observe(son);

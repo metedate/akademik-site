@@ -83,7 +83,7 @@ def denetle(site, veri):
                 assert os.path.exists(os.path.join(site, "assets/ayrac", gorsel)), f"Ayraç: {gorsel} assets/ayrac içinde yok"
                 assert k[dil].get("alt"), f"Ayraç: {ad} ({dil}) görselin sözlü karşılığı (alt) yok"
 
-def karistir(parcalar):
+def sirala(parcalar):
     """Yeniden eskiye sıralı listeyi, aynı tür olabildiğince art arda gelmeyecek biçimde dizer. Aynı veri hep aynı sırayı verir."""
     kalan = {}
     for p in parcalar: kalan.setdefault(p["tur"], []).append(p)
@@ -96,6 +96,19 @@ def karistir(parcalar):
         son[t] = len(sira)
         sira.append(kalan[t].pop(0))
         if not kalan[t]: del kalan[t]
+    return sira
+
+def karistir(parcalar):
+    """Kart sırası (Mete istedi, 27 Aralık 2026): aynı tür art arda gelmez. Bir tür kartların üçte birinden çoksa (şimdi sözler)
+    ötekilerin arasına eşit aralıkla serpilir. İki sütunda alt alta da gelmesin diye her ikinci satır yer değiştirir (custom.css, .ayrac-dama)."""
+    turler = [p["tur"] for p in parcalar]
+    cok = max(turler, key=turler.count)
+    if 3 * turler.count(cok) <= len(turler): return sirala(parcalar)
+    seyrek, sik = sirala([p for p in parcalar if p["tur"] != cok]), [p for p in parcalar if p["tur"] == cok]
+    sira, k = [], 0
+    for i in range(len(seyrek) + 1):
+        while k < len(sik) and round((k + 1) * len(seyrek) / (len(sik) + 1)) <= i: sira.append(sik[k]); k += 1
+        if i < len(seyrek): sira.append(seyrek[i])
     return sira
 
 # Arama sonuçlarındaki başlık: eserlerde tür ve yıl ("Pluribus (Dizi, 2025)"), notlarda alt başlık eklenir. Sayfadaki başlık değişmez.

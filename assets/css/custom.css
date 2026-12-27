@@ -654,8 +654,8 @@ main.ayrac { max-width: 67rem; margin: 0 auto; padding: 2.5rem 1.5rem 3rem; }
 :is(main.ayrac, .akis, .yurtdisi) { --kart: #fff; --cizgi: rgba(148,163,184,.4); --yazi: #334155; --soluk: #526078; --koyu: #0f172a; }
 .dark :is(main.ayrac, .akis, .yurtdisi) { --kart: rgba(30,41,59,.5); --cizgi: rgba(148,163,184,.3); --yazi: #cbd5e1; --soluk: #a4b4ca; --koyu: #f8fafc; }
 .ayrac h1 { margin: 0; color: var(--koyu); font-size: clamp(2.1rem, 1.4rem + 2.2vw, 2.85rem); font-weight: 700; line-height: 1.15; }
-.ayrac-giris { margin: var(--baslik-alti) 0 .7rem; max-width: 48rem; text-wrap: pretty; font-size: 1.2rem; line-height: 1.65; color: var(--yazi); }
-.ayrac-notu { margin: 0 0 1.75rem; max-width: 48rem; text-wrap: pretty; font-size: 1rem; line-height: 1.6; color: var(--soluk); }
+.ayrac-giris { margin: var(--baslik-alti) 0 .7rem; text-wrap: pretty; font-size: 1.2rem; line-height: 1.65; color: var(--yazi); }
+.ayrac-notu { margin: 0 0 1.75rem; text-wrap: pretty; font-size: 1rem; line-height: 1.6; color: var(--soluk); }
 .ayrac-suz { display: flex; flex-wrap: wrap; gap: .6rem; margin: 0 0 1.75rem; }
 .ayrac [hidden] { display: none; }
 .ayrac-suz button { padding: .45rem 1.05rem; border: 1px solid var(--cizgi); border-radius: 999px; font-size: .95rem; font-weight: 600; color: var(--yazi); cursor: pointer; transition: border-color .15s ease; }
@@ -665,6 +665,12 @@ main.ayrac { max-width: 67rem; margin: 0 auto; padding: 2.5rem 1.5rem 3rem; }
 .ayrac :is(a, button):focus-visible { outline: 3px solid #60a5fa; outline-offset: 3px; }
 /* Kartlar eşit boyda: kısa metinde boşluk alta, "Yazıyı Oku" en alta iner. İnfografik uzun olduğu için o varken yalnız aynı sıradakiler eşitlenir */
 .ayrac-liste { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; }
+/* İki sütunda her ikinci satırın kartları yer değiştirir: aynı tür ne yan yana ne alt alta gelir. Süzgeç seçiliyken kapalıdır */
+@media (min-width: 761px) {
+  .ayrac-dama { grid-auto-flow: row dense; }
+  .ayrac-dama > :nth-child(4n+3):not(:last-child) { grid-column: 2; }
+  .ayrac-dama > :nth-child(4n+4) { grid-column: 1; }
+}
 /* Kart boyu sabittir: geniş kartta 3:2, dar kartta (telefon, tablet) 4:5. Metin karta sığacak kadar yazılır, kart metne göre büyümez */
 .ayrac-parca:not(:has(.ayrac-gorsel)) { aspect-ratio: 3 / 2; min-height: 0; container-type: inline-size; }
 @media (max-width: 560px), (min-width: 761px) and (max-width: 1071px) { .ayrac-parca:not(:has(.ayrac-gorsel)) { aspect-ratio: 4 / 5; } }
