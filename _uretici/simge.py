@@ -1,6 +1,6 @@
 # Akademik Faaliyetler'deki tez, görev ve yurt dışı satırlarının simgeleri (Lucide çizimleri, ISC lisansı).
 # Görünümü assets/css/custom.css içindeki .cit-tur kuralları verir, Atıflar sayfası da aynı kuralları kullanır.
-# Hepsi tek renktir, sayfanın vurgu mavisi (Mete, 26 Aralık 2026). Yalnız Atıflar'dakiler istatistik halkasıyla uyumlu renklidir.
+# Hepsi tek renktir, sayfanın vurgu mavisi (Mete, 26 Aralık 2026). Yalnız Atıflar'daki "Türe Göre" listesi halkayla uyumlu renklidir.
 CIZIM = {
     'tez': '<path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/>',  # graduation-cap
     'bildiri': '<g fill="currentColor" stroke="none"><circle cx="12" cy="4" r="3.3"/><path d="M6.4 12.6v-.4a4.2 4.2 0 0 1 3.8-4L12 10l1.8-1.8a4.2 4.2 0 0 1 3.8 4v.4z"/><path d="M3.6 13.7h16.8a.6.6 0 0 1 .6.75l-.7 2.6a.6.6 0 0 1-.6.45h-.9V23h-1.5v-6.8H6.7V23H5.2v-5.5h-.9a.6.6 0 0 1-.6-.45l-.7-2.6a.6.6 0 0 1 .6-.75z"/><path d="M8.6 18.2h6.8v1.3H8.6zM8.6 21.3h6.8v1.3H8.6z"/></g>',  # kürsüde konuşan biri (kendi çizimimiz)
