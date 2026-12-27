@@ -544,12 +544,13 @@ dialog.arama::backdrop { background: rgba(2,6,23,.6); }
 .navbar-brand.ust-logo svg { height: 2.1rem; width: auto; max-width: none; }
 .navbar-brand.ust-logo:focus-visible { outline: 3px solid #60a5fa; outline-offset: 3px; border-radius: .3rem; }
 
-/* Özgeçmiş: başlığın altındaki PDF bağlantısı */
-#ozgecmis-pdf { padding: var(--baslik-alti) 0 1.75rem !important; }
+/* Özgeçmiş: ilk bölüm adı sayfa başlığının altında standart boşlukla durur, PDF cümlesi sayfanın en altındadır */
+#section-resume-experience { padding-top: var(--baslik-alti-kutu) !important; }
+#ozgecmis-pdf { padding: 2.5rem 0 1.5rem !important; }
 #ozgecmis-pdf > .max-w-prose { max-width: 67rem !important; align-items: flex-start !important; padding: 0 1.5rem; }
 #ozgecmis-pdf .prose { max-width: none; }
-.cv-pdf { margin: 0 !important; line-height: 1 !important; text-align: left !important; }
-.cv-pdf a { min-height: 0; margin: 0; padding: .3rem 0 !important; text-decoration: none !important; }
+.cv-pdf { margin: 0 !important; }
+.cv-pdf a { text-decoration: underline; text-underline-offset: 3px; }
 #section-resume-experience h2 { text-align: left; }
 
 /* Bütün sayfalar aynı çerçevede: 67rem, iki yanda 1.5rem (ana sayfa ve Akademik Faaliyetler ile aynı) */

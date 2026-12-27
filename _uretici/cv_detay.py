@@ -7,7 +7,7 @@ import cv_pdf
 SITE = sys.argv[1]
 # " | " başlıkla yeri ayırır
 S = {
- "tr": dict(baslik="Ayrıntılı Özgeçmiş", pdf="Özgeçmişi PDF Olarak İndir", dosya="Mete_Han_Ariturk_Ozgecmis.pdf", bolumler=[
+ "tr": dict(baslik="Ayrıntılı Özgeçmiş", pdf="Özgeçmişimin tamamını <a>PDF olarak buradan</a> indirebilirsiniz.", dosya="Mete_Han_Ariturk_Ozgecmis.pdf", bolumler=[
   ("Akademik Görevler", [
     "Doçent, Afyon Kocatepe Üniversitesi, Fen-Edebiyat Fakültesi, Felsefe Bölümü (2026–Günümüz)",
     "Doktor Öğretim Üyesi, Afyon Kocatepe Üniversitesi, Fen-Edebiyat Fakültesi, Felsefe Bölümü (2024–2026)",
@@ -74,7 +74,7 @@ S = {
     "Almanca: Akademik Okuma Düzeyi (Altı Yarıyıl Dil Eğitimi)",
     "Latince: Temel Düzey (İki Yarıyıl Dil Eğitimi)"]),
  ]),
- "en": dict(baslik="Detailed CV", pdf="Download the CV (PDF)", dosya="Mete_Han_Ariturk_CV.pdf", bolumler=[
+ "en": dict(baslik="Detailed CV", pdf="My full curriculum vitae can be <a>downloaded here as a PDF</a>.", dosya="Mete_Han_Ariturk_CV.pdf", bolumler=[
   ("Academic Positions", [
     "Associate Professor, Afyon Kocatepe University, Faculty of Science and Letters, Department of Philosophy (2026–Present)",
     "Assistant Professor, Afyon Kocatepe University, Faculty of Science and Letters, Department of Philosophy (2024–2026)",
@@ -240,21 +240,19 @@ TR_FILE = {"tr": "content/tr/ozgecmis.md", "en": "content/en/cv.md"}
 for lang, s in S.items():
     # 1) Sayfadaki zaman çizgileri
     tr = lang == "tr"
-    # Yayınların altındaki PDF bağlantısıyla aynı görünüm (simge + PDF)
-    simge = ('<svg style="height:1em" class="inline-block" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" '
-             'd="M19.5 14.25v-2.625a3.375 3.375 0 0 0-3.375-3.375h-1.5A1.125 1.125 0 0 1 13.5 7.125v-1.5a3.375 3.375 0 0 0-3.375-3.375H8.25m0 12.75h7.5m-7.5 3H12M10.5 2.25H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 0 0-9-9"/></svg>')
-    pdf = f"<p class=\"cv-pdf\"><a class=\"hb-attachment-link hb-attachment-link-small hb-pdf\" href=\"/cv/{s['dosya']}\" title=\"{s['pdf']}\" aria-label=\"{s['pdf']}\">{simge} PDF</a></p>"
+    # Sayfanın en altındaki indirme cümlesi (Mete, 28 Aralık 2026: başlığın altında PDF düğmesi yok)
+    a = f"<a class=\"hb-pdf\" href=\"/cv/{s['dosya']}\">"
+    pdf = f"<p class=\"cv-pdf\">{s['pdf'].replace('<a>', a)}</p>"
     # Deneyim ve Eğitim'in zaman çizgisi görünümünde ve renginde (layouts/_partials/hbx/blocks/ozgecmis-zaman)
     zaman = [dict(baslik=h, renk=RENK, simge=SIMGE[n], ek=EK.get(h, ""), kartlar=[kart(n, i) for i in items]) for n, (h, items) in enumerate(s["bolumler"]) if n]
     p = os.path.join(SITE, TR_FILE[lang]); t = open(p, encoding="utf-8").read()
     # landing sayfası: blokların sonuna markdown bloğu ekle
-    ust = f"  - block: markdown\n    id: ozgecmis-pdf\n    content:\n      text: {json.dumps(pdf, ensure_ascii=False)}\n"
+    alt = f"  - block: markdown\n    id: ozgecmis-pdf\n    content:\n      text: {json.dumps(pdf, ensure_ascii=False)}\n"
     block = f"  - block: ozgecmis-zaman\n    id: ayrintili\n    content:\n      bolumler: {json.dumps(zaman, ensure_ascii=False)}\n"
     head, sep, rest = t.partition("---\n")
     fm, sep2, body = rest.partition("\n---\n")
     fm = fm.split("  - block: ozgecmis-zaman\n")[0]  # betik ikinci kez çalışırsa eski bloklar atılır
-    if "id: ozgecmis-pdf" not in fm: fm = fm.replace("sections:\n", "sections:\n" + ust, 1)
-    fm = fm.rstrip("\n") + "\n" + block.rstrip("\n")
+    fm = fm.rstrip("\n") + "\n" + (block + alt).rstrip("\n")
     open(p, "w", encoding="utf-8").write(head + sep + fm + "\n---\n" + body)
     # 2) PDF (tasarımı cv_pdf.py'de)
     out = os.path.join(SITE, "static", "cv"); os.makedirs(out, exist_ok=True)
