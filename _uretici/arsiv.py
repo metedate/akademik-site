@@ -39,3 +39,6 @@ print(len(V), "eser")
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import ayrac
 ayrac.yaz(SITE)
+# Konuşma videolarının sayfaları (veri: data/video.yaml)
+import video
+video.yaz(SITE)

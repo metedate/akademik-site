@@ -2,7 +2,7 @@
      kareler.html ve ayrac-odalar.html (1400, q84), etkinlik/single.html (afiş q84, belge ve ek afiş q88). Ayraç yazılarındakiler yazının kendisinden okunur. */ -}}
 {{- $a := slice -}}
 {{- with partialCached "sayfa-gorsel.html" . .RelPermalink }}{{ $a = $a | append .Permalink }}{{ end -}}
-{{- if and .IsPage .File -}}
+{{- if and .IsPage .File (ne .Type "video") -}}
   {{- $ad := path.Base .File.Dir -}}
   {{- range resources.Match (printf "etkinlik/kareler/%s/*.jpg" $ad) }}{{ $a = $a | append (.Resize (printf "%dx webp q84" (math.Min .Width 1400 | int))).Permalink }}{{ end -}}
   {{- if eq .Type "etkinlik" -}}

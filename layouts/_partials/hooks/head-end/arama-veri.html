@@ -28,8 +28,8 @@
 {{- with .Description }}{{ $m = merge $m (dict "description" .) }}{{ end }}
 <script type="application/ld+json">{{ $m | jsonify | safeJS }}</script>
 {{- end }}
-{{- if and .IsPage .File }}{{ range index (hugo.Data.video | default dict) (path.Base .File.Dir) }}
+{{- if eq .Type "video" }}{{ range slice .Params.video }}
 {{- $v := . }}
 {{- with resources.Get (printf "etkinlik/video/%s.%s.jpg" .kapak $.Lang) }}
-<script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "VideoObject" "name" $.Title "description" (printf "%s. %s" (cond $tr $v.tr $v.en) $.Description) "thumbnailUrl" (slice .Permalink) "uploadDate" (printf "%sT12:00:00+03:00" $v.yayin) "contentUrl" $v.dosya "url" $.Permalink "creator" $ben | jsonify | safeJS }}</script>
+<script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "VideoObject" "name" $.Title "description" (printf "%s. %s" (cond $tr $v.tr $v.en) $.Description) "thumbnailUrl" (slice .Permalink) "uploadDate" (printf "%sT12:00:00+03:00" $v.yayin) "inLanguage" $.Lang "contentUrl" $v.dosya "url" $.Permalink "creator" $ben | jsonify | safeJS }}</script>
 {{- end }}{{ end }}{{ end }}

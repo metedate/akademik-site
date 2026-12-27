@@ -197,6 +197,15 @@ dialog.not-pencere::backdrop { background: rgba(2,8,23,.65); }
 .video-dikey video { aspect-ratio: 9 / 16; }
 .video-ekran { position: relative; overflow: hidden; border-radius: .5rem; box-shadow: 0 12px 30px -10px rgba(2,6,23,.45); }
 .video figcaption { margin-top: .7rem; font-size: .9rem; opacity: .75; }
+.video figcaption a:hover { text-decoration: underline; text-underline-offset: .2em; }
+/* Videonun kendi sayfası (layouts/video/single.html) */
+.video-sayfa h1 { margin: 1rem 0 0; font-size: clamp(1.7rem, 4vw, 2.4rem); font-weight: 700; line-height: 1.25; }
+.video-kunye { margin: .6rem 0 0; opacity: .75; }
+.video-sayfa .videolar { max-width: 60rem; margin: 1.5rem 0 0; }
+.video-sayfa .etkinlik-ozet { max-width: 60rem; }
+.video-bag a { font-weight: 600; color: var(--color-primary-700); }
+.dark .video-bag a { color: var(--color-primary-300); }
+.video-bag a:hover { text-decoration: underline; text-underline-offset: .2em; }
 /* Ana sayfa akışındaki video kutucukları (akis-video.html): 16:9 ekran ve altındaki satırla kutucuk 3:2 eder */
 .vk { display: flex; flex-direction: column; overflow: hidden; border: 1px solid var(--cizgi); border-radius: 1rem; background: var(--kart); }
 /* Dar ekranda alttaki satır iki satıra inebilir, boyu içerik belirler */

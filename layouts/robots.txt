@@ -1,0 +1,7 @@
+User-agent: *
+Disallow:
+
+User-agent: TurnitinBot
+Disallow: /etkinlik/video/
+
+Sitemap: {{ "sitemap.xml" | absURL }}

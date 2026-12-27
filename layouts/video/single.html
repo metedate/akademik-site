@@ -1,0 +1,19 @@
+{{ define "main" }}
+{{/* Konuşma videosunun kendi sayfası: üstte video, altında özet ve ilgili sayfaya bağlantı. Veri _uretici/video.py'den gelir */}}
+{{ $tr := eq .Lang "tr" }}{{ $v := .Params.video }}
+<div class="mx-auto flex max-w-screen-xl">
+  <article class="w-full break-words flex min-h-[calc(100vh-var(--navbar-height))] min-w-0 justify-center pb-8">
+    <main id="icerik" class="video-sayfa w-full min-w-0 max-w-6xl px-6 pt-4 md:px-12">
+      <p class="etkinlik-geri"><a href="{{ if $tr }}/yayinlar/{{ else }}/en/publications/{{ end }}#konusmalar">← {{ if $tr }}Konuşmalar ve Etkinlikler{{ else }}Talks and Events{{ end }}</a></p>
+      <h1>{{ .Title }}</h1>
+      <p class="video-kunye">{{ cond $tr $v.tr $v.en }}</p>
+      {{ partial "video.html" (dict "sayfa" . "kayit" (slice $v)) }}
+      <section class="etkinlik-ozet" aria-labelledby="ozet-baslik">
+        <h2 id="ozet-baslik">{{ if $tr }}Özet{{ else }}Summary{{ end }}</h2>
+        {{ .Content }}
+        <p class="video-bag"><a href="{{ .Params.konusma }}">{{ if $tr }}Konuşmanın Sayfası{{ else }}Page of the Talk{{ end }} →</a></p>
+      </section>
+    </main>
+  </article>
+</div>
+{{ end }}
