@@ -13,7 +13,10 @@ publication:
 tags:
   - "Bildiri"
 featured: false
+dil: tr
 apa: "Arıtürk, M. H. (2018). Axel Honneth'in toplum ve politika felsefesinde tanınma kavramı. <i>2. Ulusal Çağdaş Siyaset Felsefesi Sempozyumu, MSGSÜ</i> içinde (ss. 17–18). Toplum ve Siyaset Felsefesi Derneği."
+bib: "@inproceedings{ariturk2018honnethtaninma,\n  author = {Arıtürk, Mete Han},\n  title = {{Axel Honneth'in Toplum ve Politika Felsefesinde Tanınma Kavramı}},\n  booktitle = {2. Ulusal Çağdaş Siyaset Felsefesi Sempozyumu, MSGSÜ},\n  publisher = {Toplum ve Siyaset Felsefesi Derneği},\n  year = {2018},\n  pages = {17--18},\n  url = {https://metehanariturk.com/yayinlar/honneth-taninma-kavrami-2018/},\n  language = {Turkish}\n}"
+ris: "TY  - CONF\nAU  - Arıtürk, Mete Han\nPY  - 2018\nTI  - Axel Honneth'in Toplum ve Politika Felsefesinde Tanınma Kavramı\nT2  - 2. Ulusal Çağdaş Siyaset Felsefesi Sempozyumu, MSGSÜ\nPB  - Toplum ve Siyaset Felsefesi Derneği\nSP  - 17\nEP  - 18\nUR  - https://metehanariturk.com/yayinlar/honneth-taninma-kavrami-2018/\nLA  - tr\nER  - "
 scholar:
   - ["citation_title", "Axel Honneth'in Toplum ve Politika Felsefesinde Tanınma Kavramı"]
   - ["citation_author", "Arıtürk, Mete Han"]

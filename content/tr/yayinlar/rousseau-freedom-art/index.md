@@ -14,7 +14,10 @@ publication:
 tags:
   - "Makale"
 featured: false
+dil: en
 apa: "Arıtürk, M. H. (2025). Political freedom vs. art: The core conflict in Rousseau's social theory. <i>Kilikya Felsefe Dergisi</i>, (2), 358–373."
+bib: "@article{ariturk2025rousseaufreedom,\n  author = {Arıtürk, Mete Han},\n  title = {Political Freedom vs. Art: The Core Conflict in {Rousseau's} Social Theory},\n  journal = {Kilikya Felsefe Dergisi},\n  year = {2025},\n  number = {2},\n  pages = {358--373},\n  url = {https://metehanariturk.com/en/publications/rousseau-freedom-art/},\n  language = {English}\n}"
+ris: "TY  - JOUR\nAU  - Arıtürk, Mete Han\nPY  - 2025\nTI  - Political Freedom vs. Art: The Core Conflict in Rousseau's Social Theory\nT2  - Kilikya Felsefe Dergisi\nIS  - 2\nSP  - 358\nEP  - 373\nUR  - https://metehanariturk.com/en/publications/rousseau-freedom-art/\nLA  - en\nER  - "
 ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"Political Freedom vs. Art: The Core Conflict in Rousseau's Social Theory\", \"headline\": \"Political Freedom vs. Art: The Core Conflict in Rousseau's Social Theory\", \"datePublished\": \"2025\", \"inLanguage\": \"en\", \"pagination\": \"358–373\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460855\", \"author\": [{\"@type\": \"Person\", \"@id\": \"https://metehanariturk.com/#mete\", \"name\": \"Mete Han Arıtürk\", \"url\": \"https://metehanariturk.com/\"}], \"isPartOf\": {\"@type\": \"PublicationIssue\", \"issueNumber\": \"2\", \"isPartOf\": {\"@type\": \"Periodical\", \"name\": \"Kilikya Felsefe Dergisi\"}}}"
 links:
   - type: doi

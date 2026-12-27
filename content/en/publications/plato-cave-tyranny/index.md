@@ -15,7 +15,10 @@ publication:
 tags:
   - "Article"
 featured: false
+dil: en
 apa: "Arıtürk, M. H. (2025). From the idea of the good to the darkness of tyranny: A reading of politics through Plato's allegory of the cave and the analogy of the divided line. <i>Synesis</i>, <i>17</i>(2), 72–95."
+bib: "@article{ariturk2025platocave,\n  author = {Arıtürk, Mete Han},\n  title = {From the Idea of the Good to the Darkness of Tyranny: A Reading of Politics through {Plato's} Allegory of the Cave and the Analogy of the Divided Line},\n  journal = {Synesis},\n  year = {2025},\n  volume = {17},\n  number = {2},\n  pages = {72--95},\n  url = {https://metehanariturk.com/en/publications/plato-cave-tyranny/},\n  language = {English}\n}"
+ris: "TY  - JOUR\nAU  - Arıtürk, Mete Han\nPY  - 2025\nTI  - From the Idea of the Good to the Darkness of Tyranny: A Reading of Politics through Plato's Allegory of the Cave and the Analogy of the Divided Line\nT2  - Synesis\nVL  - 17\nIS  - 2\nSP  - 72\nEP  - 95\nUR  - https://metehanariturk.com/en/publications/plato-cave-tyranny/\nLA  - en\nER  - "
 scholar:
   - ["citation_title", "From the Idea of the Good to the Darkness of Tyranny: A Reading of Politics through Plato's Allegory of the Cave and the Analogy of the Divided Line"]
   - ["citation_author", "Arıtürk, Mete Han"]

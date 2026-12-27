@@ -1,0 +1,27 @@
+{{ define "main" }}
+{{/* Testlerin giriş sayfası. Veri _uretici/testler.py'den gelir */}}
+{{ $tr := eq .Lang "tr" }}
+<div class="mx-auto flex max-w-screen-xl">
+  <article class="w-full break-words flex min-h-[calc(100vh-var(--navbar-height))] min-w-0 justify-center pb-8">
+    <main id="icerik" class="konu w-full min-w-0 max-w-6xl px-6 pt-4 md:px-12">
+      <header class="yalin-ust">
+        <h1 data-pagefind-meta="title" data-pagefind-body>{{ .Title }}</h1>
+        <p data-pagefind-body>{{ .Params.giris }}</p>
+      </header>
+      {{ with .Params.filozof }}
+      <div class="konu-bant">
+        <div>
+          <h2>{{ .ad }}</h2>
+          <p>{{ .ozet }}</p>
+          <div class="konu-dugme"><a class="konu-ana" href="{{ .url }}">{{ if $tr }}Teste Başla{{ else }}Start the Quiz{{ end }}</a></div>
+        </div>
+      </div>
+      {{ end }}
+      <h2>{{ if $tr }}Ders Testleri{{ else }}Course Quizzes{{ end }}</h2>
+      <div class="konu-sorular">
+        {{ range .Params.dersler }}<div><p class="test-kod">{{ .kod }}</p><h3>{{ .ad }}</h3><p>{{ .ozet }}</p><a href="{{ .url }}">{{ if $tr }}Teste Başla{{ else }}Start the Quiz{{ end }}</a></div>{{ end }}
+      </div>
+    </main>
+  </article>
+</div>
+{{ end }}

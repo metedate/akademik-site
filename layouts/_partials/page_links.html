@@ -73,10 +73,10 @@
   {{ end }}
 {{ end }}
 
-{{/* Atıf: APA 7 künyesi (BibTeX yerine) */}}
+{{/* Atıf: APA 7 künyesi, BibTeX ve RIS kaydı */}}
 {{ with $page.Params.apa }}
   {{ $classes := printf "hb-attachment-link %s" (cond $is_list "hb-attachment-link-small" "hb-attachment-link-large") }}
-  <button class="{{ $classes }} js-atif cursor-pointer" type="button" data-apa="{{ . }}">
+  <button class="{{ $classes }} js-atif cursor-pointer" type="button" data-apa="{{ . }}" data-bib="{{ $page.Params.bib }}" data-ris="{{ $page.Params.ris }}" data-ad="{{ path.Base (strings.TrimSuffix "/" $page.RelPermalink) }}">
     {{ partial "functions/get_icon" (dict "name" "hero/document-duplicate" "attributes" "style=\"height: 1em\" class='inline-block'") }}
     <span>{{ i18n "btn_cite" | default "Cite" }}</span>
   </button>

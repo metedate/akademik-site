@@ -13,7 +13,10 @@ publication:
 tags:
   - "Book Chapter"
 featured: false
+dil: tr
 apa: "Arıtürk, M. H. (2020). Çocukluk kavramının düşünsel temelleri [The intellectual foundations of the concept of childhood]. In L. Eraslan (Ed.), <i>Çocukluk sosyolojisi</i> (pp. 80–101). Anadolu Üniversitesi Yayınları."
+bib: "@incollection{ariturk2020cocuklukkavraminin,\n  author = {Arıtürk, Mete Han},\n  editor = {Eraslan, L.},\n  title = {{Çocukluk Kavramının Düşünsel Temelleri}},\n  booktitle = {Çocukluk Sosyolojisi},\n  publisher = {Anadolu Üniversitesi Yayınları},\n  year = {2020},\n  pages = {80--101},\n  isbn = {978-975-06-4124-4},\n  url = {https://metehanariturk.com/yayinlar/cocukluk-kavraminin-dusunsel-temelleri/},\n  language = {Turkish}\n}"
+ris: "TY  - CHAP\nAU  - Arıtürk, Mete Han\nA2  - Eraslan, L.\nPY  - 2020\nTI  - Çocukluk Kavramının Düşünsel Temelleri\nT2  - Çocukluk Sosyolojisi\nPB  - Anadolu Üniversitesi Yayınları\nSP  - 80\nEP  - 101\nSN  - 978-975-06-4124-4\nUR  - https://metehanariturk.com/yayinlar/cocukluk-kavraminin-dusunsel-temelleri/\nLA  - tr\nER  - "
 ld: "{\"@context\": \"https://schema.org\", \"@type\": \"Chapter\", \"name\": \"Çocukluk Kavramının Düşünsel Temelleri\", \"headline\": \"Çocukluk Kavramının Düşünsel Temelleri\", \"datePublished\": \"2020\", \"inLanguage\": \"tr\", \"alternateName\": \"The Intellectual Foundations of the Concept of Childhood\", \"pagination\": \"80–101\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460881\", \"author\": [{\"@type\": \"Person\", \"@id\": \"https://metehanariturk.com/#mete\", \"name\": \"Mete Han Arıtürk\", \"url\": \"https://metehanariturk.com/en/\"}], \"isPartOf\": {\"@type\": \"Book\", \"name\": \"Çocukluk Sosyolojisi\", \"isbn\": \"978-975-06-4124-4\", \"editor\": [{\"@type\": \"Person\", \"name\": \"L. Eraslan\"}], \"publisher\": {\"@type\": \"Organization\", \"name\": \"Anadolu Üniversitesi Yayınları\"}}}"
 en_title: "The Intellectual Foundations of the Concept of Childhood"
 seo:

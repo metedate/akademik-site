@@ -15,6 +15,8 @@ share: false
 <div class="ders-sayfa-ust"><dl class="ders-bilgi"><div><dt>Ders Kodu</dt><dd>FEL321 (SD307)</dd></div><div><dt>Yarıyıl</dt><dd>5</dd></div><div><dt>Düzey</dt><dd>Lisans · 3. Sınıf · Seçmeli</dd></div><div><dt>T+U</dt><dd>3+0</dd></div><div><dt>AKTS</dt><dd>5</dd></div><div><dt>Dil</dt><dd>Türkçe</dd></div></dl>
 </div>
 
+<p class="ders-test"><a class="kilavuz-pdf" href="/testler/felsefede-utopyalar-ve-distopyalar/"><span>Bu Dersin Testi</span></a></p>
+
 <p class="ders-ikikod">Bu ders, sistemdeki teknik bir nedenle iki kodla görünür: FEL321 ve SD307. İkisi de aynı derstir.</p>
 
 ## Dersin Amacı

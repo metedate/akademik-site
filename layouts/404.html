@@ -1,0 +1,12 @@
+{{ define "main" }}
+{{/* Bulunamayan sayfa: arama ve ana bölümler. Arama penceresi hooks/body-end/arama.html */}}
+{{ $tr := eq .Lang "tr" }}
+<main id="icerik" class="yok" data-pagefind-ignore>
+  <h1>{{ if $tr }}Sayfa Bulunamadı{{ else }}Page Not Found{{ end }}</h1>
+  <p>{{ if $tr }}Aradığınız sayfa taşınmış ya da adres yanlış yazılmış olabilir. Sitede arama yapabilir ya da aşağıdaki bölümlerden birine geçebilirsiniz.{{ else }}The page may have moved, or the address may be mistyped. You can search the site or go to one of the sections below.{{ end }}</p>
+  <ul>
+    <li><button type="button" data-arama>{{ if $tr }}Sitede Ara{{ else }}Search This Site{{ end }}</button></li>
+    {{ range site.Menus.main }}<li><a href="{{ .URL | relLangURL }}">{{ .Name }}</a></li>{{ end }}
+  </ul>
+</main>
+{{ end }}

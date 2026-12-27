@@ -2,9 +2,10 @@ import html
 import os, sys, shutil, json
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from pubs import PUBS, ME
-import etkinlik, haber, konu
+import etkinlik, haber, konu, sozluk, testler
 from ozetler import OZ
 from apa import apa, scholar, own, pdf_url, AD, kitap_bas
+from kunye import bib, ris
 SITE = sys.argv[1]
 def w(path, text):
     p = os.path.join(SITE, path); os.makedirs(os.path.dirname(p), exist_ok=True)
@@ -241,39 +242,13 @@ publication:
 tags:
   - {q(CAT[lang][p['cat']])}
 featured: {str(bool(p.get('featured'))).lower()}
+dil: {own(p)}
 apa: {q(apa(p, lang, True))}
+bib: {q(bib(p, ISBN.get(p["slug"])))}
+ris: {q(ris(p, ISBN.get(p["slug"])))}
 {scholar_yaml}{links}---
 
 {chr(10).join(x + chr(10) for x in body)}"""
-
-AUTH_FULL = {ME: "Arıtürk, Mete Han", "Ahmet Göçen": "Göçen, Ahmet", "Mohannad Alhanahnah": "Alhanahnah, Mohannad",
-  "Mehmet Büyüktuncay": "Büyüktuncay, Mehmet", "Kurtul Gülenç": "Gülenç, Kurtul", "Emine Cengiz": "Cengiz, Emine",
-  "Sara Stanley": "Stanley, Sara", "Matheus de Vilhena Moraes": "Moraes, Matheus de Vilhena", "Ceren Boyacı": "Boyacı, Ceren"}
-def bib(p):
-    kind = {"makale":"article","bolum":"incollection","bildiri":"inproceedings","tez":"phdthesis" if "doktora" in p["slug"] else "mastersthesis","editorluk":"book","ceviri":"misc"}[p["cat"]]
-    f = {"title": p.get("title", p.get("title_tr")), "year": p["date"][:4]}
-    au = " and ".join(AUTH_FULL.get(a, a) for a in p["authors"])
-    if p["cat"] == "editorluk": f["editor"] = au
-    else: f["author"] = au
-    if p["cat"] == "makale":
-        f["journal"] = p["venue"]
-        if p.get("volume"): f["volume"] = p["volume"]
-        if p.get("issue") or p.get("issue_tr"): f["number"] = p.get("issue") or p.get("issue_tr")
-        if p.get("pages") or p.get("pages_en"): f["pages"] = (p.get("pages") or p.get("pages_en")).replace("–","--")
-    elif p["cat"] == "bolum":
-        f["booktitle"] = p["book"]; f["editor"] = p["eds"].replace(" & ", " and "); f["publisher"] = p["publisher"]
-        f["pages"] = (p.get("pp") or p.get("pages_tr","").replace("ss. ","")).replace("–","--")
-    elif p["cat"] == "bildiri":
-        f["booktitle"] = p["venue"]; f["pages"] = p["pp"].replace("–","--")
-        if p.get("publisher"): f["publisher"] = p["publisher"]
-    elif p["cat"] == "tez":
-        f["school"] = "Ankara Üniversitesi" if p.get("lisans") else "Dokuz Eylül Üniversitesi"
-    else:
-        f["note"] = p["venue_tr"]
-    if p.get("doi"): f["doi"] = p["doi"]
-    key = "ariturk" + p["date"][:4] + p["slug"].replace("-","")[:12]
-    body = ",\n".join(f"  {k} = {{{v}}}" for k, v in f.items())
-    return f"@{kind}{{{key},\n{body}\n}}\n"
 
 T = {
  "tr": dict(
@@ -438,6 +413,7 @@ sections:
         w(f"content/{lang}/{t['pubs_slug']}/{p['slug']}/index.md", pub_page(p, lang))
     etkinlik.sayfalar(SITE, lang)
     konu.sayfalar(SITE, lang)
+    sozluk.yaz(SITE, lang); testler.yaz(SITE, lang)
     # Özgeçmiş
     w(f"content/{lang}/{t['cv_slug']}.md", f"""---
 title: {q(t['cv_title'])}

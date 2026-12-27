@@ -1,32 +1,58 @@
 {{- $tr := eq .Site.Language.Lang "tr" -}}
+{{- /* Atıf penceresi: APA 7 (açılışta), BibTeX ve RIS. Kayıtlar _uretici/apa.py ve _uretici/kunye.py'den gelir */ -}}
 <dialog id="atif-kutu" class="atif-kutu" aria-labelledby="atif-baslik">
   <div class="atif-ust">
-    <h2 id="atif-baslik">{{ if $tr }}Atıf (APA 7){{ else }}Cite (APA 7){{ end }}</h2>
+    <h2 id="atif-baslik">{{ if $tr }}Atıf{{ else }}Cite{{ end }}</h2>
     <button type="button" class="atif-kapat" aria-label="{{ if $tr }}Kapat{{ else }}Close{{ end }}">&times;</button>
   </div>
+  <div class="atif-bicim" role="group" aria-label="{{ if $tr }}Künye biçimi{{ else }}Citation format{{ end }}">
+    <button type="button" data-bicim="apa" aria-pressed="true">APA 7</button>
+    <button type="button" data-bicim="bib" aria-pressed="false">BibTeX</button>
+    <button type="button" data-bicim="ris" aria-pressed="false">RIS</button>
+  </div>
   <p class="atif-metin"></p>
-  <button type="button" class="atif-kopyala" data-ilk="{{ if $tr }}Kopyala{{ else }}Copy{{ end }}" data-son="{{ if $tr }}Kopyalandı{{ else }}Copied{{ end }}">{{ if $tr }}Kopyala{{ else }}Copy{{ end }}</button>
+  <pre class="atif-kayit" tabindex="0" hidden></pre>
+  <div class="atif-alt">
+    <button type="button" class="atif-kopyala" data-ilk="{{ if $tr }}Kopyala{{ else }}Copy{{ end }}" data-son="{{ if $tr }}Kopyalandı{{ else }}Copied{{ end }}">{{ if $tr }}Kopyala{{ else }}Copy{{ end }}</button>
+    <a class="atif-indir" hidden>{{ if $tr }}Dosyayı İndir{{ else }}Download File{{ end }}</a>
+  </div>
 </dialog>
 <script>
 (function () {
   var kutu = document.getElementById("atif-kutu");
   if (!kutu || !kutu.showModal) return;
-  var metin = kutu.querySelector(".atif-metin");
-  var kopya = kutu.querySelector(".atif-kopyala");
+  var metin = kutu.querySelector(".atif-metin"), kayit = kutu.querySelector(".atif-kayit");
+  var kopya = kutu.querySelector(".atif-kopyala"), indir = kutu.querySelector(".atif-indir");
+  var dugmeler = kutu.querySelectorAll("[data-bicim]"), kaynak = null, adres = "";
+  function goster(b) {
+    var apa = b === "apa", yazi = apa ? "" : kaynak.getAttribute("data-" + b);
+    dugmeler.forEach(function (d) { d.setAttribute("aria-pressed", d.dataset.bicim === b); });
+    metin.hidden = !apa; kayit.hidden = indir.hidden = apa;
+    kayit.textContent = yazi; kayit.scrollTop = 0;
+    kopya.textContent = kopya.dataset.ilk;
+    if (adres) URL.revokeObjectURL(adres);
+    adres = "";
+    if (apa) return;
+    // RIS satırları CRLF ile biter (Zotero, Mendeley ve EndNote ikisini de okur)
+    adres = URL.createObjectURL(new Blob([b === "ris" ? yazi.replace(/\n/g, "\r\n") + "\r\n" : yazi + "\n"], { type: b === "ris" ? "application/x-research-info-systems" : "application/x-bibtex" }));
+    indir.href = adres; indir.download = kaynak.dataset.ad + "." + b;
+  }
   document.addEventListener("click", function (e) {
     var b = e.target.closest(".js-atif");
     if (!b) return;
     e.preventDefault();
+    kaynak = b;
     metin.innerHTML = b.getAttribute("data-apa");
-    kopya.textContent = kopya.dataset.ilk;
+    goster("apa");
     kutu.showModal();
   });
+  dugmeler.forEach(function (d) { d.addEventListener("click", function () { goster(d.dataset.bicim); }); });
   kutu.querySelector(".atif-kapat").addEventListener("click", function () { kutu.close(); });
   kutu.addEventListener("click", function (e) { if (e.target === kutu) kutu.close(); });
   kopya.addEventListener("click", function () {
-    var html = metin.innerHTML, duz = metin.textContent;
+    var apa = !metin.hidden, html = metin.innerHTML, duz = apa ? metin.textContent : kayit.textContent;
     var bitti = function () { kopya.textContent = kopya.dataset.son; };
-    if (window.ClipboardItem && navigator.clipboard && navigator.clipboard.write) {
+    if (apa && window.ClipboardItem && navigator.clipboard && navigator.clipboard.write) {
       navigator.clipboard.write([new ClipboardItem({
         "text/html": new Blob([html], {type: "text/html"}),
         "text/plain": new Blob([duz], {type: "text/plain"})
@@ -34,7 +60,7 @@
     } else if (navigator.clipboard) {
       navigator.clipboard.writeText(duz).then(bitti);
     } else {
-      var r = document.createRange(); r.selectNodeContents(metin);
+      var r = document.createRange(); r.selectNodeContents(apa ? metin : kayit);
       var s = getSelection(); s.removeAllRanges(); s.addRange(r);
       document.execCommand("copy"); bitti();
     }

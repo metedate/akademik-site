@@ -26,6 +26,8 @@ The courses I teach in the Department of Philosophy at Afyon Kocatepe University
 
 This semester I also teach Supervised Research (FEL701) and Thesis Preparation (FEL705, FEL707 and FEL708) in the MA programme.
 
+You can check your grasp of the topics with the [quizzes](/en/quizzes/), and the [Glossary of Concepts](/en/glossary/) has short definitions of the main concepts.
+
 ## Courses Taught in Previous Semesters
 
 Courses I have taught at Dokuz Eylül University and Afyon Kocatepe University since 2022 are listed by semester, starting with the most recent. Programmes other than philosophy are given in parentheses.

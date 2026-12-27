@@ -15,7 +15,10 @@ publication:
 tags:
   - "Article"
 featured: false
+dil: en
 apa: "Arıtürk, M. H., & Büyüktuncay, M. (2024). Technological a priori and communicative action in Kurt Vonnegut's Player Piano. <i>Selçuk Üniversitesi Edebiyat Fakültesi Dergisi</i>, (51), 65–84. https://doi.org/10.21497/sefad.1343482"
+bib: "@article{ariturk2024playerpiano,\n  author = {Arıtürk, Mete Han and Büyüktuncay, Mehmet},\n  title = {Technological a priori and Communicative Action in {Kurt} {Vonnegut's} {Player} {Piano}},\n  journal = {Selçuk Üniversitesi Edebiyat Fakültesi Dergisi},\n  year = {2024},\n  number = {51},\n  pages = {65--84},\n  doi = {10.21497/sefad.1343482},\n  language = {English}\n}"
+ris: "TY  - JOUR\nAU  - Arıtürk, Mete Han\nAU  - Büyüktuncay, Mehmet\nPY  - 2024\nTI  - Technological a priori and Communicative Action in Kurt Vonnegut's Player Piano\nT2  - Selçuk Üniversitesi Edebiyat Fakültesi Dergisi\nIS  - 51\nSP  - 65\nEP  - 84\nDO  - 10.21497/sefad.1343482\nUR  - https://doi.org/10.21497/sefad.1343482\nLA  - en\nER  - "
 scholar:
   - ["citation_title", "Technological a priori and Communicative Action in Kurt Vonnegut's Player Piano"]
   - ["citation_author", "Arıtürk, Mete Han"]

@@ -13,7 +13,10 @@ publication:
 tags:
   - "Bildiri"
 featured: false
+dil: tr
 apa: "Arıtürk, M. H. (2025). Machiavelli'yi yeniden değerlendirmek: Prens ve Söylevler ekseninde siyaset, ahlak ve erdem. <i>2. Uluslararası Rabat Bilimsel Araştırmalar ve İnovasyon Kongresi</i> içinde (ss. 109–110). Bilsel Publishing."
+bib: "@inproceedings{ariturk2025machiavelliprens,\n  author = {Arıtürk, Mete Han},\n  title = {{Machiavelli'yi Yeniden Değerlendirmek: Prens ve Söylevler Ekseninde Siyaset, Ahlak ve Erdem}},\n  booktitle = {2. Uluslararası Rabat Bilimsel Araştırmalar ve İnovasyon Kongresi},\n  publisher = {Bilsel Publishing},\n  year = {2025},\n  pages = {109--110},\n  url = {https://metehanariturk.com/yayinlar/machiavelli-prens-soylevler/},\n  language = {Turkish}\n}"
+ris: "TY  - CONF\nAU  - Arıtürk, Mete Han\nPY  - 2025\nTI  - Machiavelli'yi Yeniden Değerlendirmek: Prens ve Söylevler Ekseninde Siyaset, Ahlak ve Erdem\nT2  - 2. Uluslararası Rabat Bilimsel Araştırmalar ve İnovasyon Kongresi\nPB  - Bilsel Publishing\nSP  - 109\nEP  - 110\nUR  - https://metehanariturk.com/yayinlar/machiavelli-prens-soylevler/\nLA  - tr\nER  - "
 scholar:
   - ["citation_title", "Machiavelli'yi Yeniden Değerlendirmek: Prens ve Söylevler Ekseninde Siyaset, Ahlak ve Erdem"]
   - ["citation_author", "Arıtürk, Mete Han"]

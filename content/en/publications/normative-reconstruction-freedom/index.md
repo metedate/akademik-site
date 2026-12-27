@@ -13,7 +13,10 @@ publication:
 tags:
   - "Conference Paper"
 featured: false
+dil: en
 apa: "Arıtürk, M. H. (2024). The normative reconstruction of freedom: Honneth's dialogue with Hegel on the ethical state. In <i>35th International Hegel Congress of the International Hegel Society, Tbilisi</i> (p. 86)."
+bib: "@inproceedings{ariturk2024normativereconstruction,\n  author = {Arıtürk, Mete Han},\n  title = {The Normative Reconstruction of Freedom: Honneth's Dialogue with {Hegel} on the Ethical State},\n  booktitle = {35th International Hegel Congress of the International Hegel Society, Tbilisi},\n  year = {2024},\n  pages = {86},\n  url = {https://metehanariturk.com/en/publications/normative-reconstruction-freedom/},\n  language = {English}\n}"
+ris: "TY  - CPAPER\nAU  - Arıtürk, Mete Han\nPY  - 2024\nTI  - The Normative Reconstruction of Freedom: Honneth's Dialogue with Hegel on the Ethical State\nT2  - 35th International Hegel Congress of the International Hegel Society, Tbilisi\nSP  - 86\nUR  - https://metehanariturk.com/en/publications/normative-reconstruction-freedom/\nLA  - en\nER  - "
 scholar:
   - ["citation_title", "The Normative Reconstruction of Freedom: Honneth's Dialogue with Hegel on the Ethical State"]
   - ["citation_author", "Arıtürk, Mete Han"]

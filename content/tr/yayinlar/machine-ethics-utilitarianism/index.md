@@ -13,7 +13,10 @@ publication:
 tags:
   - "Bildiri"
 featured: false
+dil: en
 apa: "Arıtürk, M. H. (2023). Machine ethics and utilitarianism: Social and philosophical implications of artificial intelligence. <i>Latin American International Congress on Social Sciences and Humanities-V</i> içinde (s. 103). IKSAD."
+bib: "@inproceedings{ariturk2023machineethics,\n  author = {Arıtürk, Mete Han},\n  title = {Machine Ethics and Utilitarianism: Social and Philosophical Implications of Artificial Intelligence},\n  booktitle = {Latin American International Congress on Social Sciences and Humanities-V},\n  publisher = {IKSAD},\n  year = {2023},\n  pages = {103},\n  url = {https://metehanariturk.com/en/publications/machine-ethics-utilitarianism/},\n  language = {English}\n}"
+ris: "TY  - CONF\nAU  - Arıtürk, Mete Han\nPY  - 2023\nTI  - Machine Ethics and Utilitarianism: Social and Philosophical Implications of Artificial Intelligence\nT2  - Latin American International Congress on Social Sciences and Humanities-V\nPB  - IKSAD\nSP  - 103\nUR  - https://metehanariturk.com/en/publications/machine-ethics-utilitarianism/\nLA  - en\nER  - "
 ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"Machine Ethics and Utilitarianism: Social and Philosophical Implications of Artificial Intelligence\", \"headline\": \"Machine Ethics and Utilitarianism: Social and Philosophical Implications of Artificial Intelligence\", \"datePublished\": \"2023\", \"inLanguage\": \"en\", \"pagination\": \"103\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460911\", \"author\": [{\"@type\": \"Person\", \"@id\": \"https://metehanariturk.com/#mete\", \"name\": \"Mete Han Arıtürk\", \"url\": \"https://metehanariturk.com/\"}], \"isPartOf\": {\"@type\": \"Book\", \"name\": \"Latin American International Congress on Social Sciences and Humanities-V\", \"publisher\": {\"@type\": \"Organization\", \"name\": \"IKSAD\"}}}"
 links:
   - type: doi

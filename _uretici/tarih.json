@@ -60,8 +60,8 @@
 "2026-12-27"
 ],
 "en/contact/index.md": [
-"58d9c49749c28f3f",
-"2026-12-26"
+"6c48a41547fbac50",
+"2026-12-27"
 ],
 "en/course/fel207/index.md": [
 "e3dd5e07df98e273",
@@ -72,7 +72,7 @@
 "2026-12-27"
 ],
 "en/course/fel321/index.md": [
-"922c337cdc5e901d",
+"66888da426e780ba",
 "2026-12-27"
 ],
 "en/course/fel403/index.md": [
@@ -80,7 +80,7 @@
 "2026-12-27"
 ],
 "en/course/fel423/index.md": [
-"b3957ad43861d1cb",
+"a173cdb4951eddf6",
 "2026-12-27"
 ],
 "en/course/fel709/index.md": [
@@ -92,12 +92,12 @@
 "2026-12-27"
 ],
 "en/courses/index.md": [
-"278395a3e9a459a6",
+"5ec7a4e9e7e6d31b",
 "2026-12-27"
 ],
 "en/cv.md": [
-"81ce8cf9726ff16f",
-"2026-12-26"
+"c3f4972cf8d7881f",
+"2026-12-27"
 ],
 "en/event/antikcagdan-gunumuze-politika-felsefesi/index.md": [
 "e78a1d6acee15f63",
@@ -178,6 +178,10 @@
 "en/event/yapay-zeka-etik-felsefe/index.md": [
 "6a30f66771d612d6",
 "2026-12-26"
+],
+"en/glossary/index.md": [
+"725635b82ca2338d",
+"2026-12-27"
 ],
 "en/openarchive/_index.md": [
 "ccd3c325f74f710b",
@@ -659,6 +663,22 @@
 "8c61645a5ff6ac11",
 "2026-12-26"
 ],
+"en/quizzes/_index.md": [
+"85729fb0424aa997",
+"2026-12-27"
+],
+"en/quizzes/technology-and-philosophy/index.md": [
+"44d12578b9daf619",
+"2026-12-27"
+],
+"en/quizzes/utopias-and-dystopias/index.md": [
+"cbbe7b880eb82d35",
+"2026-12-27"
+],
+"en/quizzes/which-philosopher-are-you/index.md": [
+"db46c17885233f03",
+"2026-12-27"
+],
 "en/topics/honneth-recognition/index.md": [
 "e9ce196c9d13979d",
 "2026-12-22"
@@ -1060,7 +1080,7 @@
 "2026-12-27"
 ],
 "tr/ders/fel321/index.md": [
-"f68fbc781948d0f1",
+"b9a38db4044f3781",
 "2026-12-27"
 ],
 "tr/ders/fel403/index.md": [
@@ -1068,7 +1088,7 @@
 "2026-12-27"
 ],
 "tr/ders/fel423/index.md": [
-"073be0a404e41103",
+"a2f519c95f197d5f",
 "2026-12-27"
 ],
 "tr/ders/fel709/index.md": [
@@ -1080,7 +1100,7 @@
 "2026-12-27"
 ],
 "tr/dersler/index.md": [
-"2fc9c8036b2c1caa",
+"df5719862ea09f96",
 "2026-12-27"
 ],
 "tr/etkinlik/antikcagdan-gunumuze-politika-felsefesi/index.md": [
@@ -1164,8 +1184,8 @@
 "2026-12-26"
 ],
 "tr/iletisim/index.md": [
-"127eec717b4e7214",
-"2026-12-26"
+"33f921d58ccf8ea9",
+"2026-12-27"
 ],
 "tr/konular/cocukluk-felsefesi-p4c/index.md": [
 "457afc2f700ac921",
@@ -1188,8 +1208,28 @@
 "2026-12-27"
 ],
 "tr/ozgecmis.md": [
-"96c420dfd433f3df",
-"2026-12-26"
+"2604afcdefc7c464",
+"2026-12-27"
+],
+"tr/sozluk/index.md": [
+"67dee3625045c66c",
+"2026-12-27"
+],
+"tr/testler/_index.md": [
+"61e50a9a5422bfb9",
+"2026-12-27"
+],
+"tr/testler/felsefede-utopyalar-ve-distopyalar/index.md": [
+"e8c70dec2e83da60",
+"2026-12-27"
+],
+"tr/testler/hangi-filozofsun/index.md": [
+"d51c2655b6fe09e5",
+"2026-12-27"
+],
+"tr/testler/teknoloji-ve-felsefe/index.md": [
+"8f496af59963ad21",
+"2026-12-27"
 ],
 "tr/video/honneth-hegelci-kokenler/index.md": [
 "477af4e643d792d7",

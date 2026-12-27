@@ -12,7 +12,10 @@ publication:
 tags:
   - "Editörlük"
 featured: false
+dil: tr
 apa: ""
+bib: ""
+ris: ""
 ld: "{\"@context\": \"https://schema.org\", \"@type\": \"Periodical\", \"name\": \"Dokuz Eylül Üniversitesi Edebiyat Fakültesi Dergisi (Cilt 7–9, 2020–2022)\", \"datePublished\": \"2022\", \"inLanguage\": \"tr\", \"editor\": [{\"@type\": \"Person\", \"@id\": \"https://metehanariturk.com/#mete\", \"name\": \"Mete Han Arıtürk\", \"url\": \"https://metehanariturk.com/\"}]}"
 links:
   - type: pdf

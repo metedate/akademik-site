@@ -12,7 +12,10 @@ publication:
 tags:
   - "Thesis"
 featured: false
+dil: tr
 apa: "Arıtürk, M. H. (2022). <i>Eleştirel Teori'de normatif ve metodolojik arayışlar: Axel Honneth ve tanınma tartışmaları</i> [Normative and methodological quest in the critical theory: Axel Honneth and the debates on recognition] [Doctoral dissertation, Dokuz Eylül University]."
+bib: "@phdthesis{ariturk2022doktoratezi,\n  author = {Arıtürk, Mete Han},\n  title = {{Eleştirel Teori'de Normatif ve Metodolojik Arayışlar: Axel Honneth ve Tanınma Tartışmaları}},\n  school = {Dokuz Eylül Üniversitesi},\n  type = {Doktora tezi},\n  year = {2022},\n  url = {https://metehanariturk.com/yayinlar/doktora-tezi-honneth/},\n  language = {Turkish}\n}"
+ris: "TY  - THES\nAU  - Arıtürk, Mete Han\nPY  - 2022\nTI  - Eleştirel Teori'de Normatif ve Metodolojik Arayışlar: Axel Honneth ve Tanınma Tartışmaları\nM3  - Doktora tezi\nPB  - Dokuz Eylül Üniversitesi\nUR  - https://metehanariturk.com/yayinlar/doktora-tezi-honneth/\nLA  - tr\nER  - "
 ld: "{\"@context\": \"https://schema.org\", \"@type\": \"Thesis\", \"name\": \"Eleştirel Teori'de Normatif ve Metodolojik Arayışlar: Axel Honneth ve Tanınma Tartışmaları\", \"headline\": \"Eleştirel Teori'de Normatif ve Metodolojik Arayışlar: Axel Honneth ve Tanınma Tartışmaları\", \"datePublished\": \"2022\", \"inLanguage\": \"tr\", \"alternateName\": \"Normative and Methodological Quest in the Critical Theory: Axel Honneth and the Debates on Recognition\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460899\", \"author\": [{\"@type\": \"Person\", \"@id\": \"https://metehanariturk.com/#mete\", \"name\": \"Mete Han Arıtürk\", \"url\": \"https://metehanariturk.com/en/\"}], \"inSupportOf\": \"PhD\", \"sourceOrganization\": {\"@type\": \"CollegeOrUniversity\", \"name\": \"Dokuz Eylül University\"}}"
 en_title: "Normative and Methodological Quest in the Critical Theory: Axel Honneth and the Debates on Recognition"
 seo:

@@ -26,6 +26,8 @@ date: 2026-12-20
 
 Bu dönem yüksek lisans programında Uzmanlık Alan Dersi (FEL701) ile Tez Hazırlık Çalışması (FEL705, FEL707 ve FEL708) derslerini de yürütüyorum.
 
+Konuları kendi kendinize yoklamak için [testlere](/testler/), kavramların kısa tanımları için [Kavram Sözlüğü](/sozluk/) sayfasına bakabilirsiniz.
+
 ## Önceki Dönemlerde Verilen Dersler
 
 2022'den bu yana Dokuz Eylül Üniversitesi'nde ve Afyon Kocatepe Üniversitesi'nde verdiğim dersler en yeni dönemden başlayarak sıralanmıştır. Parantez içinde felsefe dışındaki programlar belirtilmiştir.
