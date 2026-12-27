@@ -10,8 +10,8 @@ share: false
 translationKey: "etiket-isaiah-berlin"
 tur: "Düşünür"
 gravur: "isaiah-berlin"
-sayi: 1
-isler: {"y": [{"sayfa": "/yayinlar/klu-ansiklopedi-maddeleri"}], "e": [], "d": [], "a": [], "g": [], "t": []}
+sayi: 2
+isler: {"y": [{"sayfa": "/yayinlar/klu-ansiklopedi-maddeleri"}], "e": [], "d": [], "a": [{"portre": "isaiah-berlin"}], "g": [], "t": []}
 yakin: [{"ad": "Eleştirel Teori ve Frankfurt Okulu", "url": "/etiket/elestirel-teori/"}, {"ad": "Immanuel Kant", "url": "/etiket/immanuel-kant/"}, {"ad": "Max Horkheimer", "url": "/etiket/max-horkheimer/"}, {"ad": "Özgürlük", "url": "/etiket/ozgurluk/"}, {"ad": "Aydınlanma", "url": "/etiket/aydinlanma/"}, {"ad": "Çoğulculuk", "url": "/etiket/cogulculuk/"}]
 rehber: null
 sozluk: []

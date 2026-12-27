@@ -10,8 +10,8 @@ share: false
 translationKey: "etiket-thomas-pogge"
 tur: "Düşünür"
 gravur: "thomas-pogge"
-sayi: 2
-isler: {"y": [{"sayfa": "/yayinlar/iklim-krizindeki-etik-guclukler"}, {"sayfa": "/yayinlar/pogge-rawls"}], "e": [], "d": [], "a": [], "g": [], "t": []}
+sayi: 3
+isler: {"y": [{"sayfa": "/yayinlar/iklim-krizindeki-etik-guclukler"}, {"sayfa": "/yayinlar/pogge-rawls"}], "e": [], "d": [], "a": [{"portre": "thomas-pogge"}], "g": [], "t": []}
 yakin: [{"ad": "Toplum ve Siyaset Felsefesi", "url": "/etiket/toplum-ve-siyaset-felsefesi/"}, {"ad": "Etik", "url": "/etiket/etik/"}, {"ad": "Adalet", "url": "/etiket/adalet/"}, {"ad": "Çevre Felsefesi ve İklim Krizi", "url": "/etiket/cevre-felsefesi/"}, {"ad": "Immanuel Kant", "url": "/etiket/immanuel-kant/"}, {"ad": "John Rawls", "url": "/etiket/john-rawls/"}]
 rehber: null
 sozluk: []

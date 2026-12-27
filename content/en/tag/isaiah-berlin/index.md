@@ -10,8 +10,8 @@ share: false
 translationKey: "etiket-isaiah-berlin"
 tur: "Thinker"
 gravur: "isaiah-berlin"
-sayi: 1
-isler: {"y": [{"sayfa": "/publications/klu-ansiklopedi-maddeleri"}], "e": [], "d": [], "a": [], "g": [], "t": []}
+sayi: 2
+isler: {"y": [{"sayfa": "/publications/klu-ansiklopedi-maddeleri"}], "e": [], "d": [], "a": [{"portre": "isaiah-berlin"}], "g": [], "t": []}
 yakin: [{"ad": "Critical Theory and the Frankfurt School", "url": "/en/tag/critical-theory/"}, {"ad": "Immanuel Kant", "url": "/en/tag/immanuel-kant/"}, {"ad": "Max Horkheimer", "url": "/en/tag/max-horkheimer/"}, {"ad": "Freedom", "url": "/en/tag/freedom/"}, {"ad": "Enlightenment", "url": "/en/tag/enlightenment/"}, {"ad": "Pluralism", "url": "/en/tag/pluralism/"}]
 rehber: null
 sozluk: []

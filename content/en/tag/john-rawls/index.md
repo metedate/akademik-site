@@ -10,8 +10,8 @@ share: false
 translationKey: "etiket-john-rawls"
 tur: "Thinker"
 gravur: "john-rawls"
-sayi: 3
-isler: {"y": [{"sayfa": "/publications/toplum-sozlesmesi-leviathan"}, {"sayfa": "/publications/pogge-rawls"}], "e": [{"sayfa": "/event/toplum-sozlesmesi-kurami"}], "d": [], "a": [], "g": [], "t": []}
+sayi: 4
+isler: {"y": [{"sayfa": "/publications/toplum-sozlesmesi-leviathan"}, {"sayfa": "/publications/pogge-rawls"}], "e": [{"sayfa": "/event/toplum-sozlesmesi-kurami"}], "d": [], "a": [{"portre": "john-rawls"}], "g": [], "t": []}
 yakin: [{"ad": "Social and Political Philosophy", "url": "/en/tag/social-and-political-philosophy/"}, {"ad": "Thomas Hobbes", "url": "/en/tag/thomas-hobbes/"}, {"ad": "John Locke", "url": "/en/tag/john-locke/"}, {"ad": "Jean-Jacques Rousseau", "url": "/en/tag/jean-jacques-rousseau/"}, {"ad": "Social Contract", "url": "/en/tag/social-contract/"}, {"ad": "State and Sovereignty", "url": "/en/tag/state-and-sovereignty/"}, {"ad": "Justice", "url": "/en/tag/justice/"}, {"ad": "Ethics", "url": "/en/tag/ethics/"}]
 rehber: null
 sozluk: []

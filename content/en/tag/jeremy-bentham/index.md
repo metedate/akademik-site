@@ -10,8 +10,8 @@ share: false
 translationKey: "etiket-jeremy-bentham"
 tur: "Thinker"
 gravur: "jeremy-bentham"
-sayi: 1
-isler: {"y": [{"sayfa": "/publications/machine-ethics-utilitarianism"}], "e": [], "d": [], "a": [], "g": [], "t": []}
+sayi: 2
+isler: {"y": [{"sayfa": "/publications/machine-ethics-utilitarianism"}], "e": [], "d": [], "a": [{"portre": "jeremy-bentham"}], "g": [], "t": []}
 yakin: [{"ad": "Philosophy of Technology", "url": "/en/tag/philosophy-of-technology/"}, {"ad": "AI Ethics", "url": "/en/tag/ai-ethics/"}, {"ad": "Ethics", "url": "/en/tag/ethics/"}]
 rehber: null
 sozluk: []

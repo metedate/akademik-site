@@ -10,8 +10,8 @@ share: false
 translationKey: "etiket-theodor-w-adorno"
 tur: "Düşünür"
 gravur: "theodor-w-adorno"
-sayi: 2
-isler: {"y": [{"sayfa": "/yayinlar/critical-theory-legacy"}, {"sayfa": "/yayinlar/elestirel-teori-zorunlu-goc"}], "e": [], "d": [], "a": [], "g": [], "t": []}
+sayi: 3
+isler: {"y": [{"sayfa": "/yayinlar/critical-theory-legacy"}, {"sayfa": "/yayinlar/elestirel-teori-zorunlu-goc"}], "e": [], "d": [], "a": [{"portre": "theodor-w-adorno"}], "g": [], "t": []}
 yakin: [{"ad": "Eleştirel Teori ve Frankfurt Okulu", "url": "/etiket/elestirel-teori/"}, {"ad": "Max Horkheimer", "url": "/etiket/max-horkheimer/"}, {"ad": "Kapitalizm", "url": "/etiket/kapitalizm/"}, {"ad": "Immanuel Kant", "url": "/etiket/immanuel-kant/"}, {"ad": "G. W. F. Hegel", "url": "/etiket/hegel/"}, {"ad": "Karl Marx", "url": "/etiket/karl-marx/"}, {"ad": "Jürgen Habermas", "url": "/etiket/jurgen-habermas/"}, {"ad": "Axel Honneth", "url": "/etiket/axel-honneth/"}]
 rehber: null
 sozluk: []

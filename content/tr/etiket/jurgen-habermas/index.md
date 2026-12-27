@@ -10,8 +10,8 @@ share: false
 translationKey: "etiket-jurgen-habermas"
 tur: "Düşünür"
 gravur: "jurgen-habermas"
-sayi: 6
-isler: {"y": [{"sayfa": "/yayinlar/player-piano"}, {"sayfa": "/yayinlar/critical-theory-legacy"}, {"sayfa": "/yayinlar/hegelian-roots-honneth"}, {"sayfa": "/yayinlar/habermas-gadamer"}], "e": [{"sayfa": "/etkinlik/honneth-hegelci-kokenler", "video": "/video/honneth-hegelci-kokenler/"}, {"sayfa": "/etkinlik/oznelerarasilik-honneth", "video": "/video/oznelerarasilik-honneth/"}], "d": [], "a": [], "g": [], "t": []}
+sayi: 7
+isler: {"y": [{"sayfa": "/yayinlar/player-piano"}, {"sayfa": "/yayinlar/critical-theory-legacy"}, {"sayfa": "/yayinlar/hegelian-roots-honneth"}, {"sayfa": "/yayinlar/habermas-gadamer"}], "e": [{"sayfa": "/etkinlik/honneth-hegelci-kokenler", "video": "/video/honneth-hegelci-kokenler/"}, {"sayfa": "/etkinlik/oznelerarasilik-honneth", "video": "/video/oznelerarasilik-honneth/"}], "d": [], "a": [{"portre": "jurgen-habermas"}], "g": [], "t": []}
 yakin: [{"ad": "Eleştirel Teori ve Frankfurt Okulu", "url": "/etiket/elestirel-teori/"}, {"ad": "Axel Honneth", "url": "/etiket/axel-honneth/"}, {"ad": "Tanınma", "url": "/etiket/taninma/"}, {"ad": "G. W. F. Hegel", "url": "/etiket/hegel/"}, {"ad": "Öznelerarasılık", "url": "/etiket/oznelerarasilik/"}, {"ad": "Kapitalizm", "url": "/etiket/kapitalizm/"}, {"ad": "İletişimsel Eylem", "url": "/etiket/iletisimsel-eylem/"}, {"ad": "Teknoloji Felsefesi", "url": "/etiket/teknoloji-felsefesi/"}]
 rehber: null
 sozluk: []

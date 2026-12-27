@@ -10,8 +10,8 @@ share: false
 translationKey: "etiket-nicolai-hartmann"
 tur: "Thinker"
 gravur: "nicolai-hartmann"
-sayi: 2
-isler: {"y": [{"sayfa": "/publications/politics-of-being"}], "e": [], "d": [{"sayfa": "/course/fel207"}], "a": [], "g": [], "t": []}
+sayi: 3
+isler: {"y": [{"sayfa": "/publications/politics-of-being"}], "e": [], "d": [{"sayfa": "/course/fel207"}], "a": [{"portre": "nicolai-hartmann"}], "g": [], "t": []}
 yakin: [{"ad": "Ontology", "url": "/en/tag/ontology/"}, {"ad": "Social and Political Philosophy", "url": "/en/tag/social-and-political-philosophy/"}, {"ad": "Environmental Philosophy and the Climate Crisis", "url": "/en/tag/environmental-philosophy/"}, {"ad": "Plato", "url": "/en/tag/plato/"}, {"ad": "Aristotle", "url": "/en/tag/aristotle/"}, {"ad": "Martin Heidegger", "url": "/en/tag/martin-heidegger/"}, {"ad": "Enlightenment", "url": "/en/tag/enlightenment/"}]
 rehber: null
 sozluk: []

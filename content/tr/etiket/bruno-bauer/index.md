@@ -10,8 +10,8 @@ share: false
 translationKey: "etiket-bruno-bauer"
 tur: "Düşünür"
 gravur: "bruno-bauer"
-sayi: 1
-isler: {"y": [{"sayfa": "/yayinlar/bauer-marx-emancipation"}], "e": [], "d": [], "a": [], "g": [], "t": []}
+sayi: 2
+isler: {"y": [{"sayfa": "/yayinlar/bauer-marx-emancipation"}], "e": [], "d": [], "a": [{"portre": "bruno-bauer"}], "g": [], "t": []}
 yakin: [{"ad": "Toplum ve Siyaset Felsefesi", "url": "/etiket/toplum-ve-siyaset-felsefesi/"}, {"ad": "Karl Marx", "url": "/etiket/karl-marx/"}, {"ad": "Özgürleşme", "url": "/etiket/ozgurlesme/"}]
 rehber: null
 sozluk: []

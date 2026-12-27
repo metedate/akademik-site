@@ -10,8 +10,8 @@ share: false
 translationKey: "etiket-jeremy-bentham"
 tur: "Düşünür"
 gravur: "jeremy-bentham"
-sayi: 1
-isler: {"y": [{"sayfa": "/yayinlar/machine-ethics-utilitarianism"}], "e": [], "d": [], "a": [], "g": [], "t": []}
+sayi: 2
+isler: {"y": [{"sayfa": "/yayinlar/machine-ethics-utilitarianism"}], "e": [], "d": [], "a": [{"portre": "jeremy-bentham"}], "g": [], "t": []}
 yakin: [{"ad": "Teknoloji Felsefesi", "url": "/etiket/teknoloji-felsefesi/"}, {"ad": "Yapay Zekâ Etiği", "url": "/etiket/yapay-zeka-etigi/"}, {"ad": "Etik", "url": "/etiket/etik/"}]
 rehber: null
 sozluk: []

@@ -10,8 +10,8 @@ share: false
 translationKey: "etiket-john-rawls"
 tur: "Düşünür"
 gravur: "john-rawls"
-sayi: 3
-isler: {"y": [{"sayfa": "/yayinlar/toplum-sozlesmesi-leviathan"}, {"sayfa": "/yayinlar/pogge-rawls"}], "e": [{"sayfa": "/etkinlik/toplum-sozlesmesi-kurami"}], "d": [], "a": [], "g": [], "t": []}
+sayi: 4
+isler: {"y": [{"sayfa": "/yayinlar/toplum-sozlesmesi-leviathan"}, {"sayfa": "/yayinlar/pogge-rawls"}], "e": [{"sayfa": "/etkinlik/toplum-sozlesmesi-kurami"}], "d": [], "a": [{"portre": "john-rawls"}], "g": [], "t": []}
 yakin: [{"ad": "Toplum ve Siyaset Felsefesi", "url": "/etiket/toplum-ve-siyaset-felsefesi/"}, {"ad": "Thomas Hobbes", "url": "/etiket/thomas-hobbes/"}, {"ad": "John Locke", "url": "/etiket/john-locke/"}, {"ad": "Jean-Jacques Rousseau", "url": "/etiket/jean-jacques-rousseau/"}, {"ad": "Toplum Sözleşmesi", "url": "/etiket/toplum-sozlesmesi/"}, {"ad": "Devlet ve Egemenlik", "url": "/etiket/devlet-ve-egemenlik/"}, {"ad": "Adalet", "url": "/etiket/adalet/"}, {"ad": "Etik", "url": "/etiket/etik/"}]
 rehber: null
 sozluk: []

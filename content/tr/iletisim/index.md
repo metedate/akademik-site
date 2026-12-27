@@ -103,7 +103,7 @@ document.querySelector(".eposta-kopyala").addEventListener("click", function () 
 
 Bu saatlerde 227 numaralı ofisime gelebilirsiniz. Başka bir saatte görüşmek için önceden e-posta göndermeniz yeterlidir.
 
-{{< oda-foto "Ofis 227: pencerelerin önünde çalışma masası, solda kitaplık" >}}
+{{< oda-foto "Ofis 227: pencerelerin önünde çalışma masası, solda kitaplık" "Ofisim, 227 numaralı oda. Görüşmeleri burada yapıyorum." >}}
 
 ## Adres
 

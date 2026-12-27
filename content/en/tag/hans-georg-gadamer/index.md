@@ -10,8 +10,8 @@ share: false
 translationKey: "etiket-hans-georg-gadamer"
 tur: "Thinker"
 gravur: "hans-georg-gadamer"
-sayi: 2
-isler: {"y": [{"sayfa": "/publications/habermas-gadamer"}], "e": [], "d": [], "a": [], "g": [], "t": [{"sayfa": "/openarchive/yuksel-2025"}]}
+sayi: 3
+isler: {"y": [{"sayfa": "/publications/habermas-gadamer"}], "e": [], "d": [], "a": [{"portre": "hans-georg-gadamer"}], "g": [], "t": [{"sayfa": "/openarchive/yuksel-2025"}]}
 yakin: [{"ad": "Hermeneutics", "url": "/en/tag/hermeneutics/"}, {"ad": "Critical Theory and the Frankfurt School", "url": "/en/tag/critical-theory/"}, {"ad": "Jürgen Habermas", "url": "/en/tag/jurgen-habermas/"}]
 rehber: null
 sozluk: []

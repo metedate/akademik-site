@@ -10,8 +10,8 @@ share: false
 translationKey: "etiket-jean-jacques-rousseau"
 tur: "Düşünür"
 gravur: "jean-jacques-rousseau"
-sayi: 5
-isler: {"y": [{"sayfa": "/yayinlar/toplum-sozlesmesi-leviathan"}, {"sayfa": "/yayinlar/lisans-tezi-devlet-toplum"}, {"sayfa": "/yayinlar/rousseau-freedom-art"}, {"sayfa": "/yayinlar/rousseau-ozgurlugun-boyutlari"}], "e": [{"sayfa": "/etkinlik/toplum-sozlesmesi-kurami"}], "d": [], "a": [], "g": [], "t": []}
+sayi: 6
+isler: {"y": [{"sayfa": "/yayinlar/toplum-sozlesmesi-leviathan"}, {"sayfa": "/yayinlar/lisans-tezi-devlet-toplum"}, {"sayfa": "/yayinlar/rousseau-freedom-art"}, {"sayfa": "/yayinlar/rousseau-ozgurlugun-boyutlari"}], "e": [{"sayfa": "/etkinlik/toplum-sozlesmesi-kurami"}], "d": [], "a": [{"portre": "jean-jacques-rousseau"}], "g": [], "t": []}
 yakin: [{"ad": "Toplum ve Siyaset Felsefesi", "url": "/etiket/toplum-ve-siyaset-felsefesi/"}, {"ad": "Thomas Hobbes", "url": "/etiket/thomas-hobbes/"}, {"ad": "John Locke", "url": "/etiket/john-locke/"}, {"ad": "Toplum Sözleşmesi", "url": "/etiket/toplum-sozlesmesi/"}, {"ad": "Devlet ve Egemenlik", "url": "/etiket/devlet-ve-egemenlik/"}, {"ad": "Sanat ve Kültür", "url": "/etiket/sanat-ve-kultur/"}, {"ad": "John Rawls", "url": "/etiket/john-rawls/"}, {"ad": "Özgürlük", "url": "/etiket/ozgurluk/"}]
 rehber: null
 sozluk: []

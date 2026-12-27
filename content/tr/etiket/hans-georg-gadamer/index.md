@@ -10,8 +10,8 @@ share: false
 translationKey: "etiket-hans-georg-gadamer"
 tur: "Düşünür"
 gravur: "hans-georg-gadamer"
-sayi: 2
-isler: {"y": [{"sayfa": "/yayinlar/habermas-gadamer"}], "e": [], "d": [], "a": [], "g": [], "t": [{"sayfa": "/acikarsiv/yuksel-2025"}]}
+sayi: 3
+isler: {"y": [{"sayfa": "/yayinlar/habermas-gadamer"}], "e": [], "d": [], "a": [{"portre": "hans-georg-gadamer"}], "g": [], "t": [{"sayfa": "/acikarsiv/yuksel-2025"}]}
 yakin: [{"ad": "Hermeneutik", "url": "/etiket/hermeneutik/"}, {"ad": "Eleştirel Teori ve Frankfurt Okulu", "url": "/etiket/elestirel-teori/"}, {"ad": "Jürgen Habermas", "url": "/etiket/jurgen-habermas/"}]
 rehber: null
 sozluk: []

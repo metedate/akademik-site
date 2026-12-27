@@ -10,8 +10,8 @@ share: false
 translationKey: "etiket-nancy-fraser"
 tur: "Düşünür"
 gravur: "nancy-fraser"
-sayi: 2
-isler: {"y": [{"sayfa": "/yayinlar/honneth-taninma-ugruna-mucadele"}, {"sayfa": "/yayinlar/doktora-tezi-honneth"}], "e": [], "d": [], "a": [], "g": [], "t": []}
+sayi: 3
+isler: {"y": [{"sayfa": "/yayinlar/honneth-taninma-ugruna-mucadele"}, {"sayfa": "/yayinlar/doktora-tezi-honneth"}], "e": [], "d": [], "a": [{"portre": "nancy-fraser"}], "g": [], "t": []}
 yakin: [{"ad": "Eleştirel Teori ve Frankfurt Okulu", "url": "/etiket/elestirel-teori/"}, {"ad": "G. W. F. Hegel", "url": "/etiket/hegel/"}, {"ad": "Axel Honneth", "url": "/etiket/axel-honneth/"}, {"ad": "Tanınma", "url": "/etiket/taninma/"}, {"ad": "Normatif Rekonstrüksiyon", "url": "/etiket/normatif-rekonstruksiyon/"}, {"ad": "Toplumsal Patolojiler", "url": "/etiket/toplumsal-patolojiler/"}]
 rehber: null
 sozluk: []

@@ -10,8 +10,8 @@ share: false
 translationKey: "etiket-bruno-bauer"
 tur: "Thinker"
 gravur: "bruno-bauer"
-sayi: 1
-isler: {"y": [{"sayfa": "/publications/bauer-marx-emancipation"}], "e": [], "d": [], "a": [], "g": [], "t": []}
+sayi: 2
+isler: {"y": [{"sayfa": "/publications/bauer-marx-emancipation"}], "e": [], "d": [], "a": [{"portre": "bruno-bauer"}], "g": [], "t": []}
 yakin: [{"ad": "Social and Political Philosophy", "url": "/en/tag/social-and-political-philosophy/"}, {"ad": "Karl Marx", "url": "/en/tag/karl-marx/"}, {"ad": "Emancipation", "url": "/en/tag/emancipation/"}]
 rehber: null
 sozluk: []

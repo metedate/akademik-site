@@ -10,8 +10,8 @@ share: false
 translationKey: "etiket-max-horkheimer"
 tur: "Düşünür"
 gravur: "max-horkheimer"
-sayi: 3
-isler: {"y": [{"sayfa": "/yayinlar/klu-ansiklopedi-maddeleri"}, {"sayfa": "/yayinlar/critical-theory-legacy"}, {"sayfa": "/yayinlar/elestirel-teori-zorunlu-goc"}], "e": [], "d": [], "a": [], "g": [], "t": []}
+sayi: 4
+isler: {"y": [{"sayfa": "/yayinlar/klu-ansiklopedi-maddeleri"}, {"sayfa": "/yayinlar/critical-theory-legacy"}, {"sayfa": "/yayinlar/elestirel-teori-zorunlu-goc"}], "e": [], "d": [], "a": [{"portre": "max-horkheimer"}], "g": [], "t": []}
 yakin: [{"ad": "Eleştirel Teori ve Frankfurt Okulu", "url": "/etiket/elestirel-teori/"}, {"ad": "Immanuel Kant", "url": "/etiket/immanuel-kant/"}, {"ad": "Theodor W. Adorno", "url": "/etiket/theodor-w-adorno/"}, {"ad": "Kapitalizm", "url": "/etiket/kapitalizm/"}, {"ad": "G. W. F. Hegel", "url": "/etiket/hegel/"}, {"ad": "Karl Marx", "url": "/etiket/karl-marx/"}, {"ad": "Jürgen Habermas", "url": "/etiket/jurgen-habermas/"}, {"ad": "Axel Honneth", "url": "/etiket/axel-honneth/"}]
 rehber: null
 sozluk: []

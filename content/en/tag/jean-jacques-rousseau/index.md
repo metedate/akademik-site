@@ -10,8 +10,8 @@ share: false
 translationKey: "etiket-jean-jacques-rousseau"
 tur: "Thinker"
 gravur: "jean-jacques-rousseau"
-sayi: 5
-isler: {"y": [{"sayfa": "/publications/toplum-sozlesmesi-leviathan"}, {"sayfa": "/publications/lisans-tezi-devlet-toplum"}, {"sayfa": "/publications/rousseau-freedom-art"}, {"sayfa": "/publications/rousseau-ozgurlugun-boyutlari"}], "e": [{"sayfa": "/event/toplum-sozlesmesi-kurami"}], "d": [], "a": [], "g": [], "t": []}
+sayi: 6
+isler: {"y": [{"sayfa": "/publications/toplum-sozlesmesi-leviathan"}, {"sayfa": "/publications/lisans-tezi-devlet-toplum"}, {"sayfa": "/publications/rousseau-freedom-art"}, {"sayfa": "/publications/rousseau-ozgurlugun-boyutlari"}], "e": [{"sayfa": "/event/toplum-sozlesmesi-kurami"}], "d": [], "a": [{"portre": "jean-jacques-rousseau"}], "g": [], "t": []}
 yakin: [{"ad": "Social and Political Philosophy", "url": "/en/tag/social-and-political-philosophy/"}, {"ad": "Thomas Hobbes", "url": "/en/tag/thomas-hobbes/"}, {"ad": "John Locke", "url": "/en/tag/john-locke/"}, {"ad": "Social Contract", "url": "/en/tag/social-contract/"}, {"ad": "State and Sovereignty", "url": "/en/tag/state-and-sovereignty/"}, {"ad": "Art and Culture", "url": "/en/tag/art-and-culture/"}, {"ad": "John Rawls", "url": "/en/tag/john-rawls/"}, {"ad": "Freedom", "url": "/en/tag/freedom/"}]
 rehber: null
 sozluk: []

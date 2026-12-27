@@ -10,8 +10,8 @@ share: false
 translationKey: "etiket-ibn-haldun"
 tur: "Thinker"
 gravur: "ibn-haldun"
-sayi: 1
-isler: {"y": [{"sayfa": "/publications/ibn-haldun-toplum-sozlesmesi"}], "e": [], "d": [], "a": [], "g": [], "t": []}
+sayi: 2
+isler: {"y": [{"sayfa": "/publications/ibn-haldun-toplum-sozlesmesi"}], "e": [], "d": [], "a": [{"portre": "ibn-haldun"}], "g": [], "t": []}
 yakin: [{"ad": "Social and Political Philosophy", "url": "/en/tag/social-and-political-philosophy/"}, {"ad": "Thomas Hobbes", "url": "/en/tag/thomas-hobbes/"}, {"ad": "John Locke", "url": "/en/tag/john-locke/"}, {"ad": "Social Contract", "url": "/en/tag/social-contract/"}]
 rehber: null
 sozluk: []
