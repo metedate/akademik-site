@@ -40,10 +40,12 @@ SIMGE = [
     '<path d="M14.364 13.634a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506l4.013-4.009a1 1 0 0 0-3.004-3.004z"/><path d="M14.487 7.858A1 1 0 0 1 14 7V2"/><path d="M20 19.645V20a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l2.516 2.516"/><path d="M8 18h1"/>',  # file-pen-line
 ]
 SIMGELER = '<svg class="cit-simgeler" width="0" height="0" aria-hidden="true">' + "".join(f'<symbol id="ct{i}" viewBox="0 0 24 24">{x}</symbol>' for i, x in enumerate(SIMGE)) + '</svg>'
-def simge(i, renk, ad=""):
-    # Renk "Türe Göre" dağılımındaki dilimin rengidir. Ad verilmezse simge yalnız süstür
+def simge(i, renk=None, ad=""):
+    # "Türe Göre" dağılımında simge dilimin rengindedir. Künye listesinde renk verilmez, hepsi Akademik Faaliyetler'deki
+    # vurgu mavisidir (Mete, 27 Aralık 2026). Ad verilmezse simge yalnız süstür
     et = f' role="img" aria-label="{html.escape(ad)}" title="{html.escape(ad)}"' if ad else ' aria-hidden="true"'
-    return f'<span class="cit-tur" style="--tur:{renk}"{et}><svg><use href="#ct{i}"/></svg></span>'
+    stil = f' style="--tur:{renk}"' if renk else ""
+    return f'<span class="cit-tur"{stil}{et}><svg><use href="#ct{i}"/></svg></span>'
 NITS = {"tr": ["SSCI / AHCI", "ESCI", "Scopus", "TR Dizin", "Doktora Tezi", "Yüksek Lisans Tezi", "Kitap ve Kitap Bölümü", "Diğer"],
         "en": ["SSCI / AHCI", "ESCI", "Scopus", "TR Dizin", "PhD Theses", "Master's Theses", "Books and Chapters", "Other"]}
 def sirala(adlar, sayilar):
@@ -132,7 +134,8 @@ CSS = """<style>
 .cit-list{list-style:none;padding-left:0}
 .cit-list li{position:relative;margin:0 0 1.35rem;padding-left:2.9rem;min-height:2rem;overflow-wrap:anywhere}
 .cit-simgeler{position:absolute}
-.cit-list .cit-tur{position:absolute;left:0;top:.15rem;width:2rem;height:2rem;border-radius:.5rem}
+.cit-list .cit-tur{--vurgu:#2563eb;position:absolute;left:0;top:.15rem;width:2rem;height:2rem;border-radius:.5rem;color:var(--vurgu);background:color-mix(in srgb,var(--vurgu) 11%,transparent)}
+.dark .cit-list .cit-tur{--vurgu:#8ab8ff;color:var(--vurgu);background:color-mix(in srgb,var(--vurgu) 11%,transparent)}
 .cit-list .cit-tur svg{width:1.2rem!important;height:1.2rem!important}
 .cit-pies{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2rem 1.75rem;margin:1rem 0 2.5rem;align-items:start}
 @media (max-width:52rem){.cit-pies{grid-template-columns:minmax(0,1fr)}}
@@ -190,7 +193,7 @@ for lang, t in T.items():
             pdfs = [f'<a href="/atif/{k}.pdf" target="_blank" rel="noopener">{t["dizin" if k in DIZIN else "pdf"]}</a>' for k in ks[:1]]
             parts = ([kay] if kay else []) + pdfs
             pdf = ('</span><span class="ln">' + " · ".join(parts)) if parts else ""
-            out.append(f'<li>{simge(tur(apa), TUR_RENK[tur(apa)], TEKIL[lang][tur(apa)])}{linkify(ref)}<span class="w">{t["cited"]}: <em>{ws}</em>{pdf}</span></li>')
+            out.append(f'<li>{simge(tur(apa), ad=TEKIL[lang][tur(apa)])}{linkify(ref)}<span class="w">{t["cited"]}: <em>{ws}</em>{pdf}</span></li>')
         out.append('</ul>')
     out.append('\n<p class="arsiv-baglanti">' + ('<a href="/acikarsiv/">Açık Arşiv</a>' if lang == "tr" else '<a href="/en/openarchive/">Open Archive</a>') + '</p>')
     p = os.path.join(SITE, f"content/{lang}/{t['slug']}/index.md")
