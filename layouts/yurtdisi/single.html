@@ -1,0 +1,36 @@
+{{ define "main" }}
+{{/* Yurt dışı deneyimi: başlık bandı, metin ve künye, altında notlu fotoğraflar. Veri _uretici/yurtdisi.py'den gelir.
+     Fotoğraf notu Ayraç'taki gibi üzerine gelince, telefonda "i" işaretli fotoğrafa dokununca çıkar (.ayrac-kare) */}}
+{{ $tr := eq .Lang "tr" }}
+<div class="mx-auto flex max-w-screen-xl">
+  <article class="w-full break-words flex min-h-[calc(100vh-var(--navbar-height))] min-w-0 justify-center pb-8">
+    <main id="icerik" class="yurtdisi w-full min-w-0 max-w-6xl px-6 pt-4 md:px-12">
+      <p class="etkinlik-geri"><a href="{{ if $tr }}/yayinlar/{{ else }}/en/publications/{{ end }}#yurtdisi">← {{ if $tr }}Yurt Dışı Akademik Faaliyetler{{ else }}Academic Activities Abroad{{ end }}</a></p>
+      <div class="pub-hero"><div class="pub-hero-txt">
+        <h1 class="text-4xl font-bold tracking-tight" data-pagefind-meta="title, yil:{{ .Date.Year }}" data-pagefind-body>{{ .Title }}</h1>
+        <div class="mt-4 text-gray-500">{{ .Params.alt }}</div>
+      </div></div>
+      <div class="yurtdisi-ust" data-pagefind-body>
+        <div class="yurtdisi-metin">{{ .Content }}</div>
+        <dl class="etkinlik-bilgi">
+          {{ range .Params.kunye }}<div><dt data-pagefind-ignore>{{ index . 0 }}</dt><dd>{{ index . 1 }}</dd></div>{{ end }}
+        </dl>
+      </div>
+      <section aria-labelledby="kareler-baslik">
+        <h2 id="kareler-baslik">{{ if $tr }}Fotoğraflar{{ else }}Photographs{{ end }}</h2>
+        {{ range .Params.kareler }}
+        <div class="yurtdisi-sira">
+          {{ range . }}
+          {{ $r := resources.Get .foto }}
+          {{ $o := cond (ge $r.Width $r.Height) 1.5 (div 2.0 3) }}
+          {{ $w := math.Min (cond (gt $o 1.0) 1600 1000) (math.Min $r.Width (mul $r.Height $o)) }}
+          {{ $k := $r.Fill (printf "%dx%d %s webp q85" (math.Round $w | int) (math.Round (div $w $o) | int) .kirp) }}
+          <span class="ayrac-kare" tabindex="0" style="--o: {{ $o }}"><img src="{{ $k.RelPermalink }}" width="{{ $k.Width }}" height="{{ $k.Height }}" alt="{{ .alt }}" loading="lazy" decoding="async"><span class="ayrac-aciklama">{{ .aciklama }}</span></span>
+          {{ end }}
+        </div>
+        {{ end }}
+      </section>
+    </main>
+  </article>
+</div>
+{{ end }}

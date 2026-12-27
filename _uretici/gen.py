@@ -2,7 +2,7 @@ import html
 import os, sys, shutil, json
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from pubs import PUBS, ME
-import etkinlik, haber, konu, sozluk, testler
+import etkinlik, haber, konu, sozluk, testler, yurtdisi
 from ozetler import OZ
 from apa import apa, scholar, own, pdf_url, AD, kitap_bas
 from kunye import bib, ris
@@ -397,7 +397,7 @@ sections:
     blocks += md_block("hakemlik", E["hakem"], ozet + "\n\n" + liste(hk), say=len(hk))
     blocks += md_block("yonetilen", E["yonetilen"], liste([simge("tez") + x for x in YONETILEN[lang]]), say=len(YONETILEN[lang]))
     blocks += md_block("gorev", E["gorev"], liste([simgeli(x) for x in GOREV[lang]]), say=len(GOREV[lang]))
-    blocks += md_block("yurtdisi", E["yurtdisi"], liste([simgeli(x) for x in YURTDISI[lang]]), say=len(YURTDISI[lang]))
+    blocks += md_block("yurtdisi", E["yurtdisi"], liste([simgeli(yurtdisi.bagla(x, lang)) for x in YURTDISI[lang]]), say=len(YURTDISI[lang]))
     blocks += yayin_blok("tez")
     # Görselli etkinlik kartları yalnız ana sayfadaki akışta (haber.py), burada küçük afişli liste var (Bildiriler'in altında)
     # Ödüller bu sayfadan kaldırıldı
@@ -412,6 +412,7 @@ sections:
     for p in PUBS:
         w(f"content/{lang}/{t['pubs_slug']}/{p['slug']}/index.md", pub_page(p, lang))
     etkinlik.sayfalar(SITE, lang)
+    yurtdisi.sayfalar(SITE, lang, YURTDISI[lang])
     konu.sayfalar(SITE, lang)
     sozluk.yaz(SITE, lang); testler.yaz(SITE, lang)
     # Özgeçmiş
