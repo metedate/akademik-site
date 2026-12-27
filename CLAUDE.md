@@ -31,6 +31,7 @@ rm -rf _uretici/__pycache__; for x in gen iletisim dersler atiflar arsiv cv_deta
 - Tasarım korunur: koyu lacivert, tırnaklı başlık, açık/koyu mod, 1024 piksel içerik genişliği.
 - Başlıklarda kelimelerin baş harfleri büyüktür, İngilizcede Title Case kullanılır.
 - Atıf penceresinde APA 7, BibTeX ve RIS bulunur (Mete, 27 Aralık 2026), APA 7 önce açılır. BibTeX ve RIS kayıtlarını `_uretici/kunye.py` kendiliğinden üretir. DOI etiketi "DOI" kalır.
+- Sayfa başlığının altındaki boşluk ana sayfa dışında her yerde aynıdır (Mete, 27 Aralık 2026). Ölçü `assets/css/custom.css` içindeki `--baslik-alti` (altından yazı geliyorsa) ve `--baslik-alti-kutu` (kutu ya da düğme geliyorsa) değişkenleridir, yeni sayfa da bunları kullanır. Sayfa başlıkları soldadır.
 - E-posta adresi sitede yalnız görsel olarak yer alır. İletişim'deki Adresi Kopyala düğmesi adresi ancak tıklanınca kurar, adres sayfa kodunda düz yazı olarak geçmez.
 - Yazı tipleri Google'dan değil sitenin kendisinden gelir (`static/yazitipi`).
 - Mete'nin gönderdiği fotoğraf ve PDF'lerin izinleri kendisindedir, telif konusu açılmaz.
