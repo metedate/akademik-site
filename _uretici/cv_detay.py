@@ -178,12 +178,11 @@ EK = {"Bildiriler": "Bildirilerin tam listesi ve PDF'leri [Akademik Faaliyetler]
       "Conference Papers": "The full list of papers, with PDFs, is on the [Academic Work](/en/publications/#bildiri) page.",
       "Konuşmalar, Seminerler ve Atölyeler": "Ayrıntılar [Akademik Faaliyetler](/yayinlar/#konusmalar) sayfasındadır.",
       "Talks, Seminars and Workshops": "Details are on the [Academic Work](/en/publications/#konusmalar) page."}
-# Özgeçmiş üç renktedir (Mete seçti, 27 Aralık 2026): görevler mavi (Deneyim), eğitim ve öğretim turkuaz (Eğitim), araştırma ve konuşmalar kiremit.
-# Deneyim ile Eğitim'in renkleri temanın kendi mavisi ve turkuazıdır, buradakiler onlarla aynıdır.
-MAVI, TURKUAZ, KIREMIT = ["#2563eb", "#60a5fa"], ["#0f766e", "#2dd4bf"], ["#c2410c", "#fb923c"]
-# Bölüm sırasıyla renk (açık mod, koyu mod) ve simge. İlk bölüm (Akademik Görevler) yalnız PDF'te: sayfada aynı kayıtlar Deneyim'de durur.
-RENK = [None, (KIREMIT, "globe-europe-africa"), (MAVI, "building-library"), (TURKUAZ, "academic-cap"), (TURKUAZ, "book-open"),
-        (KIREMIT, "document-text"), (KIREMIT, "microphone"), (TURKUAZ, "language")]
+# Özgeçmiş'te bütün bölümler Deneyim'in mavisindedir (Mete seçti, 27 Aralık 2026). Açık mod, koyu mod.
+# Eğitim'in temadan gelen turkuazını assets/css/custom.css maviye çevirir.
+RENK = ["#2563eb", "#60a5fa"]
+# Bölüm sırasıyla simge. İlk bölüm (Akademik Görevler) yalnız PDF'te: sayfada aynı kayıtlar Deneyim'de durur.
+SIMGE = [None, "globe-europe-africa", "building-library", "academic-cap", "book-open", "document-text", "microphone", "language"]
 def kart(n, i):
     """PDF satırını karta çevirir: başlık, yer (renkli satır), tarih, açıklama."""
     i, _, tur = i.partition(" — ")
@@ -245,8 +244,8 @@ for lang, s in S.items():
     simge = ('<svg style="height:1em" class="inline-block" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" '
              'd="M19.5 14.25v-2.625a3.375 3.375 0 0 0-3.375-3.375h-1.5A1.125 1.125 0 0 1 13.5 7.125v-1.5a3.375 3.375 0 0 0-3.375-3.375H8.25m0 12.75h7.5m-7.5 3H12M10.5 2.25H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 0 0-9-9"/></svg>')
     pdf = f"<p class=\"cv-pdf\"><a class=\"hb-attachment-link hb-attachment-link-small hb-pdf\" href=\"/cv/{s['dosya']}\" title=\"{s['pdf']}\" aria-label=\"{s['pdf']}\">{simge} PDF</a></p>"
-    # Deneyim ve Eğitim'in zaman çizgisi görünümünde, her biri ayrı renkte (layouts/_partials/hbx/blocks/ozgecmis-zaman)
-    zaman = [dict(baslik=h, renk=RENK[n][0], simge=RENK[n][1], ek=EK.get(h, ""), kartlar=[kart(n, i) for i in items]) for n, (h, items) in enumerate(s["bolumler"]) if n]
+    # Deneyim ve Eğitim'in zaman çizgisi görünümünde ve renginde (layouts/_partials/hbx/blocks/ozgecmis-zaman)
+    zaman = [dict(baslik=h, renk=RENK, simge=SIMGE[n], ek=EK.get(h, ""), kartlar=[kart(n, i) for i in items]) for n, (h, items) in enumerate(s["bolumler"]) if n]
     p = os.path.join(SITE, TR_FILE[lang]); t = open(p, encoding="utf-8").read()
     # landing sayfası: blokların sonuna markdown bloğu ekle
     ust = f"  - block: markdown\n    id: ozgecmis-pdf\n    content:\n      text: {json.dumps(pdf, ensure_ascii=False)}\n"

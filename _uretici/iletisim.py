@@ -32,12 +32,12 @@ T = {
    ohtext="Bu saatlerde 227 numaralı ofisime gelebilirsiniz. Başka bir saatte görüşmek için önceden e-posta göndermeniz yeterlidir.",
    foto="Ofis 227: pencerelerin önünde çalışma masası, solda kitaplık", foto_not="Ofisim, 227 numaralı oda. Görüşmeleri burada yapıyorum.",
    addr_t="Adres", addr=["Afyon Kocatepe Üniversitesi", "Ahmet Necdet Sezer Kampüsü", "Fen-Edebiyat Fakültesi, Felsefe Bölümü, Ofis 227", "Gazlıgöl Yolu, 03200 Afyonkarahisar"],
-   mail_t="E-posta", map_t="Harita", map_link="Google Haritalar'da Aç", prof_t="Akademik Profiller", form_t="Mesaj Gönderin", form_not="Bu formla gönderdiğiniz mesaj doğrudan AKÜ e-posta {kutu} adresime ulaşır. Yanıtım yazdığınız adrese gelir."),
+   mail_t="E-posta", map_t="Harita", map_link="Google Haritalar'da Aç", prof_t="Akademik Profiller", form_not="Bu formla gönderdiğiniz mesaj doğrudan AKÜ e-posta {kutu} adresime ulaşır. Yanıtım yazdığınız adrese gelir."),
  "en": dict(slug="contact", title="Contact", oh="Office Hours", hours=["Wednesday 12:00–13:00", "Thursday 12:00–13:00"],
    ohtext="You are welcome to visit me in Office 227 at these times. For another time, please write to me by e-mail first.",
    foto="Office 227, with a desk in front of the windows and a bookcase on the left", foto_not="My office, room 227, where I hold my office hours.",
    addr_t="Address", addr=["Afyon Kocatepe University", "Ahmet Necdet Sezer Campus", "Faculty of Science and Letters, Department of Philosophy, Office 227", "Gazlıgöl Yolu, 03200 Afyonkarahisar, Türkiye"],
-   mail_t="E-mail", map_t="Map", map_link="Open in Google Maps", prof_t="Academic Profiles", form_t="Send a Message", form_not="Messages sent with this form go directly to my university email address {kutu}, and I will reply to the address you enter."),
+   mail_t="E-mail", map_t="Map", map_link="Open in Google Maps", prof_t="Academic Profiles", form_not="Messages sent with this form go directly to my university email address {kutu}, and I will reply to the address you enter."),
 }
 for lang, t in T.items():
     q = lambda x: '"' + x.replace('"', '\\"') + '"'
@@ -50,8 +50,6 @@ backlinks: false
 {profs}---
 
 <div class="iletisim-orta">
-
-## {t['form_t']}
 
 {t['form_not'].format(kutu=KUTU)}
 

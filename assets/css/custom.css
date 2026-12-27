@@ -892,7 +892,10 @@ main.ayrac { max-width: 67rem; margin: 0 auto; padding: 2.5rem 1.5rem 3rem; }
   .dergi-is h3 { font-size: 1.08rem; }
 }
 
-/* Özgeçmiş: Deneyim ve Eğitim'in zaman çizgisiyle aynı görünüm, renkler üç tonda (--acik, --koyu; _uretici/cv_detay.py RENK) */
+/* Özgeçmiş: Deneyim ve Eğitim'in zaman çizgisiyle aynı görünüm, bütün bölümler mavi (--acik, --koyu; _uretici/cv_detay.py RENK) */
+/* Eğitim temada ikinci renktedir (turkuaz), burada Deneyim'in mavisini alır. 700: açık modda yazıyı koyulaştıran kural (.text-secondary-600) Deneyim'le aynı tonda kalsın */
+#section-resume-experience { --color-secondary-300: var(--color-primary-300); --color-secondary-400: var(--color-primary-400); --color-secondary-500: var(--color-primary-500);
+  --color-secondary-600: var(--color-primary-600); --color-secondary-700: var(--color-primary-600); }
 .oz { max-width: 67rem; margin: 0 auto; padding: 0 1.5rem; }
 .oz-bolum { --renk: var(--acik); margin-top: 4rem; }
 .dark .oz-bolum { --renk: var(--koyu); }
