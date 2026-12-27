@@ -46,6 +46,28 @@ def simge(i, renk=None, ad=""):
     et = f' role="img" aria-label="{html.escape(ad)}" title="{html.escape(ad)}"' if ad else ' aria-hidden="true"'
     stil = f' style="--tur:{renk}"' if renk else ""
     return f'<span class="cit-tur"{stil}{et}><svg><use href="#ct{i}"/></svg></span>'
+# Dillerin bayrakları (LANGS sırasıyla; flag-icons çizimleri, MIT lisansı. Portekiz'inki küçük boy için sadeleştirildi)
+BAYRAK = [
+    '<path fill="#e30a17" d="M0 0h640v480H0z"/><circle cx="240" cy="240" r="120" fill="#fff"/><circle cx="270" cy="240" r="96" fill="#e30a17"/><path fill="#fff" d="m334 240 108.5-35.3-67 92.4V182.9l67 92.4z"/>',  # Türkçe
+    '<path fill="#012169" d="M0 0h640v480H0z"/><path fill="#fff" d="M0 0h80l560 420v60h-80L0 60Zm560 0h80v60L80 480H0v-60Z"/><path fill="#c8102e" d="M373.3 240 640 440v40L320 240ZM320 280 53.3 480H0l320-240ZM0 0l320 240h-53.3L0 40Zm586.7 0H640L320 240v-40Z"/><path fill="#fff" d="M240 0v480h160V0zM0 160v160h640V160z"/><path fill="#c8102e" d="M272 0v480h96V0zM0 192v96h640v-96z"/>',  # İngilizce
+    '<path fill="#da291c" d="M0 0h640v480H0z"/><path fill="#046a38" d="M0 0h256v480H0z"/><circle cx="256" cy="240" r="96" fill="#ffe900"/><path fill="#fff" d="M196 176h120v72a60 60 0 0 1-120 0z"/><path fill="#da291c" d="M196 176h120v72a60 60 0 0 1-120 0zm26 24v48a34 34 0 0 0 68 0v-48z" fill-rule="evenodd"/>',  # Portekizce
+    '<path fill="#e70011" d="M0 0h640v480H0z"/><path fill="#fff" d="M0 240h640v240H0Z"/>',  # Endonezce
+    '<path fill="#fff" d="M0 0h640v480H0z"/><path fill="#0039a6" d="M0 160h640v320H0z"/><path fill="#d52b1e" d="M0 320h640v160H0z"/>',  # Rusça
+]
+# "En Çok Atıf Alan Çalışmalar" simgeleri: çalışmanın filozofu (static/simge/<ad>.webp, _uretici/atif_portre.py keser) ya da konusunu anlatan çizim (Lucide)
+ESER_PORTRE = {"pla": "platon", "tek": "herbert-marcuse", "dr": "axel-honneth", "ihe": "martin-heidegger",
+               "yl": "niccolo-machiavelli", "hab": "jurgen-habermas", "heg": "georg-wilhelm-friedrich-hegel"}
+ESER_CIZIM = {"cf": '<path d="M10 22V7a1 1 0 0 0-1-1H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-5a1 1 0 0 0-1-1H2"/><rect x="14" y="2" width="8" height="8" rx="1"/>',
+              None: '<path d="m16 6 4 14"/><path d="M12 6v14"/><path d="M8 8v12"/><path d="M4 4v16"/>'}  # None: kalan çalışmalar
+def bayrak(i, renk):
+    return f'<span class="cit-tur cit-bayrak" style="--tur:{renk}" aria-hidden="true"><svg viewBox="0 0 640 480">{BAYRAK[i]}</svg></span>'
+def eser_simge(x, renk):
+    if x in ESER_CIZIM:
+        return f'<span class="cit-tur" style="--tur:{renk}" aria-hidden="true"><svg viewBox="0 0 24 24">{ESER_CIZIM[x]}</svg></span>'
+    ad = ESER_PORTRE.get(x)
+    if not ad or not os.path.exists(os.path.join(SITE, "static/simge", ad + ".webp")):
+        raise SystemExit(f"atiflar.py: listeye giren '{x}' çalışmasının simgesi yok. ESER_PORTRE'ye (portre için atif_portre.py) ya da ESER_CIZIM'e ekle.")
+    return f'<span class="cit-tur cit-portre" style="--tur:{renk}" aria-hidden="true"><img src="/simge/{ad}.webp" width="112" height="112" alt="" loading="lazy" decoding="async"></span>'
 NITS = {"tr": ["SSCI / AHCI", "ESCI", "Scopus", "TR Dizin", "Doktora Tezi", "Yüksek Lisans Tezi", "Kitap ve Kitap Bölümü", "Diğer"],
         "en": ["SSCI / AHCI", "ESCI", "Scopus", "TR Dizin", "PhD Theses", "Master's Theses", "Books and Chapters", "Other"]}
 def sirala(adlar, sayilar):
@@ -134,6 +156,10 @@ CSS = """<style>
 .cit-list{list-style:none;padding-left:0}
 .cit-list li{position:relative;margin:0 0 1.35rem;padding-left:2.9rem;min-height:2rem;overflow-wrap:anywhere}
 .cit-simgeler{position:absolute}
+.cit-pie li .cit-tur{width:1.75rem;height:1.75rem}
+.cit-pie .cit-bayrak svg{width:1.2rem!important;height:.9rem!important;border-radius:.12rem;overflow:hidden;stroke:none;box-shadow:0 0 0 1px rgba(15,23,42,.14)}
+.cit-pie .cit-portre{overflow:hidden;background:color-mix(in srgb,var(--tur) 42%,#fff)}
+.cit-pie .cit-portre img{display:block;width:100%;height:100%;margin:0;border-radius:0}
 .cit-list .cit-tur{--vurgu:#2563eb;position:absolute;left:0;top:.15rem;width:2rem;height:2rem;border-radius:.5rem;color:var(--vurgu);background:color-mix(in srgb,var(--vurgu) 11%,transparent)}
 .dark .cit-list .cit-tur{--vurgu:#8ab8ff;color:var(--vurgu);background:color-mix(in srgb,var(--vurgu) 11%,transparent)}
 .cit-list .cit-tur svg{width:1.2rem!important;height:1.2rem!important}
@@ -149,7 +175,7 @@ CSS = """<style>
 .cit-pie .d span{display:none}
 .cit-pie figcaption strong{display:block;text-align:center}
 .cit-pie ul{list-style:none;padding:0;margin:.4rem 0 0;font-size:.92em}
-.cit-pie li{margin:0;min-height:1.75rem;display:flex;align-items:center;gap:.45rem}
+.cit-pie li{margin:0;min-height:2.05rem;display:flex;align-items:center;gap:.45rem}
 .cit-pie li i{width:.75rem;height:.75rem;border-radius:.2rem;display:inline-block}
 .cit-pie li span{opacity:1}
 .cit-list .lnk{white-space:nowrap}
@@ -172,8 +198,8 @@ for lang, t in T.items():
     base = "/yayinlar/" if lang == "tr" else "/en/publications/"
     top = [(x, n) for x, n in WC if n >= 4]; rest = [n for x, n in WC if n < 4]
     wn = [f'<a href="{base}{SLUG[x]}/" title="{html.escape(W[x])}" aria-label="{html.escape(kisa(W[x]) + ": " + W[x])}">{html.escape(kisa(W[x]), quote=False)}</a>' for x, _ in top] + [t["rest"].format(len(rest))]
-    out.append('<div class="cit-pies">' + pasta(t["bylang"], *sirala(LANGS[lang], DIL), tr=lang == "tr") + pasta(t["bytype"], *sirala(TYPES[lang], TUR), tr=lang == "tr", simgeler=[simge(i, TUR_RENK[i]) for i in TUR_SIRA])
-               + pasta(t["bywork"], wn, [n for _, n in top] + [sum(rest)], tr=lang == "tr") + '</div>')
+    out.append('<div class="cit-pies">' + pasta(t["bylang"], *sirala(LANGS[lang], DIL), tr=lang == "tr", simgeler=[bayrak(i, PAL[n]) for n, i in enumerate(sorted(range(5), key=lambda i: -DIL[i]))]) + pasta(t["bytype"], *sirala(TYPES[lang], TUR), tr=lang == "tr", simgeler=[simge(i, TUR_RENK[i]) for i in TUR_SIRA])
+               + pasta(t["bywork"], wn, [n for _, n in top] + [sum(rest)], tr=lang == "tr", simgeler=[eser_simge(x, PAL[n]) for n, x in enumerate([x for x, _ in top] + [None])]) + '</div>')
     for y in sorted(years, reverse=True):
         out.append(f'\n## {y} ({t["n"](counts[y]).title() if lang == "en" else t["n"](counts[y]).replace("atıf", "Atıf")}) {{#y{y}}}\n')
         out.append('<ul class="cit-list">')
