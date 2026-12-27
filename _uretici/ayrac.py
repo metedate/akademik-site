@@ -22,7 +22,7 @@
 # Karttaki tanıtım ("metin") üç satırı geçmesin, yaklaşık 150 karakter. Bütün kartlar en uzununa göre boylanır.
 # Fotoğraf slaytı (Çalışma Odalarım): tr ve en içine "odalar": [{"ad": "düğme yazısı", "alt": "yer, yıl", "foto": [["odalar/dosya.jpg", "sözlü karşılığı"], ...]}, ...] yazılır, sayfada yazının altında slayt açılır (layouts/_partials/ayrac-odalar.html).
 #   Dosyalar assets/ayrac içinde, 3:2 ya da 2:3 kırpılmış ve konum bilgisi silinmiş olarak durur.
-# Gravür Galerisi: tr ve en içine "portreler": [{"gravur": "ad", "ad": "", "yil": "", "soz": "", "yer": "eser ve yeri", "yayin": "yayınlar klasöründeki ad" ya da "ayrac": "söz kartının id'si"}, ...] yazılır (layouts/_partials/ayrac-portreler.html).
+# Gravür Galerisi: tr ve en içine "portreler": [{"gravur": "ad", "ad": "", "yil": "", "soz": "", "yer": "eser ve yeri", "yayin": "yayınlar klasöründeki ad" ya da "ayrac": "söz kartının id'si"}, ...] yazılır (layouts/_partials/ayrac-portreler.html). Portreler doğum yılına göre kendiliğinden dizilir.
 #   Yeni gravür yapılınca listenin sonuna eklenir. Yalnız metinde yeri doğrulanmış söz konur.
 # Dili olmayan kayıt o dilin sayfasında görünmez. Metinde Markdown kullanılabilir.
 # Sıra karışıktır: en yeni kayıt başta durur, sonra türler dönüşümlü gelir, her türün içinde yeni olan öndedir (karistir). Yeni kaydı listenin başına ekle.
@@ -40,6 +40,11 @@ DIL = {
         "Comics, books, films, series, anime, games and quotations that Mete Han Arıtürk has set aside to come back to."),
 }
 j = lambda x: json.dumps(x, ensure_ascii=False)
+
+def dogum(g):
+    # "MÖ 4 – MS 65", "121–180" ya da "Born 1949": ilk sayı doğum yılıdır, milattan önceyse eksi
+    yil = g["yil"]; once = "BC" in yil.split("AD")[0] or yil.startswith("MÖ")
+    return int(re.search(r"\d+", yil).group()) * (-1 if once else 1)
 
 def denetle(site, veri):
     filmler = json.load(open(os.path.join(site, "data/sinema/filmler.json"), encoding="utf-8"))
@@ -69,6 +74,7 @@ def denetle(site, veri):
             assert not k[dil].get("kart_kapak") or os.path.exists(os.path.join(site, "assets/ayrac", k[dil]["kart_kapak"])), f"Ayraç: {ad} ({dil}) kart kapağı assets/ayrac içinde yok"
             for g in k[dil].get("portreler", []):
                 assert all(g.get(a) for a in ("ad", "yil", "soz", "yer")) and os.path.exists(os.path.join(site, "assets/ayrac/gravur", g["gravur"] + ".webp")), f"Ayraç: {g.get('ad')} portresinin görseli ya da bilgisi eksik"
+            if k[dil].get("portreler"): k[dil]["portreler"].sort(key=dogum)
             for o in k[dil].get("odalar", []):
                 for f, alt in o["foto"]: assert alt and os.path.exists(os.path.join(site, "assets/ayrac", f)), f"Ayraç: {f} yok ya da sözlü karşılığı boş"
             gorsel = k[dil].get("gorsel") or k.get("gorsel")
