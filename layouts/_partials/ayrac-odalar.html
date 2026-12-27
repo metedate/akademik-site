@@ -15,7 +15,7 @@
   <div class="serit-kucukler"{{ if $i }} hidden{{ end }}>
     {{ range $n, $f := .foto }}{{ $r := resources.Get (printf "ayrac/%s" (index $f 0)) }}
     {{ $b := $r.Resize (printf "%dx webp q84" (math.Min $r.Width 1400 | int)) }}{{ $k := $r.Fill "200x150 webp q75" }}
-    <button type="button" data-buyuk="{{ $b.RelPermalink }}" data-alt="{{ index $f 1 }}" aria-label="{{ $o.ad }} {{ add $n 1 }}/{{ len $o.foto }}"{{ if not (or $i $n) }} aria-current="true"{{ end }}><img src="{{ $k.RelPermalink }}" width="200" height="150" loading="lazy" decoding="async" alt=""></button>
+    <button type="button" data-buyuk="{{ $b.RelPermalink }}" data-alt="{{ index $f 1 }}" aria-label="{{ $o.ad }} {{ add $n 1 }}/{{ len $o.foto }}"{{ if not (or $i $n) }} aria-current="true"{{ end }}><img src="{{ $k.RelPermalink }}" width="200" height="150" loading="lazy" decoding="async" alt="{{ index $f 1 }}"></button>
     {{ end }}
   </div>
   {{ end }}

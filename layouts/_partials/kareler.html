@@ -17,7 +17,7 @@
     {{ range $i, $f := . }}
     {{ $b := $f.Resize (printf "%dx webp q84" (math.Min $f.Width 1400 | int)) }}
     {{ $k := $f.Fill "200x150 webp q75" }}
-    <button type="button" data-buyuk="{{ $b.RelPermalink }}" aria-label="{{ $baslik }} {{ add $i 1 }}/{{ $n }}"{{ if not $i }} aria-current="true"{{ end }}><img src="{{ $k.RelPermalink }}" width="200" height="150" loading="lazy" decoding="async" alt=""></button>
+    <button type="button" data-buyuk="{{ $b.RelPermalink }}" aria-label="{{ $baslik }} {{ add $i 1 }}/{{ $n }}"{{ if not $i }} aria-current="true"{{ end }}><img src="{{ $k.RelPermalink }}" width="200" height="150" loading="lazy" decoding="async" alt="{{ $.Title }}, {{ $ad }} {{ add $i 1 }}"></button>
     {{ end }}
   </div>{{ end }}
   <dialog class="kareler-buyuk" aria-label="{{ $baslik }}">

@@ -1,0 +1,17 @@
+{{- /* Sayfada duran bütün fotoğrafların tam adresleri, site haritası için. Boyutlar sayfadakiyle aynı tutulur ki adresler tutsun:
+     kareler.html ve ayrac-odalar.html (1400, q84), etkinlik/single.html (afiş q84, belge ve ek afiş q88). Ayraç yazılarındakiler yazının kendisinden okunur. */ -}}
+{{- $a := slice -}}
+{{- with partialCached "sayfa-gorsel.html" . .RelPermalink }}{{ $a = $a | append .Permalink }}{{ end -}}
+{{- if and .IsPage .File -}}
+  {{- $ad := path.Base .File.Dir -}}
+  {{- range resources.Match (printf "etkinlik/kareler/%s/*.jpg" $ad) }}{{ $a = $a | append (.Resize (printf "%dx webp q84" (math.Min .Width 1400 | int))).Permalink }}{{ end -}}
+  {{- if eq .Type "etkinlik" -}}
+    {{- with resources.Get (printf "etkinlik/%s.jpg" $ad) }}{{ $a = $a | append (.Resize (printf "%dx webp q84" .Width)).Permalink }}{{ end -}}
+    {{- with resources.Get (printf "etkinlik/belge/%s.jpg" $ad) }}{{ $a = $a | append (.Resize (printf "%dx webp q88" .Width)).Permalink }}{{ end -}}
+    {{- range resources.Match (printf "etkinlik/gorsel/%s/*.jpg" $ad) }}{{ $a = $a | append (.Resize (printf "%dx webp q88" .Width)).Permalink }}{{ end -}}
+  {{- else if eq .Type "ayrac" -}}
+    {{- range findRESubmatch `<img src="([^"]+)"` (string .Content) }}{{ $a = $a | append (index . 1 | absURL) }}{{ end -}}
+    {{- range .Params.parca.odalar }}{{ range .foto }}{{ with resources.Get (printf "ayrac/%s" (index . 0)) }}{{ $a = $a | append (.Resize (printf "%dx webp q84" (math.Min .Width 1400 | int))).Permalink }}{{ end }}{{ end }}{{ end -}}
+  {{- end -}}
+{{- end -}}
+{{- return (uniq $a) -}}

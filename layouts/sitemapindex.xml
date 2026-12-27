@@ -20,7 +20,7 @@
     {{- end }}
     {{- end }}
     {{- /* Görsel ve video kayıtları: Google Görseller ve video sonuçları için */ -}}
-    {{- with partialCached "sayfa-gorsel.html" . .RelPermalink }}<image:image><image:loc>{{ .Permalink }}</image:loc></image:image>{{ end }}
+    {{- range partial "sayfa-gorselleri.html" . }}<image:image><image:loc>{{ . }}</image:loc></image:image>{{ end }}
     {{- if and .IsPage .File }}{{ $s := . }}{{ range index (hugo.Data.video | default dict) (path.Base .File.Dir) }}{{ $v := . }}
     {{- with resources.Get (printf "etkinlik/video/%s.%s.jpg" .kapak $s.Lang) }}
     <video:video><video:thumbnail_loc>{{ .Permalink }}</video:thumbnail_loc><video:title>{{ $s.Title }}</video:title><video:description>{{ cond (eq $s.Lang "tr") $v.tr $v.en }}. {{ $s.Description }}</video:description><video:content_loc>{{ $v.dosya }}</video:content_loc><video:publication_date>{{ $v.yayin }}</video:publication_date></video:video>
