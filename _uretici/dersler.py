@@ -1,9 +1,12 @@
 # Dersler sayfası (TR/EN). Kullanım: python3 -I _uretici/dersler.py SITE_DIR
 # Her ders bir kart; "Notları Al" düğmesi yalnız o dersin notunu açar (okul e-postasına gelen kodla).
+# Ders notları Mete açana kadar kapalıdır. Açmak için: NOTLAR_ACIK = True yapılır, zincir çalıştırılır ve
+# Cloudflare Pages ayarlarına DERS_NOTLARI = acik değişkeni eklenir (functions/_lib/kod.js bakar).
 # Not bağlantıları depoda değil, Cloudflare'deki NOTLAR değişkeninde durur: {"FEL207": "https://...", ...}
 import os, sys, json, html
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 SITE = sys.argv[1]
+from ayar import NOTLAR_ACIK
 D = [  # kod, TR ad, EN ad, TR düzey, EN düzey, T+U, AKTS, eski/ikinci kod (izlence anahtarı)
  ("FEL207", "Varlık Felsefesi", "Philosophy of Being", "Lisans · 2. Sınıf · Zorunlu", "Undergraduate · 2nd Year · Compulsory", "3+0", 5, None),
  ("SD207", "Metin Okuma ve Anlama I", "Text Reading and Comprehension I", "Lisans · 2. Sınıf · Seçmeli", "Undergraduate · 2nd Year · Elective", "3+0", 4, None),
@@ -16,7 +19,8 @@ D = [  # kod, TR ad, EN ad, TR düzey, EN düzey, T+U, AKTS, eski/ikinci kod (iz
 def kodyaz(k, k2): return f"{k} ({k2})" if k2 else k
 T = {
  "tr": dict(slug="dersler", title="Dersler", akts="AKTS",
-   lead="2026–2027 güz döneminde Afyon Kocatepe Üniversitesi Felsefe Bölümü'nde verdiğim dersler aşağıda yer almaktadır. Dersin adına tıklayarak izlencesine, haftalık konularına ve kaynaklarına ulaşabilirsiniz. Her dersin notunu, kartındaki düğmeden okul e-posta adresinizle alabilirsiniz.",
+   lead="2026–2027 güz döneminde Afyon Kocatepe Üniversitesi Felsefe Bölümü'nde verdiğim dersler aşağıda yer almaktadır. Dersin adına tıklayarak izlencesine, haftalık konularına ve kaynaklarına ulaşabilirsiniz.",
+   lead_not="Her dersin notunu, kartındaki düğmeden okul e-posta adresinizle alabilirsiniz.",
    ek="Bu dönem yüksek lisans programında Uzmanlık Alan Dersi (FEL701) ile Tez Hazırlık Çalışması (FEL705, FEL707 ve FEL708) derslerini de yürütüyorum.",
    h_ders="2026–2027 Güz Dönemi Dersleri", h_not="Ders Notları Nasıl Alınır?", al="Notları Al", ayr="Dersin Ayrıntıları",
    nasil="Notlar yalnız AKÜ öğrencilerine açıktır. Dersin kartındaki **Notları Al** düğmesine basın, okul e-posta adresinizi (ad.soyad<span>@</span>usr.aku.edu.tr) yazın ve adresinize gelen 6 haneli kodu girin. Yalnız o dersin notları açılır. Kod 10 dakika geçerlidir; bu süre içinde başka bir dersin notunu yeniden kod istemeden açabilirsiniz.",
@@ -28,7 +32,8 @@ T = {
      kapali="Not bölümü hazırlanmaktadır.", hata="Bir sorun oluştu. Lütfen biraz sonra yeniden deneyin.", bos="Bu dersin notu henüz eklenmedi.",
      yedek="Kod hiç gelmezse {kutu} adresine okul e-postanızdan yazabilirsiniz.", kvkk="Adresiniz yalnız kod göndermek için kullanılır.", kvkk_ad="KVKK Aydınlatma Metni", kvkk_url="/kvkk/", dil="tr")),
  "en": dict(slug="courses", title="Courses", akts="ECTS",
-   lead="The courses I teach in the Department of Philosophy at Afyon Kocatepe University in the 2026–2027 fall semester are listed below. Click a course title to see its syllabus, weekly topics and readings. Students can get the notes for each course from the button on its card, using their university e-mail address.",
+   lead="The courses I teach in the Department of Philosophy at Afyon Kocatepe University in the 2026–2027 fall semester are listed below. Click a course title to see its syllabus, weekly topics and readings.",
+   lead_not="Students can get the notes for each course from the button on its card, using their university e-mail address.",
    ek="This semester I also teach Supervised Research (FEL701) and Thesis Preparation (FEL705, FEL707 and FEL708) in the MA programme.",
    h_ders="2026–2027 Fall Semester Courses", h_not="How to Get the Lecture Notes", al="Get Notes", ayr="Course Details",
    nasil="The notes are open to AKÜ students only. Click the **Get Notes** button on the course card, enter your university e-mail address (name.surname<span>@</span>usr.aku.edu.tr) and type in the 6-digit code you receive. The code opens the notes for that course. It is valid for 10 minutes, and during that time you can open the notes for your other courses without requesting a new one.",
@@ -49,7 +54,7 @@ def kartlar(lang, t):
         u = f"/dersler/{k.lower()}/" if lang == "tr" else f"/en/courses/{k.lower()}/"
         out.append(f'<div class="ders-kart"><span class="ders-kod">{kodyaz(k, k2)}</span><p class="ders-ad"><a href="{u}">{html.escape(ad)}</a></p>'
                    f'<p class="ders-alt">{lt if lang == "tr" else le}</p><p class="ders-alt ders-akts">{tu} · {a} {t["akts"]}</p>'
-                   f'<div class="ders-dugmeler"><button type="button" class="ders-not" data-kod="{k}" data-ad="{html.escape(ad)}">{KILIT}<span>{t["al"]}</span></button>'
+                   f'<div class="ders-dugmeler">' + (f'<button type="button" class="ders-not" data-kod="{k}" data-ad="{html.escape(ad)}">{KILIT}<span>{t["al"]}</span></button>' if NOTLAR_ACIK else "") +
                    f'<a class="ders-ayr" href="{u}">{t["ayr"]} →</a></div></div>')
     out.append('</div>')
     return "\n".join(out)
@@ -103,13 +108,14 @@ f2.addEventListener('submit',function(e){{e.preventDefault();var b2=f2.querySele
 
 import ders_sayfa, gecmis_dersler, eposta
 for lang, t in T.items():
-    ders_sayfa.yaz(SITE, lang, t, D, kodyaz, KILIT, pencere)
+    ders_sayfa.yaz(SITE, lang, t, D, kodyaz, KILIT, pencere if NOTLAR_ACIK else None)
+    notlar = f"## {t['h_not']}\n\n{t['nasil']}\n\n{t['hesap']}\n\n" if NOTLAR_ACIK else ""
     md = f"""---
 title: "{t['title']}"
 date: 2026-12-20
 ---
 
-{t['lead']}
+{t['lead'] + (' ' + t['lead_not'] if NOTLAR_ACIK else '')}
 
 ## {t['h_ders']}
 
@@ -117,13 +123,7 @@ date: 2026-12-20
 
 {t['ek']}
 
-## {t['h_not']}
-
-{t['nasil']}
-
-{t['hesap']}
-
-""" + gecmis_dersler.bolum(lang) + pencere(t["m"])
+""" + notlar + gecmis_dersler.bolum(lang) + (pencere(t["m"]) if NOTLAR_ACIK else "")
     p = os.path.join(SITE, f"content/{lang}/{t['slug']}/index.md"); os.makedirs(os.path.dirname(p), exist_ok=True)
     open(p, "w", encoding="utf-8").write(md)
 print("ok")

@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
 description: "Bu çalışma, Herbert Marcuse’nin “Kültürün Olumlayıcı Karakteri” makalesindeki kuramsal çerçeveyi temel alarak, burjuva kültürünün faşist sanat anlayışına…"
 translationKey: yayin-marcuse-mefisto
 title: "Burjuva Kültürü ve Faşist Sanatın Eleştirisi: Herbert Marcuse'de Kültürün Olumlayıcı Karakteri ve Istvan Szabo'nun Mefisto'su"
@@ -22,6 +22,7 @@ scholar:
   - ["citation_author", "Arıtürk, Mete Han"]
   - ["citation_publication_date", "2025"]
   - ["citation_journal_title", "SineFilozofi"]
+  - ["citation_issue", "2025 10. Yıl Özel Sayısı"]
   - ["citation_firstpage", "210"]
   - ["citation_lastpage", "230"]
   - ["citation_doi", "10.31122/sinefilozofi.1758306"]

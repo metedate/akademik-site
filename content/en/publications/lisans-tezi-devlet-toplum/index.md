@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
 description: "The shift from a theologically grounded conception of the state to an anthropocentric and secular mode of political thought during the Renaissance and the…"
 translationKey: yayin-lisans-tezi-devlet-toplum
 title: "Machiavelli, Locke, Hobbes ve Rousseau'nun Devlet ve Toplum Anlayışları Üzerine Karşılaştırmalı Bir İnceleme"
@@ -8,7 +8,7 @@ authors:
 date: "2012-06-10"
 publication_types: ["thesis"]
 publication:
-  name: "BA Thesis, Ankara University, Faculty of Languages and History-Geography, Department of Philosophy (Advisor: Assoc. Prof. Eyüp Ali Kılıçaslan)"
+  name: "BA Thesis, Ankara University, Faculty of Languages, History and Geography, Department of Philosophy (Advisor: Assoc. Prof. Eyüp Ali Kılıçaslan)"
 tags:
   - "Thesis"
 featured: false

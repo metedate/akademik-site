@@ -43,8 +43,8 @@ footnotereturnlinkcontents: <sup>^</sup>
 ignoreFiles: [".ipynb_checkpoints$", "\\.Rmd$", "\\.Rmarkdown$", "_cache$"]
 disableAliases: true
 outputs:
-  home: [HTML, RSS, backlinks]
-  section: [HTML, RSS]
+  home: [HTML, RSS]
+  section: [HTML]
 imaging:
   resampleFilter: lanczos
   quality: 90

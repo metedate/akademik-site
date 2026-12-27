@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
 description: "Bu çalışma, Michel Foucault’nun, temel olarak Öznenin Yorumbilgisi derslerinden hareketle, öznellik, hakikat ve ‘kendilik kaygısı’ (epimeleia heautou)…"
 translationKey: yayin-foucault-kendilik-kaygisi
 title: "Öznenin Yorumbilgisi Işığında Foucault'da Özne, Hakikat ve Kendilik Kaygısı: \"Kendini Tanı\"dan \"Kendinle İlgilen\"e"
@@ -8,7 +8,7 @@ authors:
 date: "2025-01-03"
 publication_types: ["article-journal"]
 publication:
-  name: "KaraM"
+  name: "Karadeniz Araştırmaları"
   volume: "22"
   issue: "87"
   pages: "947–962"

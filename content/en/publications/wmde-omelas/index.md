@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
 description: "Artificial intelligence (AI) systems are increasingly involved in decisions with ethical consequences. Existing approaches to Moral AI include bottom-up…"
 translationKey: yayin-wmde-omelas
 title: "Human-Weighted Ethical Pluralism in AI Decision Support: Introducing the Weighted Meta-Decision Engine (WMDE) through the Omelas Dilemma"
@@ -27,6 +27,7 @@ scholar:
   - ["citation_journal_title", "AI and Ethics"]
   - ["citation_volume", "6"]
   - ["citation_issue", "5"]
+  - ["citation_firstpage", "513"]
   - ["citation_doi", "10.1007/s43681-026-01356-0"]
   - ["citation_pdf_url", "https://metehanariturk.com/en/publications/wmde-omelas/wmde-omelas.pdf"]
 ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"Human-Weighted Ethical Pluralism in AI Decision Support: Introducing the Weighted Meta-Decision Engine (WMDE) through the Omelas Dilemma\", \"headline\": \"Human-Weighted Ethical Pluralism in AI Decision Support: Introducing the Weighted Meta-Decision Engine (WMDE) through the Omelas Dilemma\", \"datePublished\": \"2026\", \"inLanguage\": \"en\", \"sameAs\": \"https://doi.org/10.1007/s43681-026-01356-0\", \"author\": [{\"@type\": \"Person\", \"name\": \"Ahmet Göçen\"}, {\"@type\": \"Person\", \"@id\": \"https://metehanariturk.com/#mete\", \"name\": \"Mete Han Arıtürk\", \"url\": \"https://metehanariturk.com/en/\"}, {\"@type\": \"Person\", \"name\": \"Mohannad Alhanahnah\"}], \"isPartOf\": {\"@type\": \"PublicationIssue\", \"issueNumber\": \"5\", \"isPartOf\": {\"@type\": \"PublicationVolume\", \"volumeNumber\": \"6\", \"isPartOf\": {\"@type\": \"Periodical\", \"name\": \"AI and Ethics\"}}}}"

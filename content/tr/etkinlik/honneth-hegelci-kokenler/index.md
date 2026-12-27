@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
 title: "Axel Honneth'in Tanınma Teorisi ve Hegelci Kökenleri"
 seo:
   title: "Axel Honneth'in Tanınma Teorisi ve Hegelci Kökenleri (Konuşma, 2021) | {brand}"
@@ -13,7 +13,7 @@ share: false
 etkinlik: "Dokuz Eylül Üniversitesi Felsefe Bölümü çevrimiçi semineri"
 tarih: "10 Haziran 2021"
 konu: ""
-yer: ""
+yer: "Çevrimiçi"
 belge: false
 ozgun: ""
 ---

@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
 description: "Thomas Kuhn’s theory of science has influenced many areas outside the philosophy of science, and debates on perspectivism, relativism and multiculturalism…"
 translationKey: yayin-revisiting-kuhn
 title: "Revisiting Kuhn's Theory of Science: Perspectivism, Relativism and Multiculturalism"
@@ -20,6 +20,7 @@ scholar:
   - ["citation_publication_date", "2019"]
   - ["citation_inbook_title", "Philosophical Problems in the Contemporary World"]
   - ["citation_publisher", "Peter Lang"]
+  - ["citation_isbn", "978-3-631-78129-6"]
   - ["citation_firstpage", "11"]
   - ["citation_lastpage", "23"]
   - ["citation_pdf_url", "https://metehanariturk.com/en/publications/revisiting-kuhn/revisiting-kuhn.pdf"]

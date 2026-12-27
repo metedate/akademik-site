@@ -32,6 +32,7 @@ rm -rf _uretici/__pycache__; for x in gen iletisim dersler atiflar arsiv cv_deta
 - Başlıklarda kelimelerin baş harfleri büyüktür, İngilizcede Title Case kullanılır.
 - Atıf düğmesi yalnız APA 7 künyesini gösterir. DOI etiketi "DOI" kalır.
 - E-posta adresi sitede yalnız görsel olarak yer alır.
+- Yazı tipleri Google'dan değil sitenin kendisinden gelir (`static/yazitipi`).
 - Mete'nin gönderdiği fotoğraf ve PDF'lerin izinleri kendisindedir, telif konusu açılmaz.
 - Ayraç kartlarının boyu sabittir: genişlik 500 piksel, oran bilgisayarda 3:2 (500 × 333), telefonda 4:5. Metin karta uyar, kart metne göre büyümez. Sığmayan alıntı kısaltılır. Bu oran ve kartların görünümü Mete'ye sorulmadan değiştirilmez.
 - Sarı söz kartlarında gravür durur (Mete seçti, 27 Aralık 2026): tek kişinin sözleriyse portresi ve adı, birkaç kişininse konuyu anlatan sahne ve konunun adı. Bütün gravürlerin büyük boy asılları `_uretici/gravur/` içinde arşivlenir, var olan yeniden ürettirilmez. Yeni portre Ayraç'taki Gravür Galerisi'nin (`gravur-galerisi`) sonuna da eklenir.
@@ -41,7 +42,7 @@ rm -rf _uretici/__pycache__; for x in gen iletisim dersler atiflar arsiv cv_deta
 - Ana sayfa akışında her zaman iki sıra dikey kart (6), ardından bir sıra yatay kart (2) gelir (Mete'nin kuralı, 26 Aralık 2026). İki yatay sıra üst üste gelmez. Yatay sıralar bir Ayraç, bir konuşma videosu diye değişir, videolar `data/video.yaml`'dan yeniden eskiye gelir. Video kutucuğu bilgisayarda 500 × 333, telefonda boyu içeriğe göredir. Video basılmadan inmez.
 - Özgeçmiş'te Deneyim ve Eğitim dışındaki bölümler de aynı zaman çizgisi görünümündedir, her biri ayrı renkte (`_uretici/cv_detay.py` RENK). Akademik Görevler yalnız PDF'tedir, sayfada aynı kayıtlar Deneyim'de durur.
 - PDF özgeçmişin tasarımı `_uretici/cv_pdf.py` dosyasındadır (Mete seçti, 26 Aralık 2026): Garamond, solda mavi yıllar, sağ üstte yuvarlak profil fotoğrafı, üstte renkli bar yok. Chromium ile basılır. Hakemlikler PDF'te de durur.
-- Ders notları sistemi Mete açana kadar bekler. O istemeden etkinleştirilmez.
+- Ders notları sistemi Mete açana kadar bekler. O istemeden etkinleştirilmez. Kapalıyken sitede düğmesi ve metni görünmez, `/api/kod` ve `/api/dogrula` yanıt vermez. Mete isteyince `_uretici/ayar.py` içinde `NOTLAR_ACIK = True` yapılır ve Cloudflare Pages ayarlarına `DERS_NOTLARI` = `acik` değişkeni eklenir.
 
 ## Sinema / Cinema
 

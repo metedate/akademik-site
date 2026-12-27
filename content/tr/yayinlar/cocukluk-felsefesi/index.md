@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
 description: "Çocukluk felsefesi yeni bir alandır ve hem çocuklarla yapılan felsefeyle hem de çocuğu inceleyen öteki disiplinlerle ilişkisini belirlemesi gerekir. Bölüm…"
 translationKey: yayin-cocukluk-felsefesi
 title: "Çocukluk Felsefesi"
@@ -20,6 +20,7 @@ scholar:
   - ["citation_publication_date", "2015"]
   - ["citation_inbook_title", "Farklı Perspektiflerden Çocukluk ve Sosyolojisi"]
   - ["citation_publisher", "Vize Yayıncılık"]
+  - ["citation_isbn", "978-605-9278-01-0"]
   - ["citation_firstpage", "93"]
   - ["citation_lastpage", "109"]
   - ["citation_pdf_url", "https://metehanariturk.com/yayinlar/cocukluk-felsefesi/cocukluk-felsefesi.pdf"]

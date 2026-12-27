@@ -32,7 +32,7 @@ for dil, (bolum, ad, tanim) in DIL.items():
         # "scholar" alanı akademik-meta.html ile citation_* etiketlerine dönüşür. Aynı tez Akademik'te iki kayıt olmasın diye yalnız Türkçe sayfada var
         if tr:
             a["scholar"] = [["citation_title", m["baslik"]], ["citation_author", f'{m["soyad"]}, {m["ad"]}'], ["citation_publication_date", str(m["yil"])],
-                            ["citation_dissertation_institution", m["kurum"]], ["citation_pdf_url", URL + pdf]]
+                            ["citation_dissertation_institution", m["kurum"]], ["citation_pdf_url", URL + pdf], ["citation_language", m.get("dil", "tr")]]
         yaz(f"{K}/{k}/index.md", a)
 print(len(V), "eser")
 # Ayraç sayfası da burada üretilir (veri: ayrac_veri.json)

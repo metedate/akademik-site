@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
 title: "Axel Honneth's Theory of Recognition and Its Hegelian Origins"
 seo:
   title: "Axel Honneth's Theory of Recognition and Its Hegelian Origins (Talk, 2021) | {brand}"
@@ -13,7 +13,7 @@ share: false
 etkinlik: "Online seminar, Department of Philosophy, Dokuz Eylül University"
 tarih: "10 June 2021"
 konu: ""
-yer: ""
+yer: "Online"
 belge: false
 ozgun: "Axel Honneth'in Tanınma Teorisi ve Hegelci Kökenleri"
 ---

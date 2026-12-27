@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-24
+lastmod: 2026-12-27
 show_date: false
 reading_time: false
 share: false
@@ -25,13 +25,9 @@ Gazlıgöl Yolu, 03200 Afyonkarahisar
 
 Size yanıt verebilmek için adınızı, e-posta adresinizi, mesajınızın konusunu ve metnini alıyorum. Mesajla birlikte hangi ülkeden yazdığınız da iletilir. Mesajınız sitede saklanmaz, üniversite e-posta kutuma gelir ve yazışma için gerekli olduğu sürece orada kalır.
 
-### Ders Notları
-
-Notlar yalnız AKÜ öğrencilerine açık olduğu için okul e-posta adresinizi istiyorum ve bu adrese bir doğrulama kodu gönderiyorum. Adresiniz sitede saklanmaz. Adres ve kod, yeniden yazmanız gerekmesin diye yalnız kendi tarayıcınızda, sekmeyi kapatana kadar durur.
-
 ### Site Ziyareti
 
-Site Cloudflare üzerinden yayımlanır. Cloudflare, sayfaları size ulaştırmak ve siteyi korumak için IP adresinizi işler. Ziyaret sayılarını çerez kullanmayan Cloudflare Web Analytics ile ölçüyorum. Yazı tipleri Google'dan, İletişim sayfasındaki harita Google Haritalar'dan yüklenir. Bu sırada IP adresiniz Google'a ulaşır ve harita kendi çerezlerini kullanabilir.
+Site Cloudflare üzerinden yayımlanır. Cloudflare, sayfaları size ulaştırmak ve siteyi korumak için IP adresinizi işler. Ziyaret sayılarını çerez kullanmayan Cloudflare Web Analytics ile ölçüyorum. Yazı tipleri sitenin kendi sunucusundan gelir. İletişim sayfasındaki harita Google Haritalar'dan yüklenir. O sayfayı açtığınızda IP adresiniz Google'a ulaşır ve harita kendi çerezlerini kullanabilir.
 
 ### Çerezler
 
@@ -39,11 +35,11 @@ Sitenin reklam ya da izleme çerezi yoktur. Site içinden Türkçe ana sayfaya g
 
 ## Toplama Yöntemi ve Hukuki Sebep
 
-Verileriniz, doldurduğunuz formlar ve siteyi ziyaretiniz yoluyla elektronik ortamda toplanır. Mesajınızı yanıtlamak, ders notlarını yalnız öğrencilere açmak ve siteyi güvenli biçimde yayımlamak için KVKK'nın 5. maddesinin 2. fıkrasının (f) bendine, yani meşru menfaate dayanarak işlenir.
+Verileriniz, doldurduğunuz formlar ve siteyi ziyaretiniz yoluyla elektronik ortamda toplanır. Mesajınızı yanıtlamak ve siteyi güvenli biçimde yayımlamak için KVKK'nın 5. maddesinin 2. fıkrasının (f) bendine, yani meşru menfaate dayanarak işlenir.
 
 ## Verilerin Aktarımı
 
-Form mesajları ve doğrulama kodları Resend adlı e-posta hizmetiyle gönderilir. Resend gönderdiği e-postaların kaydını bir süre kendi sisteminde tutabilir. Resend, Cloudflare ve Google yurt dışında da sunucu kullandığından verileriniz bu hizmetler aracılığıyla yurt dışına aktarılabilir. Yasal bir zorunluluk olmadıkça verilerinizi başka kimseyle paylaşmam, reklam için de kullanmam.
+Form mesajları Resend adlı e-posta hizmetiyle gönderilir. Resend gönderdiği e-postaların kaydını bir süre kendi sisteminde tutabilir. Resend, Cloudflare ve Google yurt dışında da sunucu kullandığından verileriniz bu hizmetler aracılığıyla yurt dışına aktarılabilir. Yasal bir zorunluluk olmadıkça verilerinizi başka kimseyle paylaşmam, reklam için de kullanmam.
 
 ## Haklarınız
 
@@ -58,4 +54,4 @@ KVKK'nın 11. maddesine göre şu haklara sahipsiniz:
 
 Başvurunuzu [iletişim formundan](/iletisim/) ya da yukarıdaki adrese yazarak yapabilirsiniz. En geç otuz gün içinde ücretsiz olarak yanıtlarım. Yanıtımı yeterli bulmazsanız Kişisel Verileri Koruma Kurulu'na şikâyette bulunabilirsiniz.
 
-Son güncelleme: 22 Aralık 2026
+Son güncelleme: 27 Aralık 2026

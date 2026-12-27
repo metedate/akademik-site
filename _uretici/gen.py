@@ -118,6 +118,8 @@ EK = {"klu-ansiklopedi-maddeleri": [
   ("Berlin, Isaiah", "Berlin, Isaiah", "https://www.klufelsefe.com/kelime/berlin-isaiah/", "hero/book-open"),
   ("Frankfurt Okulu", "Frankfurt Okulu (Frankfurt School)", "https://www.klufelsefe.com/kelime/frankfurt-okulu/", "hero/book-open"),
   ("Ansiklopedi Sitesi", "Encyclopedia Website", "https://www.klufelsefe.com/", "hero/globe-alt")]}
+# Her maddesinin ayrı DOI'si olan kayıt
+MADDE_DOI = {"klu-ansiklopedi-maddeleri": [("Aydınlanma", "10.5281/zenodo.25460905"), ("Berlin, Isaiah", "10.5281/zenodo.25460907"), ("Frankfurt Okulu", "10.5281/zenodo.25460909")]}
 CEVIRMEN = {"neden-dusunmeliyiz": ["N. P. Boyacı", "Kurtul Gülenç", "Mete Han Arıtürk"], "iklim-krizindeki-etik-guclukler": ["Mete Han Arıtürk"]}
 def ld(p, lang, d):
     """schema.org kaydı: makale ScholarlyArticle, bölüm Chapter, kitap Book, tez Thesis, dergi görevi Periodical."""
@@ -191,7 +193,7 @@ def pub_page(p, lang):
     dil = own(p)
     scholar_yaml = ""
     if lang == dil and p["cat"] not in ("ceviri", "editorluk") and not p.get("ozet") and not p.get("lisans"):
-        scholar_yaml = "scholar:\n" + "".join(f"  - [{q(k)}, {q(v)}]\n" for k, v in scholar(p, os.path.exists(pdf)))
+        scholar_yaml = "scholar:\n" + "".join(f"  - [{q(k)}, {q(v)}]\n" for k, v in scholar(p, os.path.exists(pdf), ISBN.get(p["slug"])))
     scholar_yaml += "ld: " + q(json.dumps(ld(p, lang, d), ensure_ascii=False)) + "\n"
     if lang == "en" and p.get("en_title"):  # İngilizce sayfada Türkçe eserin İngilizce adı (başlığın altında ve listelerde)
         scholar_yaml += f"en_title: {q(p['en_title'])}\nseo:\n  title: {q(p['en_title'] + ' | {brand}')}\n"
@@ -221,6 +223,8 @@ def pub_page(p, lang):
             isbn += f"  \n[{d_tr if lang == 'tr' else d_en}]({u})"
         if kayit and d:
             isbn += f"  \n**DOI:** [{d}](https://doi.org/{d})"
+        if p["slug"] in MADDE_DOI:
+            isbn += "".join(f"  \n**DOI ({ad}):** [{m}](https://doi.org/{m})" for ad, m in MADDE_DOI[p["slug"]])
         body.insert(0, isbn)
     if os.path.exists(pdf):
         body.append(f"[{'PDF Olarak İndir' if lang == 'tr' else 'Download PDF'}]({pdf_url(p)})")

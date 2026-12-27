@@ -10,8 +10,10 @@ async function hmac(anahtar, metin) {
   return String(n % 1000000).padStart(6, "0");
 }
 
+// Ders notları Mete açana kadar kapalıdır. RESEND_API_KEY iletişim formu için de girildiğinden tek başına açmaya yetmez:
+// Cloudflare Pages ayarlarına DERS_NOTLARI = acik değişkeni de eklenir (site tarafı: _uretici/ayar.py).
 export function anahtar(env) {
-  if (!env.RESEND_API_KEY) return null;
+  if (env.DERS_NOTLARI !== "acik" || !env.RESEND_API_KEY) return null;
   return "ders-notlari-kod:" + env.RESEND_API_KEY;
 }
 
@@ -27,6 +29,12 @@ export async function kodDogru(env, eposta, kod) {
 
 export const json = (veri, durum = 200) =>
   new Response(JSON.stringify(veri), { status: durum, headers: { "content-type": "application/json; charset=utf-8", "cache-control": "no-store" } });
+
+// Form uçları yalnız sitenin kendi sayfalarından çağrılabilir. Tarayıcı POST isteğinde Origin'i kendisi yazar.
+export function kendiSitesi(request) {
+  const o = request.headers.get("origin");
+  try { return !!o && new URL(o).host === new URL(request.url).host; } catch { return false; }
+}
 
 export function temizle(e) { return String(e || "").trim().toLowerCase(); }
 

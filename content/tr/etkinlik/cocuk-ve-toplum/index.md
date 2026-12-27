@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
 title: "Çocuk ve Toplum: Çocuk, Politika ve Hukuk"
 seo:
   title: "Çocuk ve Toplum: Çocuk, Politika ve Hukuk (Konuşma, 2026) | {brand}"
@@ -13,7 +13,7 @@ share: false
 etkinlik: "Çocukluğun 100 Yılı Çalıştayı, TÜBİTAK 1001 projesi, Sakarya Üniversitesi (çevrimiçi)"
 tarih: "3–4 Aralık 2026"
 konu: ""
-yer: ""
+yer: "Çevrimiçi"
 belge: true
 ozgun: ""
 ---

@@ -51,7 +51,7 @@ BICIM_TR = """- Metin **Times New Roman** yazı tipiyle, **12 punto** ve **1,5**
 - Kenar boşlukları: **üst 3 cm, alt 3 cm, sol {sol}, sağ 2 cm**.
 - Üç satırı ya da 40 kelimeyi aşan doğrudan alıntılar **11 punto**, **tek satır aralığıyla**, sağdan ve soldan **1 cm** daraltılmış paragraf olarak yazılır.
 - {icindekiler}
-- Sayfa numaraları önsözden başlayarak 1, 2, 3… diye verilir; bütün bölümlerde sayfanın **altında ve ortasında** durur, yanında başka işaret bulunmaz.
+- Sayfa numaraları ön sözden başlayarak 1, 2, 3… diye verilir; bütün bölümlerde sayfanın **altında ve ortasında** durur, yanında başka işaret bulunmaz.
 - Türkçe yazımda Türk Dil Kurumu'nun **Yazım Kılavuzu** esas alınır."""
 BICIM_EN = """- **Times New Roman**, **12 pt**, **1.5** line spacing.
 - First-line indent **1.25 cm**; **6 pt before and after** each paragraph; text **justified**.
@@ -107,7 +107,7 @@ KILAVUZ = {
 Tez iki ya da üç bölümden oluşur ve şu sırayı izler:
 
 1. Dış kapak ve iç kapak
-2. Önsöz
+2. Ön söz
 3. İçindekiler
 4. Simgeler ya da kısaltmalar
 5. Giriş
@@ -185,7 +185,7 @@ def yaz(SITE, lang, t, D, kodyaz, KILIT, pencere):
         dl = "".join(f"<div><dt>{x}</dt><dd>{html.escape(y)}</dd></div>" for x, y in bilgi)
         ust = (f'<p class="ders-geri"><a href="{l["geri_u"]}">← {l["geri"]}</a></p>\n'
                f'<div class="ders-sayfa-ust"><dl class="ders-bilgi">{dl}</dl>\n'
-               f'<div class="ders-sayfa-not"><p>{l["not_metin"]}</p><button type="button" class="ders-not" data-kod="{k}" data-ad="{html.escape(ad)}">{KILIT}<span>{t["al"]}</span></button></div></div>')
+               + (f'<div class="ders-sayfa-not"><p>{l["not_metin"]}</p><button type="button" class="ders-not" data-kod="{k}" data-ad="{html.escape(ad)}">{KILIT}<span>{t["al"]}</span></button></div>' if pencere else "") + '</div>')
         govde = [ust, ""]
         if k2: govde += [f'<p class="ders-ikikod">{l["ikikod"].format(k=k, k2=k2)}</p>', ""]
         if z:
@@ -198,16 +198,16 @@ def yaz(SITE, lang, t, D, kodyaz, KILIT, pencere):
             govde += ["", f"## {l['deg']}", "", f"| | % |", "|---|---:|", f"| {l['ara']} | {ar} |", f"| {l['fin']} | {fi} |", "",
                       f"## {l['kaynak']}", ""] + [f"- {x}" for x in z["kaynak"]] + ["", f'<p class="ders-form">{l["form"]}</p>', ""]
         if k in KILAVUZ: govde += [kilavuz(k, lang), ""]
-        aciklama = (f"{kodyaz(k, k2)} {ad}: Afyon Kocatepe Üniversitesi Felsefe Bölümü'nde Mete Han Arıtürk'ün verdiği dersin izlencesi, kaynakları ve ders notları."
-                    if tr else f"{kodyaz(k, k2)} {ad}: syllabus, readings and lecture notes for the course taught by Mete Han Arıtürk at Afyon Kocatepe University.")
+        aciklama = (f"{kodyaz(k, k2)} {ad}: Afyon Kocatepe Üniversitesi Felsefe Bölümü'nde Mete Han Arıtürk'ün verdiği dersin {'izlencesi, kaynakları ve ders notları' if pencere else 'izlencesi, haftalık konuları ve kaynakları'}."
+                    if tr else f"{kodyaz(k, k2)} {ad}: {'syllabus, readings and lecture notes' if pencere else 'syllabus, weekly topics and readings'} for the course taught by Mete Han Arıtürk at Afyon Kocatepe University.")
         if k in KILAVUZ and not z:
-            aciklama = (f"{kodyaz(k, k2)} {ad}: Felsefe Bölümü yazım kılavuzu, değerlendirme ölçütleri ve ders notları." if tr
-                        else f"{kodyaz(k, k2)} {ad}: the Department of Philosophy writing guide, assessment criteria and lecture notes.")
+            aciklama = (f"{kodyaz(k, k2)} {ad}: Felsefe Bölümü {'yazım kılavuzu, değerlendirme ölçütleri ve ders notları' if pencere else 'yazım kılavuzu ve değerlendirme ölçütleri'}." if tr
+                        else f"{kodyaz(k, k2)} {ad}: the Department of Philosophy {'writing guide, assessment criteria and lecture notes' if pencere else 'writing guide and assessment criteria'}.")
         fm = ["---", f"title: {json.dumps(ad, ensure_ascii=False)}", f"seo: {{title: {json.dumps(k + ' ' + ad + ' | {brand}', ensure_ascii=False)}}}", f"description: {json.dumps(aciklama, ensure_ascii=False)}",
               f"translationKey: ders-{k.lower()}", f"url: {l['geri_u']}{k.lower()}/", "date: 2026-12-20",
               "show_date: false", "reading_time: false", "share: false", "---", ""]
         p = os.path.join(SITE, f"content/{lang}/{l['sec']}/{k.lower()}/index.md"); os.makedirs(os.path.dirname(p), exist_ok=True)
-        open(p, "w", encoding="utf-8").write("\n".join(fm + govde) + pencere(t["m"]))
+        open(p, "w", encoding="utf-8").write("\n".join(fm + govde) + (pencere(t["m"]) if pencere else ""))
     # bölüm sayfasının kendisi oluşturulmasın; alt sayfalar listelerde görünmesin
     p = os.path.join(SITE, f"content/{lang}/{l['sec']}/_index.md")
     open(p, "w", encoding="utf-8").write(f"---\ntitle: {json.dumps('Dersler' if lang == 'tr' else 'Courses')}\nkirinti: {l['geri_u']}\nbuild:\n  render: never\n  list: never\ncascade:\n  build:\n    list: local\n---\n")

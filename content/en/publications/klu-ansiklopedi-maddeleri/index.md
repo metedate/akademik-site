@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
 description: "The three entries written for the second edition of KLÜ Felsefe Ansiklopedisi (KLÜ Encyclopedia of Philosophy) deal with three stages of modern social and…"
 translationKey: yayin-klu-ansiklopedi-maddeleri
 title: "Entries in KLÜ Felsefe Ansiklopedisi: \"Aydınlanma\", \"Berlin, Isaiah\", \"Frankfurt Okulu\""
@@ -45,7 +45,10 @@ links:
 ---
 
 **ISBN:** 978-625-8393-52-1  
-[National Library of Türkiye Catalogue Record](https://kasif.mkutup.gov.tr/SonucDetay.aspx?MakId=3496230&MatTip=1639)
+[National Library of Türkiye Catalogue Record](https://kasif.mkutup.gov.tr/SonucDetay.aspx?MakId=3496230&MatTip=1639)  
+**DOI (Aydınlanma):** [10.5281/zenodo.25460905](https://doi.org/10.5281/zenodo.25460905)  
+**DOI (Berlin, Isaiah):** [10.5281/zenodo.25460907](https://doi.org/10.5281/zenodo.25460907)  
+**DOI (Frankfurt Okulu):** [10.5281/zenodo.25460909](https://doi.org/10.5281/zenodo.25460909)
 
 ## Abstract
 

@@ -172,7 +172,7 @@ for lang, t in T.items():
     out.append('<div class="cit-pies">' + pasta(t["bylang"], *sirala(LANGS[lang], DIL), tr=lang == "tr") + pasta(t["bytype"], *sirala(TYPES[lang], TUR), tr=lang == "tr", simgeler=[simge(i, TUR_RENK[i]) for i in TUR_SIRA])
                + pasta(t["bywork"], wn, [n for _, n in top] + [sum(rest)], tr=lang == "tr") + '</div>')
     for y in sorted(years, reverse=True):
-        out.append(f'\n## {y} ({t["n"](counts[y])}) {{#y{y}}}\n')
+        out.append(f'\n## {y} ({t["n"](counts[y]).title() if lang == "en" else t["n"](counts[y]).replace("atıf", "Atıf")}) {{#y{y}}}\n')
         out.append('<ul class="cit-list">')
         for apa in sorted(years[y], key=key):
             base = "/yayinlar/" if lang == "tr" else "/en/publications/"

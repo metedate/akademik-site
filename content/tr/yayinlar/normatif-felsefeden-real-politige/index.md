@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
 description: "Niccolò Machiavelli’nin ölümünün üzerinden beş yüz yıla yakın zaman geçti ama eserleri üzerine tartışma dinmedi. Bölüm bu tartışmanın iki sorusunu izler.…"
 translationKey: yayin-normatif-felsefeden-real-politige
 title: "Normatif Felsefeden Real-Politiğe: Machiavelli"
@@ -20,6 +20,7 @@ scholar:
   - ["citation_publication_date", "2020"]
   - ["citation_inbook_title", "Patikalar ve Yollar: Felsefe Araştırmaları I"]
   - ["citation_publisher", "Sentez Yayıncılık"]
+  - ["citation_isbn", "978-625-7906-09-8"]
   - ["citation_firstpage", "31"]
   - ["citation_lastpage", "57"]
   - ["citation_pdf_url", "https://metehanariturk.com/yayinlar/normatif-felsefeden-real-politige/normatif-felsefeden-real-politige.pdf"]

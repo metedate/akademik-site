@@ -1,5 +1,6 @@
+{{- /* Altyazı dosyaları aramaya kapalıdır */ -}}
 User-agent: *
-Disallow:
+Disallow: /altyazi/
 
 User-agent: TurnitinBot
 Disallow: /altyazi/

@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
 title: "Thinking Classrooms with P4C"
 seo:
   title: "Thinking Classrooms with P4C (Training, 2026) | {brand}"
@@ -13,7 +13,7 @@ share: false
 etkinlik: "In-service training seminar for preschool teachers, Afyonkarahisar Provincial Directorate of National Education"
 tarih: "23–27 November 2026"
 konu: ""
-yer: ""
+yer: "Afyonkarahisar"
 belge: false
 ozgun: "P4C ile Düşünen Sınıflar"
 ---

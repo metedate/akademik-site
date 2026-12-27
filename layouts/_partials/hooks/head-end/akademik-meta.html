@@ -1,9 +1,11 @@
 {{- /* Google Akademik künye etiketleri ve yapılandırılmış veri */ -}}
 {{- with .Params.scholar }}
+  {{- $dil := $.Site.Language.Lang }}
   {{- range . }}
-<meta name="{{ index . 0 }}" content="{{ index . 1 }}">
+{{- if eq (index . 0) "citation_language" }}{{ $dil = index . 1 }}{{ else }}
+<meta name="{{ index . 0 }}" content="{{ index . 1 }}">{{ end }}
   {{- end }}
-<meta name="citation_language" content="{{ $.Site.Language.Lang }}">
+<meta name="citation_language" content="{{ $dil }}">
 <meta name="citation_abstract_html_url" content="{{ $.Permalink }}">
 {{- end }}
 {{- /* Yayının türüne göre kayıt (Makale, Bölüm, Kitap, Tez, Dergi): alanlar _uretici/gen.py içindeki ld() işlevinden JSON olarak gelir */ -}}
@@ -38,7 +40,12 @@
     "https://profile.hcommons.org/members/metehanariturk/"
     "https://www.webofscience.com/wos/author/record/R-9282-2018"
     "https://www.scopus.com/authid/detail.uri?authorId=57194588795"
-    "https://akademik.yok.gov.tr/academician-details?authorGuidId=290DCA069405659D")
+    "https://akademik.yok.gov.tr/academician-details?authorGuidId=290DCA069405659D"
+    "https://openalex.org/authors/A5077084680"
+    "https://www.researchgate.net/profile/Mete-Han-Ariturk"
+    "https://dergipark.org.tr/tr/pub/@metehanariturk"
+    "https://search.trdizin.gov.tr/tr/yazar/detay/858741"
+    "https://www.linkedin.com/in/metehanariturk/")
 }}
 {{- with resources.Get "media/authors/me.jpg" }}{{ $person = merge $person (dict "image" (.Fill "800x800 Center jpg q88").Permalink) }}{{ end }}
 {{- $profil := dict "@context" "https://schema.org" "@type" "ProfilePage" "url" .Permalink "name" (site.Params.home_title | default site.Title) "inLanguage" .Lang "mainEntity" $person }}

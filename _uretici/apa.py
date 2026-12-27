@@ -104,7 +104,7 @@ def apa(p, lang, duzen=False):
                 f"<i>{C('İklim Krizi Üzerine Felsefi Yaklaşımlar', True)}</i> (pp. 275–291). Nobel Bilimsel Eserler.")
     raise ValueError(p["slug"])
 
-def scholar(p, has_pdf):
+def scholar(p, has_pdf, isbn=None):
     """Google Akademik için citation_* alanları: [(ad, değer), ...]"""
     title = p.get("title") or p.get("title_tr")
     out = [("citation_title", title)]
@@ -115,11 +115,13 @@ def scholar(p, has_pdf):
     if c == "makale":
         out.append(("citation_journal_title", p["venue"]))
         if p.get("volume"): out.append(("citation_volume", p["volume"]))
-        if p.get("issue"): out.append(("citation_issue", p["issue"]))
-        pg = p.get("pages", "")
+        sayi = p.get("issue") or p.get("issue_tr")
+        if sayi: out.append(("citation_issue", sayi))
+        pg = p.get("pages") or re.sub(r"\D*(\d+)$", r"\1", p.get("pages_en", ""))  # "Article 513": makale numarası
     elif c == "bolum":
         out.append(("citation_inbook_title", kitap_bas(p["book"])[0]))
         out.append(("citation_publisher", p["publisher"]))
+        if isbn: out.append(("citation_isbn", isbn))
         pg = p.get("pp", "")
     elif c == "bildiri":
         out.append(("citation_conference_title", re.sub(r" \((tam metin|full paper)\)$", "", p["venue"])))

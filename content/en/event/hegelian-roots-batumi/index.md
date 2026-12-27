@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
 title: "Hegelian Roots of Axel Honneth's Theory of Recognition"
 seo:
   title: "Hegelian Roots of Axel Honneth's Theory of Recognition (Talk, 2021) | {brand}"
@@ -13,7 +13,7 @@ share: false
 etkinlik: "Problems of Modern Philosophy, Batumi Shota Rustaveli State University (online)"
 tarih: "26 November 2021"
 konu: ""
-yer: ""
+yer: "Online"
 belge: false
 ozgun: ""
 ---

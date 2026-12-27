@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
 description: "İnsanlık çevre sorunlarını geçici ya da kalıcı görünen çözümlerle aşmaya çalışıyor ama ortak zihniyet dönüşmedikçe bu çabalar yetersiz kalıyor. Ekofeminizm…"
 translationKey: yayin-ekofeminist-teori
 title: "Ekofeminist Teori ve Ekolojik Dönüşüm: Kadın ve Doğa İlişkisi"
@@ -20,6 +20,7 @@ scholar:
   - ["citation_publication_date", "2023"]
   - ["citation_inbook_title", "İklim Krizi Üzerine Felsefi Yaklaşımlar"]
   - ["citation_publisher", "Nobel Bilimsel Eserler"]
+  - ["citation_isbn", "978-625-393-389-0"]
   - ["citation_firstpage", "189"]
   - ["citation_lastpage", "206"]
   - ["citation_pdf_url", "https://metehanariturk.com/yayinlar/ekofeminist-teori/ekofeminist-teori.pdf"]

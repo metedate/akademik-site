@@ -9,7 +9,7 @@
   <h2 id="kareler-baslik">{{ $baslik }}</h2>
   <div class="serit-sahne">
     {{ $ilk := index . 0 }}{{ $o := $ilk.Resize (printf "%dx webp q84" (math.Min $ilk.Width 1400 | int)) }}
-    <a class="serit-buyuk" href="{{ $o.RelPermalink }}" aria-label="{{ cond $tr "Fotoğrafı büyüt" "Enlarge photo" }}"><img src="{{ $o.RelPermalink }}" alt="{{ $.Title }}, {{ $ad }} 1"></a>
+    <a class="serit-buyuk" href="{{ $o.RelPermalink }}" aria-label="{{ cond $tr "Fotoğrafı büyüt" "Enlarge photo" }}"><img src="{{ $o.RelPermalink }}" width="{{ $o.Width }}" height="{{ $o.Height }}" alt="{{ $.Title }}, {{ $ad }} 1"></a>
     {{ if gt $n 1 }}<button type="button" class="kapak-ok kapak-geri serit-geri" aria-label="{{ cond $tr "Önceki fotoğraf" "Previous photo" }}">‹</button>
     <button type="button" class="kapak-ok kapak-ileri serit-ileri" aria-label="{{ cond $tr "Sonraki fotoğraf" "Next photo" }}">›</button>{{ end }}
   </div>

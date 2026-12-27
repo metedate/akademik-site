@@ -1,7 +1,8 @@
 # KVKK aydınlatma metni (TR: /kvkk/, EN: /en/privacy/). iletisim.py çağırır.
 # Formların topladığı bilgi, gönderim hizmeti ya da çerezler değişirse bu metin de güncellenmeli
 # (functions/api/mesaj.js, functions/api/kod.js, functions/index.js).
-import os
+import os, re
+from ayar import NOTLAR_ACIK
 TR = """---
 show_date: false
 reading_time: false
@@ -34,7 +35,7 @@ Notlar yalnız AKÜ öğrencilerine açık olduğu için okul e-posta adresinizi
 
 ### Site Ziyareti
 
-Site Cloudflare üzerinden yayımlanır. Cloudflare, sayfaları size ulaştırmak ve siteyi korumak için IP adresinizi işler. Ziyaret sayılarını çerez kullanmayan Cloudflare Web Analytics ile ölçüyorum. Yazı tipleri Google'dan, İletişim sayfasındaki harita Google Haritalar'dan yüklenir. Bu sırada IP adresiniz Google'a ulaşır ve harita kendi çerezlerini kullanabilir.
+Site Cloudflare üzerinden yayımlanır. Cloudflare, sayfaları size ulaştırmak ve siteyi korumak için IP adresinizi işler. Ziyaret sayılarını çerez kullanmayan Cloudflare Web Analytics ile ölçüyorum. Yazı tipleri sitenin kendi sunucusundan gelir. İletişim sayfasındaki harita Google Haritalar'dan yüklenir. O sayfayı açtığınızda IP adresiniz Google'a ulaşır ve harita kendi çerezlerini kullanabilir.
 
 ### Çerezler
 
@@ -61,7 +62,7 @@ KVKK'nın 11. maddesine göre şu haklara sahipsiniz:
 
 Başvurunuzu [iletişim formundan](/iletisim/) ya da yukarıdaki adrese yazarak yapabilirsiniz. En geç otuz gün içinde ücretsiz olarak yanıtlarım. Yanıtımı yeterli bulmazsanız Kişisel Verileri Koruma Kurulu'na şikâyette bulunabilirsiniz.
 
-Son güncelleme: 22 Aralık 2026
+Son güncelleme: 27 Aralık 2026
 """
 EN = """---
 show_date: false
@@ -95,7 +96,7 @@ The notes are open to AKÜ students only, so I ask for your university e-mail ad
 
 ### Visiting the Site
 
-The site is published through Cloudflare, which processes your IP address in order to deliver the pages and protect the site. I count visits with Cloudflare Web Analytics, which does not use cookies. Fonts are loaded from Google, and the map on the Contact page is loaded from Google Maps. Google receives your IP address when this happens, and the map may use its own cookies.
+The site is published through Cloudflare, which processes your IP address in order to deliver the pages and protect the site. I count visits with Cloudflare Web Analytics, which does not use cookies. Fonts are served from the site itself. The map on the Contact page is loaded from Google Maps. When you open that page, Google receives your IP address and the map may use its own cookies.
 
 ### Cookies
 
@@ -122,9 +123,17 @@ Article 11 of the KVKK gives you the right:
 
 You can apply through the [contact form](/en/contact/) or by writing to the address above. I will reply free of charge within thirty days at the latest. If you are not satisfied with my reply, you may file a complaint with the Turkish Personal Data Protection Board (Kişisel Verileri Koruma Kurulu).
 
-Last updated: 22 December 2026
+Last updated: 27 December 2026
 """
+def notsuz(s):
+    """Ders notları kapalıyken metinden o bölümü ve onu anan sözleri çıkarır."""
+    for a, b in ((r"### (Ders Notları|Lecture Notes)\n\n.*?\n\n(?=### )", ""), (r"yanıtlamak, ders notlarını yalnız öğrencilere açmak ve", "yanıtlamak ve"),
+                 (r"Form mesajları ve doğrulama kodları Resend adlı", "Form mesajları Resend adlı"), (r"answer your message, to open the lecture notes to students only, and to publish", "answer your message and to publish"),
+                 (r"Messages from the form and verification codes are sent", "Messages from the form are sent")):
+        s = re.sub(a, b, s, flags=re.S)
+    assert not re.search("ders not|lecture note|doğrulama kod|verification code", s, re.I)
+    return s
 def yaz(site):
     for rel, s in (("tr/kvkk", TR), ("en/privacy", EN)):
         d = os.path.join(site, "content", rel); os.makedirs(d, exist_ok=True)
-        open(os.path.join(d, "index.md"), "w", encoding="utf-8").write(s)
+        open(os.path.join(d, "index.md"), "w", encoding="utf-8").write(s if NOTLAR_ACIK else notsuz(s))

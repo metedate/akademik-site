@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
 seo: {"title": "Publications and Academic Work | {brand}"}
 description: "Academic work of Mete Han Arıtürk: articles, book chapters, conference papers, talks, editorial work, translations, peer review, supervised theses, service and theses."
 translationKey: yayinlar
@@ -94,7 +94,7 @@ sections:
         - *Gaziantep University Journal of Social Sciences* (2023–2026; 4 reviews; DOAJ, MLA)
         - *Human Arenas (Springer Nature)* (2026; 1 review; ESCI, Scopus)
         - *Humanities and Social Sciences Communications (Springer Nature)* (2026; 1 review; SSCI, AHCI, Scopus)
-        - *KaraM* (2025; 1 review; TR Dizin)
+        - *Karadeniz Araştırmaları* (2025; 1 review; TR Dizin)
         - *Kaygı. Bursa Uludağ University Journal of Philosophy* (2023–2024; 2 reviews; TR Dizin, The Philosopher's Index)
         - *Kilikya Journal of Philosophy* (2024; 1 review; TR Dizin, The Philosopher's Index)
         - *Nişantaşı University Journal of Social Sciences* (2024; 1 review; TR Dizin)
@@ -112,8 +112,8 @@ sections:
       title: "Supervised Theses"
       text: |-
         - <span class="cit-tur" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></svg></span>Ceren Boyacı, *Dijitalleşme Ekseninde Ebeveynlik Stilleri ve Çocuğun Kimlik Gelişimi Üzerine Bir İnceleme* [An Inquiry into Parenting Styles and Children's Identity Development in the Context of Digitalisation]. MA thesis, Afyon Kocatepe University, Institute of Social Sciences, Sociology (2026).
-        - <span class="cit-tur" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></svg></span>Yücel Emre Er, *Merleau-Ponty'nin Felsefesinde Diyalektik İnsan ve Diyalektik Doğa: İnsan-Doğa İlişkisi* [Dialectical Human and Dialectical Nature in Merleau-Ponty's Philosophy: The Human–Nature Relation]. MA thesis, Afyon Kocatepe University, Institute of Social Sciences, Philosophy (in progress).
-        - <span class="cit-tur" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></svg></span>Betül Zehra Akkoç, *Çocukluk Felsefesi Çerçevesinde Bilişsel Gelişim ve Dil İlişkisi: Matthews ve Piaget'nin Perspektifleriyle Bir Analiz* [Cognitive Development and Language in the Philosophy of Childhood: An Analysis through Matthews and Piaget]. MA thesis, Afyon Kocatepe University, Institute of Social Sciences, Philosophy (in progress).
+        - <span class="cit-tur" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></svg></span>Betül Zehra Akkoç, *Çocukluk Felsefesi Çerçevesinde Bilişsel Gelişim ve Dil İlişkisi: Matthews ve Piaget'nin Perspektifleriyle Bir Analiz* [Cognitive Development and Language in the Philosophy of Childhood: An Analysis through Matthews and Piaget]. MA thesis, Afyon Kocatepe University, Institute of Social Sciences, Philosophy (In Progress).
+        - <span class="cit-tur" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></svg></span>Yücel Emre Er, *Merleau-Ponty'nin Felsefesinde Diyalektik İnsan ve Diyalektik Doğa: İnsan-Doğa İlişkisi* [Dialectical Human and Dialectical Nature in Merleau-Ponty's Philosophy: The Human–Nature Relation]. MA thesis, Afyon Kocatepe University, Institute of Social Sciences, Philosophy (In Progress).
       say: 3
     design:
       columns: '2'

@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
 title: "P4C ile Düşünen Sınıflar"
 seo:
   title: "P4C ile Düşünen Sınıflar (Eğitim, 2026) | {brand}"
@@ -13,7 +13,7 @@ share: false
 etkinlik: "Okul öncesi öğretmenlerine hizmet içi eğitim semineri, Afyonkarahisar İl Millî Eğitim Müdürlüğü"
 tarih: "23–27 Kasım 2026"
 konu: ""
-yer: ""
+yer: "Afyonkarahisar"
 belge: false
 ozgun: ""
 ---

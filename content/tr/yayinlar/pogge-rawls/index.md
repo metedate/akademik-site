@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
 description: "John Rawls’un öğrencisi Thomas Pogge, hocasının adalet kuramını küresel ölçekte yeniden düşünen filozoflardan biridir. Bölüm önce Rawls’un kuramını Bir…"
 translationKey: yayin-pogge-rawls
 title: "Pogge'nin Rawls'u: Adaletin İzinde"
@@ -22,6 +22,7 @@ scholar:
   - ["citation_publication_date", "2023"]
   - ["citation_inbook_title", "Filozofların Filozofları"]
   - ["citation_publisher", "Pinhan Yayıncılık"]
+  - ["citation_isbn", "978-625-8393-54-5"]
   - ["citation_firstpage", "295"]
   - ["citation_lastpage", "313"]
   - ["citation_pdf_url", "https://metehanariturk.com/yayinlar/pogge-rawls/pogge-rawls.pdf"]

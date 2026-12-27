@@ -1,11 +1,12 @@
 // İletişim formu: ziyaretçi mesajını Resend ile Mete'nin AKÜ adresine iletir.
-import { json } from "../_lib/kod.js";
+import { json, kendiSitesi } from "../_lib/kod.js";
 
 const EPOSTA = /^[^\s@<>"]{1,64}@[^\s@<>"]+\.[a-z]{2,}$/i;
 const kirp = (s, n) => String(s || "").replace(/\r/g, "").trim().slice(0, n);
 
 export async function onRequestPost({ request, env }) {
   if (!env.RESEND_API_KEY) return json({ hata: "kapali" }, 503);
+  if (!kendiSitesi(request)) return json({ hata: "istek" }, 403);
   let v; try { v = await request.json(); } catch { return json({ hata: "istek" }, 400); }
   // Bot tuzakları: gizli alan dolu ya da form çok hızlı gönderilmiş
   if (v.web || !(Number(v.sure) > 3000)) return json({ tamam: true });

@@ -16,7 +16,7 @@ HAKEM = [
  ("Gaziantep Üniversitesi Sosyal Bilimler Dergisi", "Gaziantep University Journal of Social Sciences", "2023–2026", 4, "DOAJ, MLA"),
  ("Human Arenas (Springer Nature)", "Human Arenas (Springer Nature)", "2026", 1, "ESCI, Scopus"),
  ("Humanities and Social Sciences Communications (Springer Nature)", "Humanities and Social Sciences Communications (Springer Nature)", "2026", 1, "SSCI, AHCI, Scopus"),
- ("KaraM", "KaraM", "2025", 1, "TR Dizin"),
+ ("Karadeniz Araştırmaları", "Karadeniz Araştırmaları", "2025", 1, "TR Dizin"),
  ("Kaygı. Bursa Uludağ Üniversitesi Fen-Edebiyat Fakültesi Felsefe Dergisi", "Kaygı. Bursa Uludağ University Journal of Philosophy", "2023–2024", 2, "TR Dizin, The Philosopher's Index"),
  ("Kilikya Felsefe Dergisi", "Kilikya Journal of Philosophy", "2024", 1, "TR Dizin, The Philosopher's Index"),
  ("Nişantaşı Üniversitesi Sosyal Bilimler Dergisi", "Nişantaşı University Journal of Social Sciences", "2024", 1, "TR Dizin"),
@@ -30,13 +30,13 @@ HAKEM = [
 YONETILEN = {
  "tr": [
   "Ceren Boyacı, *Dijitalleşme Ekseninde Ebeveynlik Stilleri ve Çocuğun Kimlik Gelişimi Üzerine Bir İnceleme*. Yüksek lisans tezi, Afyon Kocatepe Üniversitesi Sosyal Bilimler Enstitüsü, Sosyoloji (2026).",
-  "Yücel Emre Er, *Merleau-Ponty'nin Felsefesinde Diyalektik İnsan ve Diyalektik Doğa: İnsan-Doğa İlişkisi*. Yüksek lisans tezi, Afyon Kocatepe Üniversitesi Sosyal Bilimler Enstitüsü, Felsefe (sürüyor).",
-  "Betül Zehra Akkoç, *Çocukluk Felsefesi Çerçevesinde Bilişsel Gelişim ve Dil İlişkisi: Matthews ve Piaget'nin Perspektifleriyle Bir Analiz*. Yüksek lisans tezi, Afyon Kocatepe Üniversitesi Sosyal Bilimler Enstitüsü, Felsefe (sürüyor).",
+  "Betül Zehra Akkoç, *Çocukluk Felsefesi Çerçevesinde Bilişsel Gelişim ve Dil İlişkisi: Matthews ve Piaget'nin Perspektifleriyle Bir Analiz*. Yüksek lisans tezi, Afyon Kocatepe Üniversitesi Sosyal Bilimler Enstitüsü, Felsefe (Sürüyor).",
+  "Yücel Emre Er, *Merleau-Ponty'nin Felsefesinde Diyalektik İnsan ve Diyalektik Doğa: İnsan-Doğa İlişkisi*. Yüksek lisans tezi, Afyon Kocatepe Üniversitesi Sosyal Bilimler Enstitüsü, Felsefe (Sürüyor).",
  ],
  "en": [
   "Ceren Boyacı, *Dijitalleşme Ekseninde Ebeveynlik Stilleri ve Çocuğun Kimlik Gelişimi Üzerine Bir İnceleme* [An Inquiry into Parenting Styles and Children's Identity Development in the Context of Digitalisation]. MA thesis, Afyon Kocatepe University, Institute of Social Sciences, Sociology (2026).",
-  "Yücel Emre Er, *Merleau-Ponty'nin Felsefesinde Diyalektik İnsan ve Diyalektik Doğa: İnsan-Doğa İlişkisi* [Dialectical Human and Dialectical Nature in Merleau-Ponty's Philosophy: The Human–Nature Relation]. MA thesis, Afyon Kocatepe University, Institute of Social Sciences, Philosophy (in progress).",
-  "Betül Zehra Akkoç, *Çocukluk Felsefesi Çerçevesinde Bilişsel Gelişim ve Dil İlişkisi: Matthews ve Piaget'nin Perspektifleriyle Bir Analiz* [Cognitive Development and Language in the Philosophy of Childhood: An Analysis through Matthews and Piaget]. MA thesis, Afyon Kocatepe University, Institute of Social Sciences, Philosophy (in progress).",
+  "Betül Zehra Akkoç, *Çocukluk Felsefesi Çerçevesinde Bilişsel Gelişim ve Dil İlişkisi: Matthews ve Piaget'nin Perspektifleriyle Bir Analiz* [Cognitive Development and Language in the Philosophy of Childhood: An Analysis through Matthews and Piaget]. MA thesis, Afyon Kocatepe University, Institute of Social Sciences, Philosophy (In Progress).",
+  "Yücel Emre Er, *Merleau-Ponty'nin Felsefesinde Diyalektik İnsan ve Diyalektik Doğa: İnsan-Doğa İlişkisi* [Dialectical Human and Dialectical Nature in Merleau-Ponty's Philosophy: The Human–Nature Relation]. MA thesis, Afyon Kocatepe University, Institute of Social Sciences, Philosophy (In Progress).",
  ],
 }
 

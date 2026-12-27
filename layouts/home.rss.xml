@@ -1,0 +1,22 @@
+{{- /* RSS: yalnız yayınlar, etkinlikler, videolar ve Ayraç yazıları, yeniden eskiye en çok 40 kayıt. Metnin tamamı değil açıklaması verilir */ -}}
+{{- $s := where site.RegularPages "Section" "in" (slice "yayinlar" "publications" "etkinlik" "event" "ayrac" "bookmark" "video") -}}
+{{- $s = where $s "Date" "le" now -}}
+{{- printf "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\"?>" | safeHTML }}
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Mete Han Arıtürk</title>
+    <link>{{ .Permalink }}</link>
+    {{ with .OutputFormats.Get "RSS" }}{{ printf "<atom:link href=%q rel=\"self\" type=%q />" .Permalink .MediaType | safeHTML }}{{ end }}
+    <description>{{ if eq .Lang "tr" }}Yayınlar, konuşmalar, videolar ve Ayraç yazıları{{ else }}Publications, talks, videos and Bookmark notes{{ end }}</description>
+    <language>{{ .Lang }}</language>
+    {{- range first 40 $s.ByDate.Reverse }}
+    <item>
+      <title>{{ .Title }}</title>
+      <link>{{ .Permalink }}</link>
+      <pubDate>{{ .Date.Format "Mon, 02 Jan 2006 15:04:05 -0700" | safeHTML }}</pubDate>
+      <guid>{{ .Permalink }}</guid>
+      <description>{{ .Description | plainify }}</description>
+    </item>
+    {{- end }}
+  </channel>
+</rss>

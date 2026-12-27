@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
 seo: {"title": "Yayınlar ve Akademik Faaliyetler | {brand}"}
 description: "Mete Han Arıtürk'ün akademik faaliyetleri: makaleler, kitap çalışmaları, bildiriler, konuşmalar, editörlük, çeviriler, hakemlikler, yönetilen tezler, görevler ve tezler."
 translationKey: yayinlar
@@ -94,7 +94,7 @@ sections:
         - *Gaziantep Üniversitesi Sosyal Bilimler Dergisi* (2023–2026; 4 değerlendirme; DOAJ, MLA)
         - *Human Arenas (Springer Nature)* (2026; 1 değerlendirme; ESCI, Scopus)
         - *Humanities and Social Sciences Communications (Springer Nature)* (2026; 1 değerlendirme; SSCI, AHCI, Scopus)
-        - *KaraM* (2025; 1 değerlendirme; TR Dizin)
+        - *Karadeniz Araştırmaları* (2025; 1 değerlendirme; TR Dizin)
         - *Kaygı. Bursa Uludağ Üniversitesi Fen-Edebiyat Fakültesi Felsefe Dergisi* (2023–2024; 2 değerlendirme; TR Dizin, The Philosopher's Index)
         - *Kilikya Felsefe Dergisi* (2024; 1 değerlendirme; TR Dizin, The Philosopher's Index)
         - *Nişantaşı Üniversitesi Sosyal Bilimler Dergisi* (2024; 1 değerlendirme; TR Dizin)
@@ -112,8 +112,8 @@ sections:
       title: "Yönetilen Tezler"
       text: |-
         - <span class="cit-tur" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></svg></span>Ceren Boyacı, *Dijitalleşme Ekseninde Ebeveynlik Stilleri ve Çocuğun Kimlik Gelişimi Üzerine Bir İnceleme*. Yüksek lisans tezi, Afyon Kocatepe Üniversitesi Sosyal Bilimler Enstitüsü, Sosyoloji (2026).
-        - <span class="cit-tur" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></svg></span>Yücel Emre Er, *Merleau-Ponty'nin Felsefesinde Diyalektik İnsan ve Diyalektik Doğa: İnsan-Doğa İlişkisi*. Yüksek lisans tezi, Afyon Kocatepe Üniversitesi Sosyal Bilimler Enstitüsü, Felsefe (sürüyor).
-        - <span class="cit-tur" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></svg></span>Betül Zehra Akkoç, *Çocukluk Felsefesi Çerçevesinde Bilişsel Gelişim ve Dil İlişkisi: Matthews ve Piaget'nin Perspektifleriyle Bir Analiz*. Yüksek lisans tezi, Afyon Kocatepe Üniversitesi Sosyal Bilimler Enstitüsü, Felsefe (sürüyor).
+        - <span class="cit-tur" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></svg></span>Betül Zehra Akkoç, *Çocukluk Felsefesi Çerçevesinde Bilişsel Gelişim ve Dil İlişkisi: Matthews ve Piaget'nin Perspektifleriyle Bir Analiz*. Yüksek lisans tezi, Afyon Kocatepe Üniversitesi Sosyal Bilimler Enstitüsü, Felsefe (Sürüyor).
+        - <span class="cit-tur" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></svg></span>Yücel Emre Er, *Merleau-Ponty'nin Felsefesinde Diyalektik İnsan ve Diyalektik Doğa: İnsan-Doğa İlişkisi*. Yüksek lisans tezi, Afyon Kocatepe Üniversitesi Sosyal Bilimler Enstitüsü, Felsefe (Sürüyor).
       say: 3
     design:
       columns: '2'

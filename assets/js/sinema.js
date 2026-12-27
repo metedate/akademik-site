@@ -449,14 +449,15 @@
     };
     img.src = options.shift();
   }
-  function tile(f) {
+  function tile(f, i) {
     const b = document.createElement('button');
     b.className = 'film';
     b.dataset.id = f.id;
     b.setAttribute('aria-haspopup', 'dialog');
     const frame = span('', 'pic'),
       img = document.createElement('img');
-    img.loading = 'lazy';
+    // İlk sıradaki afişler hemen iner, ötekiler kaydırdıkça
+    img.loading = !grid.children.length && i < 5 ? 'eager' : 'lazy';
     img.decoding = 'async';
     frame.append(img);
     picture(img, f);

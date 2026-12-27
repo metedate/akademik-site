@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
 description: "KLÜ Felsefe Ansiklopedisi’nin ikinci baskısı için yazılan üç madde, modern toplum ve siyaset düşüncesinin üç durağını anlatır. “Aydınlanma” maddesi Kant’ın…"
 translationKey: yayin-klu-ansiklopedi-maddeleri
 title: "KLÜ Felsefe Ansiklopedisi Maddeleri: \"Aydınlanma\", \"Berlin, Isaiah\", \"Frankfurt Okulu\""
@@ -20,6 +20,7 @@ scholar:
   - ["citation_publication_date", "2026"]
   - ["citation_inbook_title", "KLÜ Felsefe Ansiklopedisi"]
   - ["citation_publisher", "Pinhan Yayıncılık"]
+  - ["citation_isbn", "978-625-8393-52-1"]
   - ["citation_pdf_url", "https://metehanariturk.com/yayinlar/klu-ansiklopedi-maddeleri/klu-ansiklopedi-maddeleri.pdf"]
 ld: "{\"@context\": \"https://schema.org\", \"@type\": \"Chapter\", \"name\": \"KLÜ Felsefe Ansiklopedisi Maddeleri: \\\"Aydınlanma\\\", \\\"Berlin, Isaiah\\\", \\\"Frankfurt Okulu\\\"\", \"headline\": \"KLÜ Felsefe Ansiklopedisi Maddeleri: \\\"Aydınlanma\\\", \\\"Berlin, Isaiah\\\", \\\"Frankfurt Okulu\\\"\", \"datePublished\": \"2026\", \"inLanguage\": \"tr\", \"author\": [{\"@type\": \"Person\", \"@id\": \"https://metehanariturk.com/#mete\", \"name\": \"Mete Han Arıtürk\", \"url\": \"https://metehanariturk.com/\"}], \"isPartOf\": {\"@type\": \"Book\", \"name\": \"KLÜ Felsefe Ansiklopedisi\", \"isbn\": \"978-625-8393-52-1\", \"editor\": [{\"@type\": \"Person\", \"name\": \"G. Murteza\"}, {\"@type\": \"Person\", \"name\": \"E. Yolsal Murteza\"}], \"publisher\": {\"@type\": \"Organization\", \"name\": \"Pinhan Yayıncılık\"}}}"
 links:
@@ -52,7 +53,10 @@ links:
 ---
 
 **ISBN:** 978-625-8393-52-1  
-[Millî Kütüphane Kataloğundaki Kaydı](https://kasif.mkutup.gov.tr/SonucDetay.aspx?MakId=3496230&MatTip=1639)
+[Millî Kütüphane Kataloğundaki Kaydı](https://kasif.mkutup.gov.tr/SonucDetay.aspx?MakId=3496230&MatTip=1639)  
+**DOI (Aydınlanma):** [10.5281/zenodo.25460905](https://doi.org/10.5281/zenodo.25460905)  
+**DOI (Berlin, Isaiah):** [10.5281/zenodo.25460907](https://doi.org/10.5281/zenodo.25460907)  
+**DOI (Frankfurt Okulu):** [10.5281/zenodo.25460909](https://doi.org/10.5281/zenodo.25460909)
 
 ## Özet
 

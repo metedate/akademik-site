@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
 title: "Child and Society: The Child, Politics and Law"
 seo:
   title: "Child and Society: The Child, Politics and Law (Talk, 2026) | {brand}"
@@ -13,7 +13,7 @@ share: false
 etkinlik: "Workshop on 100 Years of Childhood, TÜBİTAK 1001 project, Sakarya University (online)"
 tarih: "3–4 December 2026"
 konu: ""
-yer: ""
+yer: "Online"
 belge: true
 ozgun: "Çocuk ve Toplum: Çocuk, Politika ve Hukuk"
 ---

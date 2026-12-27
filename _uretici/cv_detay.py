@@ -76,7 +76,7 @@ S = {
  ]),
  "en": dict(baslik="Detailed CV", pdf="Download the CV (PDF)", dosya="Mete_Han_Ariturk_CV.pdf", bolumler=[
   ("Academic Positions", [
-    "Associate Professor, Afyon Kocatepe University, Faculty of Science and Letters, Department of Philosophy (2026–Günümüz)",
+    "Associate Professor, Afyon Kocatepe University, Faculty of Science and Letters, Department of Philosophy (2026–Present)",
     "Assistant Professor, Afyon Kocatepe University, Faculty of Science and Letters, Department of Philosophy (2024–2026)",
     "Assistant Professor, Dokuz Eylül University, Faculty of Letters, Department of Philosophy (2022–2024)",
     "Research Assistant, Dokuz Eylül University, Faculty of Letters, Department of Philosophy (2012–2022)"]),
@@ -150,7 +150,7 @@ EGITIM = {
     "Yüksek Lisans, Felsefe, Dokuz Eylül Üniversitesi (2012–2015). Tez: *Siyaset, Erdem ve Özgürlük İlişkisi Bağlamında Niccolò Machiavelli*. Danışman: Doç. Dr. Kurtul Gülenç",
     "Lisans, Felsefe, Ankara Üniversitesi (2008–2012). Bitirme tezi: *Machiavelli, Locke, Hobbes ve Rousseau'nun Devlet ve Toplum Anlayışları Üzerine Karşılaştırmalı Bir İnceleme*. Danışman: Doç. Dr. Eyüp Ali Kılıçaslan",
     "İkinci Lisans, Çocuk Gelişimi, İstanbul Üniversitesi (2018–2022)",
-    "Lisans, Ekonomi, Orta Doğu Teknik Üniversitesi (2005–2008, Tamamlanmadı)",
+    "Lisans, İktisat, Orta Doğu Teknik Üniversitesi (2005–2008, Tamamlanmadı)",
     "Ortaokul ve Lise, Orhan Dengiz Anadolu Lisesi (1997–2004)"]),
  "en": ("Education", [
     "PhD in Philosophy, Dokuz Eylül University (2015–2022). Dissertation: *Normative and Methodological Quest in the Critical Theory: Axel Honneth and the Debates on Recognition*. Advisor: Prof. Dr. Kubilay Aysevener",

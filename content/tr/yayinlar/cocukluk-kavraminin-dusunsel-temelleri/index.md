@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
 description: "Çocuk her çağda vardı ama çocukluktan ne anlaşıldığı çağdan çağa değişti. Üniversite öğrencileri için yazılan bu ders kitabı bölümü, çocukluk kavramının…"
 translationKey: yayin-cocukluk-kavraminin-dusunsel-temelleri
 title: "Çocukluk Kavramının Düşünsel Temelleri"
@@ -20,6 +20,7 @@ scholar:
   - ["citation_publication_date", "2020"]
   - ["citation_inbook_title", "Çocukluk Sosyolojisi"]
   - ["citation_publisher", "Anadolu Üniversitesi Yayınları"]
+  - ["citation_isbn", "978-975-06-4124-4"]
   - ["citation_firstpage", "80"]
   - ["citation_lastpage", "101"]
   - ["citation_pdf_url", "https://metehanariturk.com/yayinlar/cocukluk-kavraminin-dusunsel-temelleri/cocukluk-kavraminin-dusunsel-temelleri.pdf"]

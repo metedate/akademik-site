@@ -89,6 +89,9 @@
   {{/* !CACHED! All analytics and verification code is at site level */}}
   {{ partialCached "blox-analytics/index" . }}
 
+  {{/* Koyu görünümde de açık renkle yazdırılır: yazdırma boyunca koyu görünüm kapanır */}}
+  <script>(function(k){var r=document.documentElement,v=false;addEventListener('beforeprint',function(){v=r.classList.contains(k);r.classList.remove(k);});addEventListener('afterprint',function(){if(v)r.classList.add(k);});})('dark');</script>
+
   {{/* RSS Feed */}}
   {{ $branding := partialCached "functions/get_branding" . "branding" }}
   {{ with .OutputFormats.Get "RSS" }}

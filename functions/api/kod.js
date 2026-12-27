@@ -1,4 +1,4 @@
-import { izinli, anahtar, kodUret, json, temizle } from "../_lib/kod.js";
+import { kendiSitesi, izinli, anahtar, kodUret, json, temizle } from "../_lib/kod.js";
 
 const METIN = {
   tr: { konu: "Ders notları için doğrulama kodu",
@@ -9,6 +9,7 @@ const METIN = {
 
 export async function onRequestPost({ request, env }) {
   if (!anahtar(env)) return json({ hata: "kapali" }, 503);
+  if (!kendiSitesi(request)) return json({ hata: "istek" }, 403);
   let veri; try { veri = await request.json(); } catch { return json({ hata: "istek" }, 400); }
   const eposta = temizle(veri.eposta);
   const dil = veri.dil === "en" ? "en" : "tr";

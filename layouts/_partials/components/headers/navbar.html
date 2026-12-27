@@ -11,7 +11,9 @@
       <!-- Brand -->
       {{/* MHA logosu: ana sayfaya döner. viewBox, amblemin çevresindeki boşluğu atar */}}
       <a class="navbar-brand ust-logo" href="{{ site.Home.RelPermalink }}" title="{{ $navbar_title }}" aria-label="{{ $navbar_title }}, {{ if $tr }}Ana Sayfa{{ else }}Home{{ end }}">
-        {{ (resources.Get "media/icons/custom/mha.svg").Content | replaceRE `viewBox="[^"]*"` `viewBox="51 37 845 588" aria-hidden="true"` | safeHTML }}
+        {{/* Çizim ayrı dosyadadır (26 KB), her sayfada yeniden inmez */}}
+        {{- $logo_svg := (resources.Get "media/icons/custom/mha.svg").Content | replaceRE `<svg [^>]*>` `<svg xmlns="http://www.w3.org/2000/svg"><g id="mha" fill="currentColor" stroke="currentColor" stroke-width="14" stroke-linejoin="round">` | replaceRE `</svg>` `</g></svg>` | resources.FromString "media/mha-logo.svg" | fingerprint }}
+        <svg viewBox="51 37 845 588" aria-hidden="true"><use href="{{ $logo_svg.RelPermalink }}#mha"/></svg>
       </a>
     </div>
     <!-- Mobile menu -->
@@ -144,10 +146,12 @@
       {{ end }}
 
       {{ $show_translations := site.Params.hugoblox.header.language_switcher | default true }}
-      {{ if .IsTranslated | and $show_translations }}
+      {{/* Bulunamayan sayfanın karşılığı yoktur, dil düğmesi öteki dilin ana sayfasına gider */}}
+      {{ $dil_sayfa := cond (eq .Kind "404") site.Home . }}
+      {{ if $dil_sayfa.IsTranslated | and $show_translations }}
       <div class="ust-dil pl-1 mr-5 text-[var(--hb-color-header-fg)] hover:text-primary-500
             [&.active]:font-bold [&.active]:text-primary-500">
-        {{- partial "components/language-chooser.html" (dict "page" .) -}}
+        {{- partial "components/language-chooser.html" (dict "page" $dil_sayfa) -}}
       </div>
       {{ end }}
 
