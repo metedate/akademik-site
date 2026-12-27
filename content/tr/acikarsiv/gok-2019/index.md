@@ -1,5 +1,6 @@
 ---
 lastmod: 2026-12-27
+etiketler: [{"ad": "Feminizm ve Kadın", "url": "/etiket/feminizm/"}]
 title: "Patriyarkal Tarihin Egzotik Kadınları Amazonlar"
 type: "arsiv"
 translationKey: "acikarsiv-gok-2019"

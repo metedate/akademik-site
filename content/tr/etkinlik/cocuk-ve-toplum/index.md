@@ -1,5 +1,6 @@
 ---
 lastmod: 2026-12-27
+etiketler: [{"ad": "Toplum ve Siyaset Felsefesi", "url": "/etiket/toplum-ve-siyaset-felsefesi/"}, {"ad": "Çocukluk Felsefesi", "url": "/etiket/cocukluk-felsefesi/"}]
 title: "Çocuk ve Toplum: Çocuk, Politika ve Hukuk"
 seo:
   title: "Çocuk ve Toplum: Çocuk, Politika ve Hukuk (Konuşma, 2026) | {brand}"

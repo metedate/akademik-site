@@ -1,5 +1,6 @@
 ---
 lastmod: 2026-12-27
+etiketler: [{"ad": "Feminizm ve Kadın", "url": "/etiket/feminizm/"}]
 title: "Kadın Dayanışmasının Trans-Yaşlı Kadınlar Üzerinden Fenomenolojik Bir İncelemesi: Ankara Örneği"
 type: "arsiv"
 translationKey: "acikarsiv-aktan-2022"

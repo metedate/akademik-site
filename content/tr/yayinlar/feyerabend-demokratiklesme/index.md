@@ -1,7 +1,8 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
 description: "II. Dünya Savaşı sonrası Avusturya’sında ampirizm ve bilimsel yöntem üzerine yazmaya başlayan Feyerabend, önceleri mantıksal pozitivizmle uyum gösterse de…"
 translationKey: yayin-feyerabend-demokratiklesme
+etiketler: [{"ad": "Paul Feyerabend", "url": "/etiket/paul-feyerabend/"}, {"ad": "Bilim Felsefesi", "url": "/etiket/bilim-felsefesi/"}, {"ad": "Demokrasi", "url": "/etiket/demokrasi/"}, {"ad": "Paradigma ve Eşölçülemezlik", "url": "/etiket/paradigma-ve-esolculemezlik/"}, {"ad": "Çoğulculuk", "url": "/etiket/cogulculuk/"}]
 title: "Bilimsel Çoğulculuğun Politik Yansımaları: Feyerabend'in Bilim Anlayışında Araştırmanın Demokratikleşmesi"
 authors:
   - "Mehmet Büyüktuncay"
@@ -15,7 +16,10 @@ publication:
 tags:
   - "Makale"
 featured: false
+dil: tr
 apa: "Büyüktuncay, M., & Arıtürk, M. H. (2024). Bilimsel çoğulculuğun politik yansımaları: Feyerabend'in bilim anlayışında araştırmanın demokratikleşmesi. <i>Kilikya Felsefe Dergisi</i>, (2), 215–240."
+bib: "@article{buyuktuncay2024feyerabenddemokratiklesme,\n  author = {Büyüktuncay, Mehmet and Arıtürk, Mete Han},\n  title = {{Bilimsel Çoğulculuğun Politik Yansımaları: Feyerabend'in Bilim Anlayışında Araştırmanın Demokratikleşmesi}},\n  journal = {Kilikya Felsefe Dergisi},\n  year = {2024},\n  number = {2},\n  pages = {215--240},\n  url = {https://metehanariturk.com/yayinlar/feyerabend-demokratiklesme/},\n  language = {Turkish}\n}"
+ris: "TY  - JOUR\nAU  - Büyüktuncay, Mehmet\nAU  - Arıtürk, Mete Han\nPY  - 2024\nTI  - Bilimsel Çoğulculuğun Politik Yansımaları: Feyerabend'in Bilim Anlayışında Araştırmanın Demokratikleşmesi\nT2  - Kilikya Felsefe Dergisi\nIS  - 2\nSP  - 215\nEP  - 240\nUR  - https://metehanariturk.com/yayinlar/feyerabend-demokratiklesme/\nLA  - tr\nER  - "
 scholar:
   - ["citation_title", "Bilimsel Çoğulculuğun Politik Yansımaları: Feyerabend'in Bilim Anlayışında Araştırmanın Demokratikleşmesi"]
   - ["citation_author", "Büyüktuncay, Mehmet"]

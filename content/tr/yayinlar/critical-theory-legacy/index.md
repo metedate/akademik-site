@@ -1,7 +1,8 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
 description: "Bu makale, Frankfurt Okulu ve Eleştirel Kuram’ın entelektüel mirasını, kökenlerini, geçirdiği dönüşümleri ve kuşaklararası diyalogları incelemektedir. Okulun…"
 translationKey: yayin-critical-theory-legacy
+etiketler: [{"ad": "Immanuel Kant", "url": "/etiket/immanuel-kant/"}, {"ad": "G. W. F. Hegel", "url": "/etiket/hegel/"}, {"ad": "Karl Marx", "url": "/etiket/karl-marx/"}, {"ad": "Max Horkheimer", "url": "/etiket/max-horkheimer/"}, {"ad": "Theodor W. Adorno", "url": "/etiket/theodor-w-adorno/"}, {"ad": "Jürgen Habermas", "url": "/etiket/jurgen-habermas/"}, {"ad": "Axel Honneth", "url": "/etiket/axel-honneth/"}, {"ad": "Eleştirel Teori ve Frankfurt Okulu", "url": "/etiket/elestirel-teori/"}, {"ad": "Tanınma", "url": "/etiket/taninma/"}, {"ad": "Toplumsal Patolojiler", "url": "/etiket/toplumsal-patolojiler/"}, {"ad": "Kapitalizm", "url": "/etiket/kapitalizm/"}, {"ad": "İletişimsel Eylem", "url": "/etiket/iletisimsel-eylem/"}]
 title: "The Intellectual Legacy of Critical Theory: Origins, Transformations, and Intergenerational Dialogues"
 authors:
   - "me"
@@ -15,7 +16,10 @@ publication:
 tags:
   - "Makale"
 featured: false
+dil: en
 apa: "Arıtürk, M. H. (2025). The intellectual legacy of critical theory: Origins, transformations, and intergenerational dialogues. <i>Dokuz Eylül Üniversitesi Edebiyat Fakültesi Dergisi</i>, <i>12</i>(2), 724–746. https://doi.org/10.69878/deuefad.1687669"
+bib: "@article{ariturk2025criticaltheory,\n  author = {Arıtürk, Mete Han},\n  title = {The Intellectual Legacy of Critical Theory: Origins, Transformations, and Intergenerational Dialogues},\n  journal = {Dokuz Eylül Üniversitesi Edebiyat Fakültesi Dergisi},\n  year = {2025},\n  volume = {12},\n  number = {2},\n  pages = {724--746},\n  doi = {10.69878/deuefad.1687669},\n  language = {English}\n}"
+ris: "TY  - JOUR\nAU  - Arıtürk, Mete Han\nPY  - 2025\nTI  - The Intellectual Legacy of Critical Theory: Origins, Transformations, and Intergenerational Dialogues\nT2  - Dokuz Eylül Üniversitesi Edebiyat Fakültesi Dergisi\nVL  - 12\nIS  - 2\nSP  - 724\nEP  - 746\nDO  - 10.69878/deuefad.1687669\nUR  - https://doi.org/10.69878/deuefad.1687669\nLA  - en\nER  - "
 ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"The Intellectual Legacy of Critical Theory: Origins, Transformations, and Intergenerational Dialogues\", \"headline\": \"The Intellectual Legacy of Critical Theory: Origins, Transformations, and Intergenerational Dialogues\", \"datePublished\": \"2025\", \"inLanguage\": \"en\", \"pagination\": \"724–746\", \"sameAs\": \"https://doi.org/10.69878/deuefad.1687669\", \"author\": [{\"@type\": \"Person\", \"@id\": \"https://metehanariturk.com/#mete\", \"name\": \"Mete Han Arıtürk\", \"url\": \"https://metehanariturk.com/\"}], \"isPartOf\": {\"@type\": \"PublicationIssue\", \"issueNumber\": \"2\", \"isPartOf\": {\"@type\": \"PublicationVolume\", \"volumeNumber\": \"12\", \"isPartOf\": {\"@type\": \"Periodical\", \"name\": \"Dokuz Eylül Üniversitesi Edebiyat Fakültesi Dergisi\"}}}}"
 links:
   - type: doi

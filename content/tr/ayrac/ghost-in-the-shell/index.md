@@ -1,5 +1,6 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
+etiketler: [{"ad": "Teknoloji Felsefesi", "url": "/etiket/teknoloji-felsefesi/"}, {"ad": "Yapay Zekâ Etiği", "url": "/etiket/yapay-zeka-etigi/"}]
 title: "Ghost in the Shell"
 seo: {"title": "Ghost in the Shell (Anime, 1995) | {brand}"}
 yayin: "2026-12-23"

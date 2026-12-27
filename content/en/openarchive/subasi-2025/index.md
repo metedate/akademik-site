@@ -1,5 +1,6 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
+etiketler: [{"ad": "Niccolò Machiavelli", "url": "/en/tag/machiavelli/"}, {"ad": "Social and Political Philosophy", "url": "/en/tag/social-and-political-philosophy/"}, {"ad": "State and Sovereignty", "url": "/en/tag/state-and-sovereignty/"}]
 title: "State Administration According to Nizamulmulk and Machiavelli"
 type: "arsiv"
 translationKey: "acikarsiv-subasi-2025"

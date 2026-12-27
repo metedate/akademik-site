@@ -1,5 +1,6 @@
 ---
 lastmod: 2026-12-27
+etiketler: [{"ad": "Eleştirel Teori ve Frankfurt Okulu", "url": "/etiket/elestirel-teori/"}, {"ad": "Teknoloji Felsefesi", "url": "/etiket/teknoloji-felsefesi/"}, {"ad": "Sanat ve Kültür", "url": "/etiket/sanat-ve-kultur/"}]
 title: "Eleştirel Teori ve Kültür Endüstrisi: Dijital Çağda Yeniden Okumak"
 type: "arsiv"
 translationKey: "acikarsiv-dalkilic-2024"

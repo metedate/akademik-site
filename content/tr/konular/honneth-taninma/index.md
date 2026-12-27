@@ -1,5 +1,6 @@
 ---
-lastmod: 2026-12-22
+lastmod: 2026-12-27
+etiketler: [{"ad": "Axel Honneth", "url": "/etiket/axel-honneth/"}, {"ad": "Eleştirel Teori ve Frankfurt Okulu", "url": "/etiket/elestirel-teori/"}, {"ad": "Tanınma", "url": "/etiket/taninma/"}]
 title: "Axel Honneth ve Tanınma"
 description: "Axel Honneth'in tanınma kuramına kısa bir giriş, Mete Han Arıtürk'ün bu konudaki yayınları, konuşmaları ve doktora tezi."
 translationKey: konu-honneth

@@ -1,0 +1,32 @@
+{{ define "main" }}
+{{/* Kavram Sözlüğü. Tanımlar _uretici/sozluk.py'den gelir */}}
+{{ $tr := eq .Lang "tr" }}
+<div class="mx-auto flex max-w-screen-xl">
+  <article class="w-full break-words flex min-h-[calc(100vh-var(--navbar-height))] min-w-0 justify-center pb-8">
+    <main id="icerik" class="sozluk konu w-full min-w-0 max-w-6xl px-6 pt-4 md:px-12">
+      <header class="yalin-ust">
+        <h1 data-pagefind-meta="title" data-pagefind-body>{{ .Title }}</h1>
+        <p>{{ .Params.giris }}</p>
+      </header>
+      <nav class="sozluk-dizin" aria-label="{{ if $tr }}Kavramlar{{ else }}Concepts{{ end }}" data-pagefind-ignore>{{ range .Params.kavramlar }}<a href="#{{ .ad }}">{{ .baslik }}</a>{{ end }}</nav>
+      <div class="sozluk-liste" data-pagefind-body>
+        {{ range .Params.kavramlar }}{{ if not (site.GetPage (strings.TrimPrefix "/en" .url)) }}{{ errorf "Sözlük: %s bulunamadı" .url }}{{ end }}
+        <section class="sozluk-kavram" id="{{ .ad }}" aria-labelledby="{{ .ad }}-b">
+          <div>
+            <h2 id="{{ .ad }}-b">{{ .baslik }}</h2>
+            {{ if ne .asil .baslik }}{{ if ne (lower .asil) (lower .baslik) }}<p class="sozluk-asil"><i>{{ .asil }}</i></p>{{ end }}{{ end }}
+            {{ $d := .dusunur }}{{ $e := where (site.GetPage (cond $tr "/etiket" "/tag")).Pages "Title" $d }}
+            <p class="sozluk-kim">{{ with $e }}<a href="{{ (index . 0).RelPermalink }}">{{ $d }}</a>{{ else }}{{ $d }}{{ end }}</p>
+          </div>
+          <div>
+            {{ range .tanim }}<p class="sozluk-tanim">{{ . }}</p>{{ end }}
+            <p class="sozluk-kaynak"><span data-pagefind-ignore>{{ if $tr }}Ayrıntısı:{{ else }}In detail:{{ end }}</span> <a href="{{ .url }}"{{ if and (not $tr) (eq .yayin_dil "tr") }} lang="tr"{{ end }}>{{ .yayin }}</a>{{ with .yayin_en }} [{{ . }}]{{ end }} ({{ .yil }})</p>
+            {{ with .konu }}<p class="sozluk-kaynak"><span data-pagefind-ignore>{{ if $tr }}Konu sayfası:{{ else }}Topic page:{{ end }}</span> <a href="{{ .url }}">{{ .ad }}</a></p>{{ end }}
+          </div>
+        </section>
+        {{ end }}
+      </div>
+    </main>
+  </article>
+</div>
+{{ end }}

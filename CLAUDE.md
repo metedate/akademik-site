@@ -30,18 +30,21 @@ rm -rf _uretici/__pycache__; for x in gen iletisim dersler atiflar arsiv cv_deta
 
 - Tasarım korunur: koyu lacivert, tırnaklı başlık, açık/koyu mod, 1024 piksel içerik genişliği.
 - Başlıklarda kelimelerin baş harfleri büyüktür, İngilizcede Title Case kullanılır.
-- Atıf düğmesi yalnız APA 7 künyesini gösterir. DOI etiketi "DOI" kalır.
-- E-posta adresi sitede yalnız görsel olarak yer alır.
+- Atıf penceresinde APA 7, BibTeX ve RIS bulunur (Mete, 27 Aralık 2026), APA 7 önce açılır. BibTeX ve RIS kayıtlarını `_uretici/kunye.py` kendiliğinden üretir. DOI etiketi "DOI" kalır.
+- E-posta adresi sitede yalnız görsel olarak yer alır. İletişim'deki Adresi Kopyala düğmesi adresi ancak tıklanınca kurar, adres sayfa kodunda düz yazı olarak geçmez.
 - Yazı tipleri Google'dan değil sitenin kendisinden gelir (`static/yazitipi`).
 - Mete'nin gönderdiği fotoğraf ve PDF'lerin izinleri kendisindedir, telif konusu açılmaz.
 - Ayraç kartlarının boyu sabittir: genişlik 500 piksel, oran bilgisayarda 3:2 (500 × 333), telefonda 4:5. Metin karta uyar, kart metne göre büyümez. Sığmayan alıntı kısaltılır. Bu oran ve kartların görünümü Mete'ye sorulmadan değiştirilmez.
 - Sarı söz kartlarında gravür durur (Mete seçti, 27 Aralık 2026): tek kişinin sözleriyse portresi ve adı, birkaç kişininse konuyu anlatan sahne ve konunun adı. Bütün gravürlerin büyük boy asılları `_uretici/gravur/` içinde arşivlenir, var olan yeniden ürettirilmez. Yeni portre Ayraç'taki Gravür Galerisi'nin (`gravur-galerisi`) sonuna da eklenir.
 - Ayraç yazılarının içindeki görsellerin oranı sabittir: yatay görsel 3:2, dikey görsel 2:3, film, dizi ve anime sahnesi 16:9. Kitap sayfası, çizgi roman, tablo ve yazılı görseller kesilmez, zemin rengiyle çerçeveye sığdırılır (`sigdir`). Ayarlar `_uretici/ayrac.py` başında yazar.
 - Akademik Faaliyetler dergi düzenindedir (Mete seçti, 26 Aralık 2026): bölüm adı ve kayıt sayısı solda, küçük kapaklı künyeler sağda, bütün kayıtlar aynı boyda, en yenisi öne çıkarılmaz. Yeni yayının kapağı yoksa derleme durur.
+- Yurt dışı deneyimlerinin fotoğraflı sayfaları (`/yurt-disi/<ad>/`, `/en/abroad/<ad>/`) `_uretici/yurtdisi.py` dosyasından gelir, düzenini Mete onayladı (27 Aralık 2026). Fotoğraf notları Ayraç'taki gibi üzerine gelince, telefonda "i" ile çıkar. Fotoğraftaki kişinin adı yüzden tahmin edilmez.
 - Akademik Faaliyetler'de büyük etkinlik kartı yoktur, etkinlikler küçük afişleriyle (`assets/etkinlik/<ad>.jpg`) aynı dergi düzeninde Bildiriler'in altında, tezler en sonda durur. Kartlar yalnız ana sayfadadır.
 - Ana sayfa akışında her zaman iki sıra dikey kart (6), ardından bir sıra yatay kart (2) gelir (Mete'nin kuralı, 26 Aralık 2026). İki yatay sıra üst üste gelmez. Yatay sıralar bir Ayraç, bir konuşma videosu diye değişir, videolar `data/video.yaml`'dan yeniden eskiye gelir. Video kutucuğu bilgisayarda 500 × 333, telefonda boyu içeriğe göredir. Video basılmadan inmez.
-- Özgeçmiş'te Deneyim ve Eğitim dışındaki bölümler de aynı zaman çizgisi görünümündedir, her biri ayrı renkte (`_uretici/cv_detay.py` RENK). Akademik Görevler yalnız PDF'tedir, sayfada aynı kayıtlar Deneyim'de durur.
+- Özgeçmiş'te Deneyim ve Eğitim dışındaki bölümler de aynı zaman çizgisi görünümündedir, sayfada yalnız üç renk vardır (Mete, 27 Aralık 2026): görevler mavi, eğitim ve öğretim turkuaz, yurt dışı, bildiri ve konuşmalar kiremit (`_uretici/cv_detay.py` RENK). Akademik Görevler yalnız PDF'tedir, sayfada aynı kayıtlar Deneyim'de durur.
 - PDF özgeçmişin tasarımı `_uretici/cv_pdf.py` dosyasındadır (Mete seçti, 26 Aralık 2026): Garamond, solda mavi yıllar, sağ üstte yuvarlak profil fotoğrafı, üstte renkli bar yok. Chromium ile basılır. Hakemlikler PDF'te de durur.
+- Kavram Sözlüğü (`/sozluk/`, `/en/glossary/`) `_uretici/sozluk.py` dosyasından, testler (`/testler/`, `/en/quizzes/`) `_uretici/testler.py`, `test_filozof.py` ve `test_ders.py` dosyalarından üretilir. Sözlükte yalnız Mete'nin yayınlarında geçen kavramlar, kendi çalışmasına bağlantıyla durur. Test sorularında `denetle()` puan dengesini ve doğru şıkkın hep en uzun olmamasını denetler, sorun varsa üretim durur. İki bölüm de ana menüye ve ana sayfaya konmaz.
+- Etiketler (`/etiket/<ad>/`, `/en/tag/<ad>/`) `_uretici/etiket_veri.py` dosyasından gelir, `_uretici/etiket.py` üretir (Mete istedi, 27 Aralık 2026). Yeni yayının anahtar kelimesi listede yoksa zincir uyarı verir: kelime benzer bir etikete eklenir ya da yeni etiket açılır. Yeni konuşma, ders, Ayraç yazısı, yurt dışı sayfası ve tez elle eklenir. Gravür Galerisi'ndeki portre düşünürün etiketine bağlanır, yeni portrenin dosya adı etiketin `gravur` alanına yazılır.
 - Ders notları sistemi Mete açana kadar bekler. O istemeden etkinleştirilmez. Kapalıyken sitede düğmesi ve metni görünmez, `/api/kod` ve `/api/dogrula` yanıt vermez. Mete isteyince `_uretici/ayar.py` içinde `NOTLAR_ACIK = True` yapılır ve Cloudflare Pages ayarlarına `DERS_NOTLARI` = `acik` değişkeni eklenir.
 
 ## Sinema / Cinema

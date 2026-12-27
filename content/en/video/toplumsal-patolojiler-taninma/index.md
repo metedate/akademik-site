@@ -1,5 +1,6 @@
 ---
 lastmod: 2026-12-27
+etiketler: [{"ad": "Axel Honneth", "url": "/en/tag/axel-honneth/"}, {"ad": "Critical Theory and the Frankfurt School", "url": "/en/tag/critical-theory/"}, {"ad": "Recognition", "url": "/en/tag/recognition/"}, {"ad": "Social Pathologies", "url": "/en/tag/social-pathologies/"}]
 title: "Recognition in the Light of Social Pathologies and Experiences of Disregard"
 seo: {"title": "Recognition in the Light of Social Pathologies and Experiences of Disregard (Video, 2022) | {brand}"}
 description: "Video of the talk, 10th Izmir Philosophy Days, 2022. What does it mean to say that a society is sick? According to Axel Honneth, the task of social…"

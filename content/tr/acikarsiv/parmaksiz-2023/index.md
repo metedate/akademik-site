@@ -1,5 +1,6 @@
 ---
 lastmod: 2026-12-27
+etiketler: [{"ad": "Teknoloji Felsefesi", "url": "/etiket/teknoloji-felsefesi/"}, {"ad": "Eğitim", "url": "/etiket/egitim/"}]
 title: "Cumhuriyet Dönemi Türk Düşünürlerin Teknoloji Kavramına Bakışı ve Bu Bakışın Eğitim Sistemine Yansıması"
 type: "arsiv"
 translationKey: "acikarsiv-parmaksiz-2023"

@@ -1,5 +1,6 @@
 ---
-lastmod: 2026-12-25
+lastmod: 2026-12-27
+etiketler: [{"ad": "Plato", "url": "/en/tag/plato/"}]
 title: "A Study on the Social Classes of Plato"
 type: "arsiv"
 translationKey: "acikarsiv-kayali-2019"

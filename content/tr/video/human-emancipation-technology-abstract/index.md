@@ -1,5 +1,6 @@
 ---
 lastmod: 2026-12-27
+etiketler: [{"ad": "Martin Heidegger", "url": "/etiket/martin-heidegger/"}, {"ad": "Herbert Marcuse", "url": "/etiket/herbert-marcuse/"}, {"ad": "Eleştirel Teori ve Frankfurt Okulu", "url": "/etiket/elestirel-teori/"}, {"ad": "Teknoloji Felsefesi", "url": "/etiket/teknoloji-felsefesi/"}, {"ad": "Özgürlük", "url": "/etiket/ozgurluk/"}, {"ad": "Özgürleşme", "url": "/etiket/ozgurlesme/"}, {"ad": "Teknolojik Rasyonalite", "url": "/etiket/teknolojik-rasyonalite/"}]
 title: "Is Human Emancipation through Technology Possible?"
 seo: {"title": "Is Human Emancipation through Technology Possible? (Video, 2014) | {brand}"}
 description: "Konuşma videosu, 23rd Days of Frane Petrić, Cres, Hırvatistan, 2014. Mary Kaldor ile Sabine Selchow’un 2013’te Journal of Civil Society’de yayımlanan…"

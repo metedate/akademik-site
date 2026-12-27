@@ -1,5 +1,6 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
+etiketler: [{"ad": "Philosophy of Technology", "url": "/en/tag/philosophy-of-technology/"}, {"ad": "AI Ethics", "url": "/en/tag/ai-ethics/"}, {"ad": "Ethics", "url": "/en/tag/ethics/"}]
 title: "Artificial Intelligence, Ethics and the Task of Philosophy"
 seo:
   title: "Artificial Intelligence, Ethics and the Task of Philosophy (Talk, 2023) | {brand}"

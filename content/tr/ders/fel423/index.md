@@ -1,5 +1,6 @@
 ---
 lastmod: 2026-12-27
+etiketler: [{"ad": "Martin Heidegger", "url": "/etiket/martin-heidegger/"}, {"ad": "Eleştirel Teori ve Frankfurt Okulu", "url": "/etiket/elestirel-teori/"}, {"ad": "Teknoloji Felsefesi", "url": "/etiket/teknoloji-felsefesi/"}, {"ad": "Yapay Zekâ Etiği", "url": "/etiket/yapay-zeka-etigi/"}, {"ad": "Teknolojik Rasyonalite", "url": "/etiket/teknolojik-rasyonalite/"}]
 title: "Teknoloji ve Felsefe"
 seo: {title: "FEL423 Teknoloji ve Felsefe | {brand}"}
 description: "FEL423 (SD417) Teknoloji ve Felsefe: Afyon Kocatepe Üniversitesi Felsefe Bölümü'nde Mete Han Arıtürk'ün verdiği dersin izlencesi, haftalık konuları ve kaynakları."
@@ -14,6 +15,8 @@ share: false
 <p class="ders-geri"><a href="/dersler/">← Tüm Dersler</a></p>
 <div class="ders-sayfa-ust"><dl class="ders-bilgi"><div><dt>Ders Kodu</dt><dd>FEL423 (SD417)</dd></div><div><dt>Yarıyıl</dt><dd>7</dd></div><div><dt>Düzey</dt><dd>Lisans · 4. Sınıf · Seçmeli</dd></div><div><dt>T+U</dt><dd>3+0</dd></div><div><dt>AKTS</dt><dd>6</dd></div><div><dt>Dil</dt><dd>Türkçe</dd></div></dl>
 </div>
+
+<p class="ders-test"><a class="kilavuz-pdf" href="/testler/teknoloji-ve-felsefe/"><span>Bu Dersin Testi</span></a></p>
 
 <p class="ders-ikikod">Bu ders, sistemdeki teknik bir nedenle iki kodla görünür: FEL423 ve SD417. İkisi de aynı derstir.</p>
 

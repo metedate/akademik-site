@@ -1,7 +1,8 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
 description: "Bu makale, zorunlu göçü Eleştirel Teori merceğinden inceleyerek, kapitalist sistemin bu olguyu ve bunun sonucunda ortaya çıkan toplumsal eşitsizlikleri nasıl…"
 translationKey: yayin-elestirel-teori-zorunlu-goc
+etiketler: [{"ad": "Max Horkheimer", "url": "/etiket/max-horkheimer/"}, {"ad": "Theodor W. Adorno", "url": "/etiket/theodor-w-adorno/"}, {"ad": "Eleştirel Teori ve Frankfurt Okulu", "url": "/etiket/elestirel-teori/"}, {"ad": "İnsan Hakları", "url": "/etiket/insan-haklari/"}, {"ad": "Kapitalizm", "url": "/etiket/kapitalizm/"}]
 title: "Eleştirel Teori ve Sosyal Eşitsizlikler: Zorunlu Göçün Kapitalizm Tarafından Derinleştirilmesi"
 authors:
   - "me"
@@ -14,7 +15,10 @@ publication:
 tags:
   - "Bildiri"
 featured: false
+dil: tr
 apa: "Arıtürk, M. H., & Boyacı, C. (2026). Eleştirel teori ve sosyal eşitsizlikler: Zorunlu göçün kapitalizm tarafından derinleştirilmesi. <i>3. Uluslararası Sosyal Bilimler Kongresi</i> içinde (ss. 95–103). Istanbul University Press. https://doi.org/10.26650/PB/SSc21.2026.004.010"
+bib: "@inproceedings{ariturk2026elestirelteori,\n  author = {Arıtürk, Mete Han and Boyacı, Ceren},\n  title = {{Eleştirel Teori ve Sosyal Eşitsizlikler: Zorunlu Göçün Kapitalizm Tarafından Derinleştirilmesi}},\n  booktitle = {3. Uluslararası Sosyal Bilimler Kongresi},\n  publisher = {Istanbul University Press},\n  year = {2026},\n  pages = {95--103},\n  doi = {10.26650/PB/SSc21.2026.004.010},\n  language = {Turkish}\n}"
+ris: "TY  - CONF\nAU  - Arıtürk, Mete Han\nAU  - Boyacı, Ceren\nPY  - 2026\nTI  - Eleştirel Teori ve Sosyal Eşitsizlikler: Zorunlu Göçün Kapitalizm Tarafından Derinleştirilmesi\nT2  - 3. Uluslararası Sosyal Bilimler Kongresi\nPB  - Istanbul University Press\nSP  - 95\nEP  - 103\nDO  - 10.26650/PB/SSc21.2026.004.010\nUR  - https://doi.org/10.26650/PB/SSc21.2026.004.010\nLA  - tr\nER  - "
 scholar:
   - ["citation_title", "Eleştirel Teori ve Sosyal Eşitsizlikler: Zorunlu Göçün Kapitalizm Tarafından Derinleştirilmesi"]
   - ["citation_author", "Arıtürk, Mete Han"]

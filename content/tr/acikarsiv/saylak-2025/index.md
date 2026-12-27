@@ -1,5 +1,6 @@
 ---
 lastmod: 2026-12-27
+etiketler: [{"ad": "Felsefe ve Edebiyat", "url": "/etiket/felsefe-ve-edebiyat/"}]
 title: "Samuel Beckett’in İlk Dönem Oyunlarında Yabancılaşma, İletişimsizlik ve Kimlik Temsilinin İncelenmesi"
 type: "arsiv"
 translationKey: "acikarsiv-saylak-2025"

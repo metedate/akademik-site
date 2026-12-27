@@ -1,5 +1,6 @@
 ---
-lastmod: 2026-12-25
+lastmod: 2026-12-27
+etiketler: [{"ad": "Ethics", "url": "/en/tag/ethics/"}, {"ad": "Philosophy for Children (P4C)", "url": "/en/tag/philosophy-for-children-p4c/"}, {"ad": "Environmental Philosophy and the Climate Crisis", "url": "/en/tag/environmental-philosophy/"}]
 title: "A Review on the Possibility of Ecological Thinking through Philosophy for Children"
 type: "arsiv"
 translationKey: "acikarsiv-muhtaroglu-2025"

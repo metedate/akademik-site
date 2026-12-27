@@ -1,5 +1,6 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
+etiketler: [{"ad": "Jürgen Habermas", "url": "/en/tag/jurgen-habermas/"}, {"ad": "Axel Honneth", "url": "/en/tag/axel-honneth/"}, {"ad": "Critical Theory and the Frankfurt School", "url": "/en/tag/critical-theory/"}, {"ad": "Recognition", "url": "/en/tag/recognition/"}, {"ad": "Intersubjectivity", "url": "/en/tag/intersubjectivity/"}]
 title: "Axel Honneth's Theory of Recognition in the Context of Intersubjectivity"
 seo:
   title: "Axel Honneth's Theory of Recognition in the Context of Intersubjectivity (Talk, 2021) | {brand}"

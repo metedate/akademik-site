@@ -1,5 +1,6 @@
 ---
-lastmod: 2026-12-22
+lastmod: 2026-12-27
+etiketler: [{"ad": "Philosophy of Childhood", "url": "/en/tag/philosophy-of-childhood/"}, {"ad": "Philosophy for Children (P4C)", "url": "/en/tag/philosophy-for-children-p4c/"}]
 title: "Philosophy of Childhood and P4C"
 description: "Is it possible to do philosophy with young children? A short introduction to childhood and P4C with publications, workshops and teacher training."
 translationKey: konu-p4c

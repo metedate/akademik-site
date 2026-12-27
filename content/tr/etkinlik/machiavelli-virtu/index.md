@@ -1,5 +1,6 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
+etiketler: [{"ad": "Niccolò Machiavelli", "url": "/etiket/machiavelli/"}, {"ad": "Toplum ve Siyaset Felsefesi", "url": "/etiket/toplum-ve-siyaset-felsefesi/"}, {"ad": "Virtù ve Fortuna", "url": "/etiket/virtu-ve-fortuna/"}]
 title: "Machiavelli'de Virtù Kavramı"
 seo:
   title: "Machiavelli'de Virtù Kavramı (Konuşma, 2014) | {brand}"

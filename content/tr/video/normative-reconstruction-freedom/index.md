@@ -1,5 +1,6 @@
 ---
 lastmod: 2026-12-27
+etiketler: [{"ad": "G. W. F. Hegel", "url": "/etiket/hegel/"}, {"ad": "Axel Honneth", "url": "/etiket/axel-honneth/"}, {"ad": "Eleştirel Teori ve Frankfurt Okulu", "url": "/etiket/elestirel-teori/"}, {"ad": "Tanınma", "url": "/etiket/taninma/"}, {"ad": "Normatif Rekonstrüksiyon", "url": "/etiket/normatif-rekonstruksiyon/"}, {"ad": "Özgürlük", "url": "/etiket/ozgurluk/"}]
 title: "The Normative Reconstruction of Freedom: Honneth's Dialogue with Hegel on the Ethical State"
 seo: {"title": "The Normative Reconstruction of Freedom: Honneth's Dialogue with Hegel on the Ethical State (Video, 2024) | {brand}"}
 description: "Konuşma videosu, 35. Uluslararası Hegel Kongresi, Tiflis, 2024. Hegel’in ortaya koyduğu ve Axel Honneth’in geliştirdiği tanınma ilkesi, devlet içinde…"

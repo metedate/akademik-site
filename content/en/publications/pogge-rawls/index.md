@@ -1,7 +1,8 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
 description: "Thomas Pogge, a student of John Rawls, is one of the philosophers who have rethought his teacher’s theory of justice on a global scale. The chapter first…"
 translationKey: yayin-pogge-rawls
+etiketler: [{"ad": "Immanuel Kant", "url": "/en/tag/immanuel-kant/"}, {"ad": "John Rawls", "url": "/en/tag/john-rawls/"}, {"ad": "Thomas Pogge", "url": "/en/tag/thomas-pogge/"}, {"ad": "Social and Political Philosophy", "url": "/en/tag/social-and-political-philosophy/"}, {"ad": "Ethics", "url": "/en/tag/ethics/"}, {"ad": "Justice", "url": "/en/tag/justice/"}]
 title: "Pogge'nin Rawls'u: Adaletin İzinde"
 authors:
   - "me"
@@ -14,7 +15,10 @@ publication:
 tags:
   - "Book Chapter"
 featured: false
+dil: tr
 apa: "Arıtürk, M. H., & Gülenç, K. (2023). Pogge'nin Rawls'u: Adaletin izinde [Pogge's Rawls: On the trail of justice]. In E. Yolsal Murteza (Ed.), <i>Filozofların filozofları</i> (pp. 295–313). Pinhan Yayıncılık."
+bib: "@incollection{ariturk2023poggerawls,\n  author = {Arıtürk, Mete Han and Gülenç, Kurtul},\n  editor = {Yolsal Murteza, E.},\n  title = {{Pogge'nin Rawls'u: Adaletin İzinde}},\n  booktitle = {Filozofların Filozofları},\n  publisher = {Pinhan Yayıncılık},\n  year = {2023},\n  pages = {295--313},\n  isbn = {978-625-8393-54-5},\n  url = {https://metehanariturk.com/yayinlar/pogge-rawls/},\n  language = {Turkish}\n}"
+ris: "TY  - CHAP\nAU  - Arıtürk, Mete Han\nAU  - Gülenç, Kurtul\nA2  - Yolsal Murteza, E.\nPY  - 2023\nTI  - Pogge'nin Rawls'u: Adaletin İzinde\nT2  - Filozofların Filozofları\nPB  - Pinhan Yayıncılık\nSP  - 295\nEP  - 313\nSN  - 978-625-8393-54-5\nUR  - https://metehanariturk.com/yayinlar/pogge-rawls/\nLA  - tr\nER  - "
 ld: "{\"@context\": \"https://schema.org\", \"@type\": \"Chapter\", \"name\": \"Pogge'nin Rawls'u: Adaletin İzinde\", \"headline\": \"Pogge'nin Rawls'u: Adaletin İzinde\", \"datePublished\": \"2023\", \"inLanguage\": \"tr\", \"alternateName\": \"Pogge's Rawls: On the Trail of Justice\", \"pagination\": \"295–313\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460877\", \"author\": [{\"@type\": \"Person\", \"@id\": \"https://metehanariturk.com/#mete\", \"name\": \"Mete Han Arıtürk\", \"url\": \"https://metehanariturk.com/en/\"}, {\"@type\": \"Person\", \"name\": \"Kurtul Gülenç\"}], \"isPartOf\": {\"@type\": \"Book\", \"name\": \"Filozofların Filozofları\", \"isbn\": \"978-625-8393-54-5\", \"editor\": [{\"@type\": \"Person\", \"name\": \"E. Yolsal Murteza\"}], \"publisher\": {\"@type\": \"Organization\", \"name\": \"Pinhan Yayıncılık\"}}}"
 en_title: "Pogge's Rawls: On the Trail of Justice"
 seo:

@@ -1,5 +1,6 @@
 ---
-lastmod: 2026-12-25
+lastmod: 2026-12-27
+etiketler: [{"ad": "Hans-Georg Gadamer", "url": "/en/tag/hans-georg-gadamer/"}, {"ad": "Hermeneutics", "url": "/en/tag/hermeneutics/"}]
 title: "On the Interpretation of Historical Knowledge: The Hermeneutic Approaches of Wilhelm Dilthey and Hans-Georg Gadamer"
 type: "arsiv"
 translationKey: "acikarsiv-yuksel-2025"

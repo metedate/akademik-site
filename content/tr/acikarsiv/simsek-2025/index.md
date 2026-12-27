@@ -1,5 +1,6 @@
 ---
 lastmod: 2026-12-27
+etiketler: [{"ad": "G. W. F. Hegel", "url": "/etiket/hegel/"}, {"ad": "Axel Honneth", "url": "/etiket/axel-honneth/"}, {"ad": "Tanınma", "url": "/etiket/taninma/"}]
 title: "Tanınma, Dayanışma ve Hukuk: G.W.F. Hegel ve Çağdaş Teoriler Işığında Bir Analiz"
 type: "arsiv"
 translationKey: "acikarsiv-simsek-2025"

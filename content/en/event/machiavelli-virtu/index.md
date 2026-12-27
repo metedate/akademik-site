@@ -1,5 +1,6 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
+etiketler: [{"ad": "Niccolò Machiavelli", "url": "/en/tag/machiavelli/"}, {"ad": "Social and Political Philosophy", "url": "/en/tag/social-and-political-philosophy/"}, {"ad": "Virtù and Fortuna", "url": "/en/tag/virtu-and-fortuna/"}]
 title: "The Concept of Virtù in Machiavelli"
 seo:
   title: "The Concept of Virtù in Machiavelli (Talk, 2014) | {brand}"

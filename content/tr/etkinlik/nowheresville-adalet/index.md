@@ -1,5 +1,6 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
+etiketler: [{"ad": "Toplum ve Siyaset Felsefesi", "url": "/etiket/toplum-ve-siyaset-felsefesi/"}, {"ad": "Adalet", "url": "/etiket/adalet/"}, {"ad": "İnsan Hakları", "url": "/etiket/insan-haklari/"}]
 title: "Joel Feinberg'in Nowheresville'i Üzerinden Bir Adalet Tartışması"
 seo:
   title: "Joel Feinberg'in Nowheresville'i Üzerinden Bir Adalet Tartışması (Konuşma, 2022) | {brand}"

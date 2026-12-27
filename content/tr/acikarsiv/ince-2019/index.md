@@ -1,5 +1,6 @@
 ---
 lastmod: 2026-12-27
+etiketler: [{"ad": "Felsefe ve Edebiyat", "url": "/etiket/felsefe-ve-edebiyat/"}]
 title: "Halit Ziya Uşaklıgil Romanlarında Materyalist ve İdealist Argümanlar"
 type: "arsiv"
 translationKey: "acikarsiv-ince-2019"

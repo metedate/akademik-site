@@ -1,5 +1,6 @@
 ---
 lastmod: 2026-12-27
+etiketler: [{"ad": "Hermeneutik", "url": "/etiket/hermeneutik/"}]
 title: "Vahiy ve Dil: İlahî Sözün Beşerî Düzlemde Yorumlanmasının Hermenötik Uzantıları"
 type: "arsiv"
 translationKey: "acikarsiv-palanci-2024"

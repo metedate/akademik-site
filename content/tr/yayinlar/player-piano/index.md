@@ -1,7 +1,8 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
 description: "Bu makale, modern endüstri toplumlarında yaşantı sahalarını birbirinden keskince ayırarak nihayetinde insan unsurunu tamamen oyun dışına iten aşırı…"
 translationKey: yayin-player-piano
+etiketler: [{"ad": "Herbert Marcuse", "url": "/etiket/herbert-marcuse/"}, {"ad": "Jürgen Habermas", "url": "/etiket/jurgen-habermas/"}, {"ad": "Kurt Vonnegut", "url": "/etiket/kurt-vonnegut/"}, {"ad": "Eleştirel Teori ve Frankfurt Okulu", "url": "/etiket/elestirel-teori/"}, {"ad": "Teknoloji Felsefesi", "url": "/etiket/teknoloji-felsefesi/"}, {"ad": "Felsefe ve Edebiyat", "url": "/etiket/felsefe-ve-edebiyat/"}, {"ad": "Kapitalizm", "url": "/etiket/kapitalizm/"}, {"ad": "Teknolojik Rasyonalite", "url": "/etiket/teknolojik-rasyonalite/"}, {"ad": "İletişimsel Eylem", "url": "/etiket/iletisimsel-eylem/"}, {"ad": "İdeoloji", "url": "/etiket/ideoloji/"}, {"ad": "Ütopya ve Distopya", "url": "/etiket/utopya-ve-distopya/"}]
 title: "Technological a priori and Communicative Action in Kurt Vonnegut's Player Piano"
 authors:
   - "me"
@@ -15,7 +16,10 @@ publication:
 tags:
   - "Makale"
 featured: false
+dil: en
 apa: "Arıtürk, M. H., & Büyüktuncay, M. (2024). Technological a priori and communicative action in Kurt Vonnegut's Player Piano. <i>Selçuk Üniversitesi Edebiyat Fakültesi Dergisi</i>, (51), 65–84. https://doi.org/10.21497/sefad.1343482"
+bib: "@article{ariturk2024playerpiano,\n  author = {Arıtürk, Mete Han and Büyüktuncay, Mehmet},\n  title = {Technological a priori and Communicative Action in {Kurt} {Vonnegut's} {Player} {Piano}},\n  journal = {Selçuk Üniversitesi Edebiyat Fakültesi Dergisi},\n  year = {2024},\n  number = {51},\n  pages = {65--84},\n  doi = {10.21497/sefad.1343482},\n  language = {English}\n}"
+ris: "TY  - JOUR\nAU  - Arıtürk, Mete Han\nAU  - Büyüktuncay, Mehmet\nPY  - 2024\nTI  - Technological a priori and Communicative Action in Kurt Vonnegut's Player Piano\nT2  - Selçuk Üniversitesi Edebiyat Fakültesi Dergisi\nIS  - 51\nSP  - 65\nEP  - 84\nDO  - 10.21497/sefad.1343482\nUR  - https://doi.org/10.21497/sefad.1343482\nLA  - en\nER  - "
 ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"Technological a priori and Communicative Action in Kurt Vonnegut's Player Piano\", \"headline\": \"Technological a priori and Communicative Action in Kurt Vonnegut's Player Piano\", \"datePublished\": \"2024\", \"inLanguage\": \"en\", \"pagination\": \"65–84\", \"sameAs\": \"https://doi.org/10.21497/sefad.1343482\", \"author\": [{\"@type\": \"Person\", \"@id\": \"https://metehanariturk.com/#mete\", \"name\": \"Mete Han Arıtürk\", \"url\": \"https://metehanariturk.com/\"}, {\"@type\": \"Person\", \"name\": \"Mehmet Büyüktuncay\"}], \"isPartOf\": {\"@type\": \"PublicationIssue\", \"issueNumber\": \"51\", \"isPartOf\": {\"@type\": \"Periodical\", \"name\": \"Selçuk Üniversitesi Edebiyat Fakültesi Dergisi\"}}}"
 links:
   - type: doi

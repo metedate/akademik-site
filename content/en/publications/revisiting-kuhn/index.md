@@ -2,6 +2,7 @@
 lastmod: 2026-12-27
 description: "Thomas Kuhn’s theory of science has influenced many areas outside the philosophy of science, and debates on perspectivism, relativism and multiculturalism…"
 translationKey: yayin-revisiting-kuhn
+etiketler: [{"ad": "Thomas Kuhn", "url": "/en/tag/thomas-kuhn/"}, {"ad": "Brian Fay", "url": "/en/tag/brian-fay/"}, {"ad": "Philosophy of Science", "url": "/en/tag/philosophy-of-science/"}, {"ad": "Paradigm and Incommensurability", "url": "/en/tag/paradigm-and-incommensurability/"}, {"ad": "Relativism and Perspectivism", "url": "/en/tag/relativism-and-perspectivism/"}, {"ad": "Multiculturalism", "url": "/en/tag/multiculturalism/"}]
 title: "Revisiting Kuhn's Theory of Science: Perspectivism, Relativism and Multiculturalism"
 authors:
   - "me"
@@ -13,7 +14,10 @@ publication:
 tags:
   - "Book Chapter"
 featured: false
+dil: en
 apa: "Arıtürk, M. H. (2019). Revisiting Kuhn's theory of science: Perspectivism, relativism and multiculturalism. In D. Arlı Çil & N. P. Boyacı (Eds.), <i>Philosophical problems in the contemporary world</i> (pp. 11–23). Peter Lang."
+bib: "@incollection{ariturk2019revisitingkuhn,\n  author = {Arıtürk, Mete Han},\n  editor = {Arlı Çil, D. and Boyacı, N. P.},\n  title = {Revisiting {Kuhn's} Theory of Science: Perspectivism, Relativism and Multiculturalism},\n  booktitle = {Philosophical Problems in the Contemporary World},\n  publisher = {Peter Lang},\n  year = {2019},\n  pages = {11--23},\n  isbn = {978-3-631-78129-6},\n  url = {https://metehanariturk.com/en/publications/revisiting-kuhn/},\n  language = {English}\n}"
+ris: "TY  - CHAP\nAU  - Arıtürk, Mete Han\nA2  - Arlı Çil, D.\nA2  - Boyacı, N. P.\nPY  - 2019\nTI  - Revisiting Kuhn's Theory of Science: Perspectivism, Relativism and Multiculturalism\nT2  - Philosophical Problems in the Contemporary World\nPB  - Peter Lang\nSP  - 11\nEP  - 23\nSN  - 978-3-631-78129-6\nUR  - https://metehanariturk.com/en/publications/revisiting-kuhn/\nLA  - en\nER  - "
 scholar:
   - ["citation_title", "Revisiting Kuhn's Theory of Science: Perspectivism, Relativism and Multiculturalism"]
   - ["citation_author", "Arıtürk, Mete Han"]

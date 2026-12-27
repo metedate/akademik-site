@@ -1,5 +1,6 @@
 ---
-lastmod: 2026-12-25
+lastmod: 2026-12-27
+etiketler: [{"ad": "Philosophy of Technology", "url": "/en/tag/philosophy-of-technology/"}, {"ad": "Education", "url": "/en/tag/education/"}]
 title: "The Views of Turkish Thinkers of the Republican Era on the Concept of Technology and Its Reflection on the Education System"
 type: "arsiv"
 translationKey: "acikarsiv-parmaksiz-2023"

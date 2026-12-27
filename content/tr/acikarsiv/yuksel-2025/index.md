@@ -1,5 +1,6 @@
 ---
 lastmod: 2026-12-27
+etiketler: [{"ad": "Hans-Georg Gadamer", "url": "/etiket/hans-georg-gadamer/"}, {"ad": "Hermeneutik", "url": "/etiket/hermeneutik/"}]
 title: "Tarihsel Bilginin Yorumu Üzerine: Wilhelm Dilthey ve Hans-Georg Gadamer'in Hermeneutik Yaklaşımları"
 type: "arsiv"
 translationKey: "acikarsiv-yuksel-2025"

@@ -1,7 +1,8 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
 description: "The principle of recognition, as elucidated by Hegel and further developed by Axel Honneth, serves as a linchpin in the realization of freedom within the…"
 translationKey: yayin-normative-reconstruction-freedom
+etiketler: [{"ad": "G. W. F. Hegel", "url": "/en/tag/hegel/"}, {"ad": "Axel Honneth", "url": "/en/tag/axel-honneth/"}, {"ad": "Critical Theory and the Frankfurt School", "url": "/en/tag/critical-theory/"}, {"ad": "Recognition", "url": "/en/tag/recognition/"}, {"ad": "Normative Reconstruction", "url": "/en/tag/normative-reconstruction/"}, {"ad": "Freedom", "url": "/en/tag/freedom/"}]
 title: "The Normative Reconstruction of Freedom: Honneth's Dialogue with Hegel on the Ethical State"
 authors:
   - "me"
@@ -13,7 +14,10 @@ publication:
 tags:
   - "Conference Paper"
 featured: false
+dil: en
 apa: "Arıtürk, M. H. (2024). The normative reconstruction of freedom: Honneth's dialogue with Hegel on the ethical state. In <i>35th International Hegel Congress of the International Hegel Society, Tbilisi</i> (p. 86)."
+bib: "@inproceedings{ariturk2024normativereconstruction,\n  author = {Arıtürk, Mete Han},\n  title = {The Normative Reconstruction of Freedom: Honneth's Dialogue with {Hegel} on the Ethical State},\n  booktitle = {35th International Hegel Congress of the International Hegel Society, Tbilisi},\n  year = {2024},\n  pages = {86},\n  url = {https://metehanariturk.com/en/publications/normative-reconstruction-freedom/},\n  language = {English}\n}"
+ris: "TY  - CPAPER\nAU  - Arıtürk, Mete Han\nPY  - 2024\nTI  - The Normative Reconstruction of Freedom: Honneth's Dialogue with Hegel on the Ethical State\nT2  - 35th International Hegel Congress of the International Hegel Society, Tbilisi\nSP  - 86\nUR  - https://metehanariturk.com/en/publications/normative-reconstruction-freedom/\nLA  - en\nER  - "
 scholar:
   - ["citation_title", "The Normative Reconstruction of Freedom: Honneth's Dialogue with Hegel on the Ethical State"]
   - ["citation_author", "Arıtürk, Mete Han"]

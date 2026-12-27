@@ -1,5 +1,6 @@
 ---
 lastmod: 2026-12-27
+etiketler: [{"ad": "Martin Heidegger", "url": "/etiket/martin-heidegger/"}, {"ad": "Herbert Marcuse", "url": "/etiket/herbert-marcuse/"}, {"ad": "Toplum ve Siyaset Felsefesi", "url": "/etiket/toplum-ve-siyaset-felsefesi/"}, {"ad": "Teknoloji Felsefesi", "url": "/etiket/teknoloji-felsefesi/"}, {"ad": "Özgürlük", "url": "/etiket/ozgurluk/"}, {"ad": "Özgürleşme", "url": "/etiket/ozgurlesme/"}, {"ad": "Demokrasi", "url": "/etiket/demokrasi/"}, {"ad": "Teknolojik Rasyonalite", "url": "/etiket/teknolojik-rasyonalite/"}]
 title: "Social Media in the Context of the Relationship between Democracy and Technology"
 seo:
   title: "Social Media in the Context of the Relationship between Democracy and Technology (Konuşma, 2022) | {brand}"

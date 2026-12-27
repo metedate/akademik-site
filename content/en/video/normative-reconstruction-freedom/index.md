@@ -1,5 +1,6 @@
 ---
 lastmod: 2026-12-27
+etiketler: [{"ad": "G. W. F. Hegel", "url": "/en/tag/hegel/"}, {"ad": "Axel Honneth", "url": "/en/tag/axel-honneth/"}, {"ad": "Critical Theory and the Frankfurt School", "url": "/en/tag/critical-theory/"}, {"ad": "Recognition", "url": "/en/tag/recognition/"}, {"ad": "Normative Reconstruction", "url": "/en/tag/normative-reconstruction/"}, {"ad": "Freedom", "url": "/en/tag/freedom/"}]
 title: "The Normative Reconstruction of Freedom: Honneth's Dialogue with Hegel on the Ethical State"
 seo: {"title": "The Normative Reconstruction of Freedom: Honneth's Dialogue with Hegel on the Ethical State (Video, 2024) | {brand}"}
 description: "Video of the talk, 35th International Hegel Congress, Tbilisi, 2024. The principle of recognition, as elucidated by Hegel and further developed by Axel…"

@@ -1,5 +1,6 @@
 ---
 lastmod: 2026-12-27
+etiketler: [{"ad": "Feminizm ve Kadın", "url": "/etiket/feminizm/"}]
 title: "Feminist Alternatif Medyada Annelik: 5Harfliler ve Çatlak Zemin Örnekleri"
 type: "arsiv"
 translationKey: "acikarsiv-ergun-2021"

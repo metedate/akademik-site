@@ -1,7 +1,8 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
 description: "This paper re-evaluates the fundamental thesis put forward by Sigmund Freud in his work Civilisation and Its Discontents, focusing on political philosophy…"
 translationKey: yayin-eros-thanatos-state
+etiketler: [{"ad": "Sigmund Freud", "url": "/en/tag/sigmund-freud/"}, {"ad": "Social and Political Philosophy", "url": "/en/tag/social-and-political-philosophy/"}, {"ad": "State and Sovereignty", "url": "/en/tag/state-and-sovereignty/"}, {"ad": "Critique of Civilization", "url": "/en/tag/critique-of-civilization/"}]
 title: "Eros, Thanatos, and the State: The Inevitable Tragedy of Political Life"
 authors:
   - "me"
@@ -13,7 +14,10 @@ publication:
 tags:
   - "Conference Paper"
 featured: false
+dil: en
 apa: "Arıtürk, M. H. (2025). Eros, Thanatos, and the state: The inevitable tragedy of political life. In <i>16th International Başkent Congress on Social, Humanities, Administrative, and Educational Sciences</i> (pp. 79–80). BZT Turan Publishing House."
+bib: "@inproceedings{ariturk2025erosthanatos,\n  author = {Arıtürk, Mete Han},\n  title = {Eros, {Thanatos}, and the State: The Inevitable Tragedy of Political Life},\n  booktitle = {16th International Başkent Congress on Social, Humanities, Administrative, and Educational Sciences},\n  publisher = {BZT Turan Publishing House},\n  year = {2025},\n  pages = {79--80},\n  url = {https://metehanariturk.com/en/publications/eros-thanatos-state/},\n  language = {English}\n}"
+ris: "TY  - CONF\nAU  - Arıtürk, Mete Han\nPY  - 2025\nTI  - Eros, Thanatos, and the State: The Inevitable Tragedy of Political Life\nT2  - 16th International Başkent Congress on Social, Humanities, Administrative, and Educational Sciences\nPB  - BZT Turan Publishing House\nSP  - 79\nEP  - 80\nUR  - https://metehanariturk.com/en/publications/eros-thanatos-state/\nLA  - en\nER  - "
 scholar:
   - ["citation_title", "Eros, Thanatos, and the State: The Inevitable Tragedy of Political Life"]
   - ["citation_author", "Arıtürk, Mete Han"]

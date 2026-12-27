@@ -1,5 +1,6 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
+etiketler: [{"ad": "Niccolò Machiavelli", "url": "/etiket/machiavelli/"}, {"ad": "Leo Strauss", "url": "/etiket/leo-strauss/"}, {"ad": "Harvey Mansfield", "url": "/etiket/harvey-mansfield/"}, {"ad": "Toplum ve Siyaset Felsefesi", "url": "/etiket/toplum-ve-siyaset-felsefesi/"}, {"ad": "Özgürlük", "url": "/etiket/ozgurluk/"}, {"ad": "Virtù ve Fortuna", "url": "/etiket/virtu-ve-fortuna/"}, {"ad": "Cumhuriyet ve Ortak İyi", "url": "/etiket/cumhuriyet-ve-ortak-iyi/"}]
 title: "Machiavelli'nin Politika Felsefesinde Güvenlik ve Özgürlük Dikotomisi"
 seo:
   title: "Machiavelli'nin Politika Felsefesinde Güvenlik ve Özgürlük Dikotomisi (Konuşma, 2018) | {brand}"

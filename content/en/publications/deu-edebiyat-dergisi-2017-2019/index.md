@@ -12,7 +12,10 @@ publication:
 tags:
   - "Edited Volume"
 featured: false
+dil: tr
 apa: ""
+bib: ""
+ris: ""
 ld: "{\"@context\": \"https://schema.org\", \"@type\": \"Periodical\", \"name\": \"Dokuz Eylül University Journal of Humanities (Vols. 4–6, 2017–2019)\", \"datePublished\": \"2019\", \"inLanguage\": \"tr\", \"editor\": [{\"@type\": \"Person\", \"@id\": \"https://metehanariturk.com/#mete\", \"name\": \"Mete Han Arıtürk\", \"url\": \"https://metehanariturk.com/en/\"}]}"
 links:
   - type: pdf

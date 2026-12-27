@@ -1,5 +1,6 @@
 ---
-lastmod: 2026-12-22
+lastmod: 2026-12-27
+etiketler: [{"ad": "Philosophy of Technology", "url": "/en/tag/philosophy-of-technology/"}, {"ad": "AI Ethics", "url": "/en/tag/ai-ethics/"}]
 title: "Philosophy of Technology and AI Ethics"
 description: "Can technology set people free, and can a machine make moral decisions? A short introduction with publications and talks by Mete Han Arıtürk."
 translationKey: konu-teknoloji

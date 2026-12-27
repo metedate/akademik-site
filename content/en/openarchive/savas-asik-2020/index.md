@@ -1,5 +1,6 @@
 ---
-lastmod: 2026-12-25
+lastmod: 2026-12-27
+etiketler: [{"ad": "Feminism and Women", "url": "/en/tag/feminism/"}, {"ad": "Education", "url": "/en/tag/education/"}]
 title: "Feminist Pedagogy: A Critical Approach to Traditional Education Pedagogies"
 type: "arsiv"
 translationKey: "acikarsiv-savas-asik-2020"

@@ -1,5 +1,6 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
+etiketler: [{"ad": "Philosophy of Childhood", "url": "/en/tag/philosophy-of-childhood/"}]
 title: "Examination of the Concept of Customization in Design of Children’s Furniture"
 type: "arsiv"
 translationKey: "acikarsiv-tuna-2022"

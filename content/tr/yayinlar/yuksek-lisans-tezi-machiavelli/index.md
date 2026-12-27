@@ -1,7 +1,8 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
 description: "Siyaset ve erdem arasındaki ilişki, siyaset teorisine yönelik araştırmalarda her zaman merkezi bir rol oynamıştır ve ne zaman bu konu bir soruşturma konusu…"
 translationKey: yayin-yuksek-lisans-tezi-machiavelli
+etiketler: [{"ad": "Niccolò Machiavelli", "url": "/etiket/machiavelli/"}, {"ad": "Toplum ve Siyaset Felsefesi", "url": "/etiket/toplum-ve-siyaset-felsefesi/"}, {"ad": "Özgürlük", "url": "/etiket/ozgurluk/"}, {"ad": "Virtù ve Fortuna", "url": "/etiket/virtu-ve-fortuna/"}, {"ad": "Cumhuriyet ve Ortak İyi", "url": "/etiket/cumhuriyet-ve-ortak-iyi/"}, {"ad": "Devlet Aklı ve Makyavelizm", "url": "/etiket/devlet-akli-ve-makyavelizm/"}]
 title: "Siyaset, Erdem ve Özgürlük İlişkisi Bağlamında Niccolò Machiavelli"
 authors:
   - "me"
@@ -12,7 +13,10 @@ publication:
 tags:
   - "Tez"
 featured: false
+dil: tr
 apa: "Arıtürk, M. H. (2015). <i>Siyaset, erdem ve özgürlük ilişkisi bağlamında Niccolò Machiavelli</i> [Yüksek lisans tezi, Dokuz Eylül Üniversitesi]."
+bib: "@mastersthesis{ariturk2015yukseklisans,\n  author = {Arıtürk, Mete Han},\n  title = {{Siyaset, Erdem ve Özgürlük İlişkisi Bağlamında Niccolò Machiavelli}},\n  school = {Dokuz Eylül Üniversitesi},\n  type = {Yüksek lisans tezi},\n  year = {2015},\n  url = {https://metehanariturk.com/yayinlar/yuksek-lisans-tezi-machiavelli/},\n  language = {Turkish}\n}"
+ris: "TY  - THES\nAU  - Arıtürk, Mete Han\nPY  - 2015\nTI  - Siyaset, Erdem ve Özgürlük İlişkisi Bağlamında Niccolò Machiavelli\nM3  - Yüksek lisans tezi\nPB  - Dokuz Eylül Üniversitesi\nUR  - https://metehanariturk.com/yayinlar/yuksek-lisans-tezi-machiavelli/\nLA  - tr\nER  - "
 scholar:
   - ["citation_title", "Siyaset, Erdem ve Özgürlük İlişkisi Bağlamında Niccolò Machiavelli"]
   - ["citation_author", "Arıtürk, Mete Han"]

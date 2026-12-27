@@ -1,5 +1,6 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
+etiketler: [{"ad": "Ethics", "url": "/en/tag/ethics/"}]
 title: "Professional Ethics"
 seo:
   title: "Professional Ethics (Talk, 2016) | {brand}"

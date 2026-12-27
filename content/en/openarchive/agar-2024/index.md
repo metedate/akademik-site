@@ -1,5 +1,6 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
+etiketler: [{"ad": "Philosophy and Literature", "url": "/en/tag/philosophy-and-literature/"}]
 title: "Thematic Uses in Başar Başarır’s Stories"
 type: "arsiv"
 translationKey: "acikarsiv-agar-2024"

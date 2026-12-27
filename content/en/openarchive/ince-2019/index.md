@@ -1,5 +1,6 @@
 ---
-lastmod: 2026-12-25
+lastmod: 2026-12-27
+etiketler: [{"ad": "Philosophy and Literature", "url": "/en/tag/philosophy-and-literature/"}]
 title: "Materialist and Idealist Arguments in Halit Ziya Uşaklıgil Novels"
 type: "arsiv"
 translationKey: "acikarsiv-ince-2019"

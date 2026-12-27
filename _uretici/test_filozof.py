@@ -1,0 +1,103 @@
+# "Hangi Filozofsun?" testinin soruları ve sonuçları. Hesap testler.py'de ve assets/js/test.js'te anlatılır.
+# Seçenek: (asıl düşünür, yakın düşünür ya da None, Türkçe, İngilizce). Asıl düşünür 3, yakın düşünür 1 puan alır.
+SORU = [
+ ("Yasalara neden uymalıyız?", "Why should we obey the law?", [
+  ("hobbes", None, "Yasayı koruyan ortak bir güç yoksa kimse güvende değildir.", "Without a common power to enforce the law, nobody is safe."),
+  ("rousseau", "machiavelli", "Yurttaşlar olarak o yasayı kendimiz koyduğumuz için.", "Because we, as citizens, have made that law ourselves."),
+  ("rawls", "hobbes", "Özgür ve eşit insanlar ilkelerini kabul edebileceği için.", "Because free and equal persons could accept its principles."),
+  ("platon", "aristoteles", "İyi yasa adaletin ne olduğunu bilen aklın eseri olduğu için.", "Because a good law is the work of a reason that knows what justice is.")]),
+ ("Özgür insan kimdir?", "Who is free?", [
+  ("hobbes", None, "Yapmak istediğini yaparken önünde engel bulunmayan kişi.", "Someone who finds nothing in the way of what they want to do."),
+  ("rousseau", "rawls", "Kendi koyduğu yasadan başkasına boyun eğmeyen kişi.", "Someone who obeys no law except the one they give themselves."),
+  ("marcuse", "rousseau", "Neye ihtiyaç duyduğuna kendisi karar verebilen kişi.", "Someone who can decide for themselves what they need."),
+  ("honneth", "aristoteles", "Başkaları onu saydığı için kendine güvenebilen kişi.", "Someone who can trust themselves because others respect them.")]),
+ ("Bir şehrin mutluluğu tek bir çocuğun acı çekmesine bağlı. Ne düşünürsün?", "The happiness of a whole city depends on the suffering of one child. What do you think?", [
+  ("rawls", None, "Çoğunluğun iyiliği bile bir insanın haklarını çiğnemeyi haklı çıkarmaz.", "Even the good of the majority cannot justify violating one person’s rights."),
+  ("marcuse", "rousseau", "Acının üstünü örten bir mutluluk, insanları uyuşturan bir avuntudur.", "A happiness that covers up suffering is a comfort that numbs people."),
+  ("honneth", None, "En kötüsü, çocuğun acısını herkesin bilmesi ama kimsenin onu saymamasıdır.", "The worst part is that everyone knows of the child’s pain and nobody respects the child."),
+  ("machiavelli", "hobbes", "Her düzenin bir bedeli vardır, önce o bedeli açıkça görmek gerekir.", "Every order has a price, and first we have to look at that price openly.")]),
+ ("Bilgiye nasıl ulaşırız?", "How do we arrive at knowledge?", [
+  ("platon", None, "Görünenle yetinmeyip değişmeyen gerçeği akılla kavrayarak.", "By going beyond appearances and grasping with reason what does not change."),
+  ("aristoteles", "feyerabend", "Tek tek örnekleri inceleyip her konuya uygun kesinliği arayarak.", "By studying particular cases and seeking the precision that suits each subject."),
+  ("feyerabend", None, "Farklı yöntemlere yer açarak, çünkü tek bir doğru yöntem yoktur.", "By making room for different methods, because there is no single right one."),
+  ("marcuse", "feyerabend", "Bilginin kimin işine yaradığını sorup var olanı eleştirerek.", "By asking whom knowledge serves and by criticizing what exists.")]),
+ ("İnsanlar en çok neden çatışır?", "What is the main cause of conflict between people?", [
+  ("hobbes", "machiavelli", "Rekabet, güvensizlik ve üstün görünme isteği yüzünden.", "Competition, distrust and the wish to appear superior."),
+  ("rousseau", "marcuse", "Mülkiyetle gelen eşitsizlik ve başkalarıyla yarışma yüzünden.", "The inequality that came with property, and rivalry with others."),
+  ("honneth", "rousseau", "Hak ettikleri saygıyı görmediklerini hissettikleri için.", "The feeling that they do not get the respect they deserve."),
+  ("machiavelli", None, "Güçlüler ezmek ister, halk da ezilmek istemez.", "The powerful want to oppress, and the people do not want to be oppressed.")]),
+ ("Bir toplumda paylaşım ne zaman adildir?", "When is distribution in a society just?", [
+  ("rawls", "honneth", "Yerimizi bilmeden seçseydik bu paylaşımı yine de seçecek olsaydık.", "When we would still choose it without knowing our own place in society."),
+  ("aristoteles", "platon", "Herkes katkısıyla ve hak ettiğiyle orantılı pay alıyorsa.", "When everyone receives a share in proportion to merit and contribution."),
+  ("honneth", "rawls", "Herkesin emeği ve kimliği toplumda değer görüyorsa.", "When everyone’s work and identity are valued in society."),
+  ("platon", "aristoteles", "Herkes kendi doğasına uygun işi yapıyor, kimse başkasının işine karışmıyorsa.", "When people do the work that suits their nature and do not meddle in the work of others.")]),
+ ("Teknoloji hakkında hangisi sana daha yakın?", "Which view of technology is closest to yours?", [
+  ("marcuse", "honneth", "Rahatlık verirken bizi uyumlu ve eleştirisiz insanlara çevirebilir.", "While it gives comfort, it can turn us into compliant and uncritical people."),
+  ("feyerabend", "rawls", "Uzmanlara bırakılamayacak kadar önemlidir, yurttaşlar da karar vermelidir.", "It is too important to be left to experts, and citizens must decide as well."),
+  ("aristoteles", "platon", "Bir araçtır, asıl soru hangi iyi yaşama hizmet ettiğidir.", "It is a means, and the question is which good life it serves."),
+  ("hobbes", None, "Barış ve güvenlik varsa gelişir, yaşamı da daha rahat kılar.", "It grows where there is peace and security, and it makes life more comfortable.")]),
+ ("İyi yaşam nedir?", "What is a good life?", [
+  ("aristoteles", "honneth", "Erdemleri alışkanlık edinip insanlar arasında etkin bir yaşam sürmek.", "Making the virtues a habit and living an active life among people."),
+  ("platon", None, "Ruhunu akılla düzene koyup iyiye yönelmek.", "Putting one’s soul in order with reason and turning towards the good."),
+  ("rousseau", "feyerabend", "Başkalarının gözüne göre değil, kendi içinden geldiği gibi yaşamak.", "Living from within, and not by the opinion of others."),
+  ("feyerabend", None, "Farklı yaşam biçimlerini tanıyıp kendi yolunu özgürce seçmek.", "Getting to know different ways of life and choosing one’s own path freely.")]),
+ ("Bir yönetici zor durumda ne yapmalı?", "What should a ruler do in a crisis?", [
+  ("machiavelli", None, "Koşulların gerektirdiğini yapmalı, bunun bedelini de bilmeli.", "Do what circumstances require, and know what it costs."),
+  ("aristoteles", "machiavelli", "Aşırılıklardan kaçınmalı, deneyimiyle o ana uygun olanı bulmalı.", "Avoid extremes and use experience to find what fits the moment."),
+  ("hobbes", "machiavelli", "Her şeyden önce düzeni ve can güvenliğini korumalı.", "Protect order and people’s lives before everything else."),
+  ("rawls", "honneth", "Kararını herkese açıklayabilmeli, temel haklara dokunmamalı.", "Be able to justify the decision to everyone and leave basic rights untouched.")]),
+ ("Sanat ne işe yarar?", "What is art for?", [
+  ("platon", "rousseau", "Dikkatli olmak gerekir, tutkuları kışkırtıp gerçeği örtebilir.", "We should be careful with it, since it can stir the passions and hide the truth."),
+  ("aristoteles", None, "Korku ve acıma yoluyla insanı anlamamızı sağlar.", "Through fear and pity it helps us understand human beings."),
+  ("marcuse", "feyerabend", "Avutabilir de, var olana karşı başka bir dünya da gösterebilir.", "It can console us, and it can also show another world against the existing one."),
+  ("rousseau", "platon", "İnceldikçe gösterişe döner, insanı sadelikten uzaklaştırabilir.", "As it becomes refined it turns into display and may lead people away from simplicity.")]),
+ ("İyi bir eğitim nasıl olur?", "What makes a good education?", [
+  ("platon", None, "Bilgiyi içeri doldurmaz, ruhun bakışını gerçeğe çevirir.", "It does not pour knowledge in. It turns the soul’s gaze towards the truth."),
+  ("rousseau", None, "Çocuğu acele ettirmez, doğasına göre büyümesine izin verir.", "It does not hurry the child and allows them to grow according to their nature."),
+  ("feyerabend", "rousseau", "Tek bir dünya görüşünü dayatmaz, seçebilmeyi öğretir.", "It does not impose a single view of the world, and it teaches how to choose."),
+  ("machiavelli", "aristoteles", "Yurttaşa ülkesini ve özgürlüğünü savunacak gücü kazandırır.", "It gives citizens the strength to defend their country and their freedom.")]),
+ ("Uzun süren bir anlaşmazlıkta ne yaparsın?", "What do you do in a long disagreement?", [
+  ("feyerabend", None, "Bütün görüşlere yer açarım, zayıf görüneni de savunurum.", "I make room for all views and also defend the one that looks weak."),
+  ("rawls", "feyerabend", "Herkesin kendi nedenleriyle onaylayabileceği ortak bir zemin ararım.", "I look for common ground that everyone can accept for their own reasons."),
+  ("machiavelli", None, "Kimin gerçekte ne istediğine ve geçmiş örneklere bakarım.", "I look at what each side really wants and at examples from the past."),
+  ("honneth", "marcuse", "Kavganın ardındaki incinmeyi, duyulmayan talebi anlamaya çalışırım.", "I try to understand the injury behind the quarrel, the demand that is not heard.")]),
+]
+# Sonuçlar: ad, sonuç metni, ilk okuma (kitap), sitedeki çalışmalar (yayın, etkinlik ya da konu)
+SONUC = {
+ "platon": dict(ad=("Platon", "Plato"),
+  tr="Adaletin ve iyinin, kalabalığın kanısına göre değişmeyen bir ölçüsü olduğunu düşünüyorsun. Sana göre görünenle yetinmemek ve aklın gösterdiği yöne dönmek gerekir. Yönetmek de bilgi ister.",
+  en="You think that justice and the good have a measure that does not change with the opinion of the crowd. For you, we should not be content with appearances and should turn where reason points. Ruling requires knowledge as well.",
+  oku=("Devlet", "Republic"), site=["plato-cave-tyranny", "platon-kadin"]),
+ "aristoteles": dict(ad=("Aristoteles", "Aristotle"),
+  tr="Soyut bir kusursuzluk yerine insanların birlikte nasıl iyi yaşayabileceğini soruyorsun. Karakterin alışkanlıkla oluştuğuna inanıyorsun. Doğru kararın her durumda aynı olmadığını, ölçüyü deneyimin öğrettiğini düşünüyorsun.",
+  en="Instead of an abstract perfection, you ask how people can live well together. You believe that character is formed by habit. You think that the right decision is not the same in every case and that experience teaches us the measure.",
+  oku=("Nikomakhos’a Etik", "Nicomachean Ethics"), site=["platon-kadin"], etkinlik=["meslek-etigi"]),
+ "machiavelli": dict(ad=("Niccolò Machiavelli", "Niccolò Machiavelli"),
+  tr="Siyaseti olması gerektiği gibi hayal etmeden önce olduğu gibi görmek istiyorsun. Çatışmadan korkmuyorsun, çünkü özgürlüğün bazen ondan doğduğunu düşünüyorsun. Bu bakış kötülüğü öğütlemez, özgür bir cumhuriyetin nasıl ayakta kalacağını sorar.",
+  en="Before imagining politics as it ought to be, you want to see it as it is. You are not afraid of conflict, since you think that freedom sometimes grows out of it. This view does not recommend evil. It asks how a free republic can survive.",
+  oku=("Söylevler ve Prens", "Discourses on Livy and The Prince"), site=["normatif-felsefeden-real-politige", "machiavelli-prens-soylevler"], konu="machiavelli"),
+ "hobbes": dict(ad=("Thomas Hobbes", "Thomas Hobbes"),
+  tr="Barışın ne kadar kolay bozulduğunu biliyorsun. İnsanların birbirine güvenmesi için ortak ve güçlü bir otorite gerektiğini düşünüyorsun. Haklar da rahat bir yaşam da sana göre önce güvenlik ister.",
+  en="You know how easily peace breaks down. You think that people need a common and strong authority before they can trust one another. For you, both rights and a comfortable life require security first.",
+  oku=("Leviathan", "Leviathan"), site=["toplum-sozlesmesi-leviathan", "ibn-haldun-toplum-sozlesmesi"]),
+ "rousseau": dict(ad=("Jean-Jacques Rousseau", "Jean-Jacques Rousseau"),
+  tr="Gösterişin ve yarışın insanı kendinden uzaklaştırdığını düşünüyorsun. Eşitsizliğin doğadan değil, birlikte kurduğumuz düzenden geldiğine inanıyorsun. Özgürlük sana göre herkesin birlikte koyduğu yasaya uymaktır.",
+  en="You think that display and rivalry lead people away from themselves. You believe that inequality comes from the order we have built together and not from nature. For you, freedom is to obey the law that everyone has made in common.",
+  oku=("Toplum Sözleşmesi", "The Social Contract"), site=["rousseau-freedom-art", "rousseau-ozgurlugun-boyutlari"]),
+ "rawls": dict(ad=("John Rawls", "John Rawls"),
+  tr="Temel hakların pazarlık konusu olamayacağını düşünüyorsun. Bir düzenin adil olup olmadığını, orada hangi yerde doğacağını bilmeden seçip seçmeyeceğini sorarak anlıyorsun. Farklı görüşlerin ortak ilkelerde buluşabileceğine inanıyorsun.",
+  en="You think that basic rights are not open to bargaining. To judge whether an order is just, you ask whether you would choose it without knowing the place you would be born into. You believe that different views can meet in common principles.",
+  oku=("Bir Adalet Teorisi", "A Theory of Justice"), site=["pogge-rawls"], etkinlik=["nowheresville-adalet"]),
+ "marcuse": dict(ad=("Herbert Marcuse", "Herbert Marcuse"),
+  tr="Baskının her zaman zorla gelmediğini, bazen rahatlığın içine gizlendiğini düşünüyorsun. İhtiyaç sandığımız şeylerin gerçekten bize ait olup olmadığını soruyorsun. Sanatta da bilimde de var olanın ötesini gösteren bir yan arıyorsun.",
+  en="You think that oppression does not always come by force and that it sometimes hides in comfort. You ask whether the things we take for needs are really our own. In art and in science you look for something that points beyond what exists.",
+  oku=("Tek Boyutlu İnsan", "One-Dimensional Man"), site=["marcuse-mefisto", "teknoloji-caginda-rasyonalite"], konu="teknoloji"),
+ "honneth": dict(ad=("Axel Honneth", "Axel Honneth"),
+  tr="İnsanın kendine güvenmesi ve saygı duyması için başkalarınca tanınması gerektiğini düşünüyorsun. Çatışmaların ardında çoğu zaman sayılmamanın acısını görüyorsun. Adalet sana göre herkesin değer gördüğü ilişkilerle başlar.",
+  en="You think that people need the recognition of others in order to trust and respect themselves. Behind conflicts you often see the pain of disrespect. For you, justice begins with relations in which everyone is valued.",
+  oku=("Tanınma Uğruna Mücadele", "The Struggle for Recognition"), site=["doktora-tezi-honneth", "hegelian-roots-honneth"], konu="honneth"),
+ "feyerabend": dict(ad=("Paul Feyerabend", "Paul Feyerabend"),
+  tr="Herkese dayatılan tek bir doğru yoldan kuşku duyuyorsun. Bilimi seviyorsan bile onun tartışılmaz bir otoriteye dönüşmesini istemiyorsun. Farklı geleneklerin ve yöntemlerin yan yana durduğu bir toplumu daha özgür buluyorsun.",
+  en="You are suspicious of a single right way that is imposed on everyone. Even if you love science, you do not want it to become an authority beyond question. You find a society freer when different traditions and methods stand side by side in it.",
+  oku=("Yönteme Karşı", "Against Method"), site=["feyerabend-demokratiklesme"]),
+}

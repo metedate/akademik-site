@@ -1,5 +1,6 @@
 ---
-lastmod: 2026-12-23
+lastmod: 2026-12-27
+etiketler: [{"ad": "Philosophy of Childhood", "url": "/en/tag/philosophy-of-childhood/"}]
 title: "New Childhood and New Forms of Parenting over Social Change in Present Day Turkey"
 type: "arsiv"
 translationKey: "acikarsiv-vakif-2018"

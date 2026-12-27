@@ -1,5 +1,6 @@
 ---
 lastmod: 2026-12-27
+etiketler: [{"ad": "Niccolò Machiavelli", "url": "/etiket/machiavelli/"}, {"ad": "Toplum ve Siyaset Felsefesi", "url": "/etiket/toplum-ve-siyaset-felsefesi/"}, {"ad": "Devlet Aklı ve Makyavelizm", "url": "/etiket/devlet-akli-ve-makyavelizm/"}, {"ad": "Devlet ve Egemenlik", "url": "/etiket/devlet-ve-egemenlik/"}]
 title: "Devletin Varoluş Kaygısına İki Yaklaşım: Mâverdî ve Machiavelli"
 type: "arsiv"
 translationKey: "acikarsiv-celik-2026"

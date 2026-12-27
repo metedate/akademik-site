@@ -1,5 +1,6 @@
 ---
 lastmod: 2026-12-27
+etiketler: [{"ad": "Herbert Marcuse", "url": "/etiket/herbert-marcuse/"}, {"ad": "Eleştirel Teori ve Frankfurt Okulu", "url": "/etiket/elestirel-teori/"}, {"ad": "Teknoloji Felsefesi", "url": "/etiket/teknoloji-felsefesi/"}, {"ad": "Teknolojik Rasyonalite", "url": "/etiket/teknolojik-rasyonalite/"}]
 title: "Tek Boyutlu İnsan ve İletişimde Teknolojik Rasyonalite"
 type: "arsiv"
 translationKey: "acikarsiv-keskin-2024"

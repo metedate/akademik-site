@@ -1,5 +1,6 @@
 ---
-lastmod: 2026-12-25
+lastmod: 2026-12-27
+etiketler: [{"ad": "Philosophy of Childhood", "url": "/en/tag/philosophy-of-childhood/"}]
 title: "New Generation Parenting and Social Media in the Context of Blogger Mothers"
 type: "arsiv"
 translationKey: "acikarsiv-donmez-2019"

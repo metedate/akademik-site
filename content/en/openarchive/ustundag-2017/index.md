@@ -1,5 +1,6 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
+etiketler: [{"ad": "Feminism and Women", "url": "/en/tag/feminism/"}, {"ad": "Education", "url": "/en/tag/education/"}]
 title: "Sociological Teaching of Gender Equality at the Secondary Education Level"
 type: "arsiv"
 translationKey: "acikarsiv-ustundag-2017"

@@ -1,5 +1,6 @@
 ---
 lastmod: 2026-12-27
+etiketler: [{"ad": "Toplum ve Siyaset Felsefesi", "url": "/etiket/toplum-ve-siyaset-felsefesi/"}, {"ad": "Rölativizm ve Perspektivizm", "url": "/etiket/rolativizm-ve-perspektivizm/"}]
 title: "Postmodern Evrenin Politik Felsefesi"
 type: "arsiv"
 translationKey: "acikarsiv-kokerer-2020"

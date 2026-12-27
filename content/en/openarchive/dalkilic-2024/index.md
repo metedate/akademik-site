@@ -1,5 +1,6 @@
 ---
-lastmod: 2026-12-25
+lastmod: 2026-12-27
+etiketler: [{"ad": "Critical Theory and the Frankfurt School", "url": "/en/tag/critical-theory/"}, {"ad": "Philosophy of Technology", "url": "/en/tag/philosophy-of-technology/"}, {"ad": "Art and Culture", "url": "/en/tag/art-and-culture/"}]
 title: "Critical Theory and the Culture Industry: A New Reading in the Digital Age"
 type: "arsiv"
 translationKey: "acikarsiv-dalkilic-2024"

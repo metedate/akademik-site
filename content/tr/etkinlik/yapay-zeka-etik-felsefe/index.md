@@ -1,5 +1,6 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
+etiketler: [{"ad": "Teknoloji Felsefesi", "url": "/etiket/teknoloji-felsefesi/"}, {"ad": "Yapay Zekâ Etiği", "url": "/etiket/yapay-zeka-etigi/"}, {"ad": "Etik", "url": "/etiket/etik/"}]
 title: "Yapay Zekâ, Etik ve Felsefeye Düşen Görev"
 seo:
   title: "Yapay Zekâ, Etik ve Felsefeye Düşen Görev (Konuşma, 2023) | {brand}"

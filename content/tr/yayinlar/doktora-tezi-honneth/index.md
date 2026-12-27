@@ -2,6 +2,7 @@
 lastmod: 2026-12-27
 description: "Bu çalışmada, Axel Honneth’in tanınma teorisiyle şekillenen felsefesi ve geliştirdiği normatif rekonstrüksiyon yönteminin, Eleştirel Teori’de uzunca bir…"
 translationKey: yayin-doktora-tezi-honneth
+etiketler: [{"ad": "G. W. F. Hegel", "url": "/etiket/hegel/"}, {"ad": "Axel Honneth", "url": "/etiket/axel-honneth/"}, {"ad": "Nancy Fraser", "url": "/etiket/nancy-fraser/"}, {"ad": "Eleştirel Teori ve Frankfurt Okulu", "url": "/etiket/elestirel-teori/"}, {"ad": "Tanınma", "url": "/etiket/taninma/"}, {"ad": "Normatif Rekonstrüksiyon", "url": "/etiket/normatif-rekonstruksiyon/"}, {"ad": "Toplumsal Patolojiler", "url": "/etiket/toplumsal-patolojiler/"}]
 title: "Eleştirel Teori'de Normatif ve Metodolojik Arayışlar: Axel Honneth ve Tanınma Tartışmaları"
 authors:
   - "me"
@@ -12,7 +13,10 @@ publication:
 tags:
   - "Tez"
 featured: false
+dil: tr
 apa: "Arıtürk, M. H. (2022). <i>Eleştirel Teori'de normatif ve metodolojik arayışlar: Axel Honneth ve tanınma tartışmaları</i> [Doktora tezi, Dokuz Eylül Üniversitesi]."
+bib: "@phdthesis{ariturk2022doktoratezi,\n  author = {Arıtürk, Mete Han},\n  title = {{Eleştirel Teori'de Normatif ve Metodolojik Arayışlar: Axel Honneth ve Tanınma Tartışmaları}},\n  school = {Dokuz Eylül Üniversitesi},\n  type = {Doktora tezi},\n  year = {2022},\n  url = {https://metehanariturk.com/yayinlar/doktora-tezi-honneth/},\n  language = {Turkish}\n}"
+ris: "TY  - THES\nAU  - Arıtürk, Mete Han\nPY  - 2022\nTI  - Eleştirel Teori'de Normatif ve Metodolojik Arayışlar: Axel Honneth ve Tanınma Tartışmaları\nM3  - Doktora tezi\nPB  - Dokuz Eylül Üniversitesi\nUR  - https://metehanariturk.com/yayinlar/doktora-tezi-honneth/\nLA  - tr\nER  - "
 scholar:
   - ["citation_title", "Eleştirel Teori'de Normatif ve Metodolojik Arayışlar: Axel Honneth ve Tanınma Tartışmaları"]
   - ["citation_author", "Arıtürk, Mete Han"]

@@ -1,5 +1,6 @@
 ---
 lastmod: 2026-12-27
+etiketler: [{"ad": "G. W. F. Hegel", "url": "/en/tag/hegel/"}, {"ad": "Jürgen Habermas", "url": "/en/tag/jurgen-habermas/"}, {"ad": "Axel Honneth", "url": "/en/tag/axel-honneth/"}, {"ad": "Critical Theory and the Frankfurt School", "url": "/en/tag/critical-theory/"}, {"ad": "Recognition", "url": "/en/tag/recognition/"}, {"ad": "Intersubjectivity", "url": "/en/tag/intersubjectivity/"}]
 title: "Axel Honneth's Theory of Recognition and Its Hegelian Origins"
 seo: {"title": "Axel Honneth's Theory of Recognition and Its Hegelian Origins (Video, 2021) | {brand}"}
 description: "Video of the talk, DEÜ Online Philosophy Discussions 9, 2021. Did Hegel give up the idea of recognition and intersubjectivity after the Phenomenology of…"

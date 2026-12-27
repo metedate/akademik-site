@@ -1,5 +1,6 @@
 ---
 lastmod: 2026-12-27
+etiketler: [{"ad": "Çocukluk Felsefesi", "url": "/etiket/cocukluk-felsefesi/"}]
 title: "Çocuk Mobilyası Tasarımında Kişiselleştirme Kavramının İncelenmesi"
 type: "arsiv"
 translationKey: "acikarsiv-tuna-2022"

@@ -1,5 +1,6 @@
 ---
-lastmod: 2026-12-22
+lastmod: 2026-12-27
+etiketler: [{"ad": "Çocukluk Felsefesi", "url": "/etiket/cocukluk-felsefesi/"}, {"ad": "Çocuklarla Felsefe (P4C)", "url": "/etiket/cocuklarla-felsefe-p4c/"}]
 title: "Çocukluk Felsefesi ve P4C"
 description: "Küçük çocuklarla felsefe yapılabilir mi? Çocukluk kavramı ve çocuklarla felsefe (P4C) üzerine kısa bir giriş, yayınlar, atölyeler ve öğretmen eğitimi."
 translationKey: konu-p4c

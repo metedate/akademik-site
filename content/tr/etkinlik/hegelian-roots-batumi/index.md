@@ -1,5 +1,6 @@
 ---
 lastmod: 2026-12-27
+etiketler: [{"ad": "G. W. F. Hegel", "url": "/etiket/hegel/"}, {"ad": "Axel Honneth", "url": "/etiket/axel-honneth/"}, {"ad": "Tanınma", "url": "/etiket/taninma/"}, {"ad": "Öznelerarasılık", "url": "/etiket/oznelerarasilik/"}]
 title: "Hegelian Roots of Axel Honneth's Theory of Recognition"
 seo:
   title: "Hegelian Roots of Axel Honneth's Theory of Recognition (Konuşma, 2021) | {brand}"

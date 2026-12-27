@@ -1,5 +1,6 @@
 ---
 lastmod: 2026-12-27
+etiketler: [{"ad": "Platon", "url": "/etiket/platon/"}]
 title: "Platon'un Toplumsal Sınıfları Üzerine Bir İnceleme"
 type: "arsiv"
 translationKey: "acikarsiv-kayali-2019"

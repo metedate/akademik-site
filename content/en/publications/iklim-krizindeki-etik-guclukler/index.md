@@ -1,7 +1,8 @@
 ---
-lastmod: 2026-12-22
+lastmod: 2026-12-27
 description: "This article explores the climate crisis, examining not only the urgency of action but also the ethical and social complexities associated with it. The first…"
 translationKey: yayin-iklim-krizindeki-etik-guclukler
+etiketler: [{"ad": "Thomas Pogge", "url": "/en/tag/thomas-pogge/"}, {"ad": "Social and Political Philosophy", "url": "/en/tag/social-and-political-philosophy/"}, {"ad": "Ethics", "url": "/en/tag/ethics/"}, {"ad": "Environmental Philosophy and the Climate Crisis", "url": "/en/tag/environmental-philosophy/"}, {"ad": "Justice", "url": "/en/tag/justice/"}]
 title: "İklim Krizindeki Etik Güçlükler: Thomas Pogge'nin Perspektifi ve Küresel İş Birliğinin Önündeki Güçlükler"
 authors:
   - "Matheus de Vilhena Moraes"
@@ -12,7 +13,10 @@ publication:
 tags:
   - "Translation"
 featured: false
+dil: tr
 apa: "Moraes, M. de V. (2023). İklim krizindeki etik güçlükler: Thomas Pogge'nin perspektifi ve küresel iş birliğinin önündeki güçlükler [Ethical challenges in the climate crisis: Thomas Pogge's perspective and the obstacles to global cooperation] (M. H. Arıtürk, Trans.). In E. Cengiz & C. A. Cengiz (Eds.), <i>İklim krizi üzerine felsefi yaklaşımlar</i> (pp. 275–291). Nobel Bilimsel Eserler."
+bib: "@incollection{moraes2023iklimkrizindeki,\n  author = {Moraes, Matheus de Vilhena},\n  editor = {Cengiz, E. and Cengiz, C. A.},\n  translator = {Arıtürk, Mete Han},\n  title = {{İklim Krizindeki Etik Güçlükler: Thomas Pogge'nin Perspektifi ve Küresel İş Birliğinin Önündeki Güçlükler}},\n  booktitle = {İklim Krizi Üzerine Felsefi Yaklaşımlar},\n  publisher = {Nobel Bilimsel Eserler},\n  year = {2023},\n  pages = {275--291},\n  isbn = {978-625-393-389-0},\n  url = {https://metehanariturk.com/yayinlar/iklim-krizindeki-etik-guclukler/},\n  language = {Turkish}\n}"
+ris: "TY  - CHAP\nAU  - Moraes, Matheus de Vilhena\nA2  - Cengiz, E.\nA2  - Cengiz, C. A.\nA4  - Arıtürk, Mete Han\nPY  - 2023\nTI  - İklim Krizindeki Etik Güçlükler: Thomas Pogge'nin Perspektifi ve Küresel İş Birliğinin Önündeki Güçlükler\nT2  - İklim Krizi Üzerine Felsefi Yaklaşımlar\nPB  - Nobel Bilimsel Eserler\nSP  - 275\nEP  - 291\nSN  - 978-625-393-389-0\nUR  - https://metehanariturk.com/yayinlar/iklim-krizindeki-etik-guclukler/\nLA  - tr\nER  - "
 ld: "{\"@context\": \"https://schema.org\", \"@type\": \"Chapter\", \"name\": \"İklim Krizindeki Etik Güçlükler: Thomas Pogge'nin Perspektifi ve Küresel İş Birliğinin Önündeki Güçlükler\", \"headline\": \"İklim Krizindeki Etik Güçlükler: Thomas Pogge'nin Perspektifi ve Küresel İş Birliğinin Önündeki Güçlükler\", \"datePublished\": \"2023\", \"inLanguage\": \"tr\", \"alternateName\": \"Ethical Challenges in the Climate Crisis: Thomas Pogge's Perspective and the Obstacles to Global Cooperation\", \"author\": [{\"@type\": \"Person\", \"name\": \"Matheus de Vilhena Moraes\"}], \"translator\": [{\"@type\": \"Person\", \"name\": \"Mete Han Arıtürk\"}], \"isPartOf\": {\"@type\": \"Book\", \"name\": \"İklim Krizi Üzerine Felsefi Yaklaşımlar\", \"isbn\": \"978-625-393-389-0\", \"editor\": [{\"@type\": \"Person\", \"name\": \"E. Cengiz\"}, {\"@type\": \"Person\", \"name\": \"C. A. Cengiz\"}], \"publisher\": {\"@type\": \"Organization\", \"name\": \"Nobel Bilimsel Eserler\"}}}"
 en_title: "Ethical Challenges in the Climate Crisis: Thomas Pogge's Perspective and the Obstacles to Global Cooperation"
 seo:

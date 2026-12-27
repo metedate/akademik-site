@@ -1,5 +1,6 @@
 ---
 lastmod: 2026-12-27
+etiketler: [{"ad": "İdeoloji", "url": "/etiket/ideoloji/"}]
 title: "İzleyici Emtiası Teorisi Bağlamında Bir Ampirik Reklam Araştırması"
 type: "arsiv"
 translationKey: "acikarsiv-bardakci-2025"

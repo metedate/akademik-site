@@ -2,6 +2,7 @@
 lastmod: 2026-12-27
 description: "Niccolò Machiavelli’nin ölümünün üzerinden beş yüz yıla yakın zaman geçti ama eserleri üzerine tartışma dinmedi. Bölüm bu tartışmanın iki sorusunu izler.…"
 translationKey: yayin-normatif-felsefeden-real-politige
+etiketler: [{"ad": "Niccolò Machiavelli", "url": "/etiket/machiavelli/"}, {"ad": "Toplum ve Siyaset Felsefesi", "url": "/etiket/toplum-ve-siyaset-felsefesi/"}, {"ad": "Cumhuriyet ve Ortak İyi", "url": "/etiket/cumhuriyet-ve-ortak-iyi/"}]
 title: "Normatif Felsefeden Real-Politiğe: Machiavelli"
 authors:
   - "me"
@@ -13,7 +14,10 @@ publication:
 tags:
   - "Kitap Bölümü"
 featured: false
+dil: tr
 apa: "Arıtürk, M. H. (2020). Normatif felsefeden real-politiğe: Machiavelli. K. Gülenç & K. Mutluer (Ed.), <i>Patikalar ve yollar: Felsefe araştırmaları I</i> içinde (ss. 31–57). Sentez Yayıncılık."
+bib: "@incollection{ariturk2020normatiffelsefeden,\n  author = {Arıtürk, Mete Han},\n  editor = {Gülenç, K. and Mutluer, K.},\n  title = {{Normatif Felsefeden Real-Politiğe: Machiavelli}},\n  booktitle = {Patikalar ve Yollar: Felsefe Araştırmaları I},\n  publisher = {Sentez Yayıncılık},\n  year = {2020},\n  pages = {31--57},\n  isbn = {978-625-7906-09-8},\n  url = {https://metehanariturk.com/yayinlar/normatif-felsefeden-real-politige/},\n  language = {Turkish}\n}"
+ris: "TY  - CHAP\nAU  - Arıtürk, Mete Han\nA2  - Gülenç, K.\nA2  - Mutluer, K.\nPY  - 2020\nTI  - Normatif Felsefeden Real-Politiğe: Machiavelli\nT2  - Patikalar ve Yollar: Felsefe Araştırmaları I\nPB  - Sentez Yayıncılık\nSP  - 31\nEP  - 57\nSN  - 978-625-7906-09-8\nUR  - https://metehanariturk.com/yayinlar/normatif-felsefeden-real-politige/\nLA  - tr\nER  - "
 scholar:
   - ["citation_title", "Normatif Felsefeden Real-Politiğe: Machiavelli"]
   - ["citation_author", "Arıtürk, Mete Han"]

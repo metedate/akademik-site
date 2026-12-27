@@ -1,5 +1,6 @@
 ---
 lastmod: 2026-12-27
+etiketler: [{"ad": "Tanınma", "url": "/etiket/taninma/"}]
 title: "Primary School Teachers’ Stories of Acknowledgement and Their Personal and Professional Identities"
 type: "arsiv"
 translationKey: "acikarsiv-vorajee-2025"

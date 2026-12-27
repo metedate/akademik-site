@@ -1,5 +1,6 @@
 ---
 lastmod: 2026-12-27
+etiketler: [{"ad": "Philosophy for Children (P4C)", "url": "/en/tag/philosophy-for-children-p4c/"}, {"ad": "Education", "url": "/en/tag/education/"}]
 title: "Thinking Classrooms with P4C"
 seo:
   title: "Thinking Classrooms with P4C (Training, 2026) | {brand}"

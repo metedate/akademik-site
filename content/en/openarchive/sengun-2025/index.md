@@ -1,5 +1,6 @@
 ---
-lastmod: 2026-12-23
+lastmod: 2026-12-27
+etiketler: [{"ad": "Hermeneutics", "url": "/en/tag/hermeneutics/"}]
 title: "Paul Ricoeur’s Analysis of “Action” from a Phenomenological Perspective in His Hermeneutical View"
 type: "arsiv"
 translationKey: "acikarsiv-sengun-2025"

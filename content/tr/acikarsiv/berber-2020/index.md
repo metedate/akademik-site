@@ -1,5 +1,6 @@
 ---
 lastmod: 2026-12-27
+etiketler: [{"ad": "Toplum ve Siyaset Felsefesi", "url": "/etiket/toplum-ve-siyaset-felsefesi/"}, {"ad": "Feminizm ve Kadın", "url": "/etiket/feminizm/"}]
 title: "Klasik İslam Filozoflarının Kadın Algısı"
 type: "arsiv"
 translationKey: "acikarsiv-berber-2020"

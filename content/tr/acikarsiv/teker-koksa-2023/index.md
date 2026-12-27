@@ -1,5 +1,6 @@
 ---
 lastmod: 2026-12-27
+etiketler: [{"ad": "Feminizm ve Kadın", "url": "/etiket/feminizm/"}]
 title: "İslâm Felsefe Geleneğinde Kadın ve Toplumdaki Yeri"
 type: "arsiv"
 translationKey: "acikarsiv-teker-koksa-2023"

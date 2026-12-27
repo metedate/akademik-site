@@ -1,7 +1,8 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
 description: "Jean-Jacques Rousseau’nun özgürlük, politika ve sanat arasındaki ilişkiye dair görüşleri, Aydınlanma düşüncesi içinde özgün ve görünüşte çelişkili bir…"
 translationKey: yayin-rousseau-ozgurlugun-boyutlari
+etiketler: [{"ad": "Jean-Jacques Rousseau", "url": "/etiket/jean-jacques-rousseau/"}, {"ad": "Sanat ve Kültür", "url": "/etiket/sanat-ve-kultur/"}, {"ad": "Özgürlük", "url": "/etiket/ozgurluk/"}, {"ad": "Uygarlık Eleştirisi", "url": "/etiket/uygarlik-elestirisi/"}, {"ad": "Aydınlanma", "url": "/etiket/aydinlanma/"}]
 title: "Jean-Jacques Rousseau'da Özgürlüğün Politik ve Estetik Boyutları"
 authors:
   - "me"
@@ -13,7 +14,10 @@ publication:
 tags:
   - "Bildiri"
 featured: false
+dil: tr
 apa: "Arıtürk, M. H. (2025). Jean-Jacques Rousseau'da özgürlüğün politik ve estetik boyutları. <i>11. Çağdaş Siyaset Felsefesi Sempozyumu</i> içinde (s. 23). Mantık Derneği Yayınları."
+bib: "@inproceedings{ariturk2025rousseauozgurlugun,\n  author = {Arıtürk, Mete Han},\n  title = {{Jean-Jacques Rousseau'da Özgürlüğün Politik ve Estetik Boyutları}},\n  booktitle = {11. Çağdaş Siyaset Felsefesi Sempozyumu},\n  publisher = {Mantık Derneği Yayınları},\n  year = {2025},\n  pages = {23},\n  url = {https://metehanariturk.com/yayinlar/rousseau-ozgurlugun-boyutlari/},\n  language = {Turkish}\n}"
+ris: "TY  - CONF\nAU  - Arıtürk, Mete Han\nPY  - 2025\nTI  - Jean-Jacques Rousseau'da Özgürlüğün Politik ve Estetik Boyutları\nT2  - 11. Çağdaş Siyaset Felsefesi Sempozyumu\nPB  - Mantık Derneği Yayınları\nSP  - 23\nUR  - https://metehanariturk.com/yayinlar/rousseau-ozgurlugun-boyutlari/\nLA  - tr\nER  - "
 scholar:
   - ["citation_title", "Jean-Jacques Rousseau'da Özgürlüğün Politik ve Estetik Boyutları"]
   - ["citation_author", "Arıtürk, Mete Han"]

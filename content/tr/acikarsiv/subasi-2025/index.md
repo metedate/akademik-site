@@ -1,5 +1,6 @@
 ---
 lastmod: 2026-12-27
+etiketler: [{"ad": "Niccolò Machiavelli", "url": "/etiket/machiavelli/"}, {"ad": "Toplum ve Siyaset Felsefesi", "url": "/etiket/toplum-ve-siyaset-felsefesi/"}, {"ad": "Devlet ve Egemenlik", "url": "/etiket/devlet-ve-egemenlik/"}]
 title: "Nizamülmülk ve Machiavelli’ye Göre Devlet Yönetimi"
 type: "arsiv"
 translationKey: "acikarsiv-subasi-2025"

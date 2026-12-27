@@ -1,7 +1,8 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
 description: "Bu çalışma, yirmi birinci yüzyıl düşüncesindeki ‘ontolojik dönüş’ bağlamında ‘politik ontoloji’ ve ‘yeni ontoloji’ kavramları arasındaki karmaşık ve çok…"
 translationKey: yayin-politics-of-being
+etiketler: [{"ad": "Nicolai Hartmann", "url": "/etiket/nicolai-hartmann/"}, {"ad": "Toplum ve Siyaset Felsefesi", "url": "/etiket/toplum-ve-siyaset-felsefesi/"}, {"ad": "Varlık Felsefesi", "url": "/etiket/varlik-felsefesi/"}, {"ad": "Çevre Felsefesi ve İklim Krizi", "url": "/etiket/cevre-felsefesi/"}]
 title: "The Politics of Being, the Being of Politics: A Critical Analysis of Political Ontology and New Ontologies of Becoming"
 authors:
   - "me"
@@ -14,7 +15,10 @@ publication:
 tags:
   - "Makale"
 featured: false
+dil: en
 apa: "Arıtürk, M. H. (2025). The politics of being, the being of politics: A critical analysis of political ontology and new ontologies of becoming. <i>FLSF Felsefe ve Sosyal Bilimler Dergisi</i>, (41), 281–302. https://doi.org/10.53844/flsf.1730320"
+bib: "@article{ariturk2025politicsof,\n  author = {Arıtürk, Mete Han},\n  title = {The Politics of Being, the Being of Politics: A Critical Analysis of Political Ontology and New Ontologies of Becoming},\n  journal = {FLSF Felsefe ve Sosyal Bilimler Dergisi},\n  year = {2025},\n  number = {41},\n  pages = {281--302},\n  doi = {10.53844/flsf.1730320},\n  language = {English}\n}"
+ris: "TY  - JOUR\nAU  - Arıtürk, Mete Han\nPY  - 2025\nTI  - The Politics of Being, the Being of Politics: A Critical Analysis of Political Ontology and New Ontologies of Becoming\nT2  - FLSF Felsefe ve Sosyal Bilimler Dergisi\nIS  - 41\nSP  - 281\nEP  - 302\nDO  - 10.53844/flsf.1730320\nUR  - https://doi.org/10.53844/flsf.1730320\nLA  - en\nER  - "
 ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"The Politics of Being, the Being of Politics: A Critical Analysis of Political Ontology and New Ontologies of Becoming\", \"headline\": \"The Politics of Being, the Being of Politics: A Critical Analysis of Political Ontology and New Ontologies of Becoming\", \"datePublished\": \"2025\", \"inLanguage\": \"en\", \"pagination\": \"281–302\", \"sameAs\": \"https://doi.org/10.53844/flsf.1730320\", \"author\": [{\"@type\": \"Person\", \"@id\": \"https://metehanariturk.com/#mete\", \"name\": \"Mete Han Arıtürk\", \"url\": \"https://metehanariturk.com/\"}], \"isPartOf\": {\"@type\": \"PublicationIssue\", \"issueNumber\": \"41\", \"isPartOf\": {\"@type\": \"Periodical\", \"name\": \"FLSF Felsefe ve Sosyal Bilimler Dergisi\"}}}"
 links:
   - type: doi

@@ -1,5 +1,6 @@
 ---
 lastmod: 2026-12-27
+etiketler: [{"ad": "Ethics", "url": "/en/tag/ethics/"}, {"ad": "Philosophy of Science", "url": "/en/tag/philosophy-of-science/"}]
 title: "Scientific Research Methods and Publication Ethics"
 seo: {title: "FEL709 Scientific Research Methods and Publication Ethics | {brand}"}
 description: "FEL709 Scientific Research Methods and Publication Ethics: syllabus, weekly topics and readings for the course taught by Mete Han Arıtürk at Afyon Kocatepe University."

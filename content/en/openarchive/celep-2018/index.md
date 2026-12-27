@@ -1,5 +1,6 @@
 ---
-lastmod: 2026-12-23
+lastmod: 2026-12-27
+etiketler: [{"ad": "Niccolò Machiavelli", "url": "/en/tag/machiavelli/"}, {"ad": "Social and Political Philosophy", "url": "/en/tag/social-and-political-philosophy/"}, {"ad": "Virtù and Fortuna", "url": "/en/tag/virtu-and-fortuna/"}, {"ad": "Reason of State and Machiavellism", "url": "/en/tag/reason-of-state-and-machiavellism/"}]
 title: "An Analysis of the Relationship between Politics and Morality in the Context of Niccolò Machiavelli"
 type: "arsiv"
 translationKey: "acikarsiv-celep-2018"

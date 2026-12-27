@@ -1,5 +1,6 @@
 ---
-lastmod: 2026-12-25
+lastmod: 2026-12-27
+etiketler: [{"ad": "Feminism and Women", "url": "/en/tag/feminism/"}]
 title: "Women and Politics in the Post-Truth Era"
 type: "arsiv"
 translationKey: "acikarsiv-hafizoglu-2020"

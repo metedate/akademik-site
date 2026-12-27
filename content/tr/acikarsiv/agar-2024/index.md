@@ -1,5 +1,6 @@
 ---
 lastmod: 2026-12-27
+etiketler: [{"ad": "Felsefe ve Edebiyat", "url": "/etiket/felsefe-ve-edebiyat/"}]
 title: "Başar Başarır Öykülerinde Tematik Kullanımlar"
 type: "arsiv"
 translationKey: "acikarsiv-agar-2024"

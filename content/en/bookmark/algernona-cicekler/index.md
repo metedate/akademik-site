@@ -1,5 +1,6 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
+etiketler: [{"ad": "Ethics", "url": "/en/tag/ethics/"}, {"ad": "Philosophy and Literature", "url": "/en/tag/philosophy-and-literature/"}, {"ad": "Happiness", "url": "/en/tag/happiness/"}]
 title: "Flowers for Algernon"
 seo: {"title": "Flowers for Algernon (Book, 1966) | {brand}"}
 yayin: "2026-12-23"

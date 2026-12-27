@@ -1,5 +1,6 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
+etiketler: [{"ad": "Aristoteles", "url": "/etiket/aristoteles/"}, {"ad": "Mutluluk", "url": "/etiket/mutluluk/"}]
 title: "Pluribus"
 seo: {"title": "Pluribus (Dizi, 2025) | {brand}"}
 yayin: "2026-12-23"

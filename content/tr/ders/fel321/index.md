@@ -1,5 +1,6 @@
 ---
 lastmod: 2026-12-27
+etiketler: [{"ad": "Platon", "url": "/etiket/platon/"}, {"ad": "Francis Bacon", "url": "/etiket/francis-bacon/"}, {"ad": "Friedrich Nietzsche", "url": "/etiket/friedrich-nietzsche/"}, {"ad": "Ursula K. Le Guin", "url": "/etiket/ursula-k-le-guin/"}, {"ad": "David Mitchell ve Bulut Atlası", "url": "/etiket/david-mitchell/"}, {"ad": "Toplum ve Siyaset Felsefesi", "url": "/etiket/toplum-ve-siyaset-felsefesi/"}, {"ad": "Felsefe ve Edebiyat", "url": "/etiket/felsefe-ve-edebiyat/"}, {"ad": "Adalet", "url": "/etiket/adalet/"}, {"ad": "Ütopya ve Distopya", "url": "/etiket/utopya-ve-distopya/"}]
 title: "Felsefede Ütopyalar ve Distopyalar"
 seo: {title: "FEL321 Felsefede Ütopyalar ve Distopyalar | {brand}"}
 description: "FEL321 (SD307) Felsefede Ütopyalar ve Distopyalar: Afyon Kocatepe Üniversitesi Felsefe Bölümü'nde Mete Han Arıtürk'ün verdiği dersin izlencesi, haftalık konuları ve kaynakları."
@@ -14,6 +15,8 @@ share: false
 <p class="ders-geri"><a href="/dersler/">← Tüm Dersler</a></p>
 <div class="ders-sayfa-ust"><dl class="ders-bilgi"><div><dt>Ders Kodu</dt><dd>FEL321 (SD307)</dd></div><div><dt>Yarıyıl</dt><dd>5</dd></div><div><dt>Düzey</dt><dd>Lisans · 3. Sınıf · Seçmeli</dd></div><div><dt>T+U</dt><dd>3+0</dd></div><div><dt>AKTS</dt><dd>5</dd></div><div><dt>Dil</dt><dd>Türkçe</dd></div></dl>
 </div>
+
+<p class="ders-test"><a class="kilavuz-pdf" href="/testler/felsefede-utopyalar-ve-distopyalar/"><span>Bu Dersin Testi</span></a></p>
 
 <p class="ders-ikikod">Bu ders, sistemdeki teknik bir nedenle iki kodla görünür: FEL321 ve SD307. İkisi de aynı derstir.</p>
 

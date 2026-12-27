@@ -1,7 +1,8 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
 description: "Bu çalışma, Eleştirel Teori’nin üçüncü kuşak temsilcilerinin önde gelen ismi Axel Honneth’in tanınma teorisini ve normatif rekonstrüksiyon yöntemini…"
 translationKey: yayin-honneth-taninma-ugruna-mucadele
+etiketler: [{"ad": "G. W. F. Hegel", "url": "/etiket/hegel/"}, {"ad": "Axel Honneth", "url": "/etiket/axel-honneth/"}, {"ad": "Nancy Fraser", "url": "/etiket/nancy-fraser/"}, {"ad": "Eleştirel Teori ve Frankfurt Okulu", "url": "/etiket/elestirel-teori/"}, {"ad": "Tanınma", "url": "/etiket/taninma/"}, {"ad": "Normatif Rekonstrüksiyon", "url": "/etiket/normatif-rekonstruksiyon/"}]
 title: "Axel Honneth, Eleştirel Teori ve Tanınma Uğruna Mücadele"
 authors:
   - "me"
@@ -13,7 +14,10 @@ publication:
 tags:
   - "Bildiri"
 featured: false
+dil: tr
 apa: "Arıtürk, M. H. (2025). Axel Honneth, eleştirel teori ve tanınma uğruna mücadele. <i>7. Bilsel Uluslararası Sümela Bilimsel Araştırmalar Kongresi</i> içinde (ss. 137–138). Bilsel Publishing."
+bib: "@inproceedings{ariturk2025honnethtaninma,\n  author = {Arıtürk, Mete Han},\n  title = {{Axel Honneth, Eleştirel Teori ve Tanınma Uğruna Mücadele}},\n  booktitle = {7. Bilsel Uluslararası Sümela Bilimsel Araştırmalar Kongresi},\n  publisher = {Bilsel Publishing},\n  year = {2025},\n  pages = {137--138},\n  url = {https://metehanariturk.com/yayinlar/honneth-taninma-ugruna-mucadele/},\n  language = {Turkish}\n}"
+ris: "TY  - CONF\nAU  - Arıtürk, Mete Han\nPY  - 2025\nTI  - Axel Honneth, Eleştirel Teori ve Tanınma Uğruna Mücadele\nT2  - 7. Bilsel Uluslararası Sümela Bilimsel Araştırmalar Kongresi\nPB  - Bilsel Publishing\nSP  - 137\nEP  - 138\nUR  - https://metehanariturk.com/yayinlar/honneth-taninma-ugruna-mucadele/\nLA  - tr\nER  - "
 scholar:
   - ["citation_title", "Axel Honneth, Eleştirel Teori ve Tanınma Uğruna Mücadele"]
   - ["citation_author", "Arıtürk, Mete Han"]

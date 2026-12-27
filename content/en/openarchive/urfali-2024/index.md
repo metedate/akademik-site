@@ -1,5 +1,6 @@
 ---
-lastmod: 2026-12-25
+lastmod: 2026-12-27
+etiketler: [{"ad": "Philosophy of Technology", "url": "/en/tag/philosophy-of-technology/"}, {"ad": "Feminism and Women", "url": "/en/tag/feminism/"}]
 title: "The Construction of Gender in Digital Games on the Axis of Technofeminism"
 type: "arsiv"
 translationKey: "acikarsiv-urfali-2024"

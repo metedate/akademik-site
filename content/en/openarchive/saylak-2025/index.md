@@ -1,5 +1,6 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
+etiketler: [{"ad": "Philosophy and Literature", "url": "/en/tag/philosophy-and-literature/"}]
 title: "An Analysis of Alienation, Miscommunication and Identity Representation in Samuel Beckett’s Early Plays"
 type: "arsiv"
 translationKey: "acikarsiv-saylak-2025"

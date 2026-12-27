@@ -1,5 +1,6 @@
 ---
 lastmod: 2026-12-27
+etiketler: [{"ad": "G. W. F. Hegel", "url": "/en/tag/hegel/"}, {"ad": "Axel Honneth", "url": "/en/tag/axel-honneth/"}, {"ad": "Recognition", "url": "/en/tag/recognition/"}, {"ad": "Intersubjectivity", "url": "/en/tag/intersubjectivity/"}]
 title: "Hegelian Roots of Axel Honneth's Theory of Recognition"
 seo:
   title: "Hegelian Roots of Axel Honneth's Theory of Recognition (Talk, 2021) | {brand}"

@@ -1,5 +1,6 @@
 ---
 lastmod: 2026-12-27
+etiketler: [{"ad": "Etik", "url": "/etiket/etik/"}, {"ad": "Çocuklarla Felsefe (P4C)", "url": "/etiket/cocuklarla-felsefe-p4c/"}, {"ad": "Çevre Felsefesi ve İklim Krizi", "url": "/etiket/cevre-felsefesi/"}]
 title: "Çocuklar İçin Felsefe Yöntemiyle Ekolojik Düşünme Olanağı Üzerine Bir İnceleme"
 type: "arsiv"
 translationKey: "acikarsiv-muhtaroglu-2025"

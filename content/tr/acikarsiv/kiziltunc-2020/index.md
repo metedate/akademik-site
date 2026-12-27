@@ -1,5 +1,6 @@
 ---
 lastmod: 2026-12-27
+etiketler: [{"ad": "Etik", "url": "/etiket/etik/"}, {"ad": "Feminizm ve Kadın", "url": "/etiket/feminizm/"}]
 title: "Klasik İslam Ahlâk Düşüncesinde Kadın Algısı"
 type: "arsiv"
 translationKey: "acikarsiv-kiziltunc-2020"

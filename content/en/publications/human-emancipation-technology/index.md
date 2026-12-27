@@ -1,7 +1,8 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
 description: "In the paper “The ‘Bubbling Up’ of Subterranean Politics in Europe”, which was published in 2013 in the Journal of Civil Society, Mary Kaldor and Sabine…"
 translationKey: yayin-human-emancipation-technology
+etiketler: [{"ad": "Martin Heidegger", "url": "/en/tag/martin-heidegger/"}, {"ad": "Herbert Marcuse", "url": "/en/tag/herbert-marcuse/"}, {"ad": "Social and Political Philosophy", "url": "/en/tag/social-and-political-philosophy/"}, {"ad": "Critical Theory and the Frankfurt School", "url": "/en/tag/critical-theory/"}, {"ad": "Philosophy of Technology", "url": "/en/tag/philosophy-of-technology/"}, {"ad": "Freedom", "url": "/en/tag/freedom/"}, {"ad": "Emancipation", "url": "/en/tag/emancipation/"}, {"ad": "Capitalism", "url": "/en/tag/capitalism/"}, {"ad": "Technological Rationality", "url": "/en/tag/technological-rationality/"}]
 title: "Is Human Emancipation through Technology Possible?"
 authors:
   - "Kurtul Gülenç"
@@ -16,7 +17,10 @@ publication:
 tags:
   - "Article"
 featured: true
+dil: en
 apa: "Gülenç, K., & Arıtürk, M. H. (2016). Is human emancipation through technology possible? <i>Synthesis Philosophica</i>, <i>31</i>(1), 83–103. https://doi.org/10.21464/sp31106"
+bib: "@article{gulenc2016humanemancipation,\n  author = {Gülenç, Kurtul and Arıtürk, Mete Han},\n  title = {Is Human Emancipation through Technology Possible?},\n  journal = {Synthesis Philosophica},\n  year = {2016},\n  volume = {31},\n  number = {1},\n  pages = {83--103},\n  doi = {10.21464/sp31106},\n  language = {English}\n}"
+ris: "TY  - JOUR\nAU  - Gülenç, Kurtul\nAU  - Arıtürk, Mete Han\nPY  - 2016\nTI  - Is Human Emancipation through Technology Possible?\nT2  - Synthesis Philosophica\nVL  - 31\nIS  - 1\nSP  - 83\nEP  - 103\nDO  - 10.21464/sp31106\nUR  - https://doi.org/10.21464/sp31106\nLA  - en\nER  - "
 scholar:
   - ["citation_title", "Is Human Emancipation through Technology Possible?"]
   - ["citation_author", "Gülenç, Kurtul"]

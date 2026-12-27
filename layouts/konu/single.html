@@ -68,8 +68,9 @@
         </ul>
       </section>
       </div>
+      {{ partial "etiketler.html" . }}
       <nav class="konu-diger-konular" aria-labelledby="konular"><h2 id="konular">{{ if $tr }}Diğer Konular{{ else }}Other Topics{{ end }}</h2>
-        <ul>{{ range $p.konular }}<li><a href="{{ .url }}">{{ .ad }}</a></li>{{ end }}</ul>
+        <ul>{{ range $p.konular }}<li><a href="{{ .url }}">{{ .ad }}</a></li>{{ end }}<li><a href="{{ if $tr }}/sozluk/{{ else }}/en/glossary/{{ end }}">{{ if $tr }}Kavram Sözlüğü{{ else }}Glossary of Concepts{{ end }}</a></li></ul>
       </nav>
     </main>
   </article>

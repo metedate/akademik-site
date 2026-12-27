@@ -1,7 +1,8 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
 description: "Beginning his career in Austria after World War II with his writings on empiricism and scientific method, Feyerabend had initially written compatibly with…"
 translationKey: yayin-feyerabend-demokratiklesme
+etiketler: [{"ad": "Paul Feyerabend", "url": "/en/tag/paul-feyerabend/"}, {"ad": "Philosophy of Science", "url": "/en/tag/philosophy-of-science/"}, {"ad": "Democracy", "url": "/en/tag/democracy/"}, {"ad": "Paradigm and Incommensurability", "url": "/en/tag/paradigm-and-incommensurability/"}, {"ad": "Pluralism", "url": "/en/tag/pluralism/"}]
 title: "Bilimsel Çoğulculuğun Politik Yansımaları: Feyerabend'in Bilim Anlayışında Araştırmanın Demokratikleşmesi"
 authors:
   - "Mehmet Büyüktuncay"
@@ -15,7 +16,10 @@ publication:
 tags:
   - "Article"
 featured: false
+dil: tr
 apa: "Büyüktuncay, M., & Arıtürk, M. H. (2024). Bilimsel çoğulculuğun politik yansımaları: Feyerabend'in bilim anlayışında araştırmanın demokratikleşmesi [The political implications of scientific pluralism: The democratisation of scientific inquiry in Feyerabend's understanding of science]. <i>Kilikya Felsefe Dergisi</i>, (2), 215–240."
+bib: "@article{buyuktuncay2024feyerabenddemokratiklesme,\n  author = {Büyüktuncay, Mehmet and Arıtürk, Mete Han},\n  title = {{Bilimsel Çoğulculuğun Politik Yansımaları: Feyerabend'in Bilim Anlayışında Araştırmanın Demokratikleşmesi}},\n  journal = {Kilikya Felsefe Dergisi},\n  year = {2024},\n  number = {2},\n  pages = {215--240},\n  url = {https://metehanariturk.com/yayinlar/feyerabend-demokratiklesme/},\n  language = {Turkish}\n}"
+ris: "TY  - JOUR\nAU  - Büyüktuncay, Mehmet\nAU  - Arıtürk, Mete Han\nPY  - 2024\nTI  - Bilimsel Çoğulculuğun Politik Yansımaları: Feyerabend'in Bilim Anlayışında Araştırmanın Demokratikleşmesi\nT2  - Kilikya Felsefe Dergisi\nIS  - 2\nSP  - 215\nEP  - 240\nUR  - https://metehanariturk.com/yayinlar/feyerabend-demokratiklesme/\nLA  - tr\nER  - "
 ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"Bilimsel Çoğulculuğun Politik Yansımaları: Feyerabend'in Bilim Anlayışında Araştırmanın Demokratikleşmesi\", \"headline\": \"Bilimsel Çoğulculuğun Politik Yansımaları: Feyerabend'in Bilim Anlayışında Araştırmanın Demokratikleşmesi\", \"datePublished\": \"2024\", \"inLanguage\": \"tr\", \"alternateName\": \"The Political Implications of Scientific Pluralism: The Democratisation of Scientific Inquiry in Feyerabend's Understanding of Science\", \"pagination\": \"215–240\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460865\", \"author\": [{\"@type\": \"Person\", \"name\": \"Mehmet Büyüktuncay\"}, {\"@type\": \"Person\", \"@id\": \"https://metehanariturk.com/#mete\", \"name\": \"Mete Han Arıtürk\", \"url\": \"https://metehanariturk.com/en/\"}], \"isPartOf\": {\"@type\": \"PublicationIssue\", \"issueNumber\": \"2\", \"isPartOf\": {\"@type\": \"Periodical\", \"name\": \"Kilikya Felsefe Dergisi\"}}}"
 en_title: "The Political Implications of Scientific Pluralism: The Democratisation of Scientific Inquiry in Feyerabend's Understanding of Science"
 seo:

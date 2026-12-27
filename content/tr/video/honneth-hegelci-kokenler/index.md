@@ -1,5 +1,6 @@
 ---
 lastmod: 2026-12-27
+etiketler: [{"ad": "G. W. F. Hegel", "url": "/etiket/hegel/"}, {"ad": "Jürgen Habermas", "url": "/etiket/jurgen-habermas/"}, {"ad": "Axel Honneth", "url": "/etiket/axel-honneth/"}, {"ad": "Eleştirel Teori ve Frankfurt Okulu", "url": "/etiket/elestirel-teori/"}, {"ad": "Tanınma", "url": "/etiket/taninma/"}, {"ad": "Öznelerarasılık", "url": "/etiket/oznelerarasilik/"}]
 title: "Axel Honneth'in Tanınma Teorisi ve Hegelci Kökenleri"
 seo: {"title": "Axel Honneth'in Tanınma Teorisi ve Hegelci Kökenleri (Video, 2021) | {brand}"}
 description: "Konuşma videosu, DEÜ Çevrimiçi Felsefe Tartışmaları 9, 2021. Hegel, Tinin Fenomenolojisi'nden sonra tanınma ve öznelerarasılık düşüncesinden vazgeçti mi?…"

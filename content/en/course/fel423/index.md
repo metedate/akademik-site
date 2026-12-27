@@ -1,5 +1,6 @@
 ---
 lastmod: 2026-12-27
+etiketler: [{"ad": "Martin Heidegger", "url": "/en/tag/martin-heidegger/"}, {"ad": "Critical Theory and the Frankfurt School", "url": "/en/tag/critical-theory/"}, {"ad": "Philosophy of Technology", "url": "/en/tag/philosophy-of-technology/"}, {"ad": "AI Ethics", "url": "/en/tag/ai-ethics/"}, {"ad": "Technological Rationality", "url": "/en/tag/technological-rationality/"}]
 title: "Technology and Philosophy"
 seo: {title: "FEL423 Technology and Philosophy | {brand}"}
 description: "FEL423 (SD417) Technology and Philosophy: syllabus, weekly topics and readings for the course taught by Mete Han Arıtürk at Afyon Kocatepe University."
@@ -14,6 +15,8 @@ share: false
 <p class="ders-geri"><a href="/en/courses/">← All Courses</a></p>
 <div class="ders-sayfa-ust"><dl class="ders-bilgi"><div><dt>Course Code</dt><dd>FEL423 (SD417)</dd></div><div><dt>Semester</dt><dd>7</dd></div><div><dt>Level</dt><dd>Undergraduate · 4th Year · Elective</dd></div><div><dt>Hours (T+P)</dt><dd>3+0</dd></div><div><dt>ECTS</dt><dd>6</dd></div><div><dt>Language</dt><dd>Turkish</dd></div></dl>
 </div>
+
+<p class="ders-test"><a class="kilavuz-pdf" href="/en/quizzes/technology-and-philosophy/"><span>Quiz for This Course</span></a></p>
 
 <p class="ders-ikikod">Because of a technical issue in the university system, this course appears under two codes: FEL423 and SD417. Both refer to the same course.</p>
 

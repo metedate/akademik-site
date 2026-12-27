@@ -1,0 +1,39 @@
+{{/* İngilizce Akademik Faaliyetler: yalnız İngilizce yayınları gösteren süzgeç. Seçim adreste durur (?language=english), böyle paylaşılabilir */}}
+<div class="dergi-dil" role="group" aria-label="Language of the publications" hidden>
+  <button type="button" aria-pressed="true">All Records</button>
+  <button type="button" aria-pressed="false">In English</button>
+  <span role="status"></span>
+</div>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  var kutu = document.querySelector('.dergi-dil'), dergi = document.querySelector('.dergi');
+  var dugme = kutu.querySelectorAll('button'), durum = kutu.querySelector('span'), toplam = 0;
+  var bolumler = [].map.call(document.querySelectorAll('.dergi-bolumler a'), function (a) {
+    var b = document.getElementById(a.hash.slice(1)), n = b.querySelectorAll('.dergi-is[data-dil="en"]').length;
+    if (n) b.dataset.ingilizce = n;
+    toplam += n;
+    return { a: a, n: n, say: a.querySelector('span'), alt: b.querySelector('.dergi-say'), hepsi: a.querySelector('span').textContent };
+  });
+  function suz(acik) {
+    dergi.classList.toggle('dergi-suzulu', acik);
+    dugme[0].setAttribute('aria-pressed', !acik);
+    dugme[1].setAttribute('aria-pressed', acik);
+    durum.textContent = acik ? toplam + ' publications written in English' : '';
+    bolumler.forEach(function (x) {
+      x.a.hidden = acik && !x.n;
+      x.say.textContent = acik ? x.n : x.hepsi;
+      if (x.alt) x.alt.textContent = x.say.textContent;
+    });
+  }
+  function adres(acik) {
+    var u = new URL(location.href);
+    if (acik) u.searchParams.set('language', 'english'); else u.searchParams.delete('language');
+    history.replaceState(null, '', u);
+    suz(acik);
+  }
+  dugme[0].addEventListener('click', function () { adres(false); });
+  dugme[1].addEventListener('click', function () { adres(true); });
+  kutu.hidden = false;
+  suz(new URLSearchParams(location.search).get('language') === 'english');
+});
+</script>

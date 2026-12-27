@@ -1,0 +1,64 @@
+{{ define "main" }}
+{{/* Test sayfası: "Hangi Filozofsun?" ve ders testleri. Veri _uretici/testler.py'den, davranış assets/js/test.js'ten gelir.
+     Betik çalışmazsa bütün sorular alt alta görünür */}}
+{{ $tr := eq .Lang "tr" }}
+{{ $p := .Params }}
+{{ $filozof := eq $p.tur "filozof" }}
+<div class="mx-auto flex max-w-screen-xl">
+  <article class="w-full break-words flex min-h-[calc(100vh-var(--navbar-height))] min-w-0 justify-center pb-8">
+    <main id="icerik" class="test konu w-full min-w-0 max-w-6xl px-6 pt-4 md:px-12" data-tur="{{ $p.tur }}">
+      <p class="etkinlik-geri"><a href="{{ if $tr }}/testler/{{ else }}/en/quizzes/{{ end }}">← {{ if $tr }}Testler{{ else }}Quizzes{{ end }}</a></p>
+      <header class="yalin-ust">
+        <p class="test-kod">{{ $p.alt }}</p>
+        <h1 data-pagefind-meta="title" data-pagefind-body>{{ .Title }}</h1>
+        <p data-pagefind-body>{{ $p.giris }}{{ with $p.ders }} <a href="{{ .url }}">{{ if $tr }}Dersin izlencesi{{ else }}Course syllabus{{ end }}</a>{{ end }}</p>
+      </header>
+      <form class="test-form" data-pagefind-ignore>
+        <div class="test-ilerleme" hidden><span class="test-kacinci"></span><progress max="{{ len $p.sorular }}" value="0" aria-label="{{ if $tr }}İlerleme{{ else }}Progress{{ end }}"></progress></div>
+        {{ range $i, $s := $p.sorular }}
+        <fieldset class="test-soru" tabindex="-1">
+          <legend>{{ .s }}</legend>
+          <div class="test-sec">{{ range $n, $c := .c }}<label><input type="radio" name="s{{ $i }}" value="{{ $n }}"><span>{{ if $filozof }}{{ .m }}{{ else }}{{ . }}{{ end }}</span></label>{{ end }}</div>
+          {{ if not $filozof }}<div class="test-aciklama" hidden aria-live="polite"><p><b></b> {{ .a }}</p><p class="test-kaynak">{{ .k }}</p></div>{{ end }}
+        </fieldset>
+        {{ end }}
+        <div class="test-gez" hidden>
+          <button type="button" class="test-geri">{{ if $tr }}Önceki Soru{{ else }}Previous Question{{ end }}</button>
+          <button type="button" class="test-ileri" data-son="{{ if $tr }}Sonucu Gör{{ else }}See the Result{{ end }}" data-ilk="{{ if $tr }}Sonraki Soru{{ else }}Next Question{{ end }}">{{ if $tr }}Sonraki Soru{{ else }}Next Question{{ end }}</button>
+        </div>
+      </form>
+      <noscript><p class="konu-not">{{ if $tr }}Sonucu görebilmek için tarayıcınızda JavaScript açık olmalıdır.{{ else }}JavaScript must be enabled in your browser to see the result.{{ end }}</p></noscript>
+      <section class="test-sonuc" tabindex="-1" aria-labelledby="test-sonuc-b" hidden data-pagefind-ignore>
+        {{ if $filozof }}
+        <div class="konu-bant"><div>
+          <p class="test-ust">{{ if $tr }}Sana en yakın düşünür{{ else }}The thinker closest to you{{ end }}</p>
+          <h2 id="test-sonuc-b"></h2>
+          <p class="test-metin"></p>
+        </div></div>
+        <div class="konu-sorular">
+          <div><h3>{{ if $tr }}Nereden Başlamalı?{{ else }}Where to Start{{ end }}</h3><p>{{ if $tr }}İlk okuma olarak{{ else }}As a first reading{{ end }} <i class="test-oku"></i>.</p><p>{{ if $tr }}Bu sitede:{{ else }}On this site:{{ end }}</p><ul class="test-bag"></ul></div>
+          <div><h3>{{ if $tr }}Ardından Gelen{{ else }}Next Closest{{ end }}</h3><p><b class="test-iki"></b></p><p class="test-iki-metin"></p></div>
+        </div>
+        <h3 class="test-sira-b">{{ if $tr }}Yakınlık Haritan{{ else }}Your Map of Affinities{{ end }}</h3>
+        <ol class="test-sira"></ol>
+        <p class="konu-not">{{ if $tr }}Çubuklar düşünürleri birbirine göre sıralar, yüzde bildirmez. Bu test düşünmeye başlamak içindir, kimseyi bir ada sığdırmaz.{{ else }}The bars rank the thinkers relative to one another and do not show percentages. The quiz is a place to begin thinking, and nobody fits into a single name.{{ end }}</p>
+        {{ else }}
+        <div class="konu-bant"><div>
+          <p class="test-ust">{{ if $tr }}Doğru Cevap{{ else }}Correct Answers{{ end }}</p>
+          <h2 id="test-sonuc-b"></h2>
+          <p class="test-metin" data-tam="{{ if $tr }}Hepsi doğru. Konuya hâkimsin.{{ else }}All correct. You know the topic well.{{ end }}" data-eksik="{{ if $tr }}Aşağıda yanlış cevapladığın sorular ve dönüp bakabileceğin kaynaklar var.{{ else }}Below are the questions you missed, with the sources you can go back to.{{ end }}"></p>
+        </div></div>
+        <ul class="konu-liste test-yanlis"></ul>
+        {{ end }}
+        <div class="test-gez"><button type="button" class="test-yeniden">{{ if $tr }}Yeniden Başla{{ else }}Start Again{{ end }}</button></div>
+      </section>
+      <nav class="konu-diger-konular" aria-labelledby="diger-test" data-pagefind-ignore><h2 id="diger-test">{{ if $tr }}Diğer Testler{{ else }}Other Quizzes{{ end }}</h2>
+        <ul>{{ range $p.diger }}<li><a href="{{ .url }}">{{ .ad }}</a></li>{{ end }}</ul>
+      </nav>
+    </main>
+  </article>
+</div>
+<script type="application/json" id="test-veri">{{ dict "dogru" (cond $tr "Doğru." "Correct.") "yanlis" (cond $tr "Yanlış." "Not quite.") "soru" (cond $tr "Soru" "Question") "sorular" (cond $filozof $p.sorular slice) "sonuclar" ($p.sonuclar | default dict) | jsonify | safeJS }}</script>
+{{ $js := resources.Get "js/test.js" | resources.Minify | resources.Fingerprint }}
+<script src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}" defer></script>
+{{ end }}

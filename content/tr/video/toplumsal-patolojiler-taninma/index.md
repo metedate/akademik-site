@@ -1,5 +1,6 @@
 ---
 lastmod: 2026-12-27
+etiketler: [{"ad": "Axel Honneth", "url": "/etiket/axel-honneth/"}, {"ad": "Eleştirel Teori ve Frankfurt Okulu", "url": "/etiket/elestirel-teori/"}, {"ad": "Tanınma", "url": "/etiket/taninma/"}, {"ad": "Toplumsal Patolojiler", "url": "/etiket/toplumsal-patolojiler/"}]
 title: "Toplumsal Patolojiler ve Sayılmama Deneyimleri Işığında Tanınma"
 seo: {"title": "Toplumsal Patolojiler ve Sayılmama Deneyimleri Işığında Tanınma (Video, 2022) | {brand}"}
 description: "Konuşma videosu, 10. İzmir Felsefe Günleri, 2022. Bir toplumun hasta olduğunu söylemek ne demektir? Axel Honneth'e göre toplum felsefesinin görevi toplumsal…"

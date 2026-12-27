@@ -1,5 +1,6 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
+etiketler: [{"ad": "AI Ethics", "url": "/en/tag/ai-ethics/"}]
 title: "The Role of Design in Developing Solutions for Autonomous Systems"
 type: "arsiv"
 translationKey: "acikarsiv-risso-2025"

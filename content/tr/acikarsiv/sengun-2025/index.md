@@ -1,5 +1,6 @@
 ---
 lastmod: 2026-12-27
+etiketler: [{"ad": "Hermeneutik", "url": "/etiket/hermeneutik/"}]
 title: "Paul Ricoeur Hermeneutik Görüşünde Fenomonolojik Açıdan “Eylem”in Analizi"
 type: "arsiv"
 translationKey: "acikarsiv-sengun-2025"

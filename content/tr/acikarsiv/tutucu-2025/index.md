@@ -1,5 +1,6 @@
 ---
 lastmod: 2026-12-27
+etiketler: [{"ad": "Sanat ve Kültür", "url": "/etiket/sanat-ve-kultur/"}]
 title: "Çağdaş Sanat Müze Ziyaretleri Üzerinden Benlik Sunum Pratiklerinin İrdelenmesi"
 type: "arsiv"
 translationKey: "acikarsiv-tutucu-2025"

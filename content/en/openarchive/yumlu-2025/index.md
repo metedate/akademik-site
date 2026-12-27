@@ -1,5 +1,6 @@
 ---
-lastmod: 2026-12-25
+lastmod: 2026-12-27
+etiketler: [{"ad": "Ethics", "url": "/en/tag/ethics/"}, {"ad": "Ontology", "url": "/en/tag/ontology/"}, {"ad": "Philosophy of Childhood", "url": "/en/tag/philosophy-of-childhood/"}, {"ad": "Philosophy and Literature", "url": "/en/tag/philosophy-and-literature/"}]
 title: "Ontological and Ethical Problems in the Works of Samed Behrengi"
 type: "arsiv"
 translationKey: "acikarsiv-yumlu-2025"

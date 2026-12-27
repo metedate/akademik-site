@@ -1,5 +1,6 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
+etiketler: [{"ad": "Immanuel Kant", "url": "/etiket/immanuel-kant/"}]
 title: "Felsefe “Mim”leri"
 seo: {"title": "Felsefe Mimleri: Mim Kelimesi Üzerine | {brand}"}
 yayin: "2026-12-25"

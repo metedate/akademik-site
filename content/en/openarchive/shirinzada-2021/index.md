@@ -1,5 +1,6 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
+etiketler: [{"ad": "State and Sovereignty", "url": "/en/tag/state-and-sovereignty/"}]
 title: "The Structure and Concept of Administration in Ancient Civilizations: Sumerians, Egyptians and Greeks"
 type: "arsiv"
 translationKey: "acikarsiv-shirinzada-2021"

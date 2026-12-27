@@ -1,5 +1,6 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
+etiketler: [{"ad": "Social and Political Philosophy", "url": "/en/tag/social-and-political-philosophy/"}, {"ad": "Justice", "url": "/en/tag/justice/"}, {"ad": "Human Rights", "url": "/en/tag/human-rights/"}]
 title: "A Discussion of Justice through Joel Feinberg's Nowheresville"
 seo:
   title: "A Discussion of Justice through Joel Feinberg's Nowheresville (Talk, 2022) | {brand}"

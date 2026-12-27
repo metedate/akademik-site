@@ -1,5 +1,6 @@
 ---
 lastmod: 2026-12-27
+etiketler: [{"ad": "Teknoloji Felsefesi", "url": "/etiket/teknoloji-felsefesi/"}, {"ad": "Feminizm ve Kadın", "url": "/etiket/feminizm/"}]
 title: "Teknofeminizm Ekseninde Dijital Oyunlarda Toplumsal Cinsiyetin İnşası"
 type: "arsiv"
 translationKey: "acikarsiv-urfali-2024"

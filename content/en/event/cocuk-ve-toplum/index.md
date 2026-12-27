@@ -1,5 +1,6 @@
 ---
 lastmod: 2026-12-27
+etiketler: [{"ad": "Social and Political Philosophy", "url": "/en/tag/social-and-political-philosophy/"}, {"ad": "Philosophy of Childhood", "url": "/en/tag/philosophy-of-childhood/"}]
 title: "Child and Society: The Child, Politics and Law"
 seo:
   title: "Child and Society: The Child, Politics and Law (Talk, 2026) | {brand}"

@@ -1,7 +1,8 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
 description: "Humanity keeps trying to overcome environmental problems with solutions that look temporary or permanent, but these efforts fall short as long as the…"
 translationKey: yayin-ekofeminist-teori
+etiketler: [{"ad": "Environmental Philosophy and the Climate Crisis", "url": "/en/tag/environmental-philosophy/"}, {"ad": "Feminism and Women", "url": "/en/tag/feminism/"}]
 title: "Ekofeminist Teori ve Ekolojik Dönüşüm: Kadın ve Doğa İlişkisi"
 authors:
   - "me"
@@ -13,7 +14,10 @@ publication:
 tags:
   - "Book Chapter"
 featured: false
+dil: tr
 apa: "Arıtürk, M. H. (2023). Ekofeminist teori ve ekolojik dönüşüm: Kadın ve doğa ilişkisi [Ecofeminist theory and ecological transformation: The relationship between women and nature]. In E. Cengiz & C. A. Cengiz (Eds.), <i>İklim krizi üzerine felsefi yaklaşımlar</i> (pp. 189–206). Nobel Bilimsel Eserler."
+bib: "@incollection{ariturk2023ekofeministteori,\n  author = {Arıtürk, Mete Han},\n  editor = {Cengiz, E. and Cengiz, C. A.},\n  title = {{Ekofeminist Teori ve Ekolojik Dönüşüm: Kadın ve Doğa İlişkisi}},\n  booktitle = {İklim Krizi Üzerine Felsefi Yaklaşımlar},\n  publisher = {Nobel Bilimsel Eserler},\n  year = {2023},\n  pages = {189--206},\n  isbn = {978-625-393-389-0},\n  url = {https://metehanariturk.com/yayinlar/ekofeminist-teori/},\n  language = {Turkish}\n}"
+ris: "TY  - CHAP\nAU  - Arıtürk, Mete Han\nA2  - Cengiz, E.\nA2  - Cengiz, C. A.\nPY  - 2023\nTI  - Ekofeminist Teori ve Ekolojik Dönüşüm: Kadın ve Doğa İlişkisi\nT2  - İklim Krizi Üzerine Felsefi Yaklaşımlar\nPB  - Nobel Bilimsel Eserler\nSP  - 189\nEP  - 206\nSN  - 978-625-393-389-0\nUR  - https://metehanariturk.com/yayinlar/ekofeminist-teori/\nLA  - tr\nER  - "
 ld: "{\"@context\": \"https://schema.org\", \"@type\": \"Chapter\", \"name\": \"Ekofeminist Teori ve Ekolojik Dönüşüm: Kadın ve Doğa İlişkisi\", \"headline\": \"Ekofeminist Teori ve Ekolojik Dönüşüm: Kadın ve Doğa İlişkisi\", \"datePublished\": \"2023\", \"inLanguage\": \"tr\", \"alternateName\": \"Ecofeminist Theory and Ecological Transformation: The Relationship between Women and Nature\", \"pagination\": \"189–206\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460894\", \"author\": [{\"@type\": \"Person\", \"@id\": \"https://metehanariturk.com/#mete\", \"name\": \"Mete Han Arıtürk\", \"url\": \"https://metehanariturk.com/en/\"}], \"isPartOf\": {\"@type\": \"Book\", \"name\": \"İklim Krizi Üzerine Felsefi Yaklaşımlar\", \"isbn\": \"978-625-393-389-0\", \"editor\": [{\"@type\": \"Person\", \"name\": \"E. Cengiz\"}, {\"@type\": \"Person\", \"name\": \"C. A. Cengiz\"}], \"publisher\": {\"@type\": \"Organization\", \"name\": \"Nobel Bilimsel Eserler\"}}}"
 en_title: "Ecofeminist Theory and Ecological Transformation: The Relationship between Women and Nature"
 seo:

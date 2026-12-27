@@ -1,5 +1,6 @@
 ---
-lastmod: 2026-12-23
+lastmod: 2026-12-27
+etiketler: [{"ad": "Philosophy of Childhood", "url": "/en/tag/philosophy-of-childhood/"}]
 title: "A Qualitative Study on Helicopter Parents Raising Project Children"
 type: "arsiv"
 translationKey: "acikarsiv-acar-2025"

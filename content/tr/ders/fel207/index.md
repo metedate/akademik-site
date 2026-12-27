@@ -1,5 +1,6 @@
 ---
 lastmod: 2026-12-27
+etiketler: [{"ad": "Platon", "url": "/etiket/platon/"}, {"ad": "Aristoteles", "url": "/etiket/aristoteles/"}, {"ad": "Nicolai Hartmann", "url": "/etiket/nicolai-hartmann/"}, {"ad": "Martin Heidegger", "url": "/etiket/martin-heidegger/"}, {"ad": "Varlık Felsefesi", "url": "/etiket/varlik-felsefesi/"}, {"ad": "Aydınlanma", "url": "/etiket/aydinlanma/"}]
 title: "Varlık Felsefesi"
 seo: {title: "FEL207 Varlık Felsefesi | {brand}"}
 description: "FEL207 Varlık Felsefesi: Afyon Kocatepe Üniversitesi Felsefe Bölümü'nde Mete Han Arıtürk'ün verdiği dersin izlencesi, haftalık konuları ve kaynakları."

@@ -1,5 +1,6 @@
 ---
 lastmod: 2026-12-27
+etiketler: [{"ad": "Platon", "url": "/etiket/platon/"}, {"ad": "Toplum ve Siyaset Felsefesi", "url": "/etiket/toplum-ve-siyaset-felsefesi/"}, {"ad": "Özgürlük", "url": "/etiket/ozgurluk/"}, {"ad": "Ütopya ve Distopya", "url": "/etiket/utopya-ve-distopya/"}]
 title: "Ütopya ve Distopyalarda İnsan Özgürlüğü Sorunu: Devlet ve Cesur Yeni Dünya Örneği"
 type: "arsiv"
 translationKey: "acikarsiv-irkin-2023"

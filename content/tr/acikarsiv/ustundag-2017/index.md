@@ -1,5 +1,6 @@
 ---
 lastmod: 2026-12-27
+etiketler: [{"ad": "Feminizm ve Kadın", "url": "/etiket/feminizm/"}, {"ad": "Eğitim", "url": "/etiket/egitim/"}]
 title: "Toplumsal Cinsiyet Eşitliğinin Ortaöğretim Düzeyinde Sosyolojik Öğretimi"
 type: "arsiv"
 translationKey: "acikarsiv-ustundag-2017"

@@ -1,5 +1,6 @@
 ---
 lastmod: 2026-12-27
+etiketler: [{"ad": "Niccolò Machiavelli", "url": "/etiket/machiavelli/"}, {"ad": "Toplum ve Siyaset Felsefesi", "url": "/etiket/toplum-ve-siyaset-felsefesi/"}, {"ad": "Virtù ve Fortuna", "url": "/etiket/virtu-ve-fortuna/"}, {"ad": "Devlet Aklı ve Makyavelizm", "url": "/etiket/devlet-akli-ve-makyavelizm/"}]
 title: "Niccolò Machiavelli Bağlamında Siyaset ve Ahlâk İlişkisinin İncelenmesi"
 type: "arsiv"
 translationKey: "acikarsiv-celep-2018"

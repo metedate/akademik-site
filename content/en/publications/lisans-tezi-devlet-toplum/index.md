@@ -2,6 +2,7 @@
 lastmod: 2026-12-27
 description: "The shift from a theologically grounded conception of the state to an anthropocentric and secular mode of political thought during the Renaissance and the…"
 translationKey: yayin-lisans-tezi-devlet-toplum
+etiketler: [{"ad": "Niccolò Machiavelli", "url": "/en/tag/machiavelli/"}, {"ad": "Thomas Hobbes", "url": "/en/tag/thomas-hobbes/"}, {"ad": "John Locke", "url": "/en/tag/john-locke/"}, {"ad": "Jean-Jacques Rousseau", "url": "/en/tag/jean-jacques-rousseau/"}, {"ad": "Social and Political Philosophy", "url": "/en/tag/social-and-political-philosophy/"}, {"ad": "Social Contract", "url": "/en/tag/social-contract/"}, {"ad": "State and Sovereignty", "url": "/en/tag/state-and-sovereignty/"}]
 title: "Machiavelli, Locke, Hobbes ve Rousseau'nun Devlet ve Toplum Anlayışları Üzerine Karşılaştırmalı Bir İnceleme"
 authors:
   - "me"
@@ -12,7 +13,10 @@ publication:
 tags:
   - "Thesis"
 featured: false
+dil: tr
 apa: "Arıtürk, M. H. (2012). <i>Machiavelli, Locke, Hobbes ve Rousseau'nun devlet ve toplum anlayışları üzerine karşılaştırmalı bir inceleme</i> [A comparative study of the conceptions of state and society in Machiavelli, Locke, Hobbes and Rousseau] [Bachelor's thesis, Ankara University]."
+bib: "@mastersthesis{ariturk2012lisanstezi,\n  author = {Arıtürk, Mete Han},\n  title = {{Machiavelli, Locke, Hobbes ve Rousseau'nun Devlet ve Toplum Anlayışları Üzerine Karşılaştırmalı Bir İnceleme}},\n  school = {Ankara Üniversitesi},\n  type = {Lisans bitirme tezi},\n  year = {2012},\n  url = {https://metehanariturk.com/yayinlar/lisans-tezi-devlet-toplum/},\n  language = {Turkish}\n}"
+ris: "TY  - THES\nAU  - Arıtürk, Mete Han\nPY  - 2012\nTI  - Machiavelli, Locke, Hobbes ve Rousseau'nun Devlet ve Toplum Anlayışları Üzerine Karşılaştırmalı Bir İnceleme\nM3  - Lisans bitirme tezi\nPB  - Ankara Üniversitesi\nUR  - https://metehanariturk.com/yayinlar/lisans-tezi-devlet-toplum/\nLA  - tr\nER  - "
 ld: "{\"@context\": \"https://schema.org\", \"@type\": \"Thesis\", \"name\": \"Machiavelli, Locke, Hobbes ve Rousseau'nun Devlet ve Toplum Anlayışları Üzerine Karşılaştırmalı Bir İnceleme\", \"headline\": \"Machiavelli, Locke, Hobbes ve Rousseau'nun Devlet ve Toplum Anlayışları Üzerine Karşılaştırmalı Bir İnceleme\", \"datePublished\": \"2012\", \"inLanguage\": \"tr\", \"alternateName\": \"A Comparative Study of the Conceptions of State and Society in Machiavelli, Locke, Hobbes and Rousseau\", \"author\": [{\"@type\": \"Person\", \"@id\": \"https://metehanariturk.com/#mete\", \"name\": \"Mete Han Arıtürk\", \"url\": \"https://metehanariturk.com/en/\"}], \"inSupportOf\": \"BA\", \"sourceOrganization\": {\"@type\": \"CollegeOrUniversity\", \"name\": \"Ankara University\"}}"
 en_title: "A Comparative Study of the Conceptions of State and Society in Machiavelli, Locke, Hobbes and Rousseau"
 seo:

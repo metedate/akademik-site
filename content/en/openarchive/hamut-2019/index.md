@@ -1,5 +1,6 @@
 ---
-lastmod: 2026-12-25
+lastmod: 2026-12-27
+etiketler: [{"ad": "Philosophy of Technology", "url": "/en/tag/philosophy-of-technology/"}]
 title: "Jacques Ellul’s Technological Society and Media Understanding in the Light of Oral, Written and Visual Culture"
 type: "arsiv"
 translationKey: "acikarsiv-hamut-2019"

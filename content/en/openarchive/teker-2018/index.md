@@ -1,5 +1,6 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
+etiketler: [{"ad": "Critical Theory and the Frankfurt School", "url": "/en/tag/critical-theory/"}, {"ad": "Art and Culture", "url": "/en/tag/art-and-culture/"}, {"ad": "Ideology", "url": "/en/tag/ideology/"}]
 title: "A Comparative Reading of the Frankfurt School and the British Cultural Studies School"
 type: "arsiv"
 translationKey: "acikarsiv-teker-2018"

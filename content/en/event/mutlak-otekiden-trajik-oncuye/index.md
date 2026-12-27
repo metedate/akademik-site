@@ -1,5 +1,6 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
+etiketler: [{"ad": "Thomas Hobbes", "url": "/en/tag/thomas-hobbes/"}, {"ad": "Axel Honneth", "url": "/en/tag/axel-honneth/"}, {"ad": "Critical Theory and the Frankfurt School", "url": "/en/tag/critical-theory/"}, {"ad": "Recognition", "url": "/en/tag/recognition/"}]
 title: "From Absolute Other to Tragic Precursor: The Dialectic of Conatus and Recognition in Honneth's Reading of Hobbes"
 seo:
   title: "From Absolute Other to Tragic Precursor: The Dialectic of Conatus and Recognition in Honneth's Reading of Hobbes (Talk, 2026) | {brand}"

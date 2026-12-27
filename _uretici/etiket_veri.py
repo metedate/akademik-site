@@ -1,9 +1,10 @@
 # Etiketler: bir düşünür, alan, kavram ya da yazar üzerine sitede ne varsa tek sayfada toplanır (TR /etiket/<ad>/, EN /en/tag/<ad>/). etiket.py okur.
 # Bir etiket iki yoldan dolar:
 #   kw: yayınların Türkçe anahtar kelimeleri (ozetler.py, kw_tr). Benzerleri aynı etikette toplanır, küçük harfle yazılır.
-#   ek: anahtar kelimesinde geçmeyen ama konuyu ele alan içerik. "y" yayın, "e" konuşma ve etkinlik, "d" ders, "a" Ayraç yazısı ya da söz kartı, "t" Açık Arşiv'deki tez.
+#   ek: anahtar kelimesinde geçmeyen ama konuyu ele alan içerik. "y" yayın, "e" konuşma ve etkinlik, "d" ders, "a" Ayraç yazısı ya da söz kartı, "t" Açık Arşiv'deki tez, "g" yurt dışı deneyimi (yurtdisi.py).
 # Yeni yayın eklenince anahtar kelimesi burada yoksa etiket.py uyarır: kelime var olan bir etikete eklenir ya da yeni etiket açılır.
 # gravur: Gravür Galerisi'ndeki dosya adı. Galerideki portre bu etikete bağlanır, portre hazırsa etiket sayfasında da görünür.
+# SOZLUK (en altta): Kavram Sözlüğü'ndeki maddenin bağlanacağı kavram etiketi. Düşünürlerinki adlarından kendiliğinden bulunur.
 # konu: ilgili konu sayfasının anahtarı (konu.py).
 def E(grup, tr, en, ad_tr, ad_en, kw="", gravur=None, konu=None, **ek):
     return dict(grup=grup, slug=dict(tr=tr, en=en), ad=dict(tr=ad_tr, en=ad_en), kw=[k.strip() for k in kw.split("|") if k.strip()],
@@ -15,7 +16,7 @@ ALAN = [
    "siyaset felsefesi|karşılaştırmalı siyaset felsefesi|siyaset|politika|toplum|siyaset ve ahlak|modern siyaset", konu="machiavelli",
    y="bauer-marx-emancipation plato-cave-tyranny politics-of-being tocqueville-demokrasi-egitim pogge-rawls hoover-machiavelli-mansfield toplum-sozlesmesi-leviathan lisans-tezi-devlet-toplum honneth-taninma-kavrami-2018",
    e="antikcagdan-gunumuze-politika-felsefesi toplum-sozlesmesi-kurami machiavelli-guvenlik-ozgurluk machiavelli-virtu nowheresville-adalet insan-haklari-bildirgesi social-media-democracy-technology cocuk-ve-toplum",
-   d="fel321 sd207", a="guc-ve-adalet", t="ataie-2019 kokerer-2020 irkin-2023 berber-2020 hallac-2021 celep-2018 celik-2026 subasi-2025 turkeli-2025"),
+   d="fel321 sd207", a="guc-ve-adalet", g="leuven-2015", t="ataie-2019 kokerer-2020 irkin-2023 berber-2020 hallac-2021 celep-2018 celik-2026 subasi-2025 turkeli-2025"),
  E("alan", "elestirel-teori", "critical-theory", "Eleştirel Teori ve Frankfurt Okulu", "Critical Theory and the Frankfurt School",
    "eleştirel teori|frankfurt okulu|eleştiri", konu="honneth", y="marcuse-mefisto player-piano human-emancipation-technology normative-reconstruction-freedom hegelian-roots-honneth",
    e="toplumsal-patolojiler-taninma oznelerarasilik-honneth honneth-hegelci-kokenler mutlak-otekiden-trajik-oncuye", d="fel423", a="disco-elysium", t="dalkilic-2024 teker-2018 turkeli-2025 keskin-2024"),
@@ -134,3 +135,6 @@ ETIKET = ALAN + DUSUNUR + KAVRAM + YAZAR
 BASKA = {("plato-cave-tyranny", "devlet"): "platon’un devlet’i", ("platon-kadin", "devlet"): "platon’un devlet’i"}
 # Tek başına etiket olmayacak kadar genel kelimeler
 YOK = {"tarih"}
+# Kavram Sözlüğü maddesi (sozluk.py, ad) -> kavram etiketi (Türkçe adresi)
+SOZLUK = {"taninma": "taninma", "virtu": "virtu-ve-fortuna", "teknolojik-rasyonalite": "teknolojik-rasyonalite", "doga-durumu": "toplum-sozlesmesi",
+          "olumlayici-kultur": "sanat-ve-kultur", "metodolojik-anarsizm": "bilim-felsefesi", "agirlikli-meta-karar": "yapay-zeka-etigi"}

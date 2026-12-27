@@ -1,5 +1,6 @@
 ---
-lastmod: 2026-12-25
+lastmod: 2026-12-27
+etiketler: [{"ad": "Plato", "url": "/en/tag/plato/"}, {"ad": "Social and Political Philosophy", "url": "/en/tag/social-and-political-philosophy/"}, {"ad": "Freedom", "url": "/en/tag/freedom/"}, {"ad": "Utopia and Dystopia", "url": "/en/tag/utopia-and-dystopia/"}]
 title: "The Problem of Human Freedom in Utopias and Dystopias: The Example of Republic and Brave New World"
 type: "arsiv"
 translationKey: "acikarsiv-irkin-2023"

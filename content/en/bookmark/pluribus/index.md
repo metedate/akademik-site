@@ -1,5 +1,6 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
+etiketler: [{"ad": "Aristotle", "url": "/en/tag/aristotle/"}, {"ad": "Happiness", "url": "/en/tag/happiness/"}]
 title: "Pluribus"
 seo: {"title": "Pluribus (TV Series, 2025) | {brand}"}
 yayin: "2026-12-23"

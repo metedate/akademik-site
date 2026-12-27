@@ -1,7 +1,8 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
 description: "Toplum Sözleşmesi teorisinin kökenlerindeki bazı fikirler Antik Çağ’a, özellikle Sofistlere ve Epikuros’a kadar takip edilebilir. Ancak teorinin tam…"
 translationKey: yayin-toplum-sozlesmesi-leviathan
+etiketler: [{"ad": "Thomas Hobbes", "url": "/etiket/thomas-hobbes/"}, {"ad": "John Locke", "url": "/etiket/john-locke/"}, {"ad": "Jean-Jacques Rousseau", "url": "/etiket/jean-jacques-rousseau/"}, {"ad": "John Rawls", "url": "/etiket/john-rawls/"}, {"ad": "Toplum ve Siyaset Felsefesi", "url": "/etiket/toplum-ve-siyaset-felsefesi/"}, {"ad": "Toplum Sözleşmesi", "url": "/etiket/toplum-sozlesmesi/"}, {"ad": "Devlet ve Egemenlik", "url": "/etiket/devlet-ve-egemenlik/"}]
 title: "Toplum Sözleşmesi Teorisinin Dünü ve Bugünü: Leviathan'dan Minimal Devlete Meşruiyet Arayışı"
 authors:
   - "me"
@@ -13,7 +14,10 @@ publication:
 tags:
   - "Bildiri"
 featured: false
+dil: tr
 apa: "Arıtürk, M. H. (2025). Toplum sözleşmesi teorisinin dünü ve bugünü: Leviathan'dan minimal devlete meşruiyet arayışı. <i>Cumhuriyet 15. Uluslararası Sosyal Bilimler Kongresi</i> içinde (s. 269). Academy Global Publishing House."
+bib: "@inproceedings{ariturk2025toplumsozlesmesi,\n  author = {Arıtürk, Mete Han},\n  title = {{Toplum Sözleşmesi Teorisinin Dünü ve Bugünü: Leviathan'dan Minimal Devlete Meşruiyet Arayışı}},\n  booktitle = {Cumhuriyet 15. Uluslararası Sosyal Bilimler Kongresi},\n  publisher = {Academy Global Publishing House},\n  year = {2025},\n  pages = {269},\n  url = {https://metehanariturk.com/yayinlar/toplum-sozlesmesi-leviathan/},\n  language = {Turkish}\n}"
+ris: "TY  - CONF\nAU  - Arıtürk, Mete Han\nPY  - 2025\nTI  - Toplum Sözleşmesi Teorisinin Dünü ve Bugünü: Leviathan'dan Minimal Devlete Meşruiyet Arayışı\nT2  - Cumhuriyet 15. Uluslararası Sosyal Bilimler Kongresi\nPB  - Academy Global Publishing House\nSP  - 269\nUR  - https://metehanariturk.com/yayinlar/toplum-sozlesmesi-leviathan/\nLA  - tr\nER  - "
 scholar:
   - ["citation_title", "Toplum Sözleşmesi Teorisinin Dünü ve Bugünü: Leviathan'dan Minimal Devlete Meşruiyet Arayışı"]
   - ["citation_author", "Arıtürk, Mete Han"]

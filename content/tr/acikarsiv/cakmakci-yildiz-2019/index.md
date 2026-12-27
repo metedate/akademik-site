@@ -1,5 +1,6 @@
 ---
 lastmod: 2026-12-27
+etiketler: [{"ad": "Çocukluk Felsefesi", "url": "/etiket/cocukluk-felsefesi/"}]
 title: "Konutta Esneklik Kavramının Çocuk ve Mekân İlişkisi Üzerinden İncelenmesi"
 type: "arsiv"
 translationKey: "acikarsiv-cakmakci-yildiz-2019"

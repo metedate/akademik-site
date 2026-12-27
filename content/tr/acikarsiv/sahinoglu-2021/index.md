@@ -1,5 +1,6 @@
 ---
 lastmod: 2026-12-27
+etiketler: [{"ad": "Eğitim", "url": "/etiket/egitim/"}]
 title: "Eğitimde Holistik (Bütünsel) Yaklaşım ve Din Eğitimi"
 type: "arsiv"
 translationKey: "acikarsiv-sahinoglu-2021"

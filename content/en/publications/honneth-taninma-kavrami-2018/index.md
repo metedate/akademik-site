@@ -1,7 +1,8 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
 description: "Debates on recognition continue today, as in the past, and have become more important, especially in politics. The theory of recognition has become a subject…"
 translationKey: yayin-honneth-taninma-kavrami-2018
+etiketler: [{"ad": "G. W. F. Hegel", "url": "/en/tag/hegel/"}, {"ad": "Axel Honneth", "url": "/en/tag/axel-honneth/"}, {"ad": "Social and Political Philosophy", "url": "/en/tag/social-and-political-philosophy/"}, {"ad": "Recognition", "url": "/en/tag/recognition/"}, {"ad": "Intersubjectivity", "url": "/en/tag/intersubjectivity/"}, {"ad": "Multiculturalism", "url": "/en/tag/multiculturalism/"}]
 title: "Axel Honneth'in Toplum ve Politika Felsefesinde Tanınma Kavramı"
 authors:
   - "me"
@@ -13,7 +14,10 @@ publication:
 tags:
   - "Conference Paper"
 featured: false
+dil: tr
 apa: "Arıtürk, M. H. (2018). Axel Honneth'in toplum ve politika felsefesinde tanınma kavramı [The concept of recognition in Axel Honneth's social and political philosophy]. In <i>2. Ulusal Çağdaş Siyaset Felsefesi Sempozyumu, MSGSÜ</i> (pp. 17–18). Toplum ve Siyaset Felsefesi Derneği."
+bib: "@inproceedings{ariturk2018honnethtaninma,\n  author = {Arıtürk, Mete Han},\n  title = {{Axel Honneth'in Toplum ve Politika Felsefesinde Tanınma Kavramı}},\n  booktitle = {2. Ulusal Çağdaş Siyaset Felsefesi Sempozyumu, MSGSÜ},\n  publisher = {Toplum ve Siyaset Felsefesi Derneği},\n  year = {2018},\n  pages = {17--18},\n  url = {https://metehanariturk.com/yayinlar/honneth-taninma-kavrami-2018/},\n  language = {Turkish}\n}"
+ris: "TY  - CONF\nAU  - Arıtürk, Mete Han\nPY  - 2018\nTI  - Axel Honneth'in Toplum ve Politika Felsefesinde Tanınma Kavramı\nT2  - 2. Ulusal Çağdaş Siyaset Felsefesi Sempozyumu, MSGSÜ\nPB  - Toplum ve Siyaset Felsefesi Derneği\nSP  - 17\nEP  - 18\nUR  - https://metehanariturk.com/yayinlar/honneth-taninma-kavrami-2018/\nLA  - tr\nER  - "
 ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"Axel Honneth'in Toplum ve Politika Felsefesinde Tanınma Kavramı\", \"headline\": \"Axel Honneth'in Toplum ve Politika Felsefesinde Tanınma Kavramı\", \"datePublished\": \"2018\", \"inLanguage\": \"tr\", \"alternateName\": \"The Concept of Recognition in Axel Honneth's Social and Political Philosophy\", \"pagination\": \"17–18\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460913\", \"author\": [{\"@type\": \"Person\", \"@id\": \"https://metehanariturk.com/#mete\", \"name\": \"Mete Han Arıtürk\", \"url\": \"https://metehanariturk.com/en/\"}], \"isPartOf\": {\"@type\": \"Book\", \"name\": \"2. Ulusal Çağdaş Siyaset Felsefesi Sempozyumu, MSGSÜ\", \"publisher\": {\"@type\": \"Organization\", \"name\": \"Toplum ve Siyaset Felsefesi Derneği\"}}}"
 en_title: "The Concept of Recognition in Axel Honneth's Social and Political Philosophy"
 seo:

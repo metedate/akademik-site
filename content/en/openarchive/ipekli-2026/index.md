@@ -1,5 +1,6 @@
 ---
-lastmod: 2026-12-25
+lastmod: 2026-12-27
+etiketler: [{"ad": "Technological Rationality", "url": "/en/tag/technological-rationality/"}]
 title: "The Discourse of Rationality in Human Resource Management and the Production of Meaningless Jobs: A Critical Inquiry"
 type: "arsiv"
 translationKey: "acikarsiv-ipekli-2026"

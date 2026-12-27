@@ -1,5 +1,6 @@
 ---
 lastmod: 2026-12-27
+etiketler: [{"ad": "Etik", "url": "/etiket/etik/"}, {"ad": "Varlık Felsefesi", "url": "/etiket/varlik-felsefesi/"}, {"ad": "Çocukluk Felsefesi", "url": "/etiket/cocukluk-felsefesi/"}, {"ad": "Felsefe ve Edebiyat", "url": "/etiket/felsefe-ve-edebiyat/"}]
 title: "Samed Behrengi'nin Eserlerinde Ontolojik ve Etik Sorunlar"
 type: "arsiv"
 translationKey: "acikarsiv-yumlu-2025"

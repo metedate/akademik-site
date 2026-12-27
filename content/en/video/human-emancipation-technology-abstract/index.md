@@ -1,5 +1,6 @@
 ---
 lastmod: 2026-12-27
+etiketler: [{"ad": "Martin Heidegger", "url": "/en/tag/martin-heidegger/"}, {"ad": "Herbert Marcuse", "url": "/en/tag/herbert-marcuse/"}, {"ad": "Critical Theory and the Frankfurt School", "url": "/en/tag/critical-theory/"}, {"ad": "Philosophy of Technology", "url": "/en/tag/philosophy-of-technology/"}, {"ad": "Freedom", "url": "/en/tag/freedom/"}, {"ad": "Emancipation", "url": "/en/tag/emancipation/"}, {"ad": "Technological Rationality", "url": "/en/tag/technological-rationality/"}]
 title: "Is Human Emancipation through Technology Possible?"
 seo: {"title": "Is Human Emancipation through Technology Possible? (Video, 2014) | {brand}"}
 description: "Video of the talk, 23rd Days of Frane Petrić, Cres, Croatia, 2014. The article, which was published in 2013 in the Journal of Civil Society titled “‘Bubbling…"

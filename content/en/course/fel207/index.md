@@ -1,5 +1,6 @@
 ---
 lastmod: 2026-12-27
+etiketler: [{"ad": "Plato", "url": "/en/tag/plato/"}, {"ad": "Aristotle", "url": "/en/tag/aristotle/"}, {"ad": "Nicolai Hartmann", "url": "/en/tag/nicolai-hartmann/"}, {"ad": "Martin Heidegger", "url": "/en/tag/martin-heidegger/"}, {"ad": "Ontology", "url": "/en/tag/ontology/"}, {"ad": "Enlightenment", "url": "/en/tag/enlightenment/"}]
 title: "Philosophy of Being"
 seo: {title: "FEL207 Philosophy of Being | {brand}"}
 description: "FEL207 Philosophy of Being: syllabus, weekly topics and readings for the course taught by Mete Han Arıtürk at Afyon Kocatepe University."

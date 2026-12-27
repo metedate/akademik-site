@@ -1,5 +1,6 @@
 ---
 lastmod: 2026-12-27
+etiketler: [{"ad": "Çocukluk Felsefesi", "url": "/etiket/cocukluk-felsefesi/"}]
 title: "Helikopter Ebeveynlerin Proje Çocuk Yetiştirmeleri Üzerine Nitel Bir Çalışma"
 type: "arsiv"
 translationKey: "acikarsiv-acar-2025"

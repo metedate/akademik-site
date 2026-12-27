@@ -1,5 +1,6 @@
 ---
 lastmod: 2026-12-27
+etiketler: [{"ad": "Teknoloji Felsefesi", "url": "/etiket/teknoloji-felsefesi/"}]
 title: "Sözlü, Yazılı ve Görsel Kültür Işığında Jacques Ellul'un Teknoloji Toplumu ve Medya Anlayışı"
 type: "arsiv"
 translationKey: "acikarsiv-hamut-2019"

@@ -1,5 +1,6 @@
 ---
-lastmod: 2026-12-25
+lastmod: 2026-12-27
+etiketler: [{"ad": "G. W. F. Hegel", "url": "/en/tag/hegel/"}, {"ad": "Axel Honneth", "url": "/en/tag/axel-honneth/"}, {"ad": "Recognition", "url": "/en/tag/recognition/"}]
 title: "Recognition, Solidarity and Law: An Analysis in the Light of G.W.F. Hegel and Contemporary Theories"
 type: "arsiv"
 translationKey: "acikarsiv-simsek-2025"

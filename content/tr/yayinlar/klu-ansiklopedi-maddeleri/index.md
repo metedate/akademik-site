@@ -2,6 +2,7 @@
 lastmod: 2026-12-27
 description: "KLÜ Felsefe Ansiklopedisi’nin ikinci baskısı için yazılan üç madde, modern toplum ve siyaset düşüncesinin üç durağını anlatır. “Aydınlanma” maddesi Kant’ın…"
 translationKey: yayin-klu-ansiklopedi-maddeleri
+etiketler: [{"ad": "Immanuel Kant", "url": "/etiket/immanuel-kant/"}, {"ad": "Max Horkheimer", "url": "/etiket/max-horkheimer/"}, {"ad": "Isaiah Berlin", "url": "/etiket/isaiah-berlin/"}, {"ad": "Eleştirel Teori ve Frankfurt Okulu", "url": "/etiket/elestirel-teori/"}, {"ad": "Özgürlük", "url": "/etiket/ozgurluk/"}, {"ad": "Aydınlanma", "url": "/etiket/aydinlanma/"}, {"ad": "Çoğulculuk", "url": "/etiket/cogulculuk/"}]
 title: "KLÜ Felsefe Ansiklopedisi Maddeleri: \"Aydınlanma\", \"Berlin, Isaiah\", \"Frankfurt Okulu\""
 authors:
   - "me"
@@ -13,7 +14,10 @@ publication:
 tags:
   - "Kitap Bölümü"
 featured: false
+dil: tr
 apa: "Arıtürk, M. H. (2026). KLÜ Felsefe Ansiklopedisi maddeleri: \"Aydınlanma\", \"Berlin, Isaiah\", \"Frankfurt Okulu\". G. Murteza & E. Yolsal Murteza (Ed.), <i>KLÜ Felsefe Ansiklopedisi</i> içinde (2. bs., ss. 58–60, 85–86, 238–239). Pinhan Yayıncılık."
+bib: "@incollection{ariturk2026kluansiklopedi,\n  author = {Arıtürk, Mete Han},\n  editor = {Murteza, G. and Yolsal Murteza, E.},\n  title = {{KLÜ Felsefe Ansiklopedisi Maddeleri: \"Aydınlanma\", \"Berlin, Isaiah\", \"Frankfurt Okulu\"}},\n  booktitle = {KLÜ Felsefe Ansiklopedisi},\n  edition = {2},\n  publisher = {Pinhan Yayıncılık},\n  year = {2026},\n  pages = {58--60, 85--86, 238--239},\n  isbn = {978-625-8393-52-1},\n  url = {https://metehanariturk.com/yayinlar/klu-ansiklopedi-maddeleri/},\n  language = {Turkish}\n}"
+ris: "TY  - CHAP\nAU  - Arıtürk, Mete Han\nA2  - Murteza, G.\nA2  - Yolsal Murteza, E.\nPY  - 2026\nTI  - KLÜ Felsefe Ansiklopedisi Maddeleri: \"Aydınlanma\", \"Berlin, Isaiah\", \"Frankfurt Okulu\"\nT2  - KLÜ Felsefe Ansiklopedisi\nET  - 2\nPB  - Pinhan Yayıncılık\nSP  - 58–60, 85–86, 238–239\nSN  - 978-625-8393-52-1\nUR  - https://metehanariturk.com/yayinlar/klu-ansiklopedi-maddeleri/\nLA  - tr\nER  - "
 scholar:
   - ["citation_title", "KLÜ Felsefe Ansiklopedisi Maddeleri: \"Aydınlanma\", \"Berlin, Isaiah\", \"Frankfurt Okulu\""]
   - ["citation_author", "Arıtürk, Mete Han"]

@@ -1,7 +1,8 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
 description: "Some of the ideas behind social contract theory can be traced back to Antiquity, especially to the Sophists and Epicurus. The theory in its full form…"
 translationKey: yayin-toplum-sozlesmesi-leviathan
+etiketler: [{"ad": "Thomas Hobbes", "url": "/en/tag/thomas-hobbes/"}, {"ad": "John Locke", "url": "/en/tag/john-locke/"}, {"ad": "Jean-Jacques Rousseau", "url": "/en/tag/jean-jacques-rousseau/"}, {"ad": "John Rawls", "url": "/en/tag/john-rawls/"}, {"ad": "Social and Political Philosophy", "url": "/en/tag/social-and-political-philosophy/"}, {"ad": "Social Contract", "url": "/en/tag/social-contract/"}, {"ad": "State and Sovereignty", "url": "/en/tag/state-and-sovereignty/"}]
 title: "Toplum Sözleşmesi Teorisinin Dünü ve Bugünü: Leviathan'dan Minimal Devlete Meşruiyet Arayışı"
 authors:
   - "me"
@@ -13,7 +14,10 @@ publication:
 tags:
   - "Conference Paper"
 featured: false
+dil: tr
 apa: "Arıtürk, M. H. (2025). Toplum sözleşmesi teorisinin dünü ve bugünü: Leviathan'dan minimal devlete meşruiyet arayışı [The past and present of social contract theory: The search for legitimacy from Leviathan to the minimal state]. In <i>Cumhuriyet 15. Uluslararası Sosyal Bilimler Kongresi</i> (p. 269). Academy Global Publishing House."
+bib: "@inproceedings{ariturk2025toplumsozlesmesi,\n  author = {Arıtürk, Mete Han},\n  title = {{Toplum Sözleşmesi Teorisinin Dünü ve Bugünü: Leviathan'dan Minimal Devlete Meşruiyet Arayışı}},\n  booktitle = {Cumhuriyet 15. Uluslararası Sosyal Bilimler Kongresi},\n  publisher = {Academy Global Publishing House},\n  year = {2025},\n  pages = {269},\n  url = {https://metehanariturk.com/yayinlar/toplum-sozlesmesi-leviathan/},\n  language = {Turkish}\n}"
+ris: "TY  - CONF\nAU  - Arıtürk, Mete Han\nPY  - 2025\nTI  - Toplum Sözleşmesi Teorisinin Dünü ve Bugünü: Leviathan'dan Minimal Devlete Meşruiyet Arayışı\nT2  - Cumhuriyet 15. Uluslararası Sosyal Bilimler Kongresi\nPB  - Academy Global Publishing House\nSP  - 269\nUR  - https://metehanariturk.com/yayinlar/toplum-sozlesmesi-leviathan/\nLA  - tr\nER  - "
 ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"Toplum Sözleşmesi Teorisinin Dünü ve Bugünü: Leviathan'dan Minimal Devlete Meşruiyet Arayışı\", \"headline\": \"Toplum Sözleşmesi Teorisinin Dünü ve Bugünü: Leviathan'dan Minimal Devlete Meşruiyet Arayışı\", \"datePublished\": \"2025\", \"inLanguage\": \"tr\", \"alternateName\": \"The Past and Present of Social Contract Theory: The Search for Legitimacy from Leviathan to the Minimal State\", \"pagination\": \"269\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460933\", \"author\": [{\"@type\": \"Person\", \"@id\": \"https://metehanariturk.com/#mete\", \"name\": \"Mete Han Arıtürk\", \"url\": \"https://metehanariturk.com/en/\"}], \"isPartOf\": {\"@type\": \"Book\", \"name\": \"Cumhuriyet 15. Uluslararası Sosyal Bilimler Kongresi\", \"publisher\": {\"@type\": \"Organization\", \"name\": \"Academy Global Publishing House\"}}}"
 en_title: "The Past and Present of Social Contract Theory: The Search for Legitimacy from Leviathan to the Minimal State"
 seo:

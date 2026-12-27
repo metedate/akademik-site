@@ -1,5 +1,6 @@
 ---
 lastmod: 2026-12-27
+etiketler: [{"ad": "Teknolojik Rasyonalite", "url": "/etiket/teknolojik-rasyonalite/"}]
 title: "İnsan Kaynakları Yönetiminde Rasyonellik Söylemi ve Anlamsız İşlerin Üretimi: Eleştirel Bir İnceleme"
 type: "arsiv"
 translationKey: "acikarsiv-ipekli-2026"

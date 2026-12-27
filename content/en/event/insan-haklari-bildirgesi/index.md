@@ -1,5 +1,6 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
+etiketler: [{"ad": "Social and Political Philosophy", "url": "/en/tag/social-and-political-philosophy/"}, {"ad": "Philosophy for Children (P4C)", "url": "/en/tag/philosophy-for-children-p4c/"}, {"ad": "Human Rights", "url": "/en/tag/human-rights/"}]
 title: "The Philosophical Foundations of the Universal Declaration of Human Rights"
 seo:
   title: "The Philosophical Foundations of the Universal Declaration of Human Rights (Talk, 2018) | {brand}"

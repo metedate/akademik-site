@@ -7,6 +7,7 @@
   (dict "t" "e" "ad" (cond $tr "Konuşmalar ve Etkinlikler" "Talks and Events"))
   (dict "t" "d" "ad" (cond $tr "Dersler" "Courses"))
   (dict "t" "a" "ad" (cond $tr "Ayraç" "Bookmark"))
+  (dict "t" "g" "ad" (cond $tr "Yurt Dışı" "Abroad"))
   (dict "t" "t" "ad" (cond $tr "Açık Arşiv" "Open Archive") "not" (cond $tr "Yayınlarıma atıf yapan tezler" "Theses that cite my publications")) }}
 {{ $ptur := dict "article-journal" (cond $tr "Makale" "Article") "paper-conference" (cond $tr "Bildiri" "Conference paper") "chapter" (cond $tr "Kitap bölümü" "Book chapter") "book" (cond $tr "Kitap" "Book") "thesis" (cond $tr "Tez" "Thesis") }}
 {{ $galeri := site.GetPage (cond $tr "/ayrac/gravur-galerisi" "/bookmark/gravur-galerisi") }}
@@ -19,6 +20,7 @@
       <h1 data-pagefind-body data-pagefind-meta="title">{{ .Title }}</h1>
       <p class="etiket-ozet">{{ if $tr }}Sitede bu etiketi taşıyan {{ $p.sayi }} içerik var.{{ else }}{{ $p.sayi }} {{ cond (eq $p.sayi 1) "item on this site carries" "items on this site carry" }} this tag.{{ end }}</p>
       {{ with $p.rehber }}<p class="etiket-rehber"><a href="{{ .url }}">{{ if $tr }}Konu Rehberi{{ else }}Topic Guide{{ end }}: {{ .ad }} →</a></p>{{ end }}
+      {{ with $p.sozluk }}<p class="etiket-rehber">{{ if $tr }}Kavram Sözlüğü:{{ else }}Glossary:{{ end }} {{ range $i, $k := . }}{{ if $i }}, {{ end }}<a href="{{ .url }}">{{ .ad }}</a>{{ end }}</p>{{ end }}
     </div>
   </header>
   {{ range $b := $bolumler }}{{ with index $p.isler $b.t }}
@@ -37,6 +39,7 @@
       {{ else if eq $b.t "e" }}{{ $g = resources.Get (printf "etkinlik/%s.jpg" $ad) }}{{ $yer = $x.Params.etkinlik }}
       {{ else if eq $b.t "a" }}
         {{ $k := $x.Params.parca }}{{ with or $k.kart_kapak $k.kapak }}{{ $g = resources.Get (printf "ayrac/%s" .) }}{{ end }}{{ $yer = $k.alt_baslik }}{{ $yil = index (partial "ayrac-tur.html" $s) $k.tur }}
+      {{ else if eq $b.t "g" }}{{ $g = resources.Get (index $x.Params.kareler 0 0).foto }}{{ $yer = $x.Params.alt }}
       {{ else if eq $b.t "t" }}{{ $e := $x.Params.eser }}{{ $yer = printf "%s, %s, %s" $x.Params.yazar (cond $tr $e.tur $e.tur_en) (cond $tr $e.kurum $e.kurum_en) }}
       {{ else }}{{ $yil = "" }}{{ end }}
       <article class="dergi-is{{ if not $g }} etiket-kapaksiz{{ end }}">

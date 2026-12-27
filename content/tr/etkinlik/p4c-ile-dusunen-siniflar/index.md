@@ -1,5 +1,6 @@
 ---
 lastmod: 2026-12-27
+etiketler: [{"ad": "Çocuklarla Felsefe (P4C)", "url": "/etiket/cocuklarla-felsefe-p4c/"}, {"ad": "Eğitim", "url": "/etiket/egitim/"}]
 title: "P4C ile Düşünen Sınıflar"
 seo:
   title: "P4C ile Düşünen Sınıflar (Eğitim, 2026) | {brand}"

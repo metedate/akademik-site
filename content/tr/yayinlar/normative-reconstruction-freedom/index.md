@@ -1,7 +1,8 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
 description: "Hegel’in ortaya koyduğu ve Axel Honneth’in geliştirdiği tanınma ilkesi, devlet içinde özgürlüğün gerçekleşmesinin kilit koşuludur. Hegel’in ‘etik yaşam’…"
 translationKey: yayin-normative-reconstruction-freedom
+etiketler: [{"ad": "G. W. F. Hegel", "url": "/etiket/hegel/"}, {"ad": "Axel Honneth", "url": "/etiket/axel-honneth/"}, {"ad": "Eleştirel Teori ve Frankfurt Okulu", "url": "/etiket/elestirel-teori/"}, {"ad": "Tanınma", "url": "/etiket/taninma/"}, {"ad": "Normatif Rekonstrüksiyon", "url": "/etiket/normatif-rekonstruksiyon/"}, {"ad": "Özgürlük", "url": "/etiket/ozgurluk/"}]
 title: "The Normative Reconstruction of Freedom: Honneth's Dialogue with Hegel on the Ethical State"
 authors:
   - "me"
@@ -13,7 +14,10 @@ publication:
 tags:
   - "Bildiri"
 featured: false
+dil: en
 apa: "Arıtürk, M. H. (2024). The normative reconstruction of freedom: Honneth's dialogue with Hegel on the ethical state. <i>35th International Hegel Congress of the International Hegel Society, Tbilisi</i> içinde (s. 86)."
+bib: "@inproceedings{ariturk2024normativereconstruction,\n  author = {Arıtürk, Mete Han},\n  title = {The Normative Reconstruction of Freedom: Honneth's Dialogue with {Hegel} on the Ethical State},\n  booktitle = {35th International Hegel Congress of the International Hegel Society, Tbilisi},\n  year = {2024},\n  pages = {86},\n  url = {https://metehanariturk.com/en/publications/normative-reconstruction-freedom/},\n  language = {English}\n}"
+ris: "TY  - CPAPER\nAU  - Arıtürk, Mete Han\nPY  - 2024\nTI  - The Normative Reconstruction of Freedom: Honneth's Dialogue with Hegel on the Ethical State\nT2  - 35th International Hegel Congress of the International Hegel Society, Tbilisi\nSP  - 86\nUR  - https://metehanariturk.com/en/publications/normative-reconstruction-freedom/\nLA  - en\nER  - "
 ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"The Normative Reconstruction of Freedom: Honneth's Dialogue with Hegel on the Ethical State\", \"headline\": \"The Normative Reconstruction of Freedom: Honneth's Dialogue with Hegel on the Ethical State\", \"datePublished\": \"2024\", \"inLanguage\": \"en\", \"pagination\": \"86\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460917\", \"author\": [{\"@type\": \"Person\", \"@id\": \"https://metehanariturk.com/#mete\", \"name\": \"Mete Han Arıtürk\", \"url\": \"https://metehanariturk.com/\"}], \"isPartOf\": {\"@type\": \"Book\", \"name\": \"35th International Hegel Congress of the International Hegel Society, Tbilisi\"}}"
 links:
   - type: doi

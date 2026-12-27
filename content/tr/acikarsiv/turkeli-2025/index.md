@@ -1,5 +1,6 @@
 ---
 lastmod: 2026-12-27
+etiketler: [{"ad": "Axel Honneth", "url": "/etiket/axel-honneth/"}, {"ad": "Toplum ve Siyaset Felsefesi", "url": "/etiket/toplum-ve-siyaset-felsefesi/"}, {"ad": "Eleştirel Teori ve Frankfurt Okulu", "url": "/etiket/elestirel-teori/"}, {"ad": "Tanınma", "url": "/etiket/taninma/"}, {"ad": "Özgürlük", "url": "/etiket/ozgurluk/"}]
 title: "Liberal Özgürlük Anlayışına Karşı Eleştirel Teoride Tanınma, Normativite ve Özgürlük"
 type: "arsiv"
 translationKey: "acikarsiv-turkeli-2025"

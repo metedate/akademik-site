@@ -1,5 +1,6 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
+etiketler: [{"ad": "Platon", "url": "/etiket/platon/"}, {"ad": "Aristoteles", "url": "/etiket/aristoteles/"}, {"ad": "Martin Heidegger", "url": "/etiket/martin-heidegger/"}, {"ad": "Herbert Marcuse", "url": "/etiket/herbert-marcuse/"}, {"ad": "Teknoloji Felsefesi", "url": "/etiket/teknoloji-felsefesi/"}]
 title: "Teknoloji Felsefesi: Temel Problemler ve Tartışmalar"
 seo:
   title: "Teknoloji Felsefesi: Temel Problemler ve Tartışmalar (Konuşma, 2022) | {brand}"

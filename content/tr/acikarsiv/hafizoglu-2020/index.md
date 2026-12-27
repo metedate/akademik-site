@@ -1,5 +1,6 @@
 ---
 lastmod: 2026-12-27
+etiketler: [{"ad": "Feminizm ve Kadın", "url": "/etiket/feminizm/"}]
 title: "Hakikat Sonrası Çağ'da Kadın ve Siyaset"
 type: "arsiv"
 translationKey: "acikarsiv-hafizoglu-2020"

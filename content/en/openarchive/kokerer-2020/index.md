@@ -1,5 +1,6 @@
 ---
-lastmod: 2026-12-25
+lastmod: 2026-12-27
+etiketler: [{"ad": "Social and Political Philosophy", "url": "/en/tag/social-and-political-philosophy/"}, {"ad": "Relativism and Perspectivism", "url": "/en/tag/relativism-and-perspectivism/"}]
 title: "Political Philosophy of Postmodern Phase"
 type: "arsiv"
 translationKey: "acikarsiv-kokerer-2020"

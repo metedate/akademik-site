@@ -1,5 +1,6 @@
 ---
 lastmod: 2026-12-27
+etiketler: [{"ad": "Çocukluk Felsefesi", "url": "/etiket/cocukluk-felsefesi/"}]
 title: "Yeni Nesil Ebeveynlik ve Sosyal Medya Bağlamında Blogger Anneler"
 type: "arsiv"
 translationKey: "acikarsiv-donmez-2019"

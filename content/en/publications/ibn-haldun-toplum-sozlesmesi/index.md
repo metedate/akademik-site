@@ -1,7 +1,8 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
 description: "What do we see when we compare Ibn Khaldun’s political vision with the social contract theories of Hobbes and Locke? The chapter takes up this question with…"
 translationKey: yayin-ibn-haldun-toplum-sozlesmesi
+etiketler: [{"ad": "Ibn Khaldun", "url": "/en/tag/ibn-khaldun/"}, {"ad": "Thomas Hobbes", "url": "/en/tag/thomas-hobbes/"}, {"ad": "John Locke", "url": "/en/tag/john-locke/"}, {"ad": "Social and Political Philosophy", "url": "/en/tag/social-and-political-philosophy/"}, {"ad": "Social Contract", "url": "/en/tag/social-contract/"}]
 title: "İbn Haldun'un Politik Vizyonunu Toplum Sözleşmesi Kuramıyla Düşünmek"
 authors:
   - "me"
@@ -13,7 +14,10 @@ publication:
 tags:
   - "Book Chapter"
 featured: false
+dil: tr
 apa: "Arıtürk, M. H. (2023). İbn Haldun'un politik vizyonunu toplum sözleşmesi kuramıyla düşünmek [Thinking Ibn Khaldun's political vision through social contract theory]. In C. A. Cengiz & T. T. Gözütok (Eds.), <i>İbn Haldun'un düşünce dünyası üzerine incelemeler</i> (rev. 2nd ed., pp. 249–259). Nobel Akademik Yayıncılık."
+bib: "@incollection{ariturk2023ibnhaldun,\n  author = {Arıtürk, Mete Han},\n  editor = {Cengiz, C. A. and Gözütok, T. T.},\n  title = {{İbn Haldun'un Politik Vizyonunu Toplum Sözleşmesi Kuramıyla Düşünmek}},\n  booktitle = {İbn Haldun'un Düşünce Dünyası Üzerine İncelemeler},\n  edition = {2},\n  publisher = {Nobel Akademik Yayıncılık},\n  year = {2023},\n  pages = {249--259},\n  isbn = {978-625-439-429-4},\n  url = {https://metehanariturk.com/yayinlar/ibn-haldun-toplum-sozlesmesi/},\n  language = {Turkish}\n}"
+ris: "TY  - CHAP\nAU  - Arıtürk, Mete Han\nA2  - Cengiz, C. A.\nA2  - Gözütok, T. T.\nPY  - 2023\nTI  - İbn Haldun'un Politik Vizyonunu Toplum Sözleşmesi Kuramıyla Düşünmek\nT2  - İbn Haldun'un Düşünce Dünyası Üzerine İncelemeler\nET  - 2\nPB  - Nobel Akademik Yayıncılık\nSP  - 249\nEP  - 259\nSN  - 978-625-439-429-4\nUR  - https://metehanariturk.com/yayinlar/ibn-haldun-toplum-sozlesmesi/\nLA  - tr\nER  - "
 ld: "{\"@context\": \"https://schema.org\", \"@type\": \"Chapter\", \"name\": \"İbn Haldun'un Politik Vizyonunu Toplum Sözleşmesi Kuramıyla Düşünmek\", \"headline\": \"İbn Haldun'un Politik Vizyonunu Toplum Sözleşmesi Kuramıyla Düşünmek\", \"datePublished\": \"2023\", \"inLanguage\": \"tr\", \"alternateName\": \"Thinking Ibn Khaldun's Political Vision through Social Contract Theory\", \"pagination\": \"249–259\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460885\", \"author\": [{\"@type\": \"Person\", \"@id\": \"https://metehanariturk.com/#mete\", \"name\": \"Mete Han Arıtürk\", \"url\": \"https://metehanariturk.com/en/\"}], \"isPartOf\": {\"@type\": \"Book\", \"name\": \"İbn Haldun'un Düşünce Dünyası Üzerine İncelemeler\", \"isbn\": \"978-625-439-429-4\", \"editor\": [{\"@type\": \"Person\", \"name\": \"C. A. Cengiz\"}, {\"@type\": \"Person\", \"name\": \"T. T. Gözütok\"}], \"publisher\": {\"@type\": \"Organization\", \"name\": \"Nobel Akademik Yayıncılık\"}}}"
 en_title: "Thinking Ibn Khaldun's Political Vision through Social Contract Theory"
 seo:

@@ -1,5 +1,6 @@
 ---
-lastmod: 2026-12-22
+lastmod: 2026-12-27
+etiketler: [{"ad": "Axel Honneth", "url": "/en/tag/axel-honneth/"}, {"ad": "Critical Theory and the Frankfurt School", "url": "/en/tag/critical-theory/"}, {"ad": "Recognition", "url": "/en/tag/recognition/"}]
 title: "Axel Honneth and Recognition"
 description: "A short introduction to Axel Honneth's theory of recognition, with publications, talks and the doctoral dissertation of Mete Han Arıtürk."
 translationKey: konu-honneth

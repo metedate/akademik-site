@@ -1,7 +1,8 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
 description: "Thomas Kuhn’un bilim kuramı bilim felsefesinin dışındaki birçok alanı etkiledi. Perspektivizm, rölativizm ve çokkültürlülük tartışmaları bunların…"
 translationKey: yayin-revisiting-kuhn
+etiketler: [{"ad": "Thomas Kuhn", "url": "/etiket/thomas-kuhn/"}, {"ad": "Brian Fay", "url": "/etiket/brian-fay/"}, {"ad": "Bilim Felsefesi", "url": "/etiket/bilim-felsefesi/"}, {"ad": "Paradigma ve Eşölçülemezlik", "url": "/etiket/paradigma-ve-esolculemezlik/"}, {"ad": "Rölativizm ve Perspektivizm", "url": "/etiket/rolativizm-ve-perspektivizm/"}, {"ad": "Çokkültürlülük", "url": "/etiket/cokkulturluluk/"}]
 title: "Revisiting Kuhn's Theory of Science: Perspectivism, Relativism and Multiculturalism"
 authors:
   - "me"
@@ -13,7 +14,10 @@ publication:
 tags:
   - "Kitap Bölümü"
 featured: false
+dil: en
 apa: "Arıtürk, M. H. (2019). Revisiting Kuhn's theory of science: Perspectivism, relativism and multiculturalism. D. Arlı Çil & N. P. Boyacı (Ed.), <i>Philosophical problems in the contemporary world</i> içinde (ss. 11–23). Peter Lang."
+bib: "@incollection{ariturk2019revisitingkuhn,\n  author = {Arıtürk, Mete Han},\n  editor = {Arlı Çil, D. and Boyacı, N. P.},\n  title = {Revisiting {Kuhn's} Theory of Science: Perspectivism, Relativism and Multiculturalism},\n  booktitle = {Philosophical Problems in the Contemporary World},\n  publisher = {Peter Lang},\n  year = {2019},\n  pages = {11--23},\n  isbn = {978-3-631-78129-6},\n  url = {https://metehanariturk.com/en/publications/revisiting-kuhn/},\n  language = {English}\n}"
+ris: "TY  - CHAP\nAU  - Arıtürk, Mete Han\nA2  - Arlı Çil, D.\nA2  - Boyacı, N. P.\nPY  - 2019\nTI  - Revisiting Kuhn's Theory of Science: Perspectivism, Relativism and Multiculturalism\nT2  - Philosophical Problems in the Contemporary World\nPB  - Peter Lang\nSP  - 11\nEP  - 23\nSN  - 978-3-631-78129-6\nUR  - https://metehanariturk.com/en/publications/revisiting-kuhn/\nLA  - en\nER  - "
 ld: "{\"@context\": \"https://schema.org\", \"@type\": \"Chapter\", \"name\": \"Revisiting Kuhn's Theory of Science: Perspectivism, Relativism and Multiculturalism\", \"headline\": \"Revisiting Kuhn's Theory of Science: Perspectivism, Relativism and Multiculturalism\", \"datePublished\": \"2019\", \"inLanguage\": \"en\", \"pagination\": \"11–23\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460891\", \"author\": [{\"@type\": \"Person\", \"@id\": \"https://metehanariturk.com/#mete\", \"name\": \"Mete Han Arıtürk\", \"url\": \"https://metehanariturk.com/\"}], \"isPartOf\": {\"@type\": \"Book\", \"name\": \"Philosophical Problems in the Contemporary World\", \"isbn\": \"978-3-631-78129-6\", \"editor\": [{\"@type\": \"Person\", \"name\": \"D. Arlı Çil\"}, {\"@type\": \"Person\", \"name\": \"N. P. Boyacı\"}], \"publisher\": {\"@type\": \"Organization\", \"name\": \"Peter Lang\"}}}"
 links:
   - type: site

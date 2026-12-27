@@ -1,7 +1,8 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
 description: "This study explores Karl Marx’s “On the Jewish Question,” positioning his arguments against Bruno Bauer as a broader critique of political emancipation’s…"
 translationKey: yayin-bauer-marx-emancipation
+etiketler: [{"ad": "Bruno Bauer", "url": "/en/tag/bruno-bauer/"}, {"ad": "Karl Marx", "url": "/en/tag/karl-marx/"}, {"ad": "Social and Political Philosophy", "url": "/en/tag/social-and-political-philosophy/"}, {"ad": "Emancipation", "url": "/en/tag/emancipation/"}]
 title: "From Bauer's Critique to Marx's Vision: Redefining Emancipation in \"On the Jewish Question\""
 authors:
   - "me"
@@ -15,7 +16,10 @@ publication:
 tags:
   - "Article"
 featured: true
+dil: en
 apa: "Arıtürk, M. H. (2025). From Bauer's critique to Marx's vision: Redefining emancipation in \"On the Jewish Question\". <i>Beytulhikme An International Journal of Philosophy</i>, <i>15</i>(3), 1155–1174. https://doi.org/10.29228/beytulhikme.82307"
+bib: "@article{ariturk2025bauermarx,\n  author = {Arıtürk, Mete Han},\n  title = {From {Bauer's} Critique to {Marx's} Vision: Redefining Emancipation in \"{On} the {Jewish} {Question}\"},\n  journal = {Beytulhikme An International Journal of Philosophy},\n  year = {2025},\n  volume = {15},\n  number = {3},\n  pages = {1155--1174},\n  doi = {10.29228/beytulhikme.82307},\n  language = {English}\n}"
+ris: "TY  - JOUR\nAU  - Arıtürk, Mete Han\nPY  - 2025\nTI  - From Bauer's Critique to Marx's Vision: Redefining Emancipation in \"On the Jewish Question\"\nT2  - Beytulhikme An International Journal of Philosophy\nVL  - 15\nIS  - 3\nSP  - 1155\nEP  - 1174\nDO  - 10.29228/beytulhikme.82307\nUR  - https://doi.org/10.29228/beytulhikme.82307\nLA  - en\nER  - "
 scholar:
   - ["citation_title", "From Bauer's Critique to Marx's Vision: Redefining Emancipation in \"On the Jewish Question\""]
   - ["citation_author", "Arıtürk, Mete Han"]

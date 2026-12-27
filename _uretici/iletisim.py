@@ -32,7 +32,7 @@ T = {
    ohtext="Bu saatlerde 227 numaralı ofisime gelebilirsiniz. Başka bir saatte görüşmek için önceden e-posta göndermeniz yeterlidir.",
    foto="Ofis 227: pencerelerin önünde çalışma masası, solda kitaplık",
    addr_t="Adres", addr=["Afyon Kocatepe Üniversitesi", "Ahmet Necdet Sezer Kampüsü", "Fen-Edebiyat Fakültesi, Felsefe Bölümü, Ofis 227", "Gazlıgöl Yolu, 03200 Afyonkarahisar"],
-   mail_t="E-posta", map_t="Harita", map_link="Google Haritalar'da Aç", prof_t="Akademik Profiller", form_t="Mesaj Gönderin", form_not="Bu formla gönderdiğiniz mesaj doğrudan AKÜ e-posta {kutu} adresime ulaşır; yanıtım yazdığınız adrese gelir."),
+   mail_t="E-posta", map_t="Harita", map_link="Google Haritalar'da Aç", prof_t="Akademik Profiller", form_t="Mesaj Gönderin", form_not="Bu formla gönderdiğiniz mesaj doğrudan AKÜ e-posta {kutu} adresime ulaşır. Yanıtım yazdığınız adrese gelir."),
  "en": dict(slug="contact", title="Contact", oh="Office Hours", hours=["Wednesday 12:00–13:00", "Thursday 12:00–13:00"],
    ohtext="You are welcome to visit me in Office 227 at these times. For another time, please write to me by e-mail first.",
    foto="Office 227, with a desk in front of the windows and a bookcase on the left",
@@ -54,6 +54,8 @@ backlinks: false
 ## {t['form_t']}
 
 {t['form_not'].format(kutu=KUTU)}
+
+{eposta.kopyala(lang)}
 
 {{{{< iletisim-formu >}}}}
 

@@ -1,5 +1,6 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
+etiketler: [{"ad": "Jürgen Habermas", "url": "/etiket/jurgen-habermas/"}, {"ad": "Axel Honneth", "url": "/etiket/axel-honneth/"}, {"ad": "Eleştirel Teori ve Frankfurt Okulu", "url": "/etiket/elestirel-teori/"}, {"ad": "Tanınma", "url": "/etiket/taninma/"}, {"ad": "Öznelerarasılık", "url": "/etiket/oznelerarasilik/"}]
 title: "Öznelerarasılık Bağlamında Axel Honneth'in Tanınma Kuramı"
 seo:
   title: "Öznelerarasılık Bağlamında Axel Honneth'in Tanınma Kuramı (Konuşma, 2021) | {brand}"

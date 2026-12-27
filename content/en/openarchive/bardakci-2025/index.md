@@ -1,5 +1,6 @@
 ---
-lastmod: 2026-12-25
+lastmod: 2026-12-27
+etiketler: [{"ad": "Ideology", "url": "/en/tag/ideology/"}]
 title: "An Empirical Advertising Research in the Context of Audience Commodity Theory"
 type: "arsiv"
 translationKey: "acikarsiv-bardakci-2025"

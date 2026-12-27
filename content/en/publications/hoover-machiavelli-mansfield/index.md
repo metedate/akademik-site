@@ -1,7 +1,8 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
 description: "The Hoover Institution, founded by Herbert Hoover in 1919 and attached to Stanford University, is one of the think tanks that try to steer politics in the…"
 translationKey: yayin-hoover-machiavelli-mansfield
+etiketler: [{"ad": "Niccolò Machiavelli", "url": "/en/tag/machiavelli/"}, {"ad": "Leo Strauss", "url": "/en/tag/leo-strauss/"}, {"ad": "Harvey Mansfield", "url": "/en/tag/harvey-mansfield/"}, {"ad": "Social and Political Philosophy", "url": "/en/tag/social-and-political-philosophy/"}, {"ad": "Freedom", "url": "/en/tag/freedom/"}, {"ad": "State and Sovereignty", "url": "/en/tag/state-and-sovereignty/"}]
 title: "Hoover Enstitüsünü Niccolò Machiavelli ve Harvey Mansfield Üzerinden Okumak"
 authors:
   - "me"
@@ -13,7 +14,10 @@ publication:
 tags:
   - "Book Chapter"
 featured: false
+dil: tr
 apa: "Arıtürk, M. H. (2022). Hoover Enstitüsünü Niccolò Machiavelli ve Harvey Mansfield üzerinden okumak [Reading the Hoover Institution through Niccolò Machiavelli and Harvey Mansfield]. In T. Töreli (Ed.), <i>ABD merkezli düşünce kuruluşlarının Türkiye raporları</i> (pp. 131–155). Berikan Yayınevi."
+bib: "@incollection{ariturk2022hoovermachiavelli,\n  author = {Arıtürk, Mete Han},\n  editor = {Töreli, T.},\n  title = {{Hoover Enstitüsünü Niccolò Machiavelli ve Harvey Mansfield Üzerinden Okumak}},\n  booktitle = {ABD Merkezli Düşünce Kuruluşlarının Türkiye Raporları},\n  publisher = {Berikan Yayınevi},\n  year = {2022},\n  pages = {131--155},\n  isbn = {978-625-8365-78-8},\n  url = {https://metehanariturk.com/yayinlar/hoover-machiavelli-mansfield/},\n  language = {Turkish}\n}"
+ris: "TY  - CHAP\nAU  - Arıtürk, Mete Han\nA2  - Töreli, T.\nPY  - 2022\nTI  - Hoover Enstitüsünü Niccolò Machiavelli ve Harvey Mansfield Üzerinden Okumak\nT2  - ABD Merkezli Düşünce Kuruluşlarının Türkiye Raporları\nPB  - Berikan Yayınevi\nSP  - 131\nEP  - 155\nSN  - 978-625-8365-78-8\nUR  - https://metehanariturk.com/yayinlar/hoover-machiavelli-mansfield/\nLA  - tr\nER  - "
 ld: "{\"@context\": \"https://schema.org\", \"@type\": \"Chapter\", \"name\": \"Hoover Enstitüsünü Niccolò Machiavelli ve Harvey Mansfield Üzerinden Okumak\", \"headline\": \"Hoover Enstitüsünü Niccolò Machiavelli ve Harvey Mansfield Üzerinden Okumak\", \"datePublished\": \"2022\", \"inLanguage\": \"tr\", \"alternateName\": \"Reading the Hoover Institution through Niccolò Machiavelli and Harvey Mansfield\", \"pagination\": \"131–155\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460887\", \"author\": [{\"@type\": \"Person\", \"@id\": \"https://metehanariturk.com/#mete\", \"name\": \"Mete Han Arıtürk\", \"url\": \"https://metehanariturk.com/en/\"}], \"isPartOf\": {\"@type\": \"Book\", \"name\": \"ABD Merkezli Düşünce Kuruluşlarının Türkiye Raporları\", \"isbn\": \"978-625-8365-78-8\", \"editor\": [{\"@type\": \"Person\", \"name\": \"T. Töreli\"}], \"publisher\": {\"@type\": \"Organization\", \"name\": \"Berikan Yayınevi\"}}}"
 en_title: "Reading the Hoover Institution through Niccolò Machiavelli and Harvey Mansfield"
 seo:

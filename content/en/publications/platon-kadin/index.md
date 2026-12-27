@@ -1,7 +1,8 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
 description: "It can safely be said that the number of studies on the improvement of the conditions of women from antiquity to modern times is quite insufficient. In this…"
 translationKey: yayin-platon-kadin
+etiketler: [{"ad": "Plato", "url": "/en/tag/plato/"}, {"ad": "Feminism and Women", "url": "/en/tag/feminism/"}]
 title: "Platon'un Toplum İdeali İçerisinde Kadının Yeri"
 authors:
   - "me"
@@ -15,7 +16,10 @@ publication:
 tags:
   - "Article"
 featured: false
+dil: tr
 apa: "Arıtürk, M. H. (2017). Platon'un toplum ideali içerisinde kadının yeri [The place of the woman in Plato's ideal society]. <i>Posseible: Düşünme Dergisi</i>, <i>5</i>(10), 28–38."
+bib: "@article{ariturk2017platonkadin,\n  author = {Arıtürk, Mete Han},\n  title = {{Platon'un Toplum İdeali İçerisinde Kadının Yeri}},\n  journal = {Posseible: Düşünme Dergisi},\n  year = {2017},\n  volume = {5},\n  number = {10},\n  pages = {28--38},\n  url = {https://metehanariturk.com/yayinlar/platon-kadin/},\n  language = {Turkish}\n}"
+ris: "TY  - JOUR\nAU  - Arıtürk, Mete Han\nPY  - 2017\nTI  - Platon'un Toplum İdeali İçerisinde Kadının Yeri\nT2  - Posseible: Düşünme Dergisi\nVL  - 5\nIS  - 10\nSP  - 28\nEP  - 38\nUR  - https://metehanariturk.com/yayinlar/platon-kadin/\nLA  - tr\nER  - "
 ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"Platon'un Toplum İdeali İçerisinde Kadının Yeri\", \"headline\": \"Platon'un Toplum İdeali İçerisinde Kadının Yeri\", \"datePublished\": \"2017\", \"inLanguage\": \"tr\", \"alternateName\": \"The Place of the Woman in Plato's Ideal Society\", \"pagination\": \"28–38\", \"sameAs\": \"https://doi.org/10.5281/zenodo.7419891\", \"author\": [{\"@type\": \"Person\", \"@id\": \"https://metehanariturk.com/#mete\", \"name\": \"Mete Han Arıtürk\", \"url\": \"https://metehanariturk.com/en/\"}], \"isPartOf\": {\"@type\": \"PublicationIssue\", \"issueNumber\": \"10\", \"isPartOf\": {\"@type\": \"PublicationVolume\", \"volumeNumber\": \"5\", \"isPartOf\": {\"@type\": \"Periodical\", \"name\": \"Posseible: Düşünme Dergisi\"}}}}"
 en_title: "The Place of the Woman in Plato's Ideal Society"
 seo:

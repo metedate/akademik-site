@@ -1,5 +1,6 @@
 ---
 lastmod: 2026-12-27
+etiketler: [{"ad": "Etik", "url": "/etiket/etik/"}, {"ad": "Bilim Felsefesi", "url": "/etiket/bilim-felsefesi/"}]
 title: "Bilimsel Araştırma Yöntemleri ve Yayın Etiği"
 seo: {title: "FEL709 Bilimsel Araştırma Yöntemleri ve Yayın Etiği | {brand}"}
 description: "FEL709 Bilimsel Araştırma Yöntemleri ve Yayın Etiği: Afyon Kocatepe Üniversitesi Felsefe Bölümü'nde Mete Han Arıtürk'ün verdiği dersin izlencesi, haftalık konuları ve kaynakları."

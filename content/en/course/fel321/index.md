@@ -1,5 +1,6 @@
 ---
 lastmod: 2026-12-27
+etiketler: [{"ad": "Plato", "url": "/en/tag/plato/"}, {"ad": "Francis Bacon", "url": "/en/tag/francis-bacon/"}, {"ad": "Friedrich Nietzsche", "url": "/en/tag/friedrich-nietzsche/"}, {"ad": "Ursula K. Le Guin", "url": "/en/tag/ursula-k-le-guin/"}, {"ad": "David Mitchell and Cloud Atlas", "url": "/en/tag/david-mitchell/"}, {"ad": "Social and Political Philosophy", "url": "/en/tag/social-and-political-philosophy/"}, {"ad": "Philosophy and Literature", "url": "/en/tag/philosophy-and-literature/"}, {"ad": "Justice", "url": "/en/tag/justice/"}, {"ad": "Utopia and Dystopia", "url": "/en/tag/utopia-and-dystopia/"}]
 title: "Utopias and Dystopias in Philosophy"
 seo: {title: "FEL321 Utopias and Dystopias in Philosophy | {brand}"}
 description: "FEL321 (SD307) Utopias and Dystopias in Philosophy: syllabus, weekly topics and readings for the course taught by Mete Han Arıtürk at Afyon Kocatepe University."
@@ -14,6 +15,8 @@ share: false
 <p class="ders-geri"><a href="/en/courses/">← All Courses</a></p>
 <div class="ders-sayfa-ust"><dl class="ders-bilgi"><div><dt>Course Code</dt><dd>FEL321 (SD307)</dd></div><div><dt>Semester</dt><dd>5</dd></div><div><dt>Level</dt><dd>Undergraduate · 3rd Year · Elective</dd></div><div><dt>Hours (T+P)</dt><dd>3+0</dd></div><div><dt>ECTS</dt><dd>5</dd></div><div><dt>Language</dt><dd>Turkish</dd></div></dl>
 </div>
+
+<p class="ders-test"><a class="kilavuz-pdf" href="/en/quizzes/utopias-and-dystopias/"><span>Quiz for This Course</span></a></p>
 
 <p class="ders-ikikod">Because of a technical issue in the university system, this course appears under two codes: FEL321 and SD307. Both refer to the same course.</p>
 

@@ -1,5 +1,6 @@
 ---
-lastmod: 2026-12-25
+lastmod: 2026-12-27
+etiketler: [{"ad": "Philosophy of Childhood", "url": "/en/tag/philosophy-of-childhood/"}, {"ad": "Human Rights", "url": "/en/tag/human-rights/"}]
 title: "Child Labour from Human Rights Perspective"
 type: "arsiv"
 translationKey: "acikarsiv-ince-2021"

@@ -1,5 +1,6 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
+etiketler: [{"ad": "Feminism and Women", "url": "/en/tag/feminism/"}]
 title: "A Phenomenological Study of Women’s Solidarity through Transgender Elderly Women: The Case of Ankara"
 type: "arsiv"
 translationKey: "acikarsiv-aktan-2022"

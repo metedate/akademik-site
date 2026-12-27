@@ -1,5 +1,6 @@
 ---
 lastmod: 2026-12-27
+etiketler: [{"ad": "Niccolò Machiavelli", "url": "/etiket/machiavelli/"}, {"ad": "Toplum ve Siyaset Felsefesi", "url": "/etiket/toplum-ve-siyaset-felsefesi/"}]
 title: "Modern Siyaset Felsefesinde Askerî Yapı"
 type: "arsiv"
 translationKey: "acikarsiv-ataie-2019"

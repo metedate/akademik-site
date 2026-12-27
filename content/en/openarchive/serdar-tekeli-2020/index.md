@@ -1,5 +1,6 @@
 ---
-lastmod: 2026-12-25
+lastmod: 2026-12-27
+etiketler: [{"ad": "Philosophy of Technology", "url": "/en/tag/philosophy-of-technology/"}]
 title: "Surveillance in New Communication Tools: Twitter Ban and Internet Law"
 type: "arsiv"
 translationKey: "acikarsiv-serdar-tekeli-2020"

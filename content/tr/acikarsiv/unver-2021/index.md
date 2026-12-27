@@ -1,5 +1,6 @@
 ---
 lastmod: 2026-12-27
+etiketler: [{"ad": "Niccolò Machiavelli", "url": "/etiket/machiavelli/"}, {"ad": "Devlet Aklı ve Makyavelizm", "url": "/etiket/devlet-akli-ve-makyavelizm/"}]
 title: "Makyavelist Eğilimler ve Örgütsel Vatandaşlık Davranışı İlişkisi Üzerinde Örgüt Kültürünün Ilımlaştırıcı Etkisi: Bir Telekomünikasyon Şirketinde Uygulama"
 type: "arsiv"
 translationKey: "acikarsiv-unver-2021"

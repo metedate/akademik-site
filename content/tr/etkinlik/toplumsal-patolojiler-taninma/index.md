@@ -1,5 +1,6 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
+etiketler: [{"ad": "Axel Honneth", "url": "/etiket/axel-honneth/"}, {"ad": "Eleştirel Teori ve Frankfurt Okulu", "url": "/etiket/elestirel-teori/"}, {"ad": "Tanınma", "url": "/etiket/taninma/"}, {"ad": "Toplumsal Patolojiler", "url": "/etiket/toplumsal-patolojiler/"}]
 title: "Toplumsal Patolojiler ve Sayılmama Deneyimleri Işığında Tanınma"
 seo:
   title: "Toplumsal Patolojiler ve Sayılmama Deneyimleri Işığında Tanınma (Konuşma, 2022) | {brand}"

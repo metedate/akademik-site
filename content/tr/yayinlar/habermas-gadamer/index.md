@@ -1,7 +1,8 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
 description: "Bu çalışma Jürgen Habermas ve Hans-Georg Gadamer’in hermeneutik perspektiflerini sosyo-politik bir bağlamda karşılaştırmayı amaçlamaktadır. Eleştirel bir…"
 translationKey: yayin-habermas-gadamer
+etiketler: [{"ad": "Hans-Georg Gadamer", "url": "/etiket/hans-georg-gadamer/"}, {"ad": "Jürgen Habermas", "url": "/etiket/jurgen-habermas/"}, {"ad": "Eleştirel Teori ve Frankfurt Okulu", "url": "/etiket/elestirel-teori/"}, {"ad": "Hermeneutik", "url": "/etiket/hermeneutik/"}]
 title: "Eleştirel Bir Hermeneutik Teoriye Doğru: Habermas-Gadamer Tartışmasının Yeniden Değerlendirilmesi"
 authors:
   - "me"
@@ -15,7 +16,10 @@ publication:
 tags:
   - "Makale"
 featured: false
+dil: tr
 apa: "Arıtürk, M. H. (2024). Eleştirel bir hermeneutik teoriye doğru: Habermas-Gadamer tartışmasının yeniden değerlendirilmesi. <i>Dokuz Eylül Üniversitesi Edebiyat Fakültesi Dergisi</i>, <i>11</i>(1), 74–87."
+bib: "@article{ariturk2024habermasgadamer,\n  author = {Arıtürk, Mete Han},\n  title = {{Eleştirel Bir Hermeneutik Teoriye Doğru: Habermas-Gadamer Tartışmasının Yeniden Değerlendirilmesi}},\n  journal = {Dokuz Eylül Üniversitesi Edebiyat Fakültesi Dergisi},\n  year = {2024},\n  volume = {11},\n  number = {1},\n  pages = {74--87},\n  url = {https://metehanariturk.com/yayinlar/habermas-gadamer/},\n  language = {Turkish}\n}"
+ris: "TY  - JOUR\nAU  - Arıtürk, Mete Han\nPY  - 2024\nTI  - Eleştirel Bir Hermeneutik Teoriye Doğru: Habermas-Gadamer Tartışmasının Yeniden Değerlendirilmesi\nT2  - Dokuz Eylül Üniversitesi Edebiyat Fakültesi Dergisi\nVL  - 11\nIS  - 1\nSP  - 74\nEP  - 87\nUR  - https://metehanariturk.com/yayinlar/habermas-gadamer/\nLA  - tr\nER  - "
 scholar:
   - ["citation_title", "Eleştirel Bir Hermeneutik Teoriye Doğru: Habermas-Gadamer Tartışmasının Yeniden Değerlendirilmesi"]
   - ["citation_author", "Arıtürk, Mete Han"]

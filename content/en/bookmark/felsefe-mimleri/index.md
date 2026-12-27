@@ -1,5 +1,6 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
+etiketler: [{"ad": "Immanuel Kant", "url": "/en/tag/immanuel-kant/"}]
 title: "Philosophy Memes"
 seo: {"title": "Philosophy Memes: On the Word Meme | {brand}"}
 yayin: "2026-12-25"

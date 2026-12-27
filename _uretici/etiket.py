@@ -1,16 +1,16 @@
 # Etiket sayfaları (TR /etiket/<ad>/, EN /en/tag/<ad>/) ve bütün etiketlerin listesi (/etiket/, /en/tag/). Zincirde arsiv.py en son çağırır.
 # Etiketlerin kendisi ve neyi topladıkları etiket_veri.py'dedir. Her içeriğin sayfasına da kendi etiketleri yazılır ("etiketler" alanı, layouts/_partials/etiketler.html gösterir).
 import os, re, json, shutil
-from etiket_veri import ETIKET, GRUP, BASKA, YOK
+from etiket_veri import ETIKET, GRUP, BASKA, YOK, SOZLUK
 BURA = os.path.dirname(os.path.abspath(__file__))
 j = lambda x: json.dumps(x, ensure_ascii=False)
-DIL = {"tr": dict(sec="etiket", on="/etiket/", ad="Etiketler", yol=dict(y="yayinlar", e="etkinlik", d="ders", a="ayrac", t="acikarsiv"),
+DIL = {"tr": dict(sec="etiket", on="/etiket/", ad="Etiketler", yol=dict(y="yayinlar", e="etkinlik", d="ders", a="ayrac", g="yurt-disi", t="acikarsiv"),
                   tanim="Mete Han Arıtürk'ün sitesindeki yayınlar, konuşmalar, dersler ve yazılar: düşünürlere, alanlara, kavramlara ve yazarlara göre.",
                   giris="Bir etikete tıklayınca o düşünür ya da konu üzerine sitede ne varsa bir arada görünür."),
-       "en": dict(sec="tag", on="/en/tag/", ad="Tags", yol=dict(y="publications", e="event", d="course", a="bookmark", t="openarchive"),
+       "en": dict(sec="tag", on="/en/tag/", ad="Tags", yol=dict(y="publications", e="event", d="course", a="bookmark", g="abroad", t="openarchive"),
                   tanim="Publications, talks, courses and notes on the site of Mete Han Arıtürk, arranged by thinker, field, concept and writer.",
                   giris="Click a tag to see everything on this site about that thinker or topic.")}
-TUR = "yedat"  # sayfadaki sıra: yayın, etkinlik, ders, Ayraç, tez
+TUR = "yedagt"  # sayfadaki sıra: yayın, etkinlik, ders, Ayraç, yurt dışı, tez
 def kucuk(s): return s.replace("İ", "i").replace("I", "ı").lower().strip().replace("ı", "i")
 
 def topla():
@@ -39,7 +39,8 @@ def yaz(site):
     portre = [p["gravur"] for p in kartlar.get("gravur-galerisi", {}).get("tr", {}).get("portreler", [])]
     eksik = [p for p in portre if p not in {e["gravur"] for e in etiketler}]
     if eksik: print("UYARI, etiketi olmayan gravürler (etiket_veri.py, gravur):", ", ".join(eksik))
-    import konu
+    import konu, sozluk
+    assert set(SOZLUK) <= {k["ad"] for k in sozluk.KAVRAM} and set(SOZLUK.values()) <= {e["slug"]["tr"] for e in etiketler}, "Etiket: SOZLUK eşleşmiyor"
     for a in ("tr", "en"):
         s = [e["slug"][a] for e in etiketler]; assert len(s) == len(set(s)), "Etiket: aynı adres iki kez"
     for dil, L in DIL.items():
@@ -69,11 +70,14 @@ def yaz(site):
             yakin = [bag(o) for s, _, o in ortaklik[:8] if s]
             k = next((k for k in konu.KONU if k["anahtar"] == e["konu"]), None)
             ad = e["ad"][dil]
+            if k: ait.setdefault(os.path.join(site, "content", dil, konu.SEC[dil][0], k["ad"][dil], "index.md"), []).append(e)
+            kavram = [dict(ad=m[dil]["baslik"], url=f"{sozluk.SAYFA[dil]['on']}#{m['ad']}") for m in sozluk.KAVRAM
+                      if SOZLUK.get(m["ad"]) == e["slug"]["tr"] or m["dusunur"] == e["ad"]["tr"]]
             dosya(os.path.join(kok, e["slug"][dil], "index.md"), dict(title=ad, seo=dict(title=ad + (": Bütün İçerikler" if dil == "tr" else ": All Content") + " | {brand}"),
                   description=(f"{ad} etiketi: Mete Han Arıtürk'ün bu etiketi taşıyan yayınları, konuşmaları, dersleri ve yazıları." if dil == "tr"
                                else f"Tagged {ad}: publications, talks, courses and notes by Mete Han Arıtürk."),
                   **ortak, translationKey="etiket-" + e["slug"]["tr"], tur=GRUP[e["grup"]][2 if dil == "tr" else 3], gravur=e["gravur"], sayi=n, isler=isler, yakin=yakin,
-                  rehber=k and dict(ad=k[dil]["title"], url=konu.SEC[dil][1] + k["ad"][dil] + "/")))
+                  rehber=k and dict(ad=k[dil]["title"], url=konu.SEC[dil][1] + k["ad"][dil] + "/"), sozluk=kavram))
             liste[e["grup"]].append(bag(e) | dict(sayi=n))
         # Türkçe alfabe sırası
         abc = {h: i for i, h in enumerate(" -.abcçdefgğhıijklmnoöpqrsştuüvwxyz")}

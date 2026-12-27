@@ -1,5 +1,6 @@
 ---
 lastmod: 2026-12-27
+etiketler: [{"ad": "Feminizm ve Kadın", "url": "/etiket/feminizm/"}, {"ad": "Eğitim", "url": "/etiket/egitim/"}]
 title: "Geleneksel Eğitim Pedagojilerine Eleştirel Bir Yaklaşım: Feminist Pedagoji"
 type: "arsiv"
 translationKey: "acikarsiv-savas-asik-2020"

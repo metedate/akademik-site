@@ -1,7 +1,8 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
 description: "Nearly five hundred years have passed since the death of Niccolò Machiavelli, and the debate on his works has not died down. The chapter follows two…"
 translationKey: yayin-normatif-felsefeden-real-politige
+etiketler: [{"ad": "Niccolò Machiavelli", "url": "/en/tag/machiavelli/"}, {"ad": "Social and Political Philosophy", "url": "/en/tag/social-and-political-philosophy/"}, {"ad": "Republic and the Common Good", "url": "/en/tag/republic-and-common-good/"}]
 title: "Normatif Felsefeden Real-Politiğe: Machiavelli"
 authors:
   - "me"
@@ -13,7 +14,10 @@ publication:
 tags:
   - "Book Chapter"
 featured: false
+dil: tr
 apa: "Arıtürk, M. H. (2020). Normatif felsefeden real-politiğe: Machiavelli [From normative philosophy to realpolitik: Machiavelli]. In K. Gülenç & K. Mutluer (Eds.), <i>Patikalar ve yollar: Felsefe araştırmaları I</i> (pp. 31–57). Sentez Yayıncılık."
+bib: "@incollection{ariturk2020normatiffelsefeden,\n  author = {Arıtürk, Mete Han},\n  editor = {Gülenç, K. and Mutluer, K.},\n  title = {{Normatif Felsefeden Real-Politiğe: Machiavelli}},\n  booktitle = {Patikalar ve Yollar: Felsefe Araştırmaları I},\n  publisher = {Sentez Yayıncılık},\n  year = {2020},\n  pages = {31--57},\n  isbn = {978-625-7906-09-8},\n  url = {https://metehanariturk.com/yayinlar/normatif-felsefeden-real-politige/},\n  language = {Turkish}\n}"
+ris: "TY  - CHAP\nAU  - Arıtürk, Mete Han\nA2  - Gülenç, K.\nA2  - Mutluer, K.\nPY  - 2020\nTI  - Normatif Felsefeden Real-Politiğe: Machiavelli\nT2  - Patikalar ve Yollar: Felsefe Araştırmaları I\nPB  - Sentez Yayıncılık\nSP  - 31\nEP  - 57\nSN  - 978-625-7906-09-8\nUR  - https://metehanariturk.com/yayinlar/normatif-felsefeden-real-politige/\nLA  - tr\nER  - "
 ld: "{\"@context\": \"https://schema.org\", \"@type\": \"Chapter\", \"name\": \"Normatif Felsefeden Real-Politiğe: Machiavelli\", \"headline\": \"Normatif Felsefeden Real-Politiğe: Machiavelli\", \"datePublished\": \"2020\", \"inLanguage\": \"tr\", \"alternateName\": \"From Normative Philosophy to Realpolitik: Machiavelli\", \"pagination\": \"31–57\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460889\", \"author\": [{\"@type\": \"Person\", \"@id\": \"https://metehanariturk.com/#mete\", \"name\": \"Mete Han Arıtürk\", \"url\": \"https://metehanariturk.com/en/\"}], \"isPartOf\": {\"@type\": \"Book\", \"name\": \"Patikalar ve Yollar: Felsefe Araştırmaları I\", \"isbn\": \"978-625-7906-09-8\", \"editor\": [{\"@type\": \"Person\", \"name\": \"K. Gülenç\"}, {\"@type\": \"Person\", \"name\": \"K. Mutluer\"}], \"publisher\": {\"@type\": \"Organization\", \"name\": \"Sentez Yayıncılık\"}}}"
 en_title: "From Normative Philosophy to Realpolitik: Machiavelli"
 seo:

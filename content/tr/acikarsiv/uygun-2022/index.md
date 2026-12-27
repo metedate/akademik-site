@@ -1,5 +1,6 @@
 ---
 lastmod: 2026-12-27
+etiketler: [{"ad": "G. W. F. Hegel", "url": "/etiket/hegel/"}, {"ad": "Axel Honneth", "url": "/etiket/axel-honneth/"}, {"ad": "Tanınma", "url": "/etiket/taninma/"}, {"ad": "Öznelerarasılık", "url": "/etiket/oznelerarasilik/"}, {"ad": "Özgürlük", "url": "/etiket/ozgurluk/"}, {"ad": "Çokkültürlülük", "url": "/etiket/cokkulturluluk/"}]
 title: "Charles Taylor ve Axel Honneth'te Özneler-Arası Tanınma Tartışmaları: Eşit Tanınmanın Normatif Koşulları Bağlamında Otantiklik ve Özgürlük"
 type: "arsiv"
 translationKey: "acikarsiv-uygun-2022"

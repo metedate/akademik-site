@@ -1,5 +1,6 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
+etiketler: [{"ad": "Niccolò Machiavelli", "url": "/en/tag/machiavelli/"}, {"ad": "Social and Political Philosophy", "url": "/en/tag/social-and-political-philosophy/"}]
 title: "The Military Structure in Modern Political Philosophy"
 type: "arsiv"
 translationKey: "acikarsiv-ataie-2019"

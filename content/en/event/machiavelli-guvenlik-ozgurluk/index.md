@@ -1,5 +1,6 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
+etiketler: [{"ad": "Niccolò Machiavelli", "url": "/en/tag/machiavelli/"}, {"ad": "Leo Strauss", "url": "/en/tag/leo-strauss/"}, {"ad": "Harvey Mansfield", "url": "/en/tag/harvey-mansfield/"}, {"ad": "Social and Political Philosophy", "url": "/en/tag/social-and-political-philosophy/"}, {"ad": "Freedom", "url": "/en/tag/freedom/"}, {"ad": "Virtù and Fortuna", "url": "/en/tag/virtu-and-fortuna/"}, {"ad": "Republic and the Common Good", "url": "/en/tag/republic-and-common-good/"}]
 title: "The Dichotomy of Security and Freedom in Machiavelli's Political Philosophy"
 seo:
   title: "The Dichotomy of Security and Freedom in Machiavelli's Political Philosophy (Talk, 2018) | {brand}"

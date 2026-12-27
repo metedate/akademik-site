@@ -1,5 +1,6 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
+etiketler: [{"ad": "Plato", "url": "/en/tag/plato/"}, {"ad": "Social and Political Philosophy", "url": "/en/tag/social-and-political-philosophy/"}, {"ad": "Feminism and Women", "url": "/en/tag/feminism/"}]
 title: "The Position of Women in Plato’s Political Philosophy"
 type: "arsiv"
 translationKey: "acikarsiv-hallac-2021"

@@ -1,5 +1,6 @@
 ---
 lastmod: 2026-12-27
+etiketler: [{"ad": "Plato", "url": "/en/tag/plato/"}, {"ad": "Social and Political Philosophy", "url": "/en/tag/social-and-political-philosophy/"}, {"ad": "Ethics", "url": "/en/tag/ethics/"}, {"ad": "Social Contract", "url": "/en/tag/social-contract/"}]
 title: "Text Reading and Comprehension I"
 seo: {title: "SD207 Text Reading and Comprehension I | {brand}"}
 description: "SD207 Text Reading and Comprehension I: syllabus, weekly topics and readings for the course taught by Mete Han Arıtürk at Afyon Kocatepe University."

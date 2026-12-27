@@ -1,5 +1,6 @@
 ---
-lastmod: 2026-12-25
+lastmod: 2026-12-27
+etiketler: [{"ad": "Art and Culture", "url": "/en/tag/art-and-culture/"}]
 title: "An Examination of Self-Presentation Practices through Contemporary Art Museum Visits"
 type: "arsiv"
 translationKey: "acikarsiv-tutucu-2025"

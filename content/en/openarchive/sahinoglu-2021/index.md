@@ -1,5 +1,6 @@
 ---
-lastmod: 2026-12-25
+lastmod: 2026-12-27
+etiketler: [{"ad": "Education", "url": "/en/tag/education/"}]
 title: "Holistic Approach in Education and Religious Education"
 type: "arsiv"
 translationKey: "acikarsiv-sahinoglu-2021"

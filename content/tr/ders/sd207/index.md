@@ -1,5 +1,6 @@
 ---
 lastmod: 2026-12-27
+etiketler: [{"ad": "Platon", "url": "/etiket/platon/"}, {"ad": "Toplum ve Siyaset Felsefesi", "url": "/etiket/toplum-ve-siyaset-felsefesi/"}, {"ad": "Etik", "url": "/etiket/etik/"}, {"ad": "Toplum Sözleşmesi", "url": "/etiket/toplum-sozlesmesi/"}]
 title: "Metin Okuma ve Anlama I"
 seo: {title: "SD207 Metin Okuma ve Anlama I | {brand}"}
 description: "SD207 Metin Okuma ve Anlama I: Afyon Kocatepe Üniversitesi Felsefe Bölümü'nde Mete Han Arıtürk'ün verdiği dersin izlencesi, haftalık konuları ve kaynakları."

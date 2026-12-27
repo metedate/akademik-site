@@ -1,5 +1,6 @@
 ---
 lastmod: 2026-12-27
+etiketler: [{"ad": "Çocukluk Felsefesi", "url": "/etiket/cocukluk-felsefesi/"}]
 title: "Günümüz Türkiye’sinde Toplumsal Değişme Üzerinden Yeni Çocukluk ve Yeni Ebeveynlik Biçimleri"
 type: "arsiv"
 translationKey: "acikarsiv-vakif-2018"

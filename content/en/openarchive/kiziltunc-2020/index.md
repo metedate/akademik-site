@@ -1,5 +1,6 @@
 ---
-lastmod: 2026-12-25
+lastmod: 2026-12-27
+etiketler: [{"ad": "Ethics", "url": "/en/tag/ethics/"}, {"ad": "Feminism and Women", "url": "/en/tag/feminism/"}]
 title: "Women Perception of Classical Islamic Morality Thoughts"
 type: "arsiv"
 translationKey: "acikarsiv-kiziltunc-2020"

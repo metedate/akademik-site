@@ -1,7 +1,8 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
 description: "This study examines the theory of recognition and the method of normative reconstruction developed by Axel Honneth, a leading figure of the third generation…"
 translationKey: yayin-honneth-taninma-ugruna-mucadele
+etiketler: [{"ad": "G. W. F. Hegel", "url": "/en/tag/hegel/"}, {"ad": "Axel Honneth", "url": "/en/tag/axel-honneth/"}, {"ad": "Nancy Fraser", "url": "/en/tag/nancy-fraser/"}, {"ad": "Critical Theory and the Frankfurt School", "url": "/en/tag/critical-theory/"}, {"ad": "Recognition", "url": "/en/tag/recognition/"}, {"ad": "Normative Reconstruction", "url": "/en/tag/normative-reconstruction/"}]
 title: "Axel Honneth, Eleştirel Teori ve Tanınma Uğruna Mücadele"
 authors:
   - "me"
@@ -13,7 +14,10 @@ publication:
 tags:
   - "Conference Paper"
 featured: false
+dil: tr
 apa: "Arıtürk, M. H. (2025). Axel Honneth, eleştirel teori ve tanınma uğruna mücadele [Axel Honneth, critical theory, and the struggle for recognition]. In <i>7. Bilsel Uluslararası Sümela Bilimsel Araştırmalar Kongresi</i> (pp. 137–138). Bilsel Publishing."
+bib: "@inproceedings{ariturk2025honnethtaninma,\n  author = {Arıtürk, Mete Han},\n  title = {{Axel Honneth, Eleştirel Teori ve Tanınma Uğruna Mücadele}},\n  booktitle = {7. Bilsel Uluslararası Sümela Bilimsel Araştırmalar Kongresi},\n  publisher = {Bilsel Publishing},\n  year = {2025},\n  pages = {137--138},\n  url = {https://metehanariturk.com/yayinlar/honneth-taninma-ugruna-mucadele/},\n  language = {Turkish}\n}"
+ris: "TY  - CONF\nAU  - Arıtürk, Mete Han\nPY  - 2025\nTI  - Axel Honneth, Eleştirel Teori ve Tanınma Uğruna Mücadele\nT2  - 7. Bilsel Uluslararası Sümela Bilimsel Araştırmalar Kongresi\nPB  - Bilsel Publishing\nSP  - 137\nEP  - 138\nUR  - https://metehanariturk.com/yayinlar/honneth-taninma-ugruna-mucadele/\nLA  - tr\nER  - "
 ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"Axel Honneth, Eleştirel Teori ve Tanınma Uğruna Mücadele\", \"headline\": \"Axel Honneth, Eleştirel Teori ve Tanınma Uğruna Mücadele\", \"datePublished\": \"2025\", \"inLanguage\": \"tr\", \"alternateName\": \"Axel Honneth, Critical Theory, and the Struggle for Recognition\", \"pagination\": \"137–138\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460921\", \"author\": [{\"@type\": \"Person\", \"@id\": \"https://metehanariturk.com/#mete\", \"name\": \"Mete Han Arıtürk\", \"url\": \"https://metehanariturk.com/en/\"}], \"isPartOf\": {\"@type\": \"Book\", \"name\": \"7. Bilsel Uluslararası Sümela Bilimsel Araştırmalar Kongresi\", \"publisher\": {\"@type\": \"Organization\", \"name\": \"Bilsel Publishing\"}}}"
 en_title: "Axel Honneth, Critical Theory, and the Struggle for Recognition"
 seo:

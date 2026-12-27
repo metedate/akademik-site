@@ -1,5 +1,6 @@
 ---
-lastmod: 2026-12-23
+lastmod: 2026-12-27
+etiketler: [{"ad": "Niccolò Machiavelli", "url": "/en/tag/machiavelli/"}, {"ad": "Social and Political Philosophy", "url": "/en/tag/social-and-political-philosophy/"}, {"ad": "Reason of State and Machiavellism", "url": "/en/tag/reason-of-state-and-machiavellism/"}, {"ad": "State and Sovereignty", "url": "/en/tag/state-and-sovereignty/"}]
 title: "Two Approaches to the State’s Concern for Survival: Māwardī and Machiavelli"
 type: "arsiv"
 translationKey: "acikarsiv-celik-2026"

@@ -1,5 +1,6 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
+etiketler: [{"ad": "Ursula K. Le Guin", "url": "/en/tag/ursula-k-le-guin/"}, {"ad": "Ethics", "url": "/en/tag/ethics/"}, {"ad": "Philosophy for Children (P4C)", "url": "/en/tag/philosophy-for-children-p4c/"}, {"ad": "Philosophy and Literature", "url": "/en/tag/philosophy-and-literature/"}, {"ad": "Utopia and Dystopia", "url": "/en/tag/utopia-and-dystopia/"}, {"ad": "Happiness", "url": "/en/tag/happiness/"}]
 title: "Thinking with a Tale: The Ones Who Walk Away from Omelas"
 seo:
   title: "Thinking with a Tale: The Ones Who Walk Away from Omelas (Talk, 2014) | {brand}"

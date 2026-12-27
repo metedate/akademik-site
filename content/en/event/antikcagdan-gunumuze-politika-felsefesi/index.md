@@ -1,5 +1,6 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
+etiketler: [{"ad": "Social and Political Philosophy", "url": "/en/tag/social-and-political-philosophy/"}]
 title: "Political Philosophy from Antiquity to the Present"
 seo:
   title: "Political Philosophy from Antiquity to the Present (Talk, 2022) | {brand}"

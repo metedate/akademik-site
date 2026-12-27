@@ -1,6 +1,7 @@
 # Her ders için ayrı sayfa (TR /dersler/<kod>/, EN /en/courses/<kod>/): ders bilgileri, izlence, not düğmesi.
 # Seminer (FEL307) ve Bitirme Projesi (FEL403) sayfalarında bölümün yazım kılavuzları (PDF ve içerik).
 import os, json, html
+import testler
 from izlence import I
 
 L = {
@@ -187,6 +188,8 @@ def yaz(SITE, lang, t, D, kodyaz, KILIT, pencere):
                f'<div class="ders-sayfa-ust"><dl class="ders-bilgi">{dl}</dl>\n'
                + (f'<div class="ders-sayfa-not"><p>{l["not_metin"]}</p><button type="button" class="ders-not" data-kod="{k}" data-ad="{html.escape(ad)}">{KILIT}<span>{t["al"]}</span></button></div>' if pencere else "") + '</div>')
         govde = [ust, ""]
+        if k.lower() in testler.DERS:
+            govde += [f'<p class="ders-test"><a class="kilavuz-pdf" href="{testler.ders_adres(k.lower(), lang)}"><span>{"Bu Dersin Testi" if tr else "Quiz for This Course"}</span></a></p>', ""]
         if k2: govde += [f'<p class="ders-ikikod">{l["ikikod"].format(k=k, k2=k2)}</p>', ""]
         if z:
             s = lambda n: z[f"{n}_{lang}"]

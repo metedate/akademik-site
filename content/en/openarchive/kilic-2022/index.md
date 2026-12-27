@@ -1,5 +1,6 @@
 ---
-lastmod: 2026-12-25
+lastmod: 2026-12-27
+etiketler: [{"ad": "Philosophy of Technology", "url": "/en/tag/philosophy-of-technology/"}]
 title: "The Relationship of Industry 4.0 with Labor and Employment: A Qualitative Analysis on Selected Countries"
 type: "arsiv"
 translationKey: "acikarsiv-kilic-2022"

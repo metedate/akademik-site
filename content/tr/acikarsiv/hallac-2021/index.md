@@ -1,5 +1,6 @@
 ---
 lastmod: 2026-12-27
+etiketler: [{"ad": "Platon", "url": "/etiket/platon/"}, {"ad": "Toplum ve Siyaset Felsefesi", "url": "/etiket/toplum-ve-siyaset-felsefesi/"}, {"ad": "Feminizm ve Kadın", "url": "/etiket/feminizm/"}]
 title: "Platon’un Siyaset Felsefesinde Kadının Konumu"
 type: "arsiv"
 translationKey: "acikarsiv-hallac-2021"

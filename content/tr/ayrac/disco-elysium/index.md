@@ -1,5 +1,6 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
+etiketler: [{"ad": "Eleştirel Teori ve Frankfurt Okulu", "url": "/etiket/elestirel-teori/"}, {"ad": "İdeoloji", "url": "/etiket/ideoloji/"}]
 title: "Disco Elysium"
 seo: {"title": "Disco Elysium (Oyun, 2019) | {brand}"}
 yayin: "2026-12-23"

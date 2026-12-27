@@ -1,5 +1,6 @@
 ---
 lastmod: 2026-12-27
+etiketler: [{"ad": "Yapay Zekâ Etiği", "url": "/etiket/yapay-zeka-etigi/"}]
 title: "Papel do Design no Desenvolvimento de Soluções para Sistemas Autónomos"
 type: "arsiv"
 translationKey: "acikarsiv-risso-2025"

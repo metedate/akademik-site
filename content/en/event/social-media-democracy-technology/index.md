@@ -1,5 +1,6 @@
 ---
 lastmod: 2026-12-27
+etiketler: [{"ad": "Martin Heidegger", "url": "/en/tag/martin-heidegger/"}, {"ad": "Herbert Marcuse", "url": "/en/tag/herbert-marcuse/"}, {"ad": "Social and Political Philosophy", "url": "/en/tag/social-and-political-philosophy/"}, {"ad": "Philosophy of Technology", "url": "/en/tag/philosophy-of-technology/"}, {"ad": "Freedom", "url": "/en/tag/freedom/"}, {"ad": "Emancipation", "url": "/en/tag/emancipation/"}, {"ad": "Democracy", "url": "/en/tag/democracy/"}, {"ad": "Technological Rationality", "url": "/en/tag/technological-rationality/"}]
 title: "Social Media in the Context of the Relationship between Democracy and Technology"
 seo:
   title: "Social Media in the Context of the Relationship between Democracy and Technology (Talk, 2022) | {brand}"

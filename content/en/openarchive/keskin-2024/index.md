@@ -1,5 +1,6 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
+etiketler: [{"ad": "Herbert Marcuse", "url": "/en/tag/herbert-marcuse/"}, {"ad": "Critical Theory and the Frankfurt School", "url": "/en/tag/critical-theory/"}, {"ad": "Philosophy of Technology", "url": "/en/tag/philosophy-of-technology/"}, {"ad": "Technological Rationality", "url": "/en/tag/technological-rationality/"}]
 title: "One-Dimensional Human and Technological Rationality in Communication"
 type: "arsiv"
 translationKey: "acikarsiv-keskin-2024"

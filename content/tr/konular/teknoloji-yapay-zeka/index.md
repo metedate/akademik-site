@@ -1,5 +1,6 @@
 ---
-lastmod: 2026-12-22
+lastmod: 2026-12-27
+etiketler: [{"ad": "Teknoloji Felsefesi", "url": "/etiket/teknoloji-felsefesi/"}, {"ad": "Yapay Zekâ Etiği", "url": "/etiket/yapay-zeka-etigi/"}]
 title: "Teknoloji Felsefesi ve Yapay Zekâ Etiği"
 description: "Teknoloji özgürleştirir mi, makine ahlaki karar verebilir mi? Kısa bir giriş ve Mete Han Arıtürk'ün bu konudaki yayınları ve konuşmaları."
 translationKey: konu-teknoloji

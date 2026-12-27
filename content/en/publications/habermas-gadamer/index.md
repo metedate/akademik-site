@@ -1,7 +1,8 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
 description: "This study aims to compare the hermeneutical perspectives of Jürgen Habermas and Hans-Georg Gadamer in a socio-political context. By placing the…"
 translationKey: yayin-habermas-gadamer
+etiketler: [{"ad": "Hans-Georg Gadamer", "url": "/en/tag/hans-georg-gadamer/"}, {"ad": "Jürgen Habermas", "url": "/en/tag/jurgen-habermas/"}, {"ad": "Critical Theory and the Frankfurt School", "url": "/en/tag/critical-theory/"}, {"ad": "Hermeneutics", "url": "/en/tag/hermeneutics/"}]
 title: "Eleştirel Bir Hermeneutik Teoriye Doğru: Habermas-Gadamer Tartışmasının Yeniden Değerlendirilmesi"
 authors:
   - "me"
@@ -15,7 +16,10 @@ publication:
 tags:
   - "Article"
 featured: false
+dil: tr
 apa: "Arıtürk, M. H. (2024). Eleştirel bir hermeneutik teoriye doğru: Habermas-Gadamer tartışmasının yeniden değerlendirilmesi [Towards a critical hermeneutic theory: Revisiting the Habermas-Gadamer debate]. <i>Dokuz Eylül Üniversitesi Edebiyat Fakültesi Dergisi</i>, <i>11</i>(1), 74–87."
+bib: "@article{ariturk2024habermasgadamer,\n  author = {Arıtürk, Mete Han},\n  title = {{Eleştirel Bir Hermeneutik Teoriye Doğru: Habermas-Gadamer Tartışmasının Yeniden Değerlendirilmesi}},\n  journal = {Dokuz Eylül Üniversitesi Edebiyat Fakültesi Dergisi},\n  year = {2024},\n  volume = {11},\n  number = {1},\n  pages = {74--87},\n  url = {https://metehanariturk.com/yayinlar/habermas-gadamer/},\n  language = {Turkish}\n}"
+ris: "TY  - JOUR\nAU  - Arıtürk, Mete Han\nPY  - 2024\nTI  - Eleştirel Bir Hermeneutik Teoriye Doğru: Habermas-Gadamer Tartışmasının Yeniden Değerlendirilmesi\nT2  - Dokuz Eylül Üniversitesi Edebiyat Fakültesi Dergisi\nVL  - 11\nIS  - 1\nSP  - 74\nEP  - 87\nUR  - https://metehanariturk.com/yayinlar/habermas-gadamer/\nLA  - tr\nER  - "
 ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"Eleştirel Bir Hermeneutik Teoriye Doğru: Habermas-Gadamer Tartışmasının Yeniden Değerlendirilmesi\", \"headline\": \"Eleştirel Bir Hermeneutik Teoriye Doğru: Habermas-Gadamer Tartışmasının Yeniden Değerlendirilmesi\", \"datePublished\": \"2024\", \"inLanguage\": \"tr\", \"alternateName\": \"Towards a Critical Hermeneutic Theory: Revisiting the Habermas-Gadamer Debate\", \"pagination\": \"74–87\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460869\", \"author\": [{\"@type\": \"Person\", \"@id\": \"https://metehanariturk.com/#mete\", \"name\": \"Mete Han Arıtürk\", \"url\": \"https://metehanariturk.com/en/\"}], \"isPartOf\": {\"@type\": \"PublicationIssue\", \"issueNumber\": \"1\", \"isPartOf\": {\"@type\": \"PublicationVolume\", \"volumeNumber\": \"11\", \"isPartOf\": {\"@type\": \"Periodical\", \"name\": \"Dokuz Eylül Üniversitesi Edebiyat Fakültesi Dergisi\"}}}}"
 en_title: "Towards a Critical Hermeneutic Theory: Revisiting the Habermas-Gadamer Debate"
 seo:

@@ -1,5 +1,6 @@
 ---
-lastmod: 2026-12-25
+lastmod: 2026-12-27
+etiketler: [{"ad": "Feminism and Women", "url": "/en/tag/feminism/"}]
 title: "The Exotic Women of the Patriarchal History: The Amazons"
 type: "arsiv"
 translationKey: "acikarsiv-gok-2019"

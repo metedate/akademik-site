@@ -1,5 +1,6 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
+etiketler: [{"ad": "Plato", "url": "/en/tag/plato/"}, {"ad": "Aristotle", "url": "/en/tag/aristotle/"}, {"ad": "Martin Heidegger", "url": "/en/tag/martin-heidegger/"}, {"ad": "Herbert Marcuse", "url": "/en/tag/herbert-marcuse/"}, {"ad": "Philosophy of Technology", "url": "/en/tag/philosophy-of-technology/"}]
 title: "Philosophy of Technology: Basic Problems and Debates"
 seo:
   title: "Philosophy of Technology: Basic Problems and Debates (Talk, 2022) | {brand}"

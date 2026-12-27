@@ -1,5 +1,6 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
+etiketler: [{"ad": "Etik", "url": "/etiket/etik/"}, {"ad": "Felsefe ve Edebiyat", "url": "/etiket/felsefe-ve-edebiyat/"}, {"ad": "Mutluluk", "url": "/etiket/mutluluk/"}]
 title: "Algernon'a Çiçekler"
 seo: {"title": "Algernon'a Çiçekler (Kitap, 1966) | {brand}"}
 yayin: "2026-12-23"

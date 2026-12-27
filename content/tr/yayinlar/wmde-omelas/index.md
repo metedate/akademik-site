@@ -1,7 +1,8 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
 description: "Yapay zekâ (YZ) sistemleri, etik sonuçları olan kararlara giderek daha fazla dâhil oluyor. Ahlaki yapay zekâ için önerilen yaklaşımlar arasında aşağıdan…"
 translationKey: yayin-wmde-omelas
+etiketler: [{"ad": "Ursula K. Le Guin", "url": "/etiket/ursula-k-le-guin/"}, {"ad": "Teknoloji Felsefesi", "url": "/etiket/teknoloji-felsefesi/"}, {"ad": "Yapay Zekâ Etiği", "url": "/etiket/yapay-zeka-etigi/"}, {"ad": "Etik", "url": "/etiket/etik/"}, {"ad": "Felsefe ve Edebiyat", "url": "/etiket/felsefe-ve-edebiyat/"}, {"ad": "Çoğulculuk", "url": "/etiket/cogulculuk/"}]
 title: "Human-Weighted Ethical Pluralism in AI Decision Support: Introducing the Weighted Meta-Decision Engine (WMDE) through the Omelas Dilemma"
 authors:
   - "Ahmet Göçen"
@@ -17,7 +18,10 @@ publication:
 tags:
   - "Makale"
 featured: true
+dil: en
 apa: "Göçen, A., Arıtürk, M. H., & Alhanahnah, M. (2026). Human-weighted ethical pluralism in AI decision support: Introducing the Weighted Meta-Decision Engine (WMDE) through the Omelas dilemma. <i>AI and Ethics</i>, <i>6</i>(5), Makale 513. https://doi.org/10.1007/s43681-026-01356-0"
+bib: "@article{gocen2026wmdeomelas,\n  author = {Göçen, Ahmet and Arıtürk, Mete Han and Alhanahnah, Mohannad},\n  title = {Human-Weighted Ethical Pluralism in {AI} Decision Support: Introducing the {Weighted} {Meta-Decision} {Engine} ({WMDE}) through the {Omelas} Dilemma},\n  journal = {AI and Ethics},\n  year = {2026},\n  volume = {6},\n  number = {5},\n  pages = {513},\n  doi = {10.1007/s43681-026-01356-0},\n  language = {English}\n}"
+ris: "TY  - JOUR\nAU  - Göçen, Ahmet\nAU  - Arıtürk, Mete Han\nAU  - Alhanahnah, Mohannad\nPY  - 2026\nTI  - Human-Weighted Ethical Pluralism in AI Decision Support: Introducing the Weighted Meta-Decision Engine (WMDE) through the Omelas Dilemma\nT2  - AI and Ethics\nVL  - 6\nIS  - 5\nSP  - 513\nDO  - 10.1007/s43681-026-01356-0\nUR  - https://doi.org/10.1007/s43681-026-01356-0\nLA  - en\nER  - "
 ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"Human-Weighted Ethical Pluralism in AI Decision Support: Introducing the Weighted Meta-Decision Engine (WMDE) through the Omelas Dilemma\", \"headline\": \"Human-Weighted Ethical Pluralism in AI Decision Support: Introducing the Weighted Meta-Decision Engine (WMDE) through the Omelas Dilemma\", \"datePublished\": \"2026\", \"inLanguage\": \"en\", \"sameAs\": \"https://doi.org/10.1007/s43681-026-01356-0\", \"author\": [{\"@type\": \"Person\", \"name\": \"Ahmet Göçen\"}, {\"@type\": \"Person\", \"@id\": \"https://metehanariturk.com/#mete\", \"name\": \"Mete Han Arıtürk\", \"url\": \"https://metehanariturk.com/\"}, {\"@type\": \"Person\", \"name\": \"Mohannad Alhanahnah\"}], \"isPartOf\": {\"@type\": \"PublicationIssue\", \"issueNumber\": \"5\", \"isPartOf\": {\"@type\": \"PublicationVolume\", \"volumeNumber\": \"6\", \"isPartOf\": {\"@type\": \"Periodical\", \"name\": \"AI and Ethics\"}}}}"
 links:
   - type: doi

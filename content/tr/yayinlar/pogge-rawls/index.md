@@ -2,6 +2,7 @@
 lastmod: 2026-12-27
 description: "John Rawls’un öğrencisi Thomas Pogge, hocasının adalet kuramını küresel ölçekte yeniden düşünen filozoflardan biridir. Bölüm önce Rawls’un kuramını Bir…"
 translationKey: yayin-pogge-rawls
+etiketler: [{"ad": "Immanuel Kant", "url": "/etiket/immanuel-kant/"}, {"ad": "John Rawls", "url": "/etiket/john-rawls/"}, {"ad": "Thomas Pogge", "url": "/etiket/thomas-pogge/"}, {"ad": "Toplum ve Siyaset Felsefesi", "url": "/etiket/toplum-ve-siyaset-felsefesi/"}, {"ad": "Etik", "url": "/etiket/etik/"}, {"ad": "Adalet", "url": "/etiket/adalet/"}]
 title: "Pogge'nin Rawls'u: Adaletin İzinde"
 authors:
   - "me"
@@ -14,7 +15,10 @@ publication:
 tags:
   - "Kitap Bölümü"
 featured: false
+dil: tr
 apa: "Arıtürk, M. H., & Gülenç, K. (2023). Pogge'nin Rawls'u: Adaletin izinde. E. Yolsal Murteza (Ed.), <i>Filozofların filozofları</i> içinde (ss. 295–313). Pinhan Yayıncılık."
+bib: "@incollection{ariturk2023poggerawls,\n  author = {Arıtürk, Mete Han and Gülenç, Kurtul},\n  editor = {Yolsal Murteza, E.},\n  title = {{Pogge'nin Rawls'u: Adaletin İzinde}},\n  booktitle = {Filozofların Filozofları},\n  publisher = {Pinhan Yayıncılık},\n  year = {2023},\n  pages = {295--313},\n  isbn = {978-625-8393-54-5},\n  url = {https://metehanariturk.com/yayinlar/pogge-rawls/},\n  language = {Turkish}\n}"
+ris: "TY  - CHAP\nAU  - Arıtürk, Mete Han\nAU  - Gülenç, Kurtul\nA2  - Yolsal Murteza, E.\nPY  - 2023\nTI  - Pogge'nin Rawls'u: Adaletin İzinde\nT2  - Filozofların Filozofları\nPB  - Pinhan Yayıncılık\nSP  - 295\nEP  - 313\nSN  - 978-625-8393-54-5\nUR  - https://metehanariturk.com/yayinlar/pogge-rawls/\nLA  - tr\nER  - "
 scholar:
   - ["citation_title", "Pogge'nin Rawls'u: Adaletin İzinde"]
   - ["citation_author", "Arıtürk, Mete Han"]

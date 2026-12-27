@@ -1,5 +1,6 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
+etiketler: [{"ad": "Aristoteles", "url": "/etiket/aristoteles/"}]
 title: "Aristoteles'in İskender'e Ders Verdiği Okul"
 seo: {"title": "Aristoteles'in İskender'e Ders Verdiği Okul: Mieza Mozaiği Üzerine | {brand}"}
 yayin: "2026-12-24"

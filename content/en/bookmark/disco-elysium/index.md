@@ -1,5 +1,6 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
+etiketler: [{"ad": "Critical Theory and the Frankfurt School", "url": "/en/tag/critical-theory/"}, {"ad": "Ideology", "url": "/en/tag/ideology/"}]
 title: "Disco Elysium"
 seo: {"title": "Disco Elysium (Video Game, 2019) | {brand}"}
 yayin: "2026-12-23"

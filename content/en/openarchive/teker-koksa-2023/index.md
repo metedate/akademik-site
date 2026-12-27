@@ -1,5 +1,6 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
+etiketler: [{"ad": "Feminism and Women", "url": "/en/tag/feminism/"}]
 title: "Women in the Tradition of Islamic Philosophy and Their Place in Society"
 type: "arsiv"
 translationKey: "acikarsiv-teker-koksa-2023"

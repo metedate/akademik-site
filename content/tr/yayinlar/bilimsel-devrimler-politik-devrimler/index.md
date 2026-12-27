@@ -1,7 +1,8 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
 description: "Bu bildiri, bilimsel ve politik değişimlerin kökleri ile kesişim noktaları üzerine felsefi bir tartışma sunmayı hedeflemektedir. Bu bağlamda, devrim…"
 translationKey: yayin-bilimsel-devrimler-politik-devrimler
+etiketler: [{"ad": "Nikolas Kopernik", "url": "/etiket/kopernik/"}, {"ad": "Thomas Kuhn", "url": "/etiket/thomas-kuhn/"}, {"ad": "Bilim Felsefesi", "url": "/etiket/bilim-felsefesi/"}]
 title: "Bilimsel Devrimleri Politik Devrimlerin Gölgesinde Yeniden Düşünmek"
 authors:
   - "me"
@@ -13,7 +14,10 @@ publication:
 tags:
   - "Bildiri"
 featured: false
+dil: tr
 apa: "Arıtürk, M. H. (2025). Bilimsel devrimleri politik devrimlerin gölgesinde yeniden düşünmek. <i>Efes International Scientific Research and Innovation Congress-III</i> içinde (ss. 558–559). Liberty Publishing House."
+bib: "@inproceedings{ariturk2025bilimseldevrimler,\n  author = {Arıtürk, Mete Han},\n  title = {{Bilimsel Devrimleri Politik Devrimlerin Gölgesinde Yeniden Düşünmek}},\n  booktitle = {Efes International Scientific Research and Innovation Congress-III},\n  publisher = {Liberty Publishing House},\n  year = {2025},\n  pages = {558--559},\n  url = {https://metehanariturk.com/yayinlar/bilimsel-devrimler-politik-devrimler/},\n  language = {Turkish}\n}"
+ris: "TY  - CONF\nAU  - Arıtürk, Mete Han\nPY  - 2025\nTI  - Bilimsel Devrimleri Politik Devrimlerin Gölgesinde Yeniden Düşünmek\nT2  - Efes International Scientific Research and Innovation Congress-III\nPB  - Liberty Publishing House\nSP  - 558\nEP  - 559\nUR  - https://metehanariturk.com/yayinlar/bilimsel-devrimler-politik-devrimler/\nLA  - tr\nER  - "
 scholar:
   - ["citation_title", "Bilimsel Devrimleri Politik Devrimlerin Gölgesinde Yeniden Düşünmek"]
   - ["citation_author", "Arıtürk, Mete Han"]

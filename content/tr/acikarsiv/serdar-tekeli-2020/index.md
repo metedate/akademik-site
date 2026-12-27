@@ -1,5 +1,6 @@
 ---
 lastmod: 2026-12-27
+etiketler: [{"ad": "Teknoloji Felsefesi", "url": "/etiket/teknoloji-felsefesi/"}]
 title: "Yeni İletişim Araçlarında Gözetim: Twitter Yasağı ve İnternet Yasası"
 type: "arsiv"
 translationKey: "acikarsiv-serdar-tekeli-2020"

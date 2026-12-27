@@ -1,5 +1,6 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
+etiketler: [{"ad": "Ursula K. Le Guin", "url": "/etiket/ursula-k-le-guin/"}, {"ad": "Etik", "url": "/etiket/etik/"}, {"ad": "Çocuklarla Felsefe (P4C)", "url": "/etiket/cocuklarla-felsefe-p4c/"}, {"ad": "Felsefe ve Edebiyat", "url": "/etiket/felsefe-ve-edebiyat/"}, {"ad": "Ütopya ve Distopya", "url": "/etiket/utopya-ve-distopya/"}, {"ad": "Mutluluk", "url": "/etiket/mutluluk/"}]
 title: "Bir Masalla Düşünmek: Omelas'ı Bırakıp Gidenler"
 seo:
   title: "Bir Masalla Düşünmek: Omelas'ı Bırakıp Gidenler (Konuşma, 2014) | {brand}"

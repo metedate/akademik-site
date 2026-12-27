@@ -1,5 +1,6 @@
 ---
-lastmod: 2026-12-25
+lastmod: 2026-12-27
+etiketler: [{"ad": "Feminism and Women", "url": "/en/tag/feminism/"}]
 title: "Motherhood in Feminist Alternative Media: Examples of 5Harfliler and Çatlak Zemin"
 type: "arsiv"
 translationKey: "acikarsiv-ergun-2021"

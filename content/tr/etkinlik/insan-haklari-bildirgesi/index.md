@@ -1,5 +1,6 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
+etiketler: [{"ad": "Toplum ve Siyaset Felsefesi", "url": "/etiket/toplum-ve-siyaset-felsefesi/"}, {"ad": "Çocuklarla Felsefe (P4C)", "url": "/etiket/cocuklarla-felsefe-p4c/"}, {"ad": "İnsan Hakları", "url": "/etiket/insan-haklari/"}]
 title: "İnsan Hakları Bildirgesi'nin Felsefi Temelleri"
 seo:
   title: "İnsan Hakları Bildirgesi'nin Felsefi Temelleri (Konuşma, 2018) | {brand}"

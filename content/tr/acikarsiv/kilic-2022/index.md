@@ -1,5 +1,6 @@
 ---
 lastmod: 2026-12-27
+etiketler: [{"ad": "Teknoloji Felsefesi", "url": "/etiket/teknoloji-felsefesi/"}]
 title: "Endüstri 4.0'ın İşgücü ve İstihdam ile İlişkisi: Seçilmiş Ülkeler Üzerine Niteliksel Bir Analiz"
 type: "arsiv"
 translationKey: "acikarsiv-kilic-2022"

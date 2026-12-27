@@ -1,5 +1,6 @@
 ---
-lastmod: 2026-12-25
+lastmod: 2026-12-27
+etiketler: [{"ad": "G. W. F. Hegel", "url": "/en/tag/hegel/"}, {"ad": "Axel Honneth", "url": "/en/tag/axel-honneth/"}, {"ad": "Recognition", "url": "/en/tag/recognition/"}, {"ad": "Intersubjectivity", "url": "/en/tag/intersubjectivity/"}, {"ad": "Freedom", "url": "/en/tag/freedom/"}, {"ad": "Multiculturalism", "url": "/en/tag/multiculturalism/"}]
 title: "Inter-Subjective Recognition Debates in Charles Taylor and Axel Honneth: Authenticity and Freedom in the Context of Normative Conditions of Equal Recognition"
 type: "arsiv"
 translationKey: "acikarsiv-uygun-2022"

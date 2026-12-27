@@ -1,5 +1,6 @@
 ---
 lastmod: 2026-12-27
+etiketler: [{"ad": "Yapay Zekâ Etiği", "url": "/etiket/yapay-zeka-etigi/"}]
 title: "Kullanıcıların Kişiselleştirilmiş Çevrimiçi Haberlere Bakışı: Algoritmik Medya Farkındalığı Üzerine Bir Çalışma"
 type: "arsiv"
 translationKey: "acikarsiv-gargalik-2025"

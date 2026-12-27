@@ -1,7 +1,8 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
 description: "Mary Kaldor ile Sabine Selchow’un 2013’te Journal of Civil Society’de yayımlanan “‘Bubbling Up’ of Subterranean Politics in Europe” başlıklı makalesi…"
 translationKey: yayin-human-emancipation-technology-abstract
+etiketler: [{"ad": "Martin Heidegger", "url": "/etiket/martin-heidegger/"}, {"ad": "Herbert Marcuse", "url": "/etiket/herbert-marcuse/"}, {"ad": "Eleştirel Teori ve Frankfurt Okulu", "url": "/etiket/elestirel-teori/"}, {"ad": "Teknoloji Felsefesi", "url": "/etiket/teknoloji-felsefesi/"}, {"ad": "Özgürlük", "url": "/etiket/ozgurluk/"}, {"ad": "Özgürleşme", "url": "/etiket/ozgurlesme/"}, {"ad": "Teknolojik Rasyonalite", "url": "/etiket/teknolojik-rasyonalite/"}]
 title: "Is Human Emancipation through Technology Possible?"
 authors:
   - "Kurtul Gülenç"
@@ -14,7 +15,10 @@ publication:
 tags:
   - "Bildiri"
 featured: false
+dil: en
 apa: "Gülenç, K., & Arıtürk, M. H. (2014). Is human emancipation through technology possible? [Özet]. <i>23rd Days of Frane Petrić, The Man-Made World Symposium, Cres</i> içinde (ss. 78–79). Croatian Philosophical Society."
+bib: "@inproceedings{gulenc2014humanemancipation,\n  author = {Gülenç, Kurtul and Arıtürk, Mete Han},\n  title = {Is Human Emancipation through Technology Possible?},\n  booktitle = {23rd Days of Frane Petrić, The Man-Made World Symposium, Cres},\n  publisher = {Croatian Philosophical Society},\n  year = {2014},\n  pages = {78--79},\n  url = {https://metehanariturk.com/en/publications/human-emancipation-technology-abstract/},\n  language = {English}\n}"
+ris: "TY  - CONF\nAU  - Gülenç, Kurtul\nAU  - Arıtürk, Mete Han\nPY  - 2014\nTI  - Is Human Emancipation through Technology Possible?\nT2  - 23rd Days of Frane Petrić, The Man-Made World Symposium, Cres\nPB  - Croatian Philosophical Society\nSP  - 78\nEP  - 79\nUR  - https://metehanariturk.com/en/publications/human-emancipation-technology-abstract/\nLA  - en\nER  - "
 ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"Is Human Emancipation through Technology Possible?\", \"headline\": \"Is Human Emancipation through Technology Possible?\", \"datePublished\": \"2014\", \"inLanguage\": \"en\", \"pagination\": \"78–79\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460915\", \"author\": [{\"@type\": \"Person\", \"name\": \"Kurtul Gülenç\"}, {\"@type\": \"Person\", \"@id\": \"https://metehanariturk.com/#mete\", \"name\": \"Mete Han Arıtürk\", \"url\": \"https://metehanariturk.com/\"}], \"isPartOf\": {\"@type\": \"Book\", \"name\": \"23rd Days of Frane Petrić, The Man-Made World Symposium, Cres\", \"publisher\": {\"@type\": \"Organization\", \"name\": \"Croatian Philosophical Society\"}}}"
 seo:
   title: "Is Human Emancipation through Technology Possible? (Özet Bildiri, 2014) | {brand}"

@@ -1,5 +1,6 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
+etiketler: [{"ad": "Philosophy of Childhood", "url": "/en/tag/philosophy-of-childhood/"}]
 title: "Examining the Concept of Flexibility through the Relationship between Child and Space"
 type: "arsiv"
 translationKey: "acikarsiv-cakmakci-yildiz-2019"

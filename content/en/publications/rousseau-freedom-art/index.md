@@ -1,7 +1,8 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
 description: "This article examines the complex and dialectical relationship between art, freedom, and politics within Jean-Jacques Rousseau’s philosophical system. In his…"
 translationKey: yayin-rousseau-freedom-art
+etiketler: [{"ad": "Jean-Jacques Rousseau", "url": "/en/tag/jean-jacques-rousseau/"}, {"ad": "Social and Political Philosophy", "url": "/en/tag/social-and-political-philosophy/"}, {"ad": "Art and Culture", "url": "/en/tag/art-and-culture/"}, {"ad": "Freedom", "url": "/en/tag/freedom/"}, {"ad": "Critique of Civilization", "url": "/en/tag/critique-of-civilization/"}]
 title: "Political Freedom vs. Art: The Core Conflict in Rousseau's Social Theory"
 authors:
   - "me"
@@ -14,7 +15,10 @@ publication:
 tags:
   - "Article"
 featured: false
+dil: en
 apa: "Arıtürk, M. H. (2025). Political freedom vs. art: The core conflict in Rousseau's social theory. <i>Kilikya Felsefe Dergisi</i>, (2), 358–373."
+bib: "@article{ariturk2025rousseaufreedom,\n  author = {Arıtürk, Mete Han},\n  title = {Political Freedom vs. Art: The Core Conflict in {Rousseau's} Social Theory},\n  journal = {Kilikya Felsefe Dergisi},\n  year = {2025},\n  number = {2},\n  pages = {358--373},\n  url = {https://metehanariturk.com/en/publications/rousseau-freedom-art/},\n  language = {English}\n}"
+ris: "TY  - JOUR\nAU  - Arıtürk, Mete Han\nPY  - 2025\nTI  - Political Freedom vs. Art: The Core Conflict in Rousseau's Social Theory\nT2  - Kilikya Felsefe Dergisi\nIS  - 2\nSP  - 358\nEP  - 373\nUR  - https://metehanariturk.com/en/publications/rousseau-freedom-art/\nLA  - en\nER  - "
 scholar:
   - ["citation_title", "Political Freedom vs. Art: The Core Conflict in Rousseau's Social Theory"]
   - ["citation_author", "Arıtürk, Mete Han"]

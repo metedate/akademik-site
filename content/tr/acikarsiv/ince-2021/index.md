@@ -1,5 +1,6 @@
 ---
 lastmod: 2026-12-27
+etiketler: [{"ad": "Çocukluk Felsefesi", "url": "/etiket/cocukluk-felsefesi/"}, {"ad": "İnsan Hakları", "url": "/etiket/insan-haklari/"}]
 title: "İnsan Hakları Perspektifinden Çocuk İşçiliği"
 type: "arsiv"
 translationKey: "acikarsiv-ince-2021"

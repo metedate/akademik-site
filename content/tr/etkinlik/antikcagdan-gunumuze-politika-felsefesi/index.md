@@ -1,5 +1,6 @@
 ---
 lastmod: 2026-12-27
+etiketler: [{"ad": "Toplum ve Siyaset Felsefesi", "url": "/etiket/toplum-ve-siyaset-felsefesi/"}]
 title: "Antikçağdan Günümüze Politika Felsefesi"
 seo:
   title: "Antikçağdan Günümüze Politika Felsefesi (Konuşma, 2022) | {brand}"

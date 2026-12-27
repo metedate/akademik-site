@@ -2,6 +2,7 @@
 lastmod: 2026-12-27
 description: "İbn Haldun’un politik vizyonu Hobbes ve Locke’un toplum sözleşmesi kuramlarıyla karşılaştırıldığında ne görülür? Bölüm bu soruyu Jaan Islam’ın 2016 tarihli…"
 translationKey: yayin-ibn-haldun-toplum-sozlesmesi
+etiketler: [{"ad": "İbn Haldun", "url": "/etiket/ibn-haldun/"}, {"ad": "Thomas Hobbes", "url": "/etiket/thomas-hobbes/"}, {"ad": "John Locke", "url": "/etiket/john-locke/"}, {"ad": "Toplum ve Siyaset Felsefesi", "url": "/etiket/toplum-ve-siyaset-felsefesi/"}, {"ad": "Toplum Sözleşmesi", "url": "/etiket/toplum-sozlesmesi/"}]
 title: "İbn Haldun'un Politik Vizyonunu Toplum Sözleşmesi Kuramıyla Düşünmek"
 authors:
   - "me"
@@ -13,7 +14,10 @@ publication:
 tags:
   - "Kitap Bölümü"
 featured: false
+dil: tr
 apa: "Arıtürk, M. H. (2023). İbn Haldun'un politik vizyonunu toplum sözleşmesi kuramıyla düşünmek. C. A. Cengiz & T. T. Gözütok (Ed.), <i>İbn Haldun'un düşünce dünyası üzerine incelemeler</i> içinde (güncellenmiş 2. bs., ss. 249–259). Nobel Akademik Yayıncılık."
+bib: "@incollection{ariturk2023ibnhaldun,\n  author = {Arıtürk, Mete Han},\n  editor = {Cengiz, C. A. and Gözütok, T. T.},\n  title = {{İbn Haldun'un Politik Vizyonunu Toplum Sözleşmesi Kuramıyla Düşünmek}},\n  booktitle = {İbn Haldun'un Düşünce Dünyası Üzerine İncelemeler},\n  edition = {2},\n  publisher = {Nobel Akademik Yayıncılık},\n  year = {2023},\n  pages = {249--259},\n  isbn = {978-625-439-429-4},\n  url = {https://metehanariturk.com/yayinlar/ibn-haldun-toplum-sozlesmesi/},\n  language = {Turkish}\n}"
+ris: "TY  - CHAP\nAU  - Arıtürk, Mete Han\nA2  - Cengiz, C. A.\nA2  - Gözütok, T. T.\nPY  - 2023\nTI  - İbn Haldun'un Politik Vizyonunu Toplum Sözleşmesi Kuramıyla Düşünmek\nT2  - İbn Haldun'un Düşünce Dünyası Üzerine İncelemeler\nET  - 2\nPB  - Nobel Akademik Yayıncılık\nSP  - 249\nEP  - 259\nSN  - 978-625-439-429-4\nUR  - https://metehanariturk.com/yayinlar/ibn-haldun-toplum-sozlesmesi/\nLA  - tr\nER  - "
 scholar:
   - ["citation_title", "İbn Haldun'un Politik Vizyonunu Toplum Sözleşmesi Kuramıyla Düşünmek"]
   - ["citation_author", "Arıtürk, Mete Han"]

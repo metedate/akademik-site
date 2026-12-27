@@ -2,6 +2,7 @@
 lastmod: 2026-12-27
 description: "Bu çalışma, Michel Foucault’nun, temel olarak Öznenin Yorumbilgisi derslerinden hareketle, öznellik, hakikat ve ‘kendilik kaygısı’ (epimeleia heautou)…"
 translationKey: yayin-foucault-kendilik-kaygisi
+etiketler: [{"ad": "Platon", "url": "/etiket/platon/"}, {"ad": "Michel Foucault", "url": "/etiket/michel-foucault/"}, {"ad": "Hermeneutik", "url": "/etiket/hermeneutik/"}]
 title: "Öznenin Yorumbilgisi Işığında Foucault'da Özne, Hakikat ve Kendilik Kaygısı: \"Kendini Tanı\"dan \"Kendinle İlgilen\"e"
 authors:
   - "me"
@@ -15,7 +16,10 @@ publication:
 tags:
   - "Makale"
 featured: false
+dil: tr
 apa: "Arıtürk, M. H. (2025). Öznenin Yorumbilgisi ışığında Foucault'da özne, hakikat ve kendilik kaygısı: \"Kendini tanı\"dan \"kendinle ilgilen\"e. <i>Karadeniz Araştırmaları</i>, <i>22</i>(87), 947–962. https://doi.org/10.56694/karadearas.1678947"
+bib: "@article{ariturk2025foucaultkendilik,\n  author = {Arıtürk, Mete Han},\n  title = {{Öznenin Yorumbilgisi Işığında Foucault'da Özne, Hakikat ve Kendilik Kaygısı: \"Kendini Tanı\"dan \"Kendinle İlgilen\"e}},\n  journal = {Karadeniz Araştırmaları},\n  year = {2025},\n  volume = {22},\n  number = {87},\n  pages = {947--962},\n  doi = {10.56694/karadearas.1678947},\n  language = {Turkish}\n}"
+ris: "TY  - JOUR\nAU  - Arıtürk, Mete Han\nPY  - 2025\nTI  - Öznenin Yorumbilgisi Işığında Foucault'da Özne, Hakikat ve Kendilik Kaygısı: \"Kendini Tanı\"dan \"Kendinle İlgilen\"e\nT2  - Karadeniz Araştırmaları\nVL  - 22\nIS  - 87\nSP  - 947\nEP  - 962\nDO  - 10.56694/karadearas.1678947\nUR  - https://doi.org/10.56694/karadearas.1678947\nLA  - tr\nER  - "
 scholar:
   - ["citation_title", "Öznenin Yorumbilgisi Işığında Foucault'da Özne, Hakikat ve Kendilik Kaygısı: \"Kendini Tanı\"dan \"Kendinle İlgilen\"e"]
   - ["citation_author", "Arıtürk, Mete Han"]

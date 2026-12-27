@@ -1,5 +1,6 @@
 ---
-lastmod: 2026-12-22
+lastmod: 2026-12-27
+etiketler: [{"ad": "Niccolò Machiavelli", "url": "/etiket/machiavelli/"}, {"ad": "Toplum ve Siyaset Felsefesi", "url": "/etiket/toplum-ve-siyaset-felsefesi/"}]
 title: "Machiavelli ve Siyaset Felsefesi"
 description: "Machiavelli'de siyaset, ahlak ve özgürlük: kısa bir giriş ve Mete Han Arıtürk'ün siyaset felsefesi üzerine yayınları ve konuşmaları."
 translationKey: konu-machiavelli

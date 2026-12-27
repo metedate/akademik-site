@@ -1,5 +1,6 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
+etiketler: [{"ad": "Social and Political Philosophy", "url": "/en/tag/social-and-political-philosophy/"}, {"ad": "Feminism and Women", "url": "/en/tag/feminism/"}]
 title: "Women’s Perception of Classical Islamic Philosophers"
 type: "arsiv"
 translationKey: "acikarsiv-berber-2020"

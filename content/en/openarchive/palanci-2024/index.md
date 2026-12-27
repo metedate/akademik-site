@@ -1,5 +1,6 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
+etiketler: [{"ad": "Hermeneutics", "url": "/en/tag/hermeneutics/"}]
 title: "Revelation and Language: Hermeneutical Extensions of the Interpretation of the Divine Word on the Human Plane"
 type: "arsiv"
 translationKey: "acikarsiv-palanci-2024"

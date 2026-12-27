@@ -1,5 +1,6 @@
 ---
-lastmod: 2026-12-25
+lastmod: 2026-12-27
+etiketler: [{"ad": "Philosophy of Childhood", "url": "/en/tag/philosophy-of-childhood/"}]
 title: "Child Abuse in Individual Sport in Turkey: An Example of Elite Athletes"
 type: "arsiv"
 translationKey: "acikarsiv-cetin-2019"

@@ -1,5 +1,6 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
+etiketler: [{"ad": "Philosophy of Technology", "url": "/en/tag/philosophy-of-technology/"}, {"ad": "AI Ethics", "url": "/en/tag/ai-ethics/"}]
 title: "Ghost in the Shell"
 seo: {"title": "Ghost in the Shell (Anime, 1995) | {brand}"}
 yayin: "2026-12-23"

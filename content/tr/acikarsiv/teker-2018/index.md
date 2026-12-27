@@ -1,5 +1,6 @@
 ---
 lastmod: 2026-12-27
+etiketler: [{"ad": "Eleştirel Teori ve Frankfurt Okulu", "url": "/etiket/elestirel-teori/"}, {"ad": "Sanat ve Kültür", "url": "/etiket/sanat-ve-kultur/"}, {"ad": "İdeoloji", "url": "/etiket/ideoloji/"}]
 title: "Frankfurt Ekolü ve İngiliz Kültürel Çalışmalar Okulunun Karşılaştırılmalı Bir Okunması"
 type: "arsiv"
 translationKey: "acikarsiv-teker-2018"

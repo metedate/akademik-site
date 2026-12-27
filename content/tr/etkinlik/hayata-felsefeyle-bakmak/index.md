@@ -1,5 +1,6 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
+etiketler: [{"ad": "Çocuklarla Felsefe (P4C)", "url": "/etiket/cocuklarla-felsefe-p4c/"}]
 title: "Hayata Felsefeyle Bakmak"
 seo:
   title: "Hayata Felsefeyle Bakmak (Konuşma, 2019) | {brand}"

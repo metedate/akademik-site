@@ -1,5 +1,6 @@
 ---
-lastmod: 2026-12-25
+lastmod: 2026-12-27
+etiketler: [{"ad": "Niccolò Machiavelli", "url": "/en/tag/machiavelli/"}, {"ad": "Reason of State and Machiavellism", "url": "/en/tag/reason-of-state-and-machiavellism/"}]
 title: "The Moderating Impact of Organizational Culture on the Relationship between Machiavellian Tendencies and Organizational Citizenship Behavior: An Application in a Telecommunication Firm"
 type: "arsiv"
 translationKey: "acikarsiv-unver-2021"

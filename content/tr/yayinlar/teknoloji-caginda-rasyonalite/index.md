@@ -1,7 +1,8 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
 description: "Bu çalışmada modern endüstri toplumlarında teknolojinin, bireylerin ve bir bütün olarak toplumun rasyonalitesini nasıl etkilediği ve bunun da ötesinde nasıl…"
 translationKey: yayin-teknoloji-caginda-rasyonalite
+etiketler: [{"ad": "Herbert Marcuse", "url": "/etiket/herbert-marcuse/"}, {"ad": "Toplum ve Siyaset Felsefesi", "url": "/etiket/toplum-ve-siyaset-felsefesi/"}, {"ad": "Eleştirel Teori ve Frankfurt Okulu", "url": "/etiket/elestirel-teori/"}, {"ad": "Teknoloji Felsefesi", "url": "/etiket/teknoloji-felsefesi/"}, {"ad": "Kapitalizm", "url": "/etiket/kapitalizm/"}, {"ad": "Teknolojik Rasyonalite", "url": "/etiket/teknolojik-rasyonalite/"}]
 title: "Teknoloji Çağında Rasyonalite, Deneyim ve Bilgi: Sorunlar & Eleştiriler"
 authors:
   - "Kurtul Gülenç"
@@ -15,7 +16,10 @@ publication:
 tags:
   - "Makale"
 featured: false
+dil: tr
 apa: "Gülenç, K., & Arıtürk, M. H. (2014). Teknoloji çağında rasyonalite, deneyim ve bilgi: Sorunlar & eleştiriler. <i>Kaygı. Uludağ Üniversitesi Fen-Edebiyat Fakültesi Felsefe Dergisi</i>, (22), 113–131. https://doi.org/10.20981/kuufefd.66507"
+bib: "@article{gulenc2014teknolojicaginda,\n  author = {Gülenç, Kurtul and Arıtürk, Mete Han},\n  title = {{Teknoloji Çağında Rasyonalite, Deneyim ve Bilgi: Sorunlar \\& Eleştiriler}},\n  journal = {Kaygı. Uludağ Üniversitesi Fen-Edebiyat Fakültesi Felsefe Dergisi},\n  year = {2014},\n  number = {22},\n  pages = {113--131},\n  doi = {10.20981/kuufefd.66507},\n  language = {Turkish}\n}"
+ris: "TY  - JOUR\nAU  - Gülenç, Kurtul\nAU  - Arıtürk, Mete Han\nPY  - 2014\nTI  - Teknoloji Çağında Rasyonalite, Deneyim ve Bilgi: Sorunlar & Eleştiriler\nT2  - Kaygı. Uludağ Üniversitesi Fen-Edebiyat Fakültesi Felsefe Dergisi\nIS  - 22\nSP  - 113\nEP  - 131\nDO  - 10.20981/kuufefd.66507\nUR  - https://doi.org/10.20981/kuufefd.66507\nLA  - tr\nER  - "
 scholar:
   - ["citation_title", "Teknoloji Çağında Rasyonalite, Deneyim ve Bilgi: Sorunlar & Eleştiriler"]
   - ["citation_author", "Gülenç, Kurtul"]

@@ -1,5 +1,6 @@
 ---
-lastmod: 2026-12-25
+lastmod: 2026-12-27
+etiketler: [{"ad": "Axel Honneth", "url": "/en/tag/axel-honneth/"}, {"ad": "Social and Political Philosophy", "url": "/en/tag/social-and-political-philosophy/"}, {"ad": "Critical Theory and the Frankfurt School", "url": "/en/tag/critical-theory/"}, {"ad": "Recognition", "url": "/en/tag/recognition/"}, {"ad": "Freedom", "url": "/en/tag/freedom/"}]
 title: "Recognition, Normativity, and Freedom in Critical Theory against the Liberal Conception of Freedom"
 type: "arsiv"
 translationKey: "acikarsiv-turkeli-2025"

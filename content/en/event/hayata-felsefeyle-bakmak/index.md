@@ -1,5 +1,6 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
+etiketler: [{"ad": "Philosophy for Children (P4C)", "url": "/en/tag/philosophy-for-children-p4c/"}]
 title: "Looking at Life with Philosophy"
 seo:
   title: "Looking at Life with Philosophy (Talk, 2019) | {brand}"

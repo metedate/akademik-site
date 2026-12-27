@@ -1,5 +1,6 @@
 ---
 lastmod: 2026-12-27
+etiketler: [{"ad": "Çocukluk Felsefesi", "url": "/etiket/cocukluk-felsefesi/"}]
 title: "Türkiye'de Bireysel Sporlarda Çocuk İstismarı: Elit Sporcular Örneği"
 type: "arsiv"
 translationKey: "acikarsiv-cetin-2019"

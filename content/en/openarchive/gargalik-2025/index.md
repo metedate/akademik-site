@@ -1,5 +1,6 @@
 ---
-lastmod: 2026-12-25
+lastmod: 2026-12-27
+etiketler: [{"ad": "AI Ethics", "url": "/en/tag/ai-ethics/"}]
 title: "Users’ View of Personalized Online News: A Study on Algorithmic Media Awareness"
 type: "arsiv"
 translationKey: "acikarsiv-gargalik-2025"

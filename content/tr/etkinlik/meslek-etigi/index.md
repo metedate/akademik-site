@@ -1,5 +1,6 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
+etiketler: [{"ad": "Etik", "url": "/etiket/etik/"}]
 title: "Meslek Etiği"
 seo:
   title: "Meslek Etiği (Konuşma, 2016) | {brand}"

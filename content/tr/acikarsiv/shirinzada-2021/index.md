@@ -1,5 +1,6 @@
 ---
 lastmod: 2026-12-27
+etiketler: [{"ad": "Devlet ve Egemenlik", "url": "/etiket/devlet-ve-egemenlik/"}]
 title: "Antik Medeniyetlerde Yönetim Yapısı ve Anlayışı: Sümerler, Mısırlılar ve Yunanlılar"
 type: "arsiv"
 translationKey: "acikarsiv-shirinzada-2021"

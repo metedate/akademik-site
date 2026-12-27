@@ -6,7 +6,7 @@
 {{ $slug := path.Base (strings.TrimSuffix "/" $item.RelPermalink) }}
 {{ $g := partial "gorseller.html" (dict "slug" $slug "lang" site.Language.Lang "belge" false) }}
 {{ if not $g }}{{ errorf "Akademik Faaliyetler: %s için kapak görseli yok" $slug }}{{ end }}
-<article class="dergi-is">
+<article class="dergi-is" data-dil="{{ $item.Params.dil }}">
   {{ with index $g 0 }}{{ $k := .r.Fit "200x300 webp q85" }}<a class="dergi-kapak" href="{{ $item.RelPermalink }}" tabindex="-1" aria-hidden="true"><img src="{{ $k.RelPermalink }}" width="{{ $k.Width }}" height="{{ $k.Height }}" alt="" loading="lazy" decoding="async"></a>{{ end }}
   <div>
     <p class="dergi-tarih">{{ $year }}</p>

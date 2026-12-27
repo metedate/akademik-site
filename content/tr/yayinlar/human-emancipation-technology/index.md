@@ -1,7 +1,8 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
 description: "Mary Kaldor ve Sabine Selchow, 2013’te Journal of Civil Society’de yayımlanan “The ‘Bubbling Up’ of Subterranean Politics in Europe” adlı makalelerinde…"
 translationKey: yayin-human-emancipation-technology
+etiketler: [{"ad": "Martin Heidegger", "url": "/etiket/martin-heidegger/"}, {"ad": "Herbert Marcuse", "url": "/etiket/herbert-marcuse/"}, {"ad": "Toplum ve Siyaset Felsefesi", "url": "/etiket/toplum-ve-siyaset-felsefesi/"}, {"ad": "Eleştirel Teori ve Frankfurt Okulu", "url": "/etiket/elestirel-teori/"}, {"ad": "Teknoloji Felsefesi", "url": "/etiket/teknoloji-felsefesi/"}, {"ad": "Özgürlük", "url": "/etiket/ozgurluk/"}, {"ad": "Özgürleşme", "url": "/etiket/ozgurlesme/"}, {"ad": "Kapitalizm", "url": "/etiket/kapitalizm/"}, {"ad": "Teknolojik Rasyonalite", "url": "/etiket/teknolojik-rasyonalite/"}]
 title: "Is Human Emancipation through Technology Possible?"
 authors:
   - "Kurtul Gülenç"
@@ -16,7 +17,10 @@ publication:
 tags:
   - "Makale"
 featured: true
+dil: en
 apa: "Gülenç, K., & Arıtürk, M. H. (2016). Is human emancipation through technology possible? <i>Synthesis Philosophica</i>, <i>31</i>(1), 83–103. https://doi.org/10.21464/sp31106"
+bib: "@article{gulenc2016humanemancipation,\n  author = {Gülenç, Kurtul and Arıtürk, Mete Han},\n  title = {Is Human Emancipation through Technology Possible?},\n  journal = {Synthesis Philosophica},\n  year = {2016},\n  volume = {31},\n  number = {1},\n  pages = {83--103},\n  doi = {10.21464/sp31106},\n  language = {English}\n}"
+ris: "TY  - JOUR\nAU  - Gülenç, Kurtul\nAU  - Arıtürk, Mete Han\nPY  - 2016\nTI  - Is Human Emancipation through Technology Possible?\nT2  - Synthesis Philosophica\nVL  - 31\nIS  - 1\nSP  - 83\nEP  - 103\nDO  - 10.21464/sp31106\nUR  - https://doi.org/10.21464/sp31106\nLA  - en\nER  - "
 ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"Is Human Emancipation through Technology Possible?\", \"headline\": \"Is Human Emancipation through Technology Possible?\", \"datePublished\": \"2016\", \"inLanguage\": \"en\", \"pagination\": \"83–103\", \"sameAs\": \"https://doi.org/10.21464/sp31106\", \"author\": [{\"@type\": \"Person\", \"name\": \"Kurtul Gülenç\"}, {\"@type\": \"Person\", \"@id\": \"https://metehanariturk.com/#mete\", \"name\": \"Mete Han Arıtürk\", \"url\": \"https://metehanariturk.com/\"}], \"isPartOf\": {\"@type\": \"PublicationIssue\", \"issueNumber\": \"1\", \"isPartOf\": {\"@type\": \"PublicationVolume\", \"volumeNumber\": \"31\", \"isPartOf\": {\"@type\": \"Periodical\", \"name\": \"Synthesis Philosophica\"}}}}"
 links:
   - type: doi

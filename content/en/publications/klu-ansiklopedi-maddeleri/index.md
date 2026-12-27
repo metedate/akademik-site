@@ -2,6 +2,7 @@
 lastmod: 2026-12-27
 description: "The three entries written for the second edition of KLÜ Felsefe Ansiklopedisi (KLÜ Encyclopedia of Philosophy) deal with three stages of modern social and…"
 translationKey: yayin-klu-ansiklopedi-maddeleri
+etiketler: [{"ad": "Immanuel Kant", "url": "/en/tag/immanuel-kant/"}, {"ad": "Max Horkheimer", "url": "/en/tag/max-horkheimer/"}, {"ad": "Isaiah Berlin", "url": "/en/tag/isaiah-berlin/"}, {"ad": "Critical Theory and the Frankfurt School", "url": "/en/tag/critical-theory/"}, {"ad": "Freedom", "url": "/en/tag/freedom/"}, {"ad": "Enlightenment", "url": "/en/tag/enlightenment/"}, {"ad": "Pluralism", "url": "/en/tag/pluralism/"}]
 title: "Entries in KLÜ Felsefe Ansiklopedisi: \"Aydınlanma\", \"Berlin, Isaiah\", \"Frankfurt Okulu\""
 authors:
   - "me"
@@ -13,7 +14,10 @@ publication:
 tags:
   - "Book Chapter"
 featured: false
+dil: tr
 apa: "Arıtürk, M. H. (2026). Entries in KLÜ Felsefe Ansiklopedisi: \"Aydınlanma\", \"Berlin, Isaiah\", \"Frankfurt Okulu\". In G. Murteza & E. Yolsal Murteza (Eds.), <i>KLÜ Felsefe Ansiklopedisi</i> (2nd ed., pp. 58–60, 85–86, 238–239). Pinhan Yayıncılık."
+bib: "@incollection{ariturk2026kluansiklopedi,\n  author = {Arıtürk, Mete Han},\n  editor = {Murteza, G. and Yolsal Murteza, E.},\n  title = {{KLÜ Felsefe Ansiklopedisi Maddeleri: \"Aydınlanma\", \"Berlin, Isaiah\", \"Frankfurt Okulu\"}},\n  booktitle = {KLÜ Felsefe Ansiklopedisi},\n  edition = {2},\n  publisher = {Pinhan Yayıncılık},\n  year = {2026},\n  pages = {58--60, 85--86, 238--239},\n  isbn = {978-625-8393-52-1},\n  url = {https://metehanariturk.com/yayinlar/klu-ansiklopedi-maddeleri/},\n  language = {Turkish}\n}"
+ris: "TY  - CHAP\nAU  - Arıtürk, Mete Han\nA2  - Murteza, G.\nA2  - Yolsal Murteza, E.\nPY  - 2026\nTI  - KLÜ Felsefe Ansiklopedisi Maddeleri: \"Aydınlanma\", \"Berlin, Isaiah\", \"Frankfurt Okulu\"\nT2  - KLÜ Felsefe Ansiklopedisi\nET  - 2\nPB  - Pinhan Yayıncılık\nSP  - 58–60, 85–86, 238–239\nSN  - 978-625-8393-52-1\nUR  - https://metehanariturk.com/yayinlar/klu-ansiklopedi-maddeleri/\nLA  - tr\nER  - "
 ld: "{\"@context\": \"https://schema.org\", \"@type\": \"Chapter\", \"name\": \"Entries in KLÜ Felsefe Ansiklopedisi: \\\"Aydınlanma\\\", \\\"Berlin, Isaiah\\\", \\\"Frankfurt Okulu\\\"\", \"headline\": \"Entries in KLÜ Felsefe Ansiklopedisi: \\\"Aydınlanma\\\", \\\"Berlin, Isaiah\\\", \\\"Frankfurt Okulu\\\"\", \"datePublished\": \"2026\", \"inLanguage\": \"tr\", \"author\": [{\"@type\": \"Person\", \"@id\": \"https://metehanariturk.com/#mete\", \"name\": \"Mete Han Arıtürk\", \"url\": \"https://metehanariturk.com/en/\"}], \"isPartOf\": {\"@type\": \"Book\", \"name\": \"KLÜ Felsefe Ansiklopedisi\", \"isbn\": \"978-625-8393-52-1\", \"editor\": [{\"@type\": \"Person\", \"name\": \"G. Murteza\"}, {\"@type\": \"Person\", \"name\": \"E. Yolsal Murteza\"}], \"publisher\": {\"@type\": \"Organization\", \"name\": \"Pinhan Yayıncılık\"}}}"
 links:
   - type: site

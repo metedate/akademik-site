@@ -1,7 +1,8 @@
 ---
-lastmod: 2026-12-26
+lastmod: 2026-12-27
 description: "Bu çalışma, Alexis de Tocqueville’in Amerika’da Demokrasi eseri üzerinden demokrasi ve eğitim anlayışını analiz etmektedir. Tocqueville, demokrasinin sadece…"
 translationKey: yayin-tocqueville-demokrasi-egitim
+etiketler: [{"ad": "Alexis de Tocqueville", "url": "/etiket/alexis-de-tocqueville/"}, {"ad": "Toplum ve Siyaset Felsefesi", "url": "/etiket/toplum-ve-siyaset-felsefesi/"}, {"ad": "Özgürlük", "url": "/etiket/ozgurluk/"}, {"ad": "Demokrasi", "url": "/etiket/demokrasi/"}, {"ad": "Eğitim", "url": "/etiket/egitim/"}]
 title: "Alexis de Tocqueville'in Demokrasi ve Eğitim Anlayışı: Eşitlik ve Özgürlük Arasında Bir Denge Arayışı"
 authors:
   - "me"
@@ -14,7 +15,10 @@ publication:
 tags:
   - "Makale"
 featured: false
+dil: tr
 apa: "Arıtürk, M. H. (2024). Alexis de Tocqueville'in demokrasi ve eğitim anlayışı: Eşitlik ve özgürlük arasında bir denge arayışı. <i>Felsefi Düşün: Akademik Felsefe Dergisi</i>, (23), 328–345."
+bib: "@article{ariturk2024tocquevilledemokrasi,\n  author = {Arıtürk, Mete Han},\n  title = {{Alexis de Tocqueville'in Demokrasi ve Eğitim Anlayışı: Eşitlik ve Özgürlük Arasında Bir Denge Arayışı}},\n  journal = {Felsefi Düşün: Akademik Felsefe Dergisi},\n  year = {2024},\n  number = {23},\n  pages = {328--345},\n  url = {https://metehanariturk.com/yayinlar/tocqueville-demokrasi-egitim/},\n  language = {Turkish}\n}"
+ris: "TY  - JOUR\nAU  - Arıtürk, Mete Han\nPY  - 2024\nTI  - Alexis de Tocqueville'in Demokrasi ve Eğitim Anlayışı: Eşitlik ve Özgürlük Arasında Bir Denge Arayışı\nT2  - Felsefi Düşün: Akademik Felsefe Dergisi\nIS  - 23\nSP  - 328\nEP  - 345\nUR  - https://metehanariturk.com/yayinlar/tocqueville-demokrasi-egitim/\nLA  - tr\nER  - "
 scholar:
   - ["citation_title", "Alexis de Tocqueville'in Demokrasi ve Eğitim Anlayışı: Eşitlik ve Özgürlük Arasında Bir Denge Arayışı"]
   - ["citation_author", "Arıtürk, Mete Han"]
