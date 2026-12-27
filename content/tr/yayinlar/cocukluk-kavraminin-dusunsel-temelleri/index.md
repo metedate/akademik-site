@@ -13,7 +13,10 @@ publication:
 tags:
   - "Kitap Bölümü"
 featured: false
+dil: tr
 apa: "Arıtürk, M. H. (2020). Çocukluk kavramının düşünsel temelleri. L. Eraslan (Ed.), <i>Çocukluk sosyolojisi</i> içinde (ss. 80–101). Anadolu Üniversitesi Yayınları."
+bib: "@incollection{ariturk2020cocuklukkavraminin,\n  author = {Arıtürk, Mete Han},\n  editor = {Eraslan, L.},\n  title = {{Çocukluk Kavramının Düşünsel Temelleri}},\n  booktitle = {Çocukluk Sosyolojisi},\n  publisher = {Anadolu Üniversitesi Yayınları},\n  year = {2020},\n  pages = {80--101},\n  isbn = {978-975-06-4124-4},\n  url = {https://metehanariturk.com/yayinlar/cocukluk-kavraminin-dusunsel-temelleri/},\n  language = {Turkish}\n}"
+ris: "TY  - CHAP\nAU  - Arıtürk, Mete Han\nA2  - Eraslan, L.\nPY  - 2020\nTI  - Çocukluk Kavramının Düşünsel Temelleri\nT2  - Çocukluk Sosyolojisi\nPB  - Anadolu Üniversitesi Yayınları\nSP  - 80\nEP  - 101\nSN  - 978-975-06-4124-4\nUR  - https://metehanariturk.com/yayinlar/cocukluk-kavraminin-dusunsel-temelleri/\nLA  - tr\nER  - "
 scholar:
   - ["citation_title", "Çocukluk Kavramının Düşünsel Temelleri"]
   - ["citation_author", "Arıtürk, Mete Han"]

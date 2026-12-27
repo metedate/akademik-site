@@ -13,7 +13,10 @@ publication:
 tags:
   - "Bildiri"
 featured: false
+dil: en
 apa: "Arıtürk, M. H. (2025). Eros, Thanatos, and the state: The inevitable tragedy of political life. <i>16th International Başkent Congress on Social, Humanities, Administrative, and Educational Sciences</i> içinde (ss. 79–80). BZT Turan Publishing House."
+bib: "@inproceedings{ariturk2025erosthanatos,\n  author = {Arıtürk, Mete Han},\n  title = {Eros, {Thanatos}, and the State: The Inevitable Tragedy of Political Life},\n  booktitle = {16th International Başkent Congress on Social, Humanities, Administrative, and Educational Sciences},\n  publisher = {BZT Turan Publishing House},\n  year = {2025},\n  pages = {79--80},\n  url = {https://metehanariturk.com/en/publications/eros-thanatos-state/},\n  language = {English}\n}"
+ris: "TY  - CONF\nAU  - Arıtürk, Mete Han\nPY  - 2025\nTI  - Eros, Thanatos, and the State: The Inevitable Tragedy of Political Life\nT2  - 16th International Başkent Congress on Social, Humanities, Administrative, and Educational Sciences\nPB  - BZT Turan Publishing House\nSP  - 79\nEP  - 80\nUR  - https://metehanariturk.com/en/publications/eros-thanatos-state/\nLA  - en\nER  - "
 ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"Eros, Thanatos, and the State: The Inevitable Tragedy of Political Life\", \"headline\": \"Eros, Thanatos, and the State: The Inevitable Tragedy of Political Life\", \"datePublished\": \"2025\", \"inLanguage\": \"en\", \"pagination\": \"79–80\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460919\", \"author\": [{\"@type\": \"Person\", \"@id\": \"https://metehanariturk.com/#mete\", \"name\": \"Mete Han Arıtürk\", \"url\": \"https://metehanariturk.com/\"}], \"isPartOf\": {\"@type\": \"Book\", \"name\": \"16th International Başkent Congress on Social, Humanities, Administrative, and Educational Sciences\", \"publisher\": {\"@type\": \"Organization\", \"name\": \"BZT Turan Publishing House\"}}}"
 links:
   - type: doi

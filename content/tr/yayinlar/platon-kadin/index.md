@@ -15,7 +15,10 @@ publication:
 tags:
   - "Makale"
 featured: false
+dil: tr
 apa: "Arıtürk, M. H. (2017). Platon'un toplum ideali içerisinde kadının yeri. <i>Posseible: Düşünme Dergisi</i>, <i>5</i>(10), 28–38."
+bib: "@article{ariturk2017platonkadin,\n  author = {Arıtürk, Mete Han},\n  title = {{Platon'un Toplum İdeali İçerisinde Kadının Yeri}},\n  journal = {Posseible: Düşünme Dergisi},\n  year = {2017},\n  volume = {5},\n  number = {10},\n  pages = {28--38},\n  url = {https://metehanariturk.com/yayinlar/platon-kadin/},\n  language = {Turkish}\n}"
+ris: "TY  - JOUR\nAU  - Arıtürk, Mete Han\nPY  - 2017\nTI  - Platon'un Toplum İdeali İçerisinde Kadının Yeri\nT2  - Posseible: Düşünme Dergisi\nVL  - 5\nIS  - 10\nSP  - 28\nEP  - 38\nUR  - https://metehanariturk.com/yayinlar/platon-kadin/\nLA  - tr\nER  - "
 scholar:
   - ["citation_title", "Platon'un Toplum İdeali İçerisinde Kadının Yeri"]
   - ["citation_author", "Arıtürk, Mete Han"]

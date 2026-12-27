@@ -13,7 +13,10 @@ publication:
 tags:
   - "Conference Paper"
 featured: false
+dil: tr
 apa: "Arıtürk, M. H. (2025). Jean-Jacques Rousseau'da özgürlüğün politik ve estetik boyutları [The political and aesthetic dimensions of freedom in Jean-Jacques Rousseau]. In <i>11. Çağdaş Siyaset Felsefesi Sempozyumu</i> (p. 23). Mantık Derneği Yayınları."
+bib: "@inproceedings{ariturk2025rousseauozgurlugun,\n  author = {Arıtürk, Mete Han},\n  title = {{Jean-Jacques Rousseau'da Özgürlüğün Politik ve Estetik Boyutları}},\n  booktitle = {11. Çağdaş Siyaset Felsefesi Sempozyumu},\n  publisher = {Mantık Derneği Yayınları},\n  year = {2025},\n  pages = {23},\n  url = {https://metehanariturk.com/yayinlar/rousseau-ozgurlugun-boyutlari/},\n  language = {Turkish}\n}"
+ris: "TY  - CONF\nAU  - Arıtürk, Mete Han\nPY  - 2025\nTI  - Jean-Jacques Rousseau'da Özgürlüğün Politik ve Estetik Boyutları\nT2  - 11. Çağdaş Siyaset Felsefesi Sempozyumu\nPB  - Mantık Derneği Yayınları\nSP  - 23\nUR  - https://metehanariturk.com/yayinlar/rousseau-ozgurlugun-boyutlari/\nLA  - tr\nER  - "
 ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"Jean-Jacques Rousseau'da Özgürlüğün Politik ve Estetik Boyutları\", \"headline\": \"Jean-Jacques Rousseau'da Özgürlüğün Politik ve Estetik Boyutları\", \"datePublished\": \"2025\", \"inLanguage\": \"tr\", \"alternateName\": \"The Political and Aesthetic Dimensions of Freedom in Jean-Jacques Rousseau\", \"pagination\": \"23\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460923\", \"author\": [{\"@type\": \"Person\", \"@id\": \"https://metehanariturk.com/#mete\", \"name\": \"Mete Han Arıtürk\", \"url\": \"https://metehanariturk.com/en/\"}], \"isPartOf\": {\"@type\": \"Book\", \"name\": \"11. Çağdaş Siyaset Felsefesi Sempozyumu\", \"publisher\": {\"@type\": \"Organization\", \"name\": \"Mantık Derneği Yayınları\"}}}"
 en_title: "The Political and Aesthetic Dimensions of Freedom in Jean-Jacques Rousseau"
 seo:

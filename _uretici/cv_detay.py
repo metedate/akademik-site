@@ -178,9 +178,12 @@ EK = {"Bildiriler": "Bildirilerin tam listesi ve PDF'leri [Akademik Faaliyetler]
       "Conference Papers": "The full list of papers, with PDFs, is on the [Academic Work](/en/publications/#bildiri) page.",
       "Konuşmalar, Seminerler ve Atölyeler": "Ayrıntılar [Akademik Faaliyetler](/yayinlar/#konusmalar) sayfasındadır.",
       "Talks, Seminars and Workshops": "Details are on the [Academic Work](/en/publications/#konusmalar) page."}
+# Özgeçmiş üç renktedir (Mete seçti, 27 Aralık 2026): görevler mavi (Deneyim), eğitim ve öğretim turkuaz (Eğitim), araştırma ve konuşmalar kiremit.
+# Deneyim ile Eğitim'in renkleri temanın kendi mavisi ve turkuazıdır, buradakiler onlarla aynıdır.
+MAVI, TURKUAZ, KIREMIT = ["#2563eb", "#60a5fa"], ["#0f766e", "#2dd4bf"], ["#c2410c", "#fb923c"]
 # Bölüm sırasıyla renk (açık mod, koyu mod) ve simge. İlk bölüm (Akademik Görevler) yalnız PDF'te: sayfada aynı kayıtlar Deneyim'de durur.
-RENK = [None, (["#b45309", "#fbbf24"], "globe-europe-africa"), (["#7c3aed", "#a78bfa"], "building-library"), (["#be123c", "#fb7185"], "academic-cap"), (["#c2410c", "#fb923c"], "book-open"),
-        (["#0e7490", "#22d3ee"], "document-text"), (["#a21caf", "#e879f9"], "microphone"), (["#4d7c0f", "#a3e635"], "language")]
+RENK = [None, (KIREMIT, "globe-europe-africa"), (MAVI, "building-library"), (TURKUAZ, "academic-cap"), (TURKUAZ, "book-open"),
+        (KIREMIT, "document-text"), (KIREMIT, "microphone"), (TURKUAZ, "language")]
 def kart(n, i):
     """PDF satırını karta çevirir: başlık, yer (renkli satır), tarih, açıklama."""
     i, _, tur = i.partition(" — ")

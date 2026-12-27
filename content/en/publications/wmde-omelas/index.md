@@ -17,7 +17,10 @@ publication:
 tags:
   - "Article"
 featured: true
+dil: en
 apa: "Göçen, A., Arıtürk, M. H., & Alhanahnah, M. (2026). Human-weighted ethical pluralism in AI decision support: Introducing the Weighted Meta-Decision Engine (WMDE) through the Omelas dilemma. <i>AI and Ethics</i>, <i>6</i>(5), Article 513. https://doi.org/10.1007/s43681-026-01356-0"
+bib: "@article{gocen2026wmdeomelas,\n  author = {Göçen, Ahmet and Arıtürk, Mete Han and Alhanahnah, Mohannad},\n  title = {Human-Weighted Ethical Pluralism in {AI} Decision Support: Introducing the {Weighted} {Meta-Decision} {Engine} ({WMDE}) through the {Omelas} Dilemma},\n  journal = {AI and Ethics},\n  year = {2026},\n  volume = {6},\n  number = {5},\n  pages = {513},\n  doi = {10.1007/s43681-026-01356-0},\n  language = {English}\n}"
+ris: "TY  - JOUR\nAU  - Göçen, Ahmet\nAU  - Arıtürk, Mete Han\nAU  - Alhanahnah, Mohannad\nPY  - 2026\nTI  - Human-Weighted Ethical Pluralism in AI Decision Support: Introducing the Weighted Meta-Decision Engine (WMDE) through the Omelas Dilemma\nT2  - AI and Ethics\nVL  - 6\nIS  - 5\nSP  - 513\nDO  - 10.1007/s43681-026-01356-0\nUR  - https://doi.org/10.1007/s43681-026-01356-0\nLA  - en\nER  - "
 scholar:
   - ["citation_title", "Human-Weighted Ethical Pluralism in AI Decision Support: Introducing the Weighted Meta-Decision Engine (WMDE) through the Omelas Dilemma"]
   - ["citation_author", "Göçen, Ahmet"]

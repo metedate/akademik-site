@@ -12,7 +12,10 @@ publication:
 tags:
   - "Thesis"
 featured: false
+dil: tr
 apa: "Arıtürk, M. H. (2015). <i>Siyaset, erdem ve özgürlük ilişkisi bağlamında Niccolò Machiavelli</i> [Niccolò Machiavelli in the context of politics, virtue and liberty] [Master's thesis, Dokuz Eylül University]."
+bib: "@mastersthesis{ariturk2015yukseklisans,\n  author = {Arıtürk, Mete Han},\n  title = {{Siyaset, Erdem ve Özgürlük İlişkisi Bağlamında Niccolò Machiavelli}},\n  school = {Dokuz Eylül Üniversitesi},\n  type = {Yüksek lisans tezi},\n  year = {2015},\n  url = {https://metehanariturk.com/yayinlar/yuksek-lisans-tezi-machiavelli/},\n  language = {Turkish}\n}"
+ris: "TY  - THES\nAU  - Arıtürk, Mete Han\nPY  - 2015\nTI  - Siyaset, Erdem ve Özgürlük İlişkisi Bağlamında Niccolò Machiavelli\nM3  - Yüksek lisans tezi\nPB  - Dokuz Eylül Üniversitesi\nUR  - https://metehanariturk.com/yayinlar/yuksek-lisans-tezi-machiavelli/\nLA  - tr\nER  - "
 ld: "{\"@context\": \"https://schema.org\", \"@type\": \"Thesis\", \"name\": \"Siyaset, Erdem ve Özgürlük İlişkisi Bağlamında Niccolò Machiavelli\", \"headline\": \"Siyaset, Erdem ve Özgürlük İlişkisi Bağlamında Niccolò Machiavelli\", \"datePublished\": \"2015\", \"inLanguage\": \"tr\", \"alternateName\": \"Niccolò Machiavelli in the Context of Politics, Virtue and Liberty\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460897\", \"author\": [{\"@type\": \"Person\", \"@id\": \"https://metehanariturk.com/#mete\", \"name\": \"Mete Han Arıtürk\", \"url\": \"https://metehanariturk.com/en/\"}], \"inSupportOf\": \"MA\", \"sourceOrganization\": {\"@type\": \"CollegeOrUniversity\", \"name\": \"Dokuz Eylül University\"}}"
 en_title: "Niccolò Machiavelli in the Context of Politics, Virtue and Liberty"
 seo:

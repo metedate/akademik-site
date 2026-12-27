@@ -15,7 +15,10 @@ publication:
 tags:
   - "Article"
 featured: true
+dil: en
 apa: "Arıtürk, M. H. (2021). Hegelian roots of Axel Honneth's theory of recognition. <i>MSGSÜ Sosyal Bilimler Dergisi</i>, <i>1</i>(23), 15–27."
+bib: "@article{ariturk2021hegelianroots,\n  author = {Arıtürk, Mete Han},\n  title = {Hegelian Roots of {Axel} {Honneth's} Theory of Recognition},\n  journal = {MSGSÜ Sosyal Bilimler Dergisi},\n  year = {2021},\n  volume = {1},\n  number = {23},\n  pages = {15--27},\n  url = {https://metehanariturk.com/en/publications/hegelian-roots-honneth/},\n  language = {English}\n}"
+ris: "TY  - JOUR\nAU  - Arıtürk, Mete Han\nPY  - 2021\nTI  - Hegelian Roots of Axel Honneth's Theory of Recognition\nT2  - MSGSÜ Sosyal Bilimler Dergisi\nVL  - 1\nIS  - 23\nSP  - 15\nEP  - 27\nUR  - https://metehanariturk.com/en/publications/hegelian-roots-honneth/\nLA  - en\nER  - "
 scholar:
   - ["citation_title", "Hegelian Roots of Axel Honneth's Theory of Recognition"]
   - ["citation_author", "Arıtürk, Mete Han"]

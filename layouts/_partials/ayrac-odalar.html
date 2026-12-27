@@ -8,6 +8,7 @@
   <div class="serit-sahne">
     {{ $f := index (index .odalar 0).foto 0 }}{{ $r := resources.Get (printf "ayrac/%s" (index $f 0)) }}{{ $b := $r.Resize (printf "%dx webp q84" (math.Min $r.Width 1400 | int)) }}
     <button type="button" class="serit-buyuk" aria-label="{{ cond $tr "Fotoğrafı büyüt" "Enlarge photo" }}"><img src="{{ $b.RelPermalink }}" width="{{ $b.Width }}" height="{{ $b.Height }}" alt="{{ index $f 1 }}"></button>
+    {{ partial "serit-not.html" (dict "tr" $tr "not" (index $f 1 | printf "%s.")) }}
     <button type="button" class="kapak-ok kapak-geri oda-geri" aria-label="{{ cond $tr "Önceki fotoğraf" "Previous photo" }}">‹</button>
     <button type="button" class="kapak-ok kapak-ileri oda-ileri" aria-label="{{ cond $tr "Sonraki fotoğraf" "Next photo" }}">›</button>
   </div>
@@ -25,6 +26,7 @@
     <button type="button" class="kb-geri" aria-label="{{ cond $tr "Önceki" "Previous" }}">‹</button>
     <button type="button" class="kb-ileri" aria-label="{{ cond $tr "Sonraki" "Next" }}">›</button>
     <span class="kb-say"></span>
+    <p class="kb-not"></p>
   </dialog>
 </section>
 <script>
@@ -32,6 +34,7 @@
   const s = document.querySelector('.odalar'), d = s.querySelector('dialog'), sahne = s.querySelector('.serit-buyuk'), g = d.querySelector('img'), say = d.querySelector('.kb-say'),
         sec = [...s.querySelectorAll('.oda-sec button')], serit = [...s.querySelectorAll('.serit-kucukler')],
         hepsi = serit.flatMap((x, o) => [...x.children].map((b) => ({ b, o })));
+  const yazi = s.querySelector('.serit-aciklama'), kbNot = d.querySelector('.kb-not');
   let i = 0, x0 = null, kaydi = false;
   const git = (n) => {
     n = (n + hepsi.length) % hepsi.length;
@@ -45,6 +48,7 @@
     }
     serit[o].scrollTo({ left: b.offsetLeft - (serit[o].clientWidth - b.offsetWidth) / 2, behavior: 'smooth' });
     const yeni = new Image(), src = b.dataset.buyuk;
+    yazi.textContent = b.dataset.alt + '.';
     yeni.alt = b.dataset.alt; yeni.className = 'oda-gelen'; yeni.src = src;
     // Yeni fotoğraf inince eskisinin üstünde belirir. Bu arada başka fotoğrafa geçildiyse bırakılır
     yeni.decode().catch(() => {}).then(() => {
@@ -55,7 +59,7 @@
     });
     if (d.open) goster();
   };
-  const goster = () => { const { b, o } = hepsi[i]; g.src = b.dataset.buyuk; g.alt = b.dataset.alt; say.textContent = ([...serit[o].children].indexOf(b) + 1) + ' / ' + serit[o].children.length; };
+  const goster = () => { const { b, o } = hepsi[i]; g.src = b.dataset.buyuk; g.alt = b.dataset.alt; kbNot.textContent = b.dataset.alt + '.'; say.textContent = ([...serit[o].children].indexOf(b) + 1) + ' / ' + serit[o].children.length; };
   hepsi.forEach((h, n) => h.b.addEventListener('click', () => git(n)));
   sec.forEach((b, o) => b.addEventListener('click', () => git(hepsi.findIndex((h) => h.o === o))));
   s.querySelector('.oda-geri').addEventListener('click', () => git(i - 1));

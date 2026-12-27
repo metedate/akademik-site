@@ -15,7 +15,10 @@ publication:
 tags:
   - "Makale"
 featured: false
+dil: tr
 apa: "Büyüktuncay, M., & Arıtürk, M. H. (2025). Burjuva kültürü ve faşist sanatın eleştirisi: Herbert Marcuse'de kültürün olumlayıcı karakteri ve Istvan Szabo'nun Mefisto'su. <i>SineFilozofi</i>, (2025 10. Yıl Özel Sayısı), 210–230. https://doi.org/10.31122/sinefilozofi.1758306"
+bib: "@article{buyuktuncay2025marcusemefisto,\n  author = {Büyüktuncay, Mehmet and Arıtürk, Mete Han},\n  title = {{Burjuva Kültürü ve Faşist Sanatın Eleştirisi: Herbert Marcuse'de Kültürün Olumlayıcı Karakteri ve Istvan Szabo'nun Mefisto'su}},\n  journal = {SineFilozofi},\n  year = {2025},\n  number = {2025 10. Yıl Özel Sayısı},\n  pages = {210--230},\n  doi = {10.31122/sinefilozofi.1758306},\n  language = {Turkish}\n}"
+ris: "TY  - JOUR\nAU  - Büyüktuncay, Mehmet\nAU  - Arıtürk, Mete Han\nPY  - 2025\nTI  - Burjuva Kültürü ve Faşist Sanatın Eleştirisi: Herbert Marcuse'de Kültürün Olumlayıcı Karakteri ve Istvan Szabo'nun Mefisto'su\nT2  - SineFilozofi\nIS  - 2025 10. Yıl Özel Sayısı\nSP  - 210\nEP  - 230\nDO  - 10.31122/sinefilozofi.1758306\nUR  - https://doi.org/10.31122/sinefilozofi.1758306\nLA  - tr\nER  - "
 scholar:
   - ["citation_title", "Burjuva Kültürü ve Faşist Sanatın Eleştirisi: Herbert Marcuse'de Kültürün Olumlayıcı Karakteri ve Istvan Szabo'nun Mefisto'su"]
   - ["citation_author", "Büyüktuncay, Mehmet"]

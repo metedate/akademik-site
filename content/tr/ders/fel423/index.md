@@ -15,6 +15,8 @@ share: false
 <div class="ders-sayfa-ust"><dl class="ders-bilgi"><div><dt>Ders Kodu</dt><dd>FEL423 (SD417)</dd></div><div><dt>Yarıyıl</dt><dd>7</dd></div><div><dt>Düzey</dt><dd>Lisans · 4. Sınıf · Seçmeli</dd></div><div><dt>T+U</dt><dd>3+0</dd></div><div><dt>AKTS</dt><dd>6</dd></div><div><dt>Dil</dt><dd>Türkçe</dd></div></dl>
 </div>
 
+<p class="ders-test"><a class="kilavuz-pdf" href="/testler/teknoloji-ve-felsefe/"><span>Bu Dersin Testi</span></a></p>
+
 <p class="ders-ikikod">Bu ders, sistemdeki teknik bir nedenle iki kodla görünür: FEL423 ve SD417. İkisi de aynı derstir.</p>
 
 ## Dersin Amacı

@@ -15,7 +15,10 @@ publication:
 tags:
   - "Article"
 featured: false
+dil: en
 apa: "Arıtürk, M. H. (2025). The intellectual legacy of critical theory: Origins, transformations, and intergenerational dialogues. <i>Dokuz Eylül Üniversitesi Edebiyat Fakültesi Dergisi</i>, <i>12</i>(2), 724–746. https://doi.org/10.69878/deuefad.1687669"
+bib: "@article{ariturk2025criticaltheory,\n  author = {Arıtürk, Mete Han},\n  title = {The Intellectual Legacy of Critical Theory: Origins, Transformations, and Intergenerational Dialogues},\n  journal = {Dokuz Eylül Üniversitesi Edebiyat Fakültesi Dergisi},\n  year = {2025},\n  volume = {12},\n  number = {2},\n  pages = {724--746},\n  doi = {10.69878/deuefad.1687669},\n  language = {English}\n}"
+ris: "TY  - JOUR\nAU  - Arıtürk, Mete Han\nPY  - 2025\nTI  - The Intellectual Legacy of Critical Theory: Origins, Transformations, and Intergenerational Dialogues\nT2  - Dokuz Eylül Üniversitesi Edebiyat Fakültesi Dergisi\nVL  - 12\nIS  - 2\nSP  - 724\nEP  - 746\nDO  - 10.69878/deuefad.1687669\nUR  - https://doi.org/10.69878/deuefad.1687669\nLA  - en\nER  - "
 scholar:
   - ["citation_title", "The Intellectual Legacy of Critical Theory: Origins, Transformations, and Intergenerational Dialogues"]
   - ["citation_author", "Arıtürk, Mete Han"]

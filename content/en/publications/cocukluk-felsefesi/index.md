@@ -13,7 +13,10 @@ publication:
 tags:
   - "Book Chapter"
 featured: true
+dil: tr
 apa: "Arıtürk, M. H. (2015). Çocukluk felsefesi [Philosophy of childhood]. In L. Eraslan (Ed.), <i>Farklı perspektiflerden çocukluk ve sosyolojisi</i> (pp. 93–109). Vize Yayıncılık."
+bib: "@incollection{ariturk2015cocuklukfelsefesi,\n  author = {Arıtürk, Mete Han},\n  editor = {Eraslan, L.},\n  title = {{Çocukluk Felsefesi}},\n  booktitle = {Farklı Perspektiflerden Çocukluk ve Sosyolojisi},\n  publisher = {Vize Yayıncılık},\n  year = {2015},\n  pages = {93--109},\n  isbn = {978-605-9278-01-0},\n  url = {https://metehanariturk.com/yayinlar/cocukluk-felsefesi/},\n  language = {Turkish}\n}"
+ris: "TY  - CHAP\nAU  - Arıtürk, Mete Han\nA2  - Eraslan, L.\nPY  - 2015\nTI  - Çocukluk Felsefesi\nT2  - Farklı Perspektiflerden Çocukluk ve Sosyolojisi\nPB  - Vize Yayıncılık\nSP  - 93\nEP  - 109\nSN  - 978-605-9278-01-0\nUR  - https://metehanariturk.com/yayinlar/cocukluk-felsefesi/\nLA  - tr\nER  - "
 ld: "{\"@context\": \"https://schema.org\", \"@type\": \"Chapter\", \"name\": \"Çocukluk Felsefesi\", \"headline\": \"Çocukluk Felsefesi\", \"datePublished\": \"2015\", \"inLanguage\": \"tr\", \"alternateName\": \"Philosophy of Childhood\", \"pagination\": \"93–109\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460879\", \"author\": [{\"@type\": \"Person\", \"@id\": \"https://metehanariturk.com/#mete\", \"name\": \"Mete Han Arıtürk\", \"url\": \"https://metehanariturk.com/en/\"}], \"isPartOf\": {\"@type\": \"Book\", \"name\": \"Farklı Perspektiflerden Çocukluk ve Sosyolojisi\", \"isbn\": \"978-605-9278-01-0\", \"editor\": [{\"@type\": \"Person\", \"name\": \"L. Eraslan\"}], \"publisher\": {\"@type\": \"Organization\", \"name\": \"Vize Yayıncılık\"}}}"
 en_title: "Philosophy of Childhood"
 seo:

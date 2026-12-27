@@ -12,7 +12,10 @@ publication:
 tags:
   - "Edited Volume"
 featured: false
+dil: tr
 apa: "Cengiz, E., & Arıtürk, M. H. (Eds.). (2022). <i>Edebiyatın felsefi yüzleri</i> [The philosophical faces of literature]. Nobel Akademik Yayıncılık."
+bib: "@book{cengiz2022edebiyatinfelsefi,\n  editor = {Cengiz, Emine and Arıtürk, Mete Han},\n  title = {{Edebiyatın Felsefi Yüzleri}},\n  publisher = {Nobel Akademik Yayıncılık},\n  year = {2022},\n  isbn = {978-625-427-728-3},\n  url = {https://metehanariturk.com/yayinlar/edebiyatin-felsefi-yuzleri/},\n  language = {Turkish}\n}"
+ris: "TY  - BOOK\nED  - Cengiz, Emine\nED  - Arıtürk, Mete Han\nPY  - 2022\nTI  - Edebiyatın Felsefi Yüzleri\nPB  - Nobel Akademik Yayıncılık\nSN  - 978-625-427-728-3\nUR  - https://metehanariturk.com/yayinlar/edebiyatin-felsefi-yuzleri/\nLA  - tr\nER  - "
 ld: "{\"@context\": \"https://schema.org\", \"@type\": \"Book\", \"name\": \"Edebiyatın Felsefi Yüzleri\", \"headline\": \"Edebiyatın Felsefi Yüzleri\", \"datePublished\": \"2022\", \"inLanguage\": \"tr\", \"alternateName\": \"The Philosophical Faces of Literature\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460935\", \"editor\": [{\"@type\": \"Person\", \"name\": \"Emine Cengiz\"}, {\"@type\": \"Person\", \"@id\": \"https://metehanariturk.com/#mete\", \"name\": \"Mete Han Arıtürk\", \"url\": \"https://metehanariturk.com/en/\"}], \"publisher\": {\"@type\": \"Organization\", \"name\": \"Nobel Akademik Yayıncılık\"}, \"isbn\": \"978-625-427-728-3\"}"
 en_title: "The Philosophical Faces of Literature"
 seo:

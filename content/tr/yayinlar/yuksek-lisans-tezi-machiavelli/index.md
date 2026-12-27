@@ -12,7 +12,10 @@ publication:
 tags:
   - "Tez"
 featured: false
+dil: tr
 apa: "Arıtürk, M. H. (2015). <i>Siyaset, erdem ve özgürlük ilişkisi bağlamında Niccolò Machiavelli</i> [Yüksek lisans tezi, Dokuz Eylül Üniversitesi]."
+bib: "@mastersthesis{ariturk2015yukseklisans,\n  author = {Arıtürk, Mete Han},\n  title = {{Siyaset, Erdem ve Özgürlük İlişkisi Bağlamında Niccolò Machiavelli}},\n  school = {Dokuz Eylül Üniversitesi},\n  type = {Yüksek lisans tezi},\n  year = {2015},\n  url = {https://metehanariturk.com/yayinlar/yuksek-lisans-tezi-machiavelli/},\n  language = {Turkish}\n}"
+ris: "TY  - THES\nAU  - Arıtürk, Mete Han\nPY  - 2015\nTI  - Siyaset, Erdem ve Özgürlük İlişkisi Bağlamında Niccolò Machiavelli\nM3  - Yüksek lisans tezi\nPB  - Dokuz Eylül Üniversitesi\nUR  - https://metehanariturk.com/yayinlar/yuksek-lisans-tezi-machiavelli/\nLA  - tr\nER  - "
 scholar:
   - ["citation_title", "Siyaset, Erdem ve Özgürlük İlişkisi Bağlamında Niccolò Machiavelli"]
   - ["citation_author", "Arıtürk, Mete Han"]

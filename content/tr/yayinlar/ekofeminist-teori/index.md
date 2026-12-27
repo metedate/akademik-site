@@ -13,7 +13,10 @@ publication:
 tags:
   - "Kitap Bölümü"
 featured: false
+dil: tr
 apa: "Arıtürk, M. H. (2023). Ekofeminist teori ve ekolojik dönüşüm: Kadın ve doğa ilişkisi. E. Cengiz & C. A. Cengiz (Ed.), <i>İklim krizi üzerine felsefi yaklaşımlar</i> içinde (ss. 189–206). Nobel Bilimsel Eserler."
+bib: "@incollection{ariturk2023ekofeministteori,\n  author = {Arıtürk, Mete Han},\n  editor = {Cengiz, E. and Cengiz, C. A.},\n  title = {{Ekofeminist Teori ve Ekolojik Dönüşüm: Kadın ve Doğa İlişkisi}},\n  booktitle = {İklim Krizi Üzerine Felsefi Yaklaşımlar},\n  publisher = {Nobel Bilimsel Eserler},\n  year = {2023},\n  pages = {189--206},\n  isbn = {978-625-393-389-0},\n  url = {https://metehanariturk.com/yayinlar/ekofeminist-teori/},\n  language = {Turkish}\n}"
+ris: "TY  - CHAP\nAU  - Arıtürk, Mete Han\nA2  - Cengiz, E.\nA2  - Cengiz, C. A.\nPY  - 2023\nTI  - Ekofeminist Teori ve Ekolojik Dönüşüm: Kadın ve Doğa İlişkisi\nT2  - İklim Krizi Üzerine Felsefi Yaklaşımlar\nPB  - Nobel Bilimsel Eserler\nSP  - 189\nEP  - 206\nSN  - 978-625-393-389-0\nUR  - https://metehanariturk.com/yayinlar/ekofeminist-teori/\nLA  - tr\nER  - "
 scholar:
   - ["citation_title", "Ekofeminist Teori ve Ekolojik Dönüşüm: Kadın ve Doğa İlişkisi"]
   - ["citation_author", "Arıtürk, Mete Han"]

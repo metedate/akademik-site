@@ -1,0 +1,126 @@
+# Etkinlik ve yayın sayfalarındaki fotoğrafların notları (kareler.html). assets/etkinlik/kareler/<ad>/<satır>-<sıra>.jpg ile eşleşir.
+# Not fotoğrafın üzerine gelince, telefonda "i" düğmesiyle, büyütülünce de altta çıkar. Notu olmayan fotoğraf varsa derleme durur.
+# Kişi adı yalnız isimlik, program ya da Mete'nin sözüne dayanır, yüzden tahmin edilmez.
+hayata-felsefeyle-bakmak:
+  1-1:
+    tr: "TED İzmir Koleji’nde Dünya Felsefe Günü konuşması, 15 Kasım 2019. Perdede günün afişi, sağda kartondan bir filozof var."
+    en: "World Philosophy Day talk at TED İzmir College, 15 November 2019. The poster for the day is on the screen, and a cardboard philosopher stands on the right."
+  1-2:
+    tr: "Tahtada “philo” ve “sophia” yazıyor. Felsefe sözcüğü sevgi ve bilgelik anlamına gelen bu iki Yunanca sözcükten geliyor."
+    en: "The board reads “philo” and “sophia”, the Greek words for love and wisdom that make up the word philosophy."
+  2-1:
+    tr: "Kürsüde, elimde mikrofonla. Konuşma Klazomenaili Anaksagoras’la başlayıp Sokrates’le bitti."
+    en: "At the lectern with the microphone. The talk began with Anaxagoras of Clazomenae and ended with Socrates."
+  2-2:
+    tr: "Sahnenin önünde defne taçlı karton filozof, perdede Dünya Felsefe Günü afişi."
+    en: "The cardboard philosopher with a laurel wreath in front of the stage, and the World Philosophy Day poster on the screen."
+  2-3:
+    tr: "Konuşmanın ardından, okulun hediyesiyle kürsüde."
+    en: "At the lectern after the talk, with the gift from the school."
+insan-haklari-bildirgesi:
+  1-1:
+    tr: "İnsan Hakları Günü atölyesinde, İzmir Özel Tevfik Fikret Okulları’nda bana verilen belge ve hediye, 11 Aralık 2018."
+    en: "Receiving a certificate and a gift at the Human Rights Day workshop, İzmir Özel Tevfik Fikret Schools, 11 December 2018."
+  1-2:
+    tr: "Altıncı sınıf öğrencileriyle çember düzeninde oturduk. Herkes birbirini görüyor, söz almak isteyen elini kaldırıyordu."
+    en: "We sat in a circle with the sixth-year pupils, so that everyone could see one another. Those who wanted to speak put up a hand."
+  2-1:
+    tr: "Söz sırası öğrencilerde. Konumuz İnsan Hakları Evrensel Bildirgesi’nin arkasındaki fikirlerdi."
+    en: "The pupils’ turn to speak. We were talking about the ideas behind the Universal Declaration of Human Rights."
+  2-2:
+    tr: "Okulun çok amaçlı salonunda, çemberin arkasından atölye."
+    en: "The workshop in the school’s multipurpose hall, seen from behind the circle."
+  2-3:
+    tr: "Perdede İnsan Hakları Günü kutlaması, yanında renkli bir ağaç dekoru var."
+    en: "A Human Rights Day greeting on the screen, with a colourful stage tree next to it."
+machiavelli-guvenlik-ozgurluk:
+  1-1:
+    tr: "2. Aeneas Sanat ve Felsefe Günleri, Altınoluk, 20 Mayıs 2018. Konu Machiavelli’de güvenlik ve özgürlüktü."
+    en: "2nd Aeneas Art and Philosophy Days, Altınoluk, 20 May 2018. The subject was security and freedom in Machiavelli."
+  1-2:
+    tr: "Konuşma, Machiavelli’nin güven içinde yaşamak ile özgür yaşamak arasında yaptığı ayrım üzerineydi."
+    en: "The talk was about Machiavelli’s distinction between living securely and living freely."
+  2-1:
+    tr: "Aeneas Butik Otel’de konuşma sırasında. Arkada küçük bir kitaplık var."
+    en: "During the talk at the Aeneas Butik Otel, with a small bookcase behind me."
+  2-2:
+    tr: "Notlarıma bakarken."
+    en: "Looking at my notes."
+  2-3:
+    tr: "Masada, dinlerken."
+    en: "Listening, at the table."
+meslek-etigi:
+  1-1:
+    tr: "DSİ 2. Bölge Müdürlüğü’nün toplantı salonunda meslek etiği semineri, İzmir, 7 Nisan 2016."
+    en: "Seminar on professional ethics in the meeting hall of the State Hydraulic Works (DSİ) 2nd Regional Directorate, Izmir, 7 April 2016."
+  1-2:
+    tr: "Seminer iş etiği, çalışma etiği ve meslek etiği arasındaki farkla başladı."
+    en: "The seminar began with the difference between business ethics, work ethics and professional ethics."
+  1-3:
+    tr: "Salonun kürsüsünde. Kürsüde kurumun amblemi ve adı var."
+    en: "At the lectern in the meeting hall, which carries the emblem and name of the institution."
+mutlak-otekiden-trajik-oncuye:
+  1-1:
+    tr: "“Çağımız ve Thomas Hobbes” sempozyumundan toplu fotoğraf. MSGSÜ Bomonti Konferans Salonu, İstanbul, 20 Nisan 2026."
+    en: "Group photograph from the symposium “Our Age and Thomas Hobbes”. MSGSÜ Bomonti Conference Hall, Istanbul, 20 April 2026."
+  2-1:
+    tr: "Masadaki isimliklere göre soldan sağa Kaan H. Ökten, M. Ertan Kardeş, Funda Günsoy ve Kurtul Gülenç."
+    en: "From left to right, according to the name cards on the table: Kaan H. Ökten, M. Ertan Kardeş, Funda Günsoy and Kurtul Gülenç."
+  2-2:
+    tr: "Aynı masada söz M. Ertan Kardeş’te. Perdede Politik Felsefe Günleri’nin altıncısının afişi var."
+    en: "M. Ertan Kardeş speaking at the same table. The poster on the screen is for the sixth Political Philosophy Days."
+  3-1:
+    tr: "Konuşmacılardan biri sempozyuma çevrimiçi katıldı."
+    en: "One of the speakers joined the symposium online."
+  3-2:
+    tr: "Sempozyumun bir oturumu, dinleyicilerin arasından."
+    en: "One of the sessions, seen from the audience."
+normative-reconstruction-freedom:
+  1-1:
+    tr: "35. Uluslararası Hegel Kongresi’nde bildirimi sunarken. Gürcistan Teknik Üniversitesi, Tiflis, 2 Ekim 2024."
+    en: "Giving my paper at the 35th International Hegel Congress. Georgian Technical University, Tbilisi, 2 October 2024."
+  2-1:
+    tr: "Giorgi Nikoladze Salonu, dinleyicilerin arasından. Tavanı baştan başa resimli."
+    en: "The Giorgi Nikoladze Hall, seen from the audience. The ceiling is covered with paintings."
+  2-2:
+    tr: "Tiflis’in eski şehrindeki eğri saat kulesi. Kuleyi, yanındaki kukla tiyatrosunun kurucusu Rezo Gabriadze yaptı."
+    en: "The leaning clock tower in Tbilisi’s old town, made by Rezo Gabriadze, the founder of the puppet theatre next to it."
+omelas:
+  1-1:
+    tr: "İzmir Özel Çamlaraltı Koleji’nde, 82. Dil Bayramı etkinliğinde, 29 Eylül 2014. Le Guin’in Omelas öyküsünü öğrencilerle konuşuyoruz."
+    en: "At İzmir Özel Çamlaraltı College for the 82nd Turkish Language Day, 29 September 2014. We are discussing Le Guin’s story about Omelas with the students."
+  1-2:
+    tr: "Aynı sınıf, bu kez arka sıralardan."
+    en: "The same classroom, this time from the back rows."
+p4c-ile-dusunen-siniflar:
+  1-1:
+    tr: "Okul öncesi öğretmenleri için P4C (çocuklarla felsefe) semineri. Şehit Murat Saraç Konferans Salonu, Afyonkarahisar, Kasım 2026."
+    en: "P4C (philosophy for children) seminar for preschool teachers. Şehit Murat Saraç Conference Hall, Afyonkarahisar, November 2026."
+  1-2:
+    tr: "Seminer için verilen belgeyi alırken."
+    en: "Receiving a certificate for the seminar."
+  2-1:
+    tr: "Katılımcılarla sahneden çektiğim fotoğraf."
+    en: "A selfie from the stage with the participants."
+  2-2:
+    tr: "Öğretmenlerle toplu fotoğraf."
+    en: "Group photograph with the teachers."
+  3-1:
+    tr: "Toplu fotoğrafın yakından çekilmiş hâli. Salonda çocuklar da vardı."
+    en: "A closer view of the group. There were children in the hall too."
+  4-1:
+    tr: "Salon seminer sırasında, sahneden bakınca."
+    en: "The hall during the seminar, seen from the stage."
+  4-2:
+    tr: "Kürsüde konuşma yapılırken."
+    en: "A speech at the lectern."
+yapay-zeka-etik-felsefe:
+  1-1:
+    tr: "14. Tıp Bilişimi Kongresi’nde “Yapay Zekâ ile Değişen Etik Değerlerimiz” paneli, İzmir Ekonomi Üniversitesi, 17 Mart 2023. Soldan ikinci benim."
+    en: "The panel “Our Ethical Values Changing with Artificial Intelligence” at the 14th Medical Informatics Congress, Izmir University of Economics, 17 March 2023. I am second from the left."
+  1-2:
+    tr: "Perdedeki slayt, yapay zekânın 1956’da Dartmouth’ta düzenlenen yaz toplantısıyla bir alan hâline gelişini anlatıyor."
+    en: "The slide tells how artificial intelligence became a field with the summer meeting at Dartmouth in 1956."
+  1-3:
+    tr: "Panel masası. Perdede konuşmamın başlığı var."
+    en: "The panel table, with the title of my talk on the screen."

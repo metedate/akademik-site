@@ -13,7 +13,10 @@ publication:
 tags:
   - "Conference Paper"
 featured: false
+dil: tr
 apa: "Arıtürk, M. H. (2025). Bilimsel devrimleri politik devrimlerin gölgesinde yeniden düşünmek [Rethinking scientific revolutions in the shadow of political revolutions]. In <i>Efes International Scientific Research and Innovation Congress-III</i> (pp. 558–559). Liberty Publishing House."
+bib: "@inproceedings{ariturk2025bilimseldevrimler,\n  author = {Arıtürk, Mete Han},\n  title = {{Bilimsel Devrimleri Politik Devrimlerin Gölgesinde Yeniden Düşünmek}},\n  booktitle = {Efes International Scientific Research and Innovation Congress-III},\n  publisher = {Liberty Publishing House},\n  year = {2025},\n  pages = {558--559},\n  url = {https://metehanariturk.com/yayinlar/bilimsel-devrimler-politik-devrimler/},\n  language = {Turkish}\n}"
+ris: "TY  - CONF\nAU  - Arıtürk, Mete Han\nPY  - 2025\nTI  - Bilimsel Devrimleri Politik Devrimlerin Gölgesinde Yeniden Düşünmek\nT2  - Efes International Scientific Research and Innovation Congress-III\nPB  - Liberty Publishing House\nSP  - 558\nEP  - 559\nUR  - https://metehanariturk.com/yayinlar/bilimsel-devrimler-politik-devrimler/\nLA  - tr\nER  - "
 ld: "{\"@context\": \"https://schema.org\", \"@type\": \"ScholarlyArticle\", \"name\": \"Bilimsel Devrimleri Politik Devrimlerin Gölgesinde Yeniden Düşünmek\", \"headline\": \"Bilimsel Devrimleri Politik Devrimlerin Gölgesinde Yeniden Düşünmek\", \"datePublished\": \"2025\", \"inLanguage\": \"tr\", \"alternateName\": \"Rethinking Scientific Revolutions in the Shadow of Political Revolutions\", \"pagination\": \"558–559\", \"sameAs\": \"https://doi.org/10.5281/zenodo.25460927\", \"author\": [{\"@type\": \"Person\", \"@id\": \"https://metehanariturk.com/#mete\", \"name\": \"Mete Han Arıtürk\", \"url\": \"https://metehanariturk.com/en/\"}], \"isPartOf\": {\"@type\": \"Book\", \"name\": \"Efes International Scientific Research and Innovation Congress-III\", \"publisher\": {\"@type\": \"Organization\", \"name\": \"Liberty Publishing House\"}}}"
 en_title: "Rethinking Scientific Revolutions in the Shadow of Political Revolutions"
 seo:

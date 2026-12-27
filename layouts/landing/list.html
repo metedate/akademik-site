@@ -1,6 +1,6 @@
 {{- define "main" -}}
 <main id="icerik">
 {{ if not .IsHome }}<header class="sayfa-baslik"><h1 class="text-4xl font-bold tracking-tight text-slate-900 dark:text-slate-100">{{ .Title }}</h1></header>{{ end }}
-{{ if .Params.dergi }}{{ partial "dergi-bolumler.html" . }}<div class="dergi">{{ partial "landing_page.html" . }}</div>{{ else }}{{ partial "landing_page.html" . }}{{ end }}
+{{ if .Params.dergi }}{{ if eq site.Language.Lang "en" }}{{ partial "dergi-dil.html" . }}{{ end }}{{ partial "dergi-bolumler.html" . }}<div class="dergi">{{ partial "landing_page.html" . }}</div>{{ else }}{{ partial "landing_page.html" . }}{{ end }}
 </main>
 {{- end -}}

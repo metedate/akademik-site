@@ -13,6 +13,8 @@
     {{- with and (not $r) (or $p.kapak $p.kart_kapak) }}{{ $r = resources.Get (printf "ayrac/%s" .) }}{{ end -}}
   {{- else if and (not $r) (eq .Type "etkinlik") -}}
     {{- with resources.Get (printf "etkinlik/kareler/%s/1-1.jpg" $ad) }}{{ $r = . }}{{ else }}{{ with resources.Get (printf "etkinlik/%s.jpg" $ad) }}{{ $r = . }}{{ end }}{{ end -}}
+  {{- else if and (not $r) (eq .Type "yurtdisi") -}}
+    {{- with .Params.kareler }}{{ $r = resources.Get (index . 0 0).foto }}{{ end -}}
   {{- else if and (not $r) .Params.ld -}}
     {{- with resources.Get (printf "kapak/%s.jpg" $ad) }}{{ $r = . }}{{ end -}}
   {{- end -}}

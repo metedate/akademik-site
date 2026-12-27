@@ -13,7 +13,10 @@ publication:
 tags:
   - "Kitap Bölümü"
 featured: false
+dil: tr
 apa: "Arıtürk, M. H. (2022). Hoover Enstitüsünü Niccolò Machiavelli ve Harvey Mansfield üzerinden okumak. T. Töreli (Ed.), <i>ABD merkezli düşünce kuruluşlarının Türkiye raporları</i> içinde (ss. 131–155). Berikan Yayınevi."
+bib: "@incollection{ariturk2022hoovermachiavelli,\n  author = {Arıtürk, Mete Han},\n  editor = {Töreli, T.},\n  title = {{Hoover Enstitüsünü Niccolò Machiavelli ve Harvey Mansfield Üzerinden Okumak}},\n  booktitle = {ABD Merkezli Düşünce Kuruluşlarının Türkiye Raporları},\n  publisher = {Berikan Yayınevi},\n  year = {2022},\n  pages = {131--155},\n  isbn = {978-625-8365-78-8},\n  url = {https://metehanariturk.com/yayinlar/hoover-machiavelli-mansfield/},\n  language = {Turkish}\n}"
+ris: "TY  - CHAP\nAU  - Arıtürk, Mete Han\nA2  - Töreli, T.\nPY  - 2022\nTI  - Hoover Enstitüsünü Niccolò Machiavelli ve Harvey Mansfield Üzerinden Okumak\nT2  - ABD Merkezli Düşünce Kuruluşlarının Türkiye Raporları\nPB  - Berikan Yayınevi\nSP  - 131\nEP  - 155\nSN  - 978-625-8365-78-8\nUR  - https://metehanariturk.com/yayinlar/hoover-machiavelli-mansfield/\nLA  - tr\nER  - "
 scholar:
   - ["citation_title", "Hoover Enstitüsünü Niccolò Machiavelli ve Harvey Mansfield Üzerinden Okumak"]
   - ["citation_author", "Arıtürk, Mete Han"]

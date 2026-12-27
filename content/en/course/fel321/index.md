@@ -15,6 +15,8 @@ share: false
 <div class="ders-sayfa-ust"><dl class="ders-bilgi"><div><dt>Course Code</dt><dd>FEL321 (SD307)</dd></div><div><dt>Semester</dt><dd>5</dd></div><div><dt>Level</dt><dd>Undergraduate · 3rd Year · Elective</dd></div><div><dt>Hours (T+P)</dt><dd>3+0</dd></div><div><dt>ECTS</dt><dd>5</dd></div><div><dt>Language</dt><dd>Turkish</dd></div></dl>
 </div>
 
+<p class="ders-test"><a class="kilavuz-pdf" href="/en/quizzes/utopias-and-dystopias/"><span>Quiz for This Course</span></a></p>
+
 <p class="ders-ikikod">Because of a technical issue in the university system, this course appears under two codes: FEL321 and SD307. Both refer to the same course.</p>
 
 ## Aims

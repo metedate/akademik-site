@@ -12,7 +12,10 @@ publication:
 tags:
   - "Çeviri"
 featured: false
+dil: tr
 apa: "Stanley, S. (2025). <i>Neden düşünmeliyiz? 3 yaştan 11 yaşa kadar felsefi oyunlar</i> (N. P. Boyacı, K. Gülenç & M. H. Arıtürk, Çev.). Dinozor Çocuk. (Özgün eser 2012)"
+bib: "@book{stanley2025nedendusunmeliyiz,\n  author = {Stanley, Sara},\n  translator = {Boyacı, N. P. and Gülenç, Kurtul and Arıtürk, Mete Han},\n  title = {{Neden Düşünmeliyiz? 3 Yaştan 11 Yaşa Kadar Felsefi Oyunlar}},\n  publisher = {Dinozor Çocuk},\n  year = {2025},\n  isbn = {978-625-7952-94-1},\n  url = {https://metehanariturk.com/yayinlar/neden-dusunmeliyiz/},\n  language = {Turkish}\n}"
+ris: "TY  - BOOK\nAU  - Stanley, Sara\nA4  - Boyacı, N. P.\nA4  - Gülenç, Kurtul\nA4  - Arıtürk, Mete Han\nPY  - 2025\nTI  - Neden Düşünmeliyiz? 3 Yaştan 11 Yaşa Kadar Felsefi Oyunlar\nPB  - Dinozor Çocuk\nSN  - 978-625-7952-94-1\nUR  - https://metehanariturk.com/yayinlar/neden-dusunmeliyiz/\nLA  - tr\nER  - "
 ld: "{\"@context\": \"https://schema.org\", \"@type\": \"Book\", \"name\": \"Neden Düşünmeliyiz? 3 Yaştan 11 Yaşa Kadar Felsefi Oyunlar\", \"headline\": \"Neden Düşünmeliyiz? 3 Yaştan 11 Yaşa Kadar Felsefi Oyunlar\", \"datePublished\": \"2025\", \"inLanguage\": \"tr\", \"alternateName\": \"Why Think? Philosophical Play from 3 to 11\", \"author\": [{\"@type\": \"Person\", \"name\": \"Sara Stanley\"}], \"translator\": [{\"@type\": \"Person\", \"name\": \"N. P. Boyacı\"}, {\"@type\": \"Person\", \"name\": \"Kurtul Gülenç\"}, {\"@type\": \"Person\", \"name\": \"Mete Han Arıtürk\"}], \"isbn\": \"978-625-7952-94-1\"}"
 links:
   - type: site
