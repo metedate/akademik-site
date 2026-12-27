@@ -1,6 +1,6 @@
 {{ define "main" }}
 {{/* Ayraç: bir çizgi roman, kitap, film ya da anime tanıtımının kendi sayfası. Veri _uretici/ayrac.py'den gelir */}}
-{{ $p := .Params.parca }}{{ $kapak := or $p.kapak $p.film }}
+{{ $p := .Params.parca }}{{ $kapak := or $p.kapak $p.film }}{{ if $p.portreler }}{{ $kapak = "" }}{{ end }}
 <main id="icerik" class="ayrac ayrac-sayfa w-full min-w-0" data-pagefind-body>
   <p class="ayrac-geri" data-pagefind-ignore><a href="{{ .Parent.RelPermalink }}">{{ if eq .Lang "tr" }}Ayraç’a Dön{{ else }}Back to Bookmark{{ end }}</a></p>
   <div class="ayrac-iki{{ if not (or $kapak $p.kunye) }} ayrac-tek{{ end }}">
@@ -17,5 +17,6 @@
     <div class="ayrac-yazi">{{ .Content }}</div>
     {{ with $p.odalar }}{{ partial "ayrac-odalar.html" (dict "odalar" . "tr" (eq $.Lang "tr")) }}{{ end }}
   </div>
+  {{ with $p.portreler }}{{ partial "ayrac-portreler.html" (dict "portreler" . "sayfa" $) }}{{ end }}
 </main>
 {{ end }}

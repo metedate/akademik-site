@@ -10,6 +10,8 @@
 # Söz kartı: "tur": "soz" kaydında tr ve en içine "baslik" ve "sozler": [["söz", "kişi", "eser ve yeri"], ...] yazılır, birbiriyle ilişkili 5-10 söz.
 #   Kartın tamamı saman kâğıdıdır, tıklayınca sıradaki söz gelir. Metin, kaynak ve kendi sayfası olmaz. Yalnız metinde yeri doğrulanmış söz konur.
 #   Görselli söz kartı: her sözün sonuna {"gorsel": "dosya.png", "zemin": "#renk", "yazi": "#renk", "ceviren": "..."} eklenir, dile "gorsel_kaynak" yazılır (görselin üzerine gelince çıkar). Söz birkaç cümle olabilir, 330 karakteri geçmesin. Kart boyu sabittir (3:2, telefonda 4:5), sığmayan söz kısaltılır. Çeviri bize aitse Türkçe baskısı varsa Türkçe adı, yoksa özgün adı, "ceviren" alanına da yalnız özgün yayınevi yazılır. Görseli biz çizdiysek "cizim": true eklenir, kaynak yazısı çıkmaz.
+#   Gravürlü söz kartı: kayda "gravur": "ad" yazılır (assets/ayrac/gravur/ad.webp). Solda gravür, altında başlık durur: tek kişinin sözleriyse kişinin adı, birkaç kişininse konunun adı.
+#   Yeni gravürün büyük boy aslı _uretici/gravur/ad.png olarak saklanır, saydam hâlini _uretici/gravur.py üretir.
 # Kendi sayfası: ayrac_yazi/KISA-AD.tr.md ve ayrac_yazi/KISA-AD.en.md. Dosya varsa kart /ayrac/KISA-AD/ sayfasını açar.
 # Yazı içinde görsel: ![sözlü karşılığı](dosya.jpg "üzerine gelince çıkan açıklama"). Bütün görseller assets/ayrac/ içinde durur.
 #   Oran sabittir, şablon kendisi uygular: yatay 3:2, dikey 2:3, film, dizi ve anime sahnesi 16:9. Fazlası ortadan kırpılır.
@@ -20,6 +22,8 @@
 # Karttaki tanıtım ("metin") üç satırı geçmesin, yaklaşık 150 karakter. Bütün kartlar en uzununa göre boylanır.
 # Fotoğraf slaytı (Çalışma Odalarım): tr ve en içine "odalar": [{"ad": "düğme yazısı", "alt": "yer, yıl", "foto": [["odalar/dosya.jpg", "sözlü karşılığı"], ...]}, ...] yazılır, sayfada yazının altında slayt açılır (layouts/_partials/ayrac-odalar.html).
 #   Dosyalar assets/ayrac içinde, 3:2 ya da 2:3 kırpılmış ve konum bilgisi silinmiş olarak durur.
+# Gravür Galerisi: tr ve en içine "portreler": [{"gravur": "ad", "ad": "", "yil": "", "soz": "", "yer": "eser ve yeri", "yayin": "yayınlar klasöründeki ad" ya da "ayrac": "söz kartının id'si"}, ...] yazılır (layouts/_partials/ayrac-portreler.html).
+#   Yeni gravür yapılınca listenin sonuna eklenir. Yalnız metinde yeri doğrulanmış söz konur.
 # Dili olmayan kayıt o dilin sayfasında görünmez. Metinde Markdown kullanılabilir.
 # Sıra karışıktır: en yeni kayıt başta durur, sonra türler dönüşümlü gelir, her türün içinde yeni olan öndedir (karistir). Yeni kaydı listenin başına ekle.
 import os, re, json, shutil, datetime
@@ -49,6 +53,7 @@ def denetle(site, veri):
         assert "tr" in k or "en" in k, f"Ayraç: {ad} için metin yok"
         assert not k.get("kapak") or os.path.exists(os.path.join(site, "assets/ayrac", k["kapak"])), f"Ayraç: {k.get('kapak')} assets/ayrac içinde yok"
         assert re.fullmatch(r"[a-z0-9-]+", ad), f"Ayraç: {ad} yalnız küçük harf, rakam ve tire içerebilir"
+        assert not k.get("gravur") or os.path.exists(os.path.join(site, "assets/ayrac/gravur", k["gravur"] + ".webp")), f"Ayraç: {k.get('gravur')} gravürü yok, önce _uretici/gravur.py çalıştırılır"
         if k.get("film"): assert k["film"] in filmler, f"Ayraç: {k['film']} Sinema seçkisinde yok"
         for dil in DIL:
             if dil not in k: continue
@@ -62,6 +67,8 @@ def denetle(site, veri):
             assert k["tur"] != "soz" or k[dil].get("kaynak"), f"Ayraç: {ad} ({dil}) sözün kaynağı yok"
             assert k.get("film") or k["tur"] in ("soz", "not") or k[dil].get("baslik"), f"Ayraç: {ad} ({dil}) başlığı yok"
             assert not k[dil].get("kart_kapak") or os.path.exists(os.path.join(site, "assets/ayrac", k[dil]["kart_kapak"])), f"Ayraç: {ad} ({dil}) kart kapağı assets/ayrac içinde yok"
+            for g in k[dil].get("portreler", []):
+                assert all(g.get(a) for a in ("ad", "yil", "soz", "yer")) and os.path.exists(os.path.join(site, "assets/ayrac/gravur", g["gravur"] + ".webp")), f"Ayraç: {g.get('ad')} portresinin görseli ya da bilgisi eksik"
             for o in k[dil].get("odalar", []):
                 for f, alt in o["foto"]: assert alt and os.path.exists(os.path.join(site, "assets/ayrac", f)), f"Ayraç: {f} yok ya da sözlü karşılığı boş"
             gorsel = k[dil].get("gorsel") or k.get("gorsel")
@@ -112,7 +119,7 @@ def yaz(site):
         parcalar = []
         for k in veri:
             if dil not in k: continue
-            p = {a: k[a] for a in ("id", "tur", "kapak", "gorsel", "film") if k.get(a)}
+            p = {a: k[a] for a in ("id", "tur", "kapak", "gorsel", "film", "gravur") if k.get(a)}
             if k.get("film"):
                 f, d = filmler[k["film"]], duzeltme.get(k["film"], {})
                 p["baslik"] = d.get("tr") or d.get("ad") or f["ad"] if dil == "tr" else d.get("en") or f.get("en") or f["ad"]
@@ -127,7 +134,7 @@ def yaz(site):
                       "\n" + open(yazi, encoding="utf-8").read().strip() + "\n")
                 p = p | dict(sayfa=True); sayfa += 1
             if p.get("kart_kapak"): p = p | dict(kapak=p["kart_kapak"])
-            parcalar.append({a: b for a, b in p.items() if a not in ("kunye", "kart_kapak", "kapak_aciklama", "odalar")})
+            parcalar.append({a: b for a, b in p.items() if a not in ("kunye", "kart_kapak", "kapak_aciklama", "odalar", "portreler")})
         if not parcalar: continue  # boş bölüm yayımlanmaz, menüye de girmez
         # menüde Sinema ile Özgeçmiş arasında
         dosya(f"{K}/_index.md", dict(title=ad, **ortak, translationKey="ayrac", outputs=["HTML"], description=tanim, menus=dict(main=dict(name=ad, weight=38)), giris=giris, notu=notu, parcalar=karistir(parcalar)))

@@ -1,0 +1,1 @@
+Sitedeki bazı kapakları ve söz kartlarını eski banknotlardaki portrelerin tarzında gravürlerle süsledim. Gravürler zamanla çoğalınca hepsini bir arada görmek istedim. Her portrenin altında düşünürün bir sözü ve sitede onunla ilgili bir çalışmam ya da kartım varsa bağlantısı duruyor.

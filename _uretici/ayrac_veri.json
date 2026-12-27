@@ -1,5 +1,579 @@
 [
  {
+  "id": "gravur-galerisi",
+  "tarih": "2026-12-27",
+  "tur": "not",
+  "kapak": "gravur-galerisi-kapak.jpg",
+  "tr": {
+   "baslik": "Gravür Galerisi",
+   "alt_baslik": "Düşünürlerin Gravür Portreleri",
+   "metin": "Sitedeki kapaklar ve söz kartları için hazırlanan portreleri bir araya topladım, altlarına da birer söz koydum.",
+   "portreler": [
+    {
+     "gravur": "seneca",
+     "ad": "Seneca",
+     "yil": "MÖ 4 – MS 65",
+     "soz": "Kendine hükmetmek, hükümranlıkların en büyüğüdür.",
+     "yer": "Ahlak Mektupları, 113.31",
+     "ayrac": "seneca"
+    },
+    {
+     "gravur": "marcus-aurelius",
+     "ad": "Marcus Aurelius",
+     "yil": "121–180",
+     "soz": "Doğru değilse yapma, gerçek değilse söyleme.",
+     "yer": "Kendime Düşünceler, 12.17",
+     "ayrac": "marcus-aurelius"
+    },
+    {
+     "gravur": "niccolo-machiavelli",
+     "ad": "Niccolò Machiavelli",
+     "yil": "1469–1527",
+     "soz": "Aslan kendini tuzaklardan koruyamaz, tilki de kurtlardan.",
+     "yer": "Prens, 18",
+     "yayin": "machiavelli-prens-soylevler"
+    },
+    {
+     "gravur": "nicolaus-copernicus",
+     "ad": "Nikolas Kopernik",
+     "yil": "1473–1543",
+     "soz": "Her şeyin ortasında ise Güneş oturur.",
+     "yer": "Göksel Kürelerin Dönüşleri Üzerine, 1.10",
+     "yayin": "bilimsel-devrimler-politik-devrimler"
+    },
+    {
+     "gravur": "thomas-hobbes",
+     "ad": "Thomas Hobbes",
+     "yil": "1588–1679",
+     "soz": "İnsanın yaşamı yalnız, yoksul, pis, vahşi ve kısadır.",
+     "yer": "Leviathan, 13",
+     "yayin": "toplum-sozlesmesi-leviathan"
+    },
+    {
+     "gravur": "sigmund-freud",
+     "ad": "Sigmund Freud",
+     "yil": "1856–1939",
+     "soz": "Ben, kendi evinin efendisi değildir.",
+     "yer": "Psikanalizin Yolundaki Bir Güçlük, 1917",
+     "yayin": "eros-thanatos-state"
+    },
+    {
+     "gravur": "michel-foucault",
+     "ad": "Michel Foucault",
+     "yil": "1926–1984",
+     "soz": "İktidarın olduğu yerde direnme de vardır.",
+     "yer": "Cinselliğin Tarihi, 1. cilt",
+     "yayin": "foucault-kendilik-kaygisi"
+    },
+    {
+     "gravur": "axel-honneth",
+     "ad": "Axel Honneth",
+     "yil": "1949 doğumlu",
+     "soz": "Toplumsal yaşamın yeniden üretimi, karşılıklı tanınma buyruğuna tabidir.",
+     "yer": "Tanınma Uğruna Mücadele, 5. bölüm",
+     "yayin": "honneth-taninma-ugruna-mucadele"
+    }
+   ]
+  },
+  "en": {
+   "baslik": "Engraving Gallery",
+   "alt_baslik": "Engraved Portraits of Thinkers",
+   "metin": "The portraits made for covers and quotation cards on this site, gathered in one place with a line from each thinker.",
+   "portreler": [
+    {
+     "gravur": "seneca",
+     "ad": "Seneca",
+     "yil": "4 BC – AD 65",
+     "soz": "To command yourself is the greatest command of all.",
+     "yer": "Moral Letters, 113.31",
+     "ayrac": "seneca"
+    },
+    {
+     "gravur": "marcus-aurelius",
+     "ad": "Marcus Aurelius",
+     "yil": "121–180",
+     "soz": "If it is not right, do not do it. If it is not true, do not say it.",
+     "yer": "Meditations, 12.17",
+     "ayrac": "marcus-aurelius"
+    },
+    {
+     "gravur": "niccolo-machiavelli",
+     "ad": "Niccolò Machiavelli",
+     "yil": "1469–1527",
+     "soz": "The lion cannot protect itself from snares, nor the fox from wolves.",
+     "yer": "The Prince, 18",
+     "yayin": "machiavelli-prens-soylevler"
+    },
+    {
+     "gravur": "nicolaus-copernicus",
+     "ad": "Nicolaus Copernicus",
+     "yil": "1473–1543",
+     "soz": "In the middle of all sits the Sun.",
+     "yer": "On the Revolutions of the Heavenly Spheres, 1.10",
+     "yayin": "bilimsel-devrimler-politik-devrimler"
+    },
+    {
+     "gravur": "thomas-hobbes",
+     "ad": "Thomas Hobbes",
+     "yil": "1588–1679",
+     "soz": "The life of man, solitary, poor, nasty, brutish, and short.",
+     "yer": "Leviathan, 13",
+     "yayin": "toplum-sozlesmesi-leviathan"
+    },
+    {
+     "gravur": "sigmund-freud",
+     "ad": "Sigmund Freud",
+     "yil": "1856–1939",
+     "soz": "The ego is not master in its own house.",
+     "yer": "A Difficulty in the Path of Psycho-Analysis, 1917",
+     "yayin": "eros-thanatos-state"
+    },
+    {
+     "gravur": "michel-foucault",
+     "ad": "Michel Foucault",
+     "yil": "1926–1984",
+     "soz": "Where there is power, there is resistance.",
+     "yer": "The History of Sexuality, Volume 1",
+     "yayin": "foucault-kendilik-kaygisi"
+    },
+    {
+     "gravur": "axel-honneth",
+     "ad": "Axel Honneth",
+     "yil": "Born 1949",
+     "soz": "The reproduction of social life is governed by the imperative of mutual recognition.",
+     "yer": "The Struggle for Recognition, Chapter 5",
+     "yayin": "honneth-taninma-ugruna-mucadele"
+    }
+   ]
+  }
+ },
+ {
+  "id": "okumak-ve-bilmek",
+  "tarih": "2026-12-27",
+  "tur": "soz",
+  "gravur": "okumak-ve-bilmek",
+  "tr": {
+   "baslik": "Okumak ve Bilmek",
+   "sozler": [
+    [
+     "Kimi kitapların tadına bakılır, kimileri yutulur, pek azı çiğnenip sindirilir.",
+     "Francis Bacon",
+     "Denemeler, 50"
+    ],
+    [
+     "Bir kitapla bir kafa çarpışır da boş bir ses çıkarsa, ses hep kitaptan mı gelir?",
+     "Lichtenberg",
+     "Karalama Defterleri, D 399"
+    ],
+    [
+     "Düşünmeden öğrenmek boşunadır, öğrenmeden düşünmek tehlikelidir.",
+     "Konfüçyüs",
+     "Konuşmalar, 2.15"
+    ],
+    [
+     "Okumak insanı dolu, konuşmak hazırcevap, yazmak kesin kılar.",
+     "Francis Bacon",
+     "Denemeler, 50"
+    ],
+    [
+     "Kültür, çoğunun aldığı, birçoğunun aktardığı, pek azının sahip olduğu şeydir.",
+     "Karl Kraus",
+     "Pro domo et mundo"
+    ],
+    [
+     "Eskiyi yeniden gözden geçirip yeniyi kavrayan, öğretmen olabilir.",
+     "Konfüçyüs",
+     "Konuşmalar, 2.11"
+    ],
+    [
+     "Gerçeğin meşalesini kalabalıktan birinin sakalını yakmadan geçirmek neredeyse imkânsızdır.",
+     "Lichtenberg",
+     "Karalama Defterleri, G 13"
+    ]
+   ]
+  },
+  "en": {
+   "baslik": "Reading and Knowing",
+   "sozler": [
+    [
+     "Some books are to be tasted, others to be swallowed, and some few to be chewed and digested.",
+     "Francis Bacon",
+     "Essays, 50"
+    ],
+    [
+     "When a book and a head collide and there is a hollow sound, is it always the book?",
+     "Lichtenberg",
+     "Waste Books, D 399"
+    ],
+    [
+     "To learn without thinking is futile. To think without learning is dangerous.",
+     "Confucius",
+     "Analects, 2.15"
+    ],
+    [
+     "Reading maketh a full man; conference a ready man; and writing an exact man.",
+     "Francis Bacon",
+     "Essays, 50"
+    ],
+    [
+     "Culture is what most people receive, many pass on and few have.",
+     "Karl Kraus",
+     "Pro domo et mundo"
+    ],
+    [
+     "Whoever goes over the old and grasps the new can be a teacher.",
+     "Confucius",
+     "Analects, 2.11"
+    ],
+    [
+     "It is almost impossible to carry the torch of truth through a crowd without singeing somebody’s beard.",
+     "Lichtenberg",
+     "Waste Books, G 13"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "kendini-tanimak-ve-yol",
+  "tarih": "2026-12-27",
+  "tur": "soz",
+  "gravur": "kendini-tanimak-ve-yol",
+  "tr": {
+   "baslik": "Kendini Tanımak ve Yol",
+   "sozler": [
+    [
+     "Bin millik yol, ayağının altında başlar.",
+     "Laozi",
+     "Daodejing, 64"
+    ],
+    [
+     "İnsan kendini nasıl tanıyabilir? Karanlık, örtülü bir şeydir o.",
+     "Nietzsche",
+     "Eğitici Olarak Schopenhauer, 1"
+    ],
+    [
+     "Bütün yolları yürüsen de ruhun sınırlarını bulamazsın.",
+     "Herakleitos",
+     "Fragmanlar, B45"
+    ],
+    [
+     "Başkalarını tanıyan akıllıdır, kendini tanıyan aydınlanmıştır.",
+     "Laozi",
+     "Daodejing, 33"
+    ],
+    [
+     "Gizemli yol içeriye gider.",
+     "Novalis",
+     "Çiçek Tozu, 16"
+    ],
+    [
+     "Anlatılabilen yol, kalıcı yol değildir.",
+     "Laozi",
+     "Daodejing, 1"
+    ]
+   ]
+  },
+  "en": {
+   "baslik": "Self-Knowledge and the Way",
+   "sozler": [
+    [
+     "A journey of a thousand miles begins beneath your feet.",
+     "Laozi",
+     "Daodejing, 64"
+    ],
+    [
+     "How can a human being know himself? He is a dark and veiled thing.",
+     "Nietzsche",
+     "Schopenhauer as Educator, 1"
+    ],
+    [
+     "You could travel every road and still not find the limits of the soul.",
+     "Heraclitus",
+     "Fragments, B45"
+    ],
+    [
+     "Whoever knows others is clever. Whoever knows himself is enlightened.",
+     "Laozi",
+     "Daodejing, 33"
+    ],
+    [
+     "The mysterious path leads inwards.",
+     "Novalis",
+     "Pollen, 16"
+    ],
+    [
+     "The way that can be told is not the lasting way.",
+     "Laozi",
+     "Daodejing, 1"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "insanin-halleri",
+  "tarih": "2026-12-27",
+  "tur": "soz",
+  "gravur": "insanin-halleri",
+  "tr": {
+   "baslik": "İnsanın Hâlleri",
+   "sozler": [
+    [
+     "Hiç delilik etmeden yaşayan, sandığı kadar bilge değildir.",
+     "La Rochefoucauld",
+     "Özdeyişler, 209"
+    ],
+    [
+     "Aptal görünenlerin hepsi, görünmeyenlerin de yarısı aptaldır.",
+     "Baltasar Gracián",
+     "El Kehaneti, 201"
+    ],
+    [
+     "İnsanların kader dediği, çoğu zaman kendi budalalıklarıdır.",
+     "Schopenhauer",
+     "Yaşam Bilgeliği Üzerine Aforizmalar"
+    ],
+    [
+     "İkiyüzlülük, kötülüğün erdeme gösterdiği saygıdır.",
+     "La Rochefoucauld",
+     "Özdeyişler, 218"
+    ],
+    [
+     "Falcılıkla geçinilir ama gerçeği söylemekle geçinilmez.",
+     "Lichtenberg",
+     "Karalama Defterleri, J 787"
+    ],
+    [
+     "Doğru sözler güzel değildir, güzel sözler doğru değildir.",
+     "Laozi",
+     "Daodejing, 81"
+    ]
+   ]
+  },
+  "en": {
+   "baslik": "Human Foibles",
+   "sozler": [
+    [
+     "Whoever lives without folly is not as wise as he thinks.",
+     "La Rochefoucauld",
+     "Maxims, 209"
+    ],
+    [
+     "All who look like fools are fools, and so are half of those who do not.",
+     "Baltasar Gracián",
+     "The Art of Worldly Wisdom, 201"
+    ],
+    [
+     "What people call fate is mostly their own foolish pranks.",
+     "Schopenhauer",
+     "Aphorisms on the Wisdom of Life"
+    ],
+    [
+     "Hypocrisy is the homage that vice pays to virtue.",
+     "La Rochefoucauld",
+     "Maxims, 218"
+    ],
+    [
+     "You can make a living by telling fortunes, but not by telling the truth.",
+     "Lichtenberg",
+     "Waste Books, J 787"
+    ],
+    [
+     "True words are not beautiful. Beautiful words are not true.",
+     "Laozi",
+     "Daodejing, 81"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "insan-insana",
+  "tarih": "2026-12-27",
+  "tur": "soz",
+  "gravur": "insan-insana",
+  "tr": {
+   "baslik": "İnsan İnsana",
+   "sozler": [
+    [
+     "Her yerde iki kişiden biri olmaya öyle alışmıştım ki şimdi kendimi yarım sanıyorum.",
+     "Montaigne",
+     "Denemeler, 1.28"
+    ],
+    [
+     "Dostlar içten olduklarını söyler, düşmanlar içtendir.",
+     "Schopenhauer",
+     "Yaşam Bilgeliği Üzerine Aforizmalar"
+    ],
+    [
+     "Her biriniz yalnız kalın, aynı ezgiyle titreseler de udun telleri nasıl yalnızsa.",
+     "Halil Cibran",
+     "Ermiş, Evlilik Üzerine"
+    ],
+    [
+     "Başkalarının dertlerine katlanacak kadar gücümüz hep vardır.",
+     "La Rochefoucauld",
+     "Özdeyişler, 19"
+    ],
+    [
+     "Bilen, sevenle bir değildir. Seven de ondan sevinç duyanla bir değildir.",
+     "Konfüçyüs",
+     "Konuşmalar, 6.20"
+    ]
+   ]
+  },
+  "en": {
+   "baslik": "Among People",
+   "sozler": [
+    [
+     "I was so used to being one of two everywhere that I now feel I am only half.",
+     "Montaigne",
+     "Essays, 1.28"
+    ],
+    [
+     "Friends call themselves sincere. Enemies are.",
+     "Schopenhauer",
+     "Aphorisms on the Wisdom of Life"
+    ],
+    [
+     "Let each one of you be alone, even as the strings of a lute are alone though they quiver with the same music.",
+     "Kahlil Gibran",
+     "The Prophet, On Marriage"
+    ],
+    [
+     "We all have strength enough to bear the troubles of others.",
+     "La Rochefoucauld",
+     "Maxims, 19"
+    ],
+    [
+     "Those who know it are not equal to those who love it, nor those who love it to those who delight in it.",
+     "Confucius",
+     "Analects, 6.20"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "guc-ve-adalet",
+  "tarih": "2026-12-27",
+  "tur": "soz",
+  "gravur": "guc-ve-adalet",
+  "tr": {
+   "baslik": "Güç ve Adalet",
+   "sozler": [
+    [
+     "Aslan kendini tuzaklardan koruyamaz, tilki de kurtlardan.",
+     "Machiavelli",
+     "Prens, 18"
+    ],
+    [
+     "İnsanlar kendi istekleriyle sever, prensin isteğiyle korkar.",
+     "Machiavelli",
+     "Prens, 17"
+    ],
+    [
+     "İntikam bir tür yabanıl adalettir.",
+     "Francis Bacon",
+     "Denemeler, 4"
+    ],
+    [
+     "İlk haksızlık yasayı çiğner, onun intikamı ise yasayı işinden eder.",
+     "Francis Bacon",
+     "Denemeler, 4"
+    ],
+    [
+     "Birçokları hiç görülmemiş, gerçekte var olduğu bilinmemiş cumhuriyetler ve prenslikler hayal etti.",
+     "Machiavelli",
+     "Prens, 15"
+    ]
+   ]
+  },
+  "en": {
+   "baslik": "Power and Justice",
+   "sozler": [
+    [
+     "The lion cannot protect itself from snares, nor the fox from wolves.",
+     "Machiavelli",
+     "The Prince, 18"
+    ],
+    [
+     "People love at their own will and fear at the will of the prince.",
+     "Machiavelli",
+     "The Prince, 17"
+    ],
+    [
+     "Revenge is a kind of wild justice.",
+     "Francis Bacon",
+     "Essays, 4"
+    ],
+    [
+     "As for the first wrong, it doth but offend the law; but the revenge of that wrong putteth the law out of office.",
+     "Francis Bacon",
+     "Essays, 4"
+    ],
+    [
+     "Many have imagined republics and principalities that have never been seen or known to exist.",
+     "Machiavelli",
+     "The Prince, 15"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "zaman-olum-ozgurluk",
+  "tarih": "2026-12-27",
+  "tur": "soz",
+  "gravur": "zaman-olum-ozgurluk",
+  "tr": {
+   "baslik": "Zaman, Ölüm ve Özgürlük",
+   "sozler": [
+    [
+     "Zaman, balık tutmaya gittiğim bir dereden başka nedir ki.",
+     "Thoreau",
+     "Walden, 2"
+    ],
+    [
+     "Özgür insan hiçbir şeyi ölümden daha az düşünmez.",
+     "Spinoza",
+     "Etika, 4. bölüm, 67. önerme"
+    ],
+    [
+     "Ne güneşe ne ölüme gözünü dikip bakabilirsin.",
+     "La Rochefoucauld",
+     "Özdeyişler, 26"
+    ],
+    [
+     "Ölüm bizim için hiçbir şeydir, çünkü dağılan duymaz, duymayan da bizi ilgilendirmez.",
+     "Epiküros",
+     "Temel Öğretiler, 2"
+    ]
+   ]
+  },
+  "en": {
+   "baslik": "Time, Death and Freedom",
+   "sozler": [
+    [
+     "Time is but the stream I go a-fishing in.",
+     "Thoreau",
+     "Walden, 2"
+    ],
+    [
+     "A free person thinks of nothing less than of death.",
+     "Spinoza",
+     "Ethics, Part 4, Proposition 67"
+    ],
+    [
+     "Neither the sun nor death can be looked at steadily.",
+     "La Rochefoucauld",
+     "Maxims, 26"
+    ],
+    [
+     "Death is nothing to us, for what has dissolved does not feel, and what does not feel is nothing to us.",
+     "Epicurus",
+     "Principal Doctrines, 2"
+    ]
+   ]
+  }
+ },
+ {
   "id": "calisma-odalari",
   "tarih": "2026-12-27",
   "tur": "not",
@@ -1032,7 +1606,8 @@
      "Meditations, 6.44"
     ]
    ]
-  }
+  },
+  "gravur": "marcus-aurelius"
  },
  {
   "id": "seneca",
@@ -1187,7 +1762,8 @@
      "On Providence, 4.4"
     ]
    ]
-  }
+  },
+  "gravur": "seneca"
  },
  {
   "id": "algernona-cicekler",

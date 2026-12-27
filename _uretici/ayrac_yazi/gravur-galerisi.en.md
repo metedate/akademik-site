@@ -1,0 +1,1 @@
+Some of the covers and quotation cards on this site have portraits in the style of old banknote engravings. As their number grew, I wanted to see them all in one place. Under each portrait there is a line from the thinker and a link to my own work on them, or to their quotation card.

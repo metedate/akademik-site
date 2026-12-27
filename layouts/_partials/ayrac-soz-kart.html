@@ -1,6 +1,7 @@
-{{/* Söz kartı (Ayraç sayfası ve ana sayfadaki akış). Girdi: p (parça), tr (sayfa Türkçe mi). Betiği ayrac-soz-betik.html */}}
-<article class="ayrac-parca soz-kart{{ if .p.gorsel_kaynak }} soz-gorselli{{ end }}" id="{{ .p.id }}" data-tur="{{ .p.tur }}">
-  <h2 class="{{ if .p.gorsel_kaynak }}soz-ad{{ else }}sr-only{{ end }}">{{ .p.baslik }}</h2>
+{{/* Söz kartı (Ayraç sayfası ve ana sayfadaki akış). Gravürlü kartta solda portre ya da sahne, altında kişinin ya da konunun adı durur. Girdi: p (parça), tr (sayfa Türkçe mi). Betiği ayrac-soz-betik.html */}}
+<article class="ayrac-parca soz-kart{{ if .p.gorsel_kaynak }} soz-gorselli{{ else if .p.gravur }} soz-gravurlu{{ end }}" id="{{ .p.id }}" data-tur="{{ .p.tur }}">
+  {{ with .p.gravur }}{{ $g := (resources.Get (printf "ayrac/gravur/%s.webp" .)).Resize "420x webp q86" }}<figure class="soz-gravur"><img src="{{ $g.RelPermalink }}" width="{{ $g.Width }}" height="{{ $g.Height }}" alt=""><figcaption><h2>{{ $.p.baslik }}</h2></figcaption></figure>
+  {{ else }}<h2 class="{{ if $.p.gorsel_kaynak }}soz-ad{{ else }}sr-only{{ end }}">{{ $.p.baslik }}</h2>{{ end }}
   <ol>
     {{ $gk := .p.gorsel_kaynak }}{{ range .p.sozler }}{{ if gt (len .) 3 }}{{ $e := index . 3 }}{{ $g := resources.Get (printf "ayrac/%s" $e.gorsel) | fingerprint }}<li{{ $uz := strings.RuneCount (index . 0) }}{{ if gt $uz 95 }} class="soz-uzun{{ if gt $uz 150 }} soz-paragraf{{ end }}"{{ end }} style="--zemin:{{ $e.zemin | safeCSS }};--yazi-rengi:{{ $e.yazi | safeCSS }}"><figure><img src="{{ $g.RelPermalink }}" width="{{ $g.Width }}" height="{{ $g.Height }}" alt="">{{ if not $e.cizim }}<figcaption>{{ $gk }}</figcaption>{{ end }}</figure><div><blockquote>{{ index . 0 | page.RenderString }}</blockquote><p>{{ index . 1 }}, {{ index . 2 | page.RenderString }}</p>{{ with $e.ceviren }}<p class="soz-ceviren">{{ . }}</p>{{ end }}</div></li>{{ else }}<li><blockquote>{{ index . 0 | page.RenderString }}</blockquote><p>{{ index . 1 }}, {{ index . 2 | page.RenderString }}</p></li>{{ end }}
     {{ end }}
