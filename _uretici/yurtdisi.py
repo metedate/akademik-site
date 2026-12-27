@@ -73,6 +73,31 @@ The Hegel Archive was founded in Bonn in 1958 and moved to Bochum in 1968. The h
      {"tr": ("Mete Han Arıtürk raflara dönük, elindeki kitabı okurken", "Aynı odada, rafların önünde okurken. Raflarda ciltli eserler ve süreli yayınlar duruyor."),
       "en": ("Mete Han Arıtürk facing the shelves and reading a book", "Reading at the shelves in the same room. The shelves hold bound volumes and periodicals.")})],
   ]},
+ {"id": "cres-2014", "tarih": "2014-09-22", "satir": {"tr": "23rd Days of Frane Petrić, The Man-Made World Symposium, Cres, Hırvatistan", "en": "23rd Days of Frane Petrić, The Man-Made World Symposium, Cres, Croatia"},
+  "tr": {"baslik": "Cres: Frane Petrić Günleri", "alt": "Cres, Hırvatistan, 21–24 Eylül 2014",
+   "kunye": [["Etkinlik", "23rd Days of Frane Petrić, The Man-Made World Symposium"], ["Düzenleyen", "Hırvat Felsefe Topluluğu"], ["Katılım", "Bildiri Sunumu, Kurtul Gülenç ile"], ["Yer", "Cres Adası"]],
+   "metin": """Frane Petrić Günleri adını Cres’te doğan Rönesans filozofu Frane Petrić’ten alıyor. Hırvat Felsefe Topluluğunun düzenlediği toplantının 2014’teki ana teması “Man-Made World” idi.
+
+Kurtul Gülenç ile birlikte hazırladığımız bildiriyi 22 Eylül akşamı sundum. İnsanın teknoloji yoluyla özgürleşip özgürleşemeyeceğini Heidegger ve Marcuse üzerinden soruyorduk. Özetine ve videosuna [kendi sayfasından](/yayinlar/human-emancipation-technology-abstract/) ulaşılabilir."""},
+  "en": {"baslik": "Cres: The Days of Frane Petrić", "alt": "Cres, Croatia, 21–24 September 2014",
+   "kunye": [["Event", "23rd Days of Frane Petrić, The Man-Made World Symposium"], ["Organizer", "Croatian Philosophical Society"], ["Role", "Paper Presentation, with Kurtul Gülenç"], ["Venue", "Island of Cres"]],
+   "metin": """The Days of Frane Petrić are named after the Renaissance philosopher who was born on Cres. The Croatian Philosophical Society organizes the meeting, and its main theme in 2014 was “Man-Made World”.
+
+I presented the paper I had written with Kurtul Gülenç on the evening of 22 September. We asked, with Heidegger and Marcuse, whether human beings can be emancipated through technology. The abstract and the video are on [the page of the paper](/en/publications/human-emancipation-technology-abstract/)."""},
+  "kareler": [
+   [("cres-kursu", "",
+     {"tr": ("Mete Han Arıtürk taş duvarlı bir salonda kürsüde, yanında perdeye yansıtılmış slayt", "Bildiriyi sunarken, 22 Eylül 2014. Slaytta sıra Heidegger’in teknoloji çözümlemesinde. Kare, konuşmanın videosundan."),
+      "en": ("Mete Han Arıtürk at the lectern in a stone-walled hall, with a slide on the screen", "Giving the paper, 22 September 2014. The slide is on Heidegger’s analysis of technology. This is a still from the video of the talk.")}),
+    ("cres-notlar", "",
+     {"tr": ("Mete Han Arıtürk kürsüde, elinde notlarıyla dinleyicilere bakarken", "Aynı konuşmanın ilerleyen dakikaları. Akşam güneşi kürsüye vuruyor."),
+      "en": ("Mete Han Arıtürk at the lectern with notes in hand, looking at the audience", "Later in the same talk, with the evening sun on the lectern.")})],
+   [("cres-kitap", "kesme",
+     {"tr": ("23. Frane Petrić Günleri kitapçığının kapağı", "Toplantının program ve özet kitapçığı. Ortadaki portre Frane Petrić’in, çerçevesinde adının Latincesi (Franciscus Patricius) yazıyor."),
+      "en": ("Cover of the booklet for the 23rd Days of Frane Petrić", "The booklet with the programme and abstracts. The portrait is of Frane Petrić, with the Latin form of his name, Franciscus Patricius, around it.")}),
+    ("cres-program", "kesme",
+     {"tr": ("Programda Kurtul Gülenç ve Mete Han Arıtürk’ün bildirisinin yer aldığı sayfa", "Kitapçıktaki program. Bildirimiz saat 18.00’de, İngilizce oturumda."),
+      "en": ("The programme page that lists the paper by Kurtul Gülenç and Mete Han Arıtürk", "The programme in the booklet. Our paper is listed at 18:00 in the English section.")})],
+  ]},
  {"id": "leuven-2015", "tarih": "2015-05-27", "satir": {"tr": "Immunity and Modernity: Picturing Threat and Protection Konferansı, KU Leuven, Belçika", "en": "Immunity and Modernity: Picturing Threat and Protection Conference, KU Leuven, Belgium"},
   "tr": {"baslik": "KU Leuven: Immunity and Modernity Konferansı", "alt": "Leuven, Belçika, 27–29 Mayıs 2015",
    "kunye": [["Etkinlik", "Immunity and Modernity: Picturing Threat and Protection"], ["Katılım", "Misafir Araştırmacı"], ["Yer", "KU Leuven, Edebiyat Fakültesi ve Felsefe Enstitüsü"], ["Davetli Konuşmacılar", "Roberto Esposito, Bracha L. Ettinger, Johannes Türk, Arne De Boever"]],
