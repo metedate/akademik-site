@@ -10,7 +10,7 @@ Asıl tuhaf olan başka bir şey. Penisilin çoğalmakta olan bakterileri öldü
 
 Buzlu ampulün hikâyesi söze daha çok benziyor. Anlatılana göre 1920'lerde General Electric'in eski mühendisleri işe yeni girenlere bir şaka yaparmış. Onlardan ampulün içini buzlamalarını isterlermiş, çünkü asitle içeriden buzlanan cam çok kolay kırılıyormuş ve kimse bunun çözülebileceğine inanmıyormuş. Kimyager Marvin Pipkin'e de aynı iş verilmiş ama bunun şaka olduğunu söyleyen olmamış. O da oturup yapmış.
 
-Şaka kısmı, yirmi yıl kadar sonra bir gazetede anlatılanlara dayanıyor, doğru mu bilemiyoruz. Ama Pipkin'in patenti duruyor ve şakadan daha ilginç. Ampulleri fildişi bir topla vurarak deniyor. Saydam ampulün dayanıklılığı 44,8 çıkıyor, içi buzlanınca 3,2'ye düşüyor. Pipkin bu kırılgan cama bir kez daha, bu sefer daha zayıf bir asit veriyor. Camın dağılması beklenir ama otuz saniye sonra sayı 39,6'ya çıkıyor. İkinci asit, ilkinin camda açtığı çukurları yuvarlıyor ve cam yeniden sağlamlaşıyor.
+Yalnız şaka kısmı tam olarak doğrulanmış değil, yirmi yıl kadar sonra bir gazetede anlatılanlara dayanıyor. Ama Pipkin'in patenti duruyor ve şakadan daha ilginç. Ampulleri fildişi bir topla vurarak deniyor. Saydam ampulün dayanıklılığı 44,8 çıkıyor, içi buzlanınca 3,2'ye düşüyor. Pipkin bu kırılgan cama bir kez daha, bu sefer daha zayıf bir asit veriyor. Camın dağılması beklenir ama otuz saniye sonra sayı 39,6'ya çıkıyor. İkinci asit, ilkinin camda açtığı çukurları yuvarlıyor ve cam yeniden sağlamlaşıyor.
 
 ![Pipkin'in patentindeki çizim: zincire asılı bir ampul ve yanında ona vuran, çubuğa bağlı bir top](imkansiz-2-patent.png#sigdir=f7f3e8 "Pipkin'in 1928 tarihli patentinden. Ampulleri bu düzenekle deniyormuş, çubuğun ucundaki top ampule yandan vuruyor.")
 
