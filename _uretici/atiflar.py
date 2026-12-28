@@ -197,8 +197,10 @@ for lang, t in T.items():
     base = "/yayinlar/" if lang == "tr" else "/en/publications/"
     top = [(x, n) for x, n in WC if n >= 4]; rest = [n for x, n in WC if n < 4]
     wn = [f'<a href="{base}{SLUG[x]}/" title="{html.escape(W[x])}" aria-label="{html.escape(kisa(W[x]) + ": " + W[x])}">{html.escape(kisa(W[x]), quote=False)}</a>' for x, _ in top] + [t["rest"].format(len(rest))]
-    out.append('<div class="cit-pies">' + pasta(t["bylang"], *sirala(LANGS[lang], DIL), tr=lang == "tr", simgeler=[bayrak(i) for i in sorted(range(5), key=lambda i: -DIL[i])]) + pasta(t["bytype"], *sirala(TYPES[lang], TUR), tr=lang == "tr", simgeler=[simge(i, TUR_RENK[i]) for i in TUR_SIRA])
-               + pasta(t["bywork"], wn, [n for _, n in top] + [sum(rest)], tr=lang == "tr", simgeler=[eser_simge(x, PAL[n]) for n, x in enumerate([x for x, _ in top] + [None])]) + '</div>')
+    # Sıra: çalışmalar, tür, dil (Mete, 28 Aralık 2026)
+    out.append('<div class="cit-pies">' + pasta(t["bywork"], wn, [n for _, n in top] + [sum(rest)], tr=lang == "tr", simgeler=[eser_simge(x, PAL[n]) for n, x in enumerate([x for x, _ in top] + [None])])
+               + pasta(t["bytype"], *sirala(TYPES[lang], TUR), tr=lang == "tr", simgeler=[simge(i, TUR_RENK[i]) for i in TUR_SIRA])
+               + pasta(t["bylang"], *sirala(LANGS[lang], DIL), tr=lang == "tr", simgeler=[bayrak(i) for i in sorted(range(5), key=lambda i: -DIL[i])]) + '</div>')
     for y in sorted(years, reverse=True):
         out.append(f'\n## {y} ({t["n"](counts[y]).title() if lang == "en" else t["n"](counts[y]).replace("atıf", "Atıf")}) {{#y{y}}}\n')
         out.append('<ul class="cit-list">')
