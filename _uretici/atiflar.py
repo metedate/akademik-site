@@ -46,21 +46,21 @@ def simge(i, renk=None, ad=""):
     et = f' role="img" aria-label="{html.escape(ad)}" title="{html.escape(ad)}"' if ad else ' aria-hidden="true"'
     stil = f' style="--tur:{renk}"' if renk else ""
     return f'<span class="cit-tur"{stil}{et}><svg><use href="#ct{i}"/></svg></span>'
-# Dillerin bayrakları (LANGS sırasıyla; flag-icons çizimleri, MIT lisansı. Portekiz'inki küçük boy için sadeleştirildi)
+# Dillerin bayrakları (LANGS sırasıyla), öteki simgeler gibi iki tonlu çizgi: yalnız dış ve iç hatlar (Mete, 28 Aralık 2026; kendi çizimimiz)
+CERCEVE = '<rect x="2" y="4.5" width="20" height="15" rx="2"/>'
 BAYRAK = [
-    '<path fill="#e30a17" d="M0 0h640v480H0z"/><circle cx="240" cy="240" r="120" fill="#fff"/><circle cx="270" cy="240" r="96" fill="#e30a17"/><path fill="#fff" d="m334 240 108.5-35.3-67 92.4V182.9l67 92.4z"/>',  # Türkçe
-    '<path fill="#012169" d="M0 0h640v480H0z"/><path fill="#fff" d="M0 0h80l560 420v60h-80L0 60Zm560 0h80v60L80 480H0v-60Z"/><path fill="#c8102e" d="M373.3 240 640 440v40L320 240ZM320 280 53.3 480H0l320-240ZM0 0l320 240h-53.3L0 40Zm586.7 0H640L320 240v-40Z"/><path fill="#fff" d="M240 0v480h160V0zM0 160v160h640V160z"/><path fill="#c8102e" d="M272 0v480h96V0zM0 192v96h640v-96z"/>',  # İngilizce
-    '<path fill="#da291c" d="M0 0h640v480H0z"/><path fill="#046a38" d="M0 0h256v480H0z"/><circle cx="256" cy="240" r="96" fill="#ffe900"/><path fill="#fff" d="M196 176h120v72a60 60 0 0 1-120 0z"/><path fill="#da291c" d="M196 176h120v72a60 60 0 0 1-120 0zm26 24v48a34 34 0 0 0 68 0v-48z" fill-rule="evenodd"/>',  # Portekizce
-    '<path fill="#e70011" d="M0 0h640v480H0z"/><path fill="#fff" d="M0 240h640v240H0Z"/>',  # Endonezce
-    '<path fill="#fff" d="M0 0h640v480H0z"/><path fill="#0039a6" d="M0 160h640v320H0z"/><path fill="#d52b1e" d="M0 320h640v160H0z"/>',  # Rusça
+    '<g fill="currentColor" stroke="none"><path d="M12.6 8.9a4.1 4.1 0 1 0 0 6.2 3.3 3.3 0 1 1 0-6.2z"/><path d="m16.2 9.6.75 1.55 1.7.25-1.25 1.2.3 1.7-1.5-.8-1.5.8.3-1.7-1.25-1.2 1.7-.25z"/></g>',  # Türkçe
+    '<path d="M12 4.5v15M2 12h20"/><path stroke-width="1.3" d="m3 5.3 5.6 4.2M21 5.3l-5.6 4.2M3 18.7l5.6-4.2M21 18.7l-5.6-4.2"/>',  # İngilizce
+    '<path d="M9 4.5v4.3M9 15.2v4.3"/><circle cx="9" cy="12" r="3.2"/>',  # Portekizce
+    '<path d="M2 12h20"/>',  # Endonezce
+    '<path d="M2 9.5h20M2 14.5h20"/>',  # Rusça
 ]
 # "En Çok Atıf Alan Çalışmalar" simgeleri: çalışmanın filozofu (static/simge/<ad>.webp, _uretici/atif_portre.py keser) ya da konusunu anlatan çizim (Lucide)
-ESER_PORTRE = {"pla": "platon", "tek": "herbert-marcuse", "dr": "axel-honneth", "ihe": "martin-heidegger",
+ESER_PORTRE = {"pla": "platon", "tek": "herbert-marcuse", "dr": "axel-honneth", "ihe": "herbert-marcuse", "cf": "gareth-matthews",
                "yl": "niccolo-machiavelli", "hab": "jurgen-habermas", "heg": "georg-wilhelm-friedrich-hegel"}
-ESER_CIZIM = {"cf": '<path d="M10 22V7a1 1 0 0 0-1-1H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-5a1 1 0 0 0-1-1H2"/><rect x="14" y="2" width="8" height="8" rx="1"/>',
-              None: '<path d="m16 6 4 14"/><path d="M12 6v14"/><path d="M8 8v12"/><path d="M4 4v16"/>'}  # None: kalan çalışmalar
+ESER_CIZIM = {None: '<path d="m16 6 4 14"/><path d="M12 6v14"/><path d="M8 8v12"/><path d="M4 4v16"/>'}  # None: kalan çalışmalar
 def bayrak(i, renk):
-    return f'<span class="cit-tur cit-bayrak" style="--tur:{renk}" aria-hidden="true"><svg viewBox="0 0 640 480">{BAYRAK[i]}</svg></span>'
+    return f'<span class="cit-tur cit-bayrak" style="--tur:{renk}" aria-hidden="true"><svg viewBox="0 0 24 24">{CERCEVE}{BAYRAK[i]}</svg></span>'
 def eser_simge(x, renk):
     if x in ESER_CIZIM:
         return f'<span class="cit-tur" style="--tur:{renk}" aria-hidden="true"><svg viewBox="0 0 24 24">{ESER_CIZIM[x]}</svg></span>'
@@ -157,7 +157,7 @@ CSS = """<style>
 .cit-list li{position:relative;margin:0 0 1.35rem;padding-left:2.9rem;min-height:2rem;overflow-wrap:anywhere}
 .cit-simgeler{position:absolute}
 .cit-pie li .cit-tur{width:1.75rem;height:1.75rem}
-.cit-pie .cit-bayrak svg{width:1.2rem!important;height:.9rem!important;border-radius:.12rem;overflow:hidden;stroke:none;box-shadow:0 0 0 1px rgba(15,23,42,.14)}
+.cit-pie .cit-bayrak svg{width:1.25rem!important;height:1.25rem!important;stroke-width:1.7}
 .cit-pie .cit-portre{overflow:hidden;background:color-mix(in srgb,var(--tur) 42%,#fff)}
 .cit-pie .cit-portre img{display:block;width:100%;height:100%;margin:0;border-radius:0}
 .cit-list .cit-tur{--vurgu:#2563eb;position:absolute;left:0;top:.15rem;width:2rem;height:2rem;border-radius:.5rem;color:var(--vurgu);background:color-mix(in srgb,var(--vurgu) 11%,transparent)}

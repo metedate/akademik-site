@@ -12,7 +12,6 @@ YUZ = {
     "platon": (.52, .49, .74),
     "herbert-marcuse": (.51, .48, .62),
     "axel-honneth": (.54, .37, .62),
-    "martin-heidegger": (.50, .47, .62),
     "niccolo-machiavelli": (.49, .36, .56),
     "jurgen-habermas": (.48, .48, .68),
     "georg-wilhelm-friedrich-hegel": (.49, .53, .66),
