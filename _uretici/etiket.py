@@ -64,6 +64,7 @@ def yaz(site):
                 else:  # kendi sayfası olmayan söz kartı, Ayraç'taki yerine bağlanır
                     assert t == "a" and dil in kartlar[a], f"Etiket: {e['ad']['tr']}, {t} {a} sayfası yok"
                     isler[t].append(dict(ad=kartlar[a][dil]["baslik"], kart=a, gravur=kartlar[a].get("gravur")))
+            tek = sum(map(len, isler.values())) == 1  # gravürü dışında tek içerik: sayfa sitede kalır, aramaya ve site haritasına kapanır (Mete, 28 Aralık 2026)
             if e["gravur"] in portre: isler["a"].append(dict(portre=e["gravur"]))
             n = sum(map(len, isler.values())); assert n, "Etiket: boş etiket, " + e["ad"]["tr"]
             ortaklik = sorted(((len(set(e["is"]) & set(o["is"])), -i, o) for i, o in enumerate(etiketler) if o is not e), key=lambda x: x[:2], reverse=True)
@@ -76,7 +77,7 @@ def yaz(site):
             dosya(os.path.join(kok, e["slug"][dil], "index.md"), dict(title=ad, seo=dict(title=ad + (": Bütün İçerikler" if dil == "tr" else ": All Content") + " | {brand}"),
                   description=(f"{ad} etiketi: Mete Han Arıtürk'ün bu etiketi taşıyan yayınları, konuşmaları, dersleri ve yazıları." if dil == "tr"
                                else f"Tagged {ad}: publications, talks, courses and notes by Mete Han Arıtürk."),
-                  **ortak, translationKey="etiket-" + e["slug"]["tr"], tur=GRUP[e["grup"]][2 if dil == "tr" else 3], gravur=e["gravur"], sayi=n, isler=isler, yakin=yakin,
+                  **ortak, **(dict(private=True) if tek else {}), translationKey="etiket-" + e["slug"]["tr"], tur=GRUP[e["grup"]][2 if dil == "tr" else 3], gravur=e["gravur"], sayi=n, isler=isler, yakin=yakin,
                   rehber=k and dict(ad=k[dil]["title"], url=konu.SEC[dil][1] + k["ad"][dil] + "/"), sozluk=kavram))
             liste[e["grup"]].append(bag(e) | dict(sayi=n))
         # Türkçe alfabe sırası

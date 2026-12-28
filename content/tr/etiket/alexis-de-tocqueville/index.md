@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-27
+lastmod: 2026-12-28
 title: "Alexis de Tocqueville"
 seo: {"title": "Alexis de Tocqueville: Bütün İçerikler | {brand}"}
 description: "Alexis de Tocqueville etiketi: Mete Han Arıtürk'ün bu etiketi taşıyan yayınları, konuşmaları, dersleri ve yazıları."
@@ -7,6 +7,7 @@ type: "etiket"
 show_date: false
 reading_time: false
 share: false
+private: true
 translationKey: "etiket-alexis-de-tocqueville"
 tur: "Düşünür"
 gravur: "alexis-de-tocqueville"

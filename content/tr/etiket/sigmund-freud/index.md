@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-27
+lastmod: 2026-12-28
 title: "Sigmund Freud"
 seo: {"title": "Sigmund Freud: Bütün İçerikler | {brand}"}
 description: "Sigmund Freud etiketi: Mete Han Arıtürk'ün bu etiketi taşıyan yayınları, konuşmaları, dersleri ve yazıları."
@@ -7,6 +7,7 @@ type: "etiket"
 show_date: false
 reading_time: false
 share: false
+private: true
 translationKey: "etiket-sigmund-freud"
 tur: "Düşünür"
 gravur: "sigmund-freud"

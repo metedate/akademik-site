@@ -5,6 +5,7 @@ reading_time: false
 share: false
 seo: {"title": "Citations of Published Work | {brand}"}
 description: "Full list of works citing Mete Han Arıtürk's publications, arranged by year in APA 7 style."
+translationKey: atiflar
 title: "Citations"
 date: 2026-12-20
 ---
