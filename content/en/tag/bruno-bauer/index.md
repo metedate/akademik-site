@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-27
+lastmod: 2026-12-28
 title: "Bruno Bauer"
 seo: {"title": "Bruno Bauer: All Content | {brand}"}
 description: "Tagged Bruno Bauer: publications, talks, courses and notes by Mete Han Arıtürk."
@@ -7,6 +7,7 @@ type: "etiket"
 show_date: false
 reading_time: false
 share: false
+private: true
 translationKey: "etiket-bruno-bauer"
 tur: "Thinker"
 gravur: "bruno-bauer"

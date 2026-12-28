@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-27
+lastmod: 2026-12-28
 title: "Ibn Khaldun"
 seo: {"title": "Ibn Khaldun: All Content | {brand}"}
 description: "Tagged Ibn Khaldun: publications, talks, courses and notes by Mete Han Arıtürk."
@@ -7,6 +7,7 @@ type: "etiket"
 show_date: false
 reading_time: false
 share: false
+private: true
 translationKey: "etiket-ibn-haldun"
 tur: "Thinker"
 gravur: "ibn-haldun"

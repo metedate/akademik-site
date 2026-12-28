@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-27
+lastmod: 2026-12-28
 title: "Isaiah Berlin"
 seo: {"title": "Isaiah Berlin: Bütün İçerikler | {brand}"}
 description: "Isaiah Berlin etiketi: Mete Han Arıtürk'ün bu etiketi taşıyan yayınları, konuşmaları, dersleri ve yazıları."
@@ -7,6 +7,7 @@ type: "etiket"
 show_date: false
 reading_time: false
 share: false
+private: true
 translationKey: "etiket-isaiah-berlin"
 tur: "Düşünür"
 gravur: "isaiah-berlin"
