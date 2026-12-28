@@ -1,6 +1,7 @@
 # Atıflar sayfasındaki "En Çok Atıf Alan Çalışmalar" listesinin küçük portreleri. Zincire girmez, yeni portre eklenince bir kez çalıştırılır:
 #   python3 -I _uretici/atif_portre.py $PWD
 # Gravür arşivindeki (_uretici/gravur/<ad>.png) yüzü kareye keser, kâğıdı saydam yapar. Çıktı: static/simge/<ad>.webp
+# gareth-matthews.webp buradan çıkmaz: gravürü henüz yok, UMass felsefe bölümündeki fotoğrafından bir kez elde edildi. Gravürü yapılınca YUZ listesine eklenir.
 import os, sys
 from PIL import Image
 site = sys.argv[1]
