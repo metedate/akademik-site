@@ -28,7 +28,7 @@ ALAN = [
  E("alan", "etik", "ethics", "Etik", "Ethics", "etik|etik kuramlar|faydacılık|özgecilik|negatif ödev|sosyal iş birliği", y="pogge-rawls",
    e="meslek-etigi omelas yapay-zeka-etik-felsefe", d="fel709 sd207", a="algernona-cicekler", t="yumlu-2025 kiziltunc-2020 muhtaroglu-2025"),
  E("alan", "bilim-felsefesi", "philosophy-of-science", "Bilim Felsefesi", "Philosophy of Science", "bilim düşmanı|bağlamsal kurallar|bilimsel devrim|politik devrim|metodolojik anarşizm",
-   y="revisiting-kuhn", d="fel709"),
+   y="revisiting-kuhn", d="fel709", a="imkansiz"),
  E("alan", "varlik-felsefesi", "ontology", "Varlık Felsefesi", "Ontology", "politik ontoloji|yeni ontolojiler|ontolojik dönüş|spekülatif gerçekçilik|yeni materyalizm", d="fel207", t="yumlu-2025"),
  E("alan", "hermeneutik", "hermeneutics", "Hermeneutik", "Hermeneutics", "hermeneutik|gelenek", y="foucault-kendilik-kaygisi", t="yuksel-2025 sengun-2025 palanci-2024"),
  E("alan", "cocukluk-felsefesi", "philosophy-of-childhood", "Çocukluk Felsefesi", "Philosophy of Childhood",

@@ -1,5 +1,23 @@
 [
  {
+  "id": "imkansiz",
+  "tarih": "2026-12-29",
+  "tur": "not",
+  "kapak": "imkansiz-kapak.jpg",
+  "tr": {
+   "baslik": "İmkânsız Olduğunu Bilmiyordu",
+   "alt_baslik": "Keşif Hikâyelerinin Aslı Üzerine",
+   "metin": "Küflü bir kap, şaka diye verilen bir iş, yanlış anlaşılan bir şema. Bilimin en güzel hikâyelerinin ne kadarı doğru?",
+   "kapak_aciklama": "Marvin Pipkin'in 1928 tarihli patentindeki çizimden, içi buzlu ampul."
+  },
+  "en": {
+   "baslik": "He Didn't Know It Was Impossible",
+   "alt_baslik": "On the True Stories behind Famous Discoveries",
+   "metin": "A mouldy plate, a job given as a joke, a diagram read wrongly. How much of the best stories in science is true?",
+   "kapak_aciklama": "The inside-frosted bulb, from a drawing in Marvin Pipkin's patent of 1928."
+  }
+ },
+ {
   "id": "gravur-galerisi",
   "tarih": "2026-12-27",
   "tur": "not",
