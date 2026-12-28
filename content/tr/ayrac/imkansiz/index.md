@@ -1,21 +1,21 @@
 ---
 lastmod: 2026-12-28
 etiketler: [{"ad": "Bilim Felsefesi", "url": "/etiket/bilim-felsefesi/"}]
-title: "İmkânsız Olduğunu Bilmiyordu"
-seo: {"title": "İmkânsız Olduğunu Bilmiyordu: Keşif Hikâyelerinin Aslı Üzerine | {brand}"}
+title: "İmkânsız Olduğunu Bilmiyorlardı"
+seo: {"title": "İmkânsız Olduğunu Bilmiyorlardı: Ünlü Hikâyelerin Aslı Üzerine | {brand}"}
 yayin: "2026-12-29"
 type: "ayrac"
 show_date: false
 reading_time: false
 share: false
 translationKey: "ayrac-imkansiz"
-description: "Küflü bir kap, şaka diye verilen bir iş, yanlış anlaşılan bir şema. Bilimin en güzel hikâyelerinin ne kadarı doğru?"
-parca: {"id": "imkansiz", "tur": "not", "kapak": "imkansiz-kapak.jpg", "baslik": "İmkânsız Olduğunu Bilmiyordu", "alt_baslik": "Keşif Hikâyelerinin Aslı Üzerine", "metin": "Küflü bir kap, şaka diye verilen bir iş, yanlış anlaşılan bir şema. Bilimin en güzel hikâyelerinin ne kadarı doğru?", "kapak_aciklama": "Marvin Pipkin'in 1928 tarihli patentindeki çizimden, içi buzlu ampul."}
+description: "Küflü bir kap, şaka diye verilen bir iş, yanlış kurulan bir çalar saat. Bu güzel hikâyelerin ne kadarı doğru?"
+parca: {"id": "imkansiz", "tur": "not", "kapak": "imkansiz-kapak.jpg", "baslik": "İmkânsız Olduğunu Bilmiyorlardı", "alt_baslik": "Ünlü Hikâyelerin Aslı Üzerine", "metin": "Küflü bir kap, şaka diye verilen bir iş, yanlış kurulan bir çalar saat. Bu güzel hikâyelerin ne kadarı doğru?", "kapak_aciklama": "Marvin Pipkin'in 1928 tarihli patentindeki çizimden, içi buzlu ampul."}
 ---
 
 "İmkânsız olduğunu bilmiyorlardı, o yüzden yaptılar" diye bir söz vardır. Einstein'ın söylediği de yazılır ama bunu gösteren bir kaynak yok. Şimdilik bulunabilen en eski hâli 1919'da Oklahoma'da çıkan küçük bir gazetede. Orada da "zavallı budala yapılamayacağını bilmiyordu, gitti yaptı" diyor. Yani sözün kendisi bile efsane olmuş.
 
-Reddit'te bu söze uyan hikâyelerin anlatıldığı bir başlık vardı, ben de beşini not almıştım. Hepsi de çok güzel hikâyeler. Peki ne kadarı doğru?
+Reddit'te bu söze uyan hikâyelerin anlatıldığı bir başlık vardı, ben de beşini not almıştım. Yanlarına birkaç tane de sonradan ekledim. Hepsi de çok güzel hikâyeler. Peki ne kadarı doğru?
 
 En ünlüsünden başlayalım. 1928'in eylülünde Alexander Fleming tatilden laboratuvarına dönüyor ve bakteri kaplarından birinin küflendiğini görüyor. Küfün çevresindeki bakteriler eriyip gitmiş. Başkası olsa kabı çöpe atardı, Fleming ise dönüp bir daha bakıyor. Küfün açık kalan pencereden girdiği anlatılır ama o pencere pek açılmazmış. Alt katta küf üzerine çalışan bir laboratuvar varmış, oradan gelmiş olması daha akla yatkın.
 
@@ -49,7 +49,17 @@ Alfred Wegener'e gelince, ona bunun olamayacağını söyleyen çoktu. Wegener m
 
 Jeologlar da büsbütün haksız değildi. Wegener kıtaları neyin ittiğini açıklayamıyordu, yılda iki buçuk metre kaydıklarını hesaplamıştı. Bugün ölçülen hız ise iki buçuk santim kadar. Kıtaların kaydığını doğru görmüş, hızında yüz kat yanılmıştı. 1 Kasım 1930'da, ellinci yaş gününde, Grönland'ın ortasındaki istasyondan kızakla yola çıkıyor ve bir daha dönmüyor. Jeologların ona hak vermesi 1960'ları buluyor.
 
-Bir de o sözün neredeyse harfi harfine yaşandığı bir hikâye var. 1939'da Berkeley'de doktora öğrencisi George Dantzig istatistik dersine geç kalıyor. Tahtada iki soru görüyor, ödev sanıp defterine yazıyor. Birkaç gün sonra çözümleri hocası Jerzy Neyman'a götürüyor ve geciktiği için özür diliyor, sorular ona her zamankinden biraz daha zor gelmiş. Altı hafta kadar sonra bir pazar sabahı Neyman heyecanla kapısını çalıyor. O iki soru ödev değilmiş, istatistiğin çözülememiş iki ünlü problemiymiş.
+Bu söz yalnız bilim için söylenmiyor. 1983'te Sydney'den Melbourne'a uzanan 875 kilometrelik koşuya deneyimli koşucuların arasında 61 yaşında bir patates çiftçisi, Cliff Young da katılıyor. Anlatılana göre gece durup uyunduğunu bilmediği için hiç durmadan koşmuş ve kazanmış. Aslı daha da komik. İlk gece ekibinden biri çalar saati yanlış kuruyor, Young sabah oldu sanıp gecenin ikisinde yola çıkıyor. Hava neden hâlâ karanlık diye sorduğunda 30 kilometre öne geçmiş bile. Sonra da neredeyse hiç uyumadan devam ediyor ve ikinciden saatlerce önce bitiriyor. Koşuya yabancı da değildi, birkaç kez maraton koşmuştu, tarlaların arasında lastik çizmeyle koştuğu da olurdu.
+
+San Diego'da yaşayan Marjorie Rice'ın matematikle ilgisi lisede aldığı bir yıllık dersten ibaretti. 1975'te bir dergide, düzlemi hiç boşluk bırakmadan döşeyen beşgenler üzerine bir yazı okuyor. Yazıda bu beşgenlerin tam listesinin 1968'de çıkarıldığı söyleniyor. Rice ise mutfak tezgâhında gizli gizli çizmeye başlıyor, kendine göre bir işaret sistemi kuruyor ve listede olmayan dört yeni tür buluyor. Ailesi onun karalama yaptığını sanıyormuş.
+
+1951'de MIT'de Robert Fano öğrencilerine bir seçenek sunuyor, isteyen final sınavına girecek, isteyen ödev yazacak. Ödev, harfleri en az sayıda 0 ve 1 ile yazmanın yolunu bulmak. Bunu daha kimsenin çözemediğini, kendisinin de uğraştığını öğrencilere söylemiyor. David Huffman ödevi seçiyor, uğraşıp duruyor, tam vazgeçip notlarını atacakken çözümü buluyor. Hocasının yönteminden daha iyisini yapmış oluyor. Fano'nun da uğraştığını bilseydi büyük ihtimalle hiç denemeyeceğini sonradan kendisi söylüyor. Bugün ZIP dosyalarında, JPEG fotoğraflarda hâlâ onun yöntemi kullanılıyor.
+
+![ABRAKADABRA sözcüğünün Huffman ağacı. A'nın kodu 0, B 100, R 101, K 110, D 111. Sözcük 33 yerine 23 basamakla yazılıyor](imkansiz-6-huffman-tr.png#sigdir=f7f3e8 "Huffman'ın yöntemi. Çok geçen harf kısa, az geçen harf uzun kod alıyor. Ağaç en az geçen harflerden başlanıp aşağıdan yukarıya kuruluyor.")
+
+Yakın zamanda da benzeri yaşandı. Rutgers Üniversitesi'nde lisans öğrencisi olan Andrew Krapivin, bilgisayarların veriyi saklayıp bulmak için kullandığı tablolardan yeni bir tane tasarlıyor. Hocası Martín Farach-Colton önce pek inanmıyor, bir meslektaşına baktırıyor. Gelen cevap "Sen kırk yıllık bir varsayımı çürütmüşsün" oluyor. 1985'te Andrew Yao bundan daha hızlısının olamayacağını öne sürmüş, herkes de öyle kabul etmiş. Krapivin'in ise bundan haberi yokmuş. "Bunu Yao'nun varsayımını bilmeden yaptım" diyor.
+
+Sona George Dantzig'in hikâyesini bıraktım. 1939'da Berkeley'de doktora öğrencisiyken bir gün istatistik dersine geç kalıyor. Tahtada iki soru görüyor, ödev sanıp defterine yazıyor. Birkaç gün sonra çözümleri hocası Jerzy Neyman'a götürüyor ve geciktiği için özür diliyor, sorular ona her zamankinden biraz daha zor gelmiş. Altı hafta kadar sonra bir pazar sabahı Neyman heyecanla kapısını çalıyor. O iki soru ödev değilmiş, istatistiğin çözülememiş iki ünlü problemiymiş.
 
 Bu hikâye de vaazlarda anlatıla anlatıla değişmiş, ödev final sınavı olmuş, Einstein bile o soruları çözememiş. Ama aslını Dantzig'in kendisi anlatıyor. Ödev olmadıklarını bilseydi büyük ihtimalle gözü korkarmış ve o iki soruyu hiç çözemezmiş.
 
@@ -61,4 +71,10 @@ Bu hikâye de vaazlarda anlatıla anlatıla değişmiş, ödev final sınavı ol
 - **Bell:** [Michael E. Gorman, Virginia Üniversitesi](https://www2.iath.virginia.edu/albell/introduction.html), [Vikipedi (İngilizce)](https://en.wikipedia.org/wiki/Alexander_Graham_Bell) ve [ABD patenti 174.465, 1876](https://patents.google.com/patent/US174465A/en)
 - **Semmelweis:** [Irvine Loudon, Journal of the Royal Society of Medicine, 2013](https://pmc.ncbi.nlm.nih.gov/articles/PMC3807776) ve [Vikipedi (İngilizce)](https://en.wikipedia.org/wiki/Ignaz_Semmelweis)
 - **Wegener:** [Smithsonian Magazine](https://www.smithsonianmag.com/science-nature/when-continental-drift-was-considered-pseudoscience-90353214/), [NASA Earth Observatory](https://science.nasa.gov/earth/earth-observatory/alfred-wegener/), [Discover](https://www.discovermagazine.com/continental-drift-a-revolutionary-theory-that-was-once-considered-42258) ve [Vikipedi (İngilizce)](https://en.wikipedia.org/wiki/Alfred_Wegener)
+- **Young:** [ABC News, Avustralya, 2025](https://www.abc.net.au/news/2025-03-24/cliff-young-potato-farmer-who-ran-from-sydney-to-melbourne/105023078) ve [Vikipedi (İngilizce)](https://en.wikipedia.org/wiki/Cliff_Young_(athlete))
+- **Rice:** [Natalie Wolchover, Quanta Magazine, 2017](https://www.quantamagazine.org/marjorie-rices-secret-pentagons-20170711/)
+- **Huffman:** [Mathematical Association of America](https://old.maa.org/press/periodicals/convergence/discovery-of-huffman-codes) ve [Vikipedi (İngilizce)](https://en.wikipedia.org/wiki/David_A._Huffman)
+- **Krapivin:** [Quanta Magazine, 2025](https://www.quantamagazine.org/undergraduate-upends-a-40-year-old-data-science-conjecture-20250210/)
 - **Dantzig:** [College Mathematics Journal'daki söyleşisi, 1986](https://www.cs.umd.edu/~gasarch/BLOGPAPERS/Albers-InterviewGeorgeB-1986.pdf) ve [Snopes](https://www.snopes.com/college/homework/unsolvable.asp)
+
+Bu yazı [Reddit'teki bir başlıktan](https://www.reddit.com/r/AskReddit/comments/1tm99fk/what_are_the_best_examples_of_he_didnt_know_it/) çıktı. Oradaki yorumları kaynak olarak kullanmadım, hikâyelerin aslına yukarıdakilerden baktım.
