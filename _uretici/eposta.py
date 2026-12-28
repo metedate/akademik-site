@@ -4,7 +4,9 @@ ADRES = "@".join(("mariturk", "aku.edu.tr"))
 _D = os.path.dirname(os.path.abspath(__file__))
 def kutu(lang):
     svg = open(os.path.join(_D, "eposta.svg"), encoding="utf-8").read().strip()
-    ad = "AKÜ e-posta adresi" if lang == "tr" else "University e-mail address"
+    # Ekran okuyucuya adres okunmaz, nasıl alınacağı söylenir
+    ad = ("AKÜ e-posta adresi, görsel olarak yazılı. Adresi Kopyala düğmesiyle panoya alabilirsiniz" if lang == "tr"
+          else "University email address, shown as an image. Use the Copy Address button to copy it")
     return f'<span class="eposta-kutu" role="img" aria-label="{ad}">{svg}</span>'
 def kopyala(lang):
     """Adresi panoya kopyalayan düğme. Adres sayfada yazı olarak geçmez, tıklanınca sayılardan kurulur (sayı = harf kodu * 3 + sırası)."""

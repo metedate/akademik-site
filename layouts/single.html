@@ -39,7 +39,7 @@
       {{ end }}
 
       {{ if $is_pub }}<div class="pub-hero"><div class="pub-hero-txt">{{ end }}
-      <h1 class="{{ if $has_overlap_icon }}mt-12{{ else }}mt-2{{ end }} text-4xl font-bold tracking-tight text-slate-900 dark:text-slate-100" data-pagefind-meta="title{{ if $is_pub }}, yil:{{ .Date.Year }}{{ end }}" data-pagefind-body>
+      <h1 class="{{ if $has_overlap_icon }}mt-12{{ else }}mt-2{{ end }} text-4xl font-bold tracking-tight text-slate-900 dark:text-slate-100" {{ if $is_pub }}{{ with .Params.dil }}{{ if ne . site.Language.Lang }} lang="{{ . }}"{{ end }}{{ end }}{{ end }} data-pagefind-meta="title{{ if $is_pub }}, yil:{{ .Date.Year }}{{ end }}" data-pagefind-body>
         {{/* Inline icon before title if specified */}}
         {{ if $cover }}
           {{ $icon_config := .Params.cover.icon | default (dict) }}
@@ -160,7 +160,7 @@
           {{ if gt (len $g) 1 }}
           <div class="kapak-slayt">
             {{ range $n, $x := $g }}{{ $im := $x.r.Resize "360x webp q82" }}
-            <img src="{{ $im.RelPermalink }}" width="{{ $im.Width }}" height="{{ $im.Height }}" alt="{{ $x.ad }}" data-ad="{{ $x.ad }}"{{ if $n }} loading="lazy" hidden{{ else }} loading="eager"{{ end }}>{{ end }}
+            <img src="{{ $im.RelPermalink }}" width="{{ $im.Width }}" height="{{ $im.Height }}" alt="{{ $x.ad }}: {{ $.Title }}" data-ad="{{ $x.ad }}"{{ if $n }} loading="lazy" hidden{{ else }} loading="eager"{{ end }}>{{ end }}
             {{ partial "slayt-oklar.html" $.Lang }}
           </div>
           <p class="kapak-ad" aria-live="polite">{{ (index $g 0).ad }}</p>

@@ -45,7 +45,7 @@
       <article class="dergi-is{{ if not $g }} etiket-kapaksiz{{ end }}">
         {{ with $g }}{{ $k := .Fit "200x300 webp q85" }}<a class="dergi-kapak" href="{{ $x.RelPermalink }}" tabindex="-1" aria-hidden="true"><img src="{{ $k.RelPermalink }}" width="{{ $k.Width }}" height="{{ $k.Height }}" alt="" loading="lazy" decoding="async"></a>{{ end }}
         <div>{{ with $yil }}<p class="dergi-tarih">{{ . }}</p>{{ end }}
-          <h3><a href="{{ $x.RelPermalink }}">{{ $x.Title }}</a></h3>
+          <h3><a href="{{ $x.RelPermalink }}"{{ with $x.Params.dil }}{{ if ne . site.Language.Lang }} lang="{{ . }}"{{ end }}{{ end }}>{{ $x.Title }}</a></h3>
           {{ with $x.Params.en_title }}<p class="dergi-ingilizce">{{ . }}</p>{{ end }}
           {{ with $yer }}<p class="dergi-yer">{{ . }}</p>{{ end }}
           {{ with .video }}<p class="etiket-video"><a href="{{ . }}">{{ if $tr }}Konuşmanın Videosu{{ else }}Video of the Talk{{ end }}</a></p>{{ end }}

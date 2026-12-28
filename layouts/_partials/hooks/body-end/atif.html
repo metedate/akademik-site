@@ -13,7 +13,7 @@
   <p class="atif-metin"></p>
   <pre class="atif-kayit" tabindex="0" hidden></pre>
   <div class="atif-alt">
-    <button type="button" class="atif-kopyala" data-ilk="{{ if $tr }}Kopyala{{ else }}Copy{{ end }}" data-son="{{ if $tr }}Kopyalandı{{ else }}Copied{{ end }}">{{ if $tr }}Kopyala{{ else }}Copy{{ end }}</button>
+    <button type="button" class="atif-kopyala" aria-live="polite" data-ilk="{{ if $tr }}Kopyala{{ else }}Copy{{ end }}" data-son="{{ if $tr }}Kopyalandı{{ else }}Copied{{ end }}">{{ if $tr }}Kopyala{{ else }}Copy{{ end }}</button>
     <a class="atif-indir" hidden>{{ if $tr }}Dosyayı İndir{{ else }}Download File{{ end }}</a>
   </div>
 </dialog>

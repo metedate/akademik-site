@@ -18,4 +18,4 @@
   {{- $w := math.Min 1400 (math.Min $r.Width (mul $r.Height $o)) -}}
   {{- $k = $r.Fill (printf "%dx%d %s webp q85" (math.Round $w | int) (math.Round (div $w $o) | int) $yer) -}}
 {{- end -}}
-<span class="ayrac-kare{{ if $sag }} ayrac-sag{{ end }}{{ if $zemin }} ayrac-sigan{{ end }}"{{ with .Title }} tabindex="0"{{ end }} style="--o: {{ $o }}{{ with $zemin }}; --zemin: #{{ . }}{{ end }}{{ with $en }}; max-width: {{ . }}px{{ end }}"><img src="{{ $k.RelPermalink }}" width="{{ $k.Width }}" height="{{ $k.Height }}" alt="{{ .Text }}" loading="lazy">{{ with .Title }}<span class="ayrac-aciklama">{{ . }}</span>{{ end }}</span>
+<span class="ayrac-kare{{ if $sag }} ayrac-sag{{ end }}{{ if $zemin }} ayrac-sigan{{ end }}"{{ with .Title }} tabindex="0" role="group" aria-label="{{ if eq site.Language.Lang "tr" }}Notlu Fotoğraf{{ else }}Annotated Photo{{ end }}"{{ end }} style="--o: {{ $o }}{{ with $zemin }}; --zemin: #{{ . }}{{ end }}{{ with $en }}; max-width: {{ . }}px{{ end }}"><img src="{{ $k.RelPermalink }}" width="{{ $k.Width }}" height="{{ $k.Height }}" alt="{{ .Text }}" loading="lazy">{{ with .Title }}<span class="ayrac-aciklama">{{ . }}</span>{{ end }}</span>
