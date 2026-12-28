@@ -46,21 +46,20 @@ def simge(i, renk=None, ad=""):
     et = f' role="img" aria-label="{html.escape(ad)}" title="{html.escape(ad)}"' if ad else ' aria-hidden="true"'
     stil = f' style="--tur:{renk}"' if renk else ""
     return f'<span class="cit-tur"{stil}{et}><svg><use href="#ct{i}"/></svg></span>'
-# Dillerin bayrakları (LANGS sırasıyla), öteki simgeler gibi iki tonlu çizgi: yalnız dış ve iç hatlar (Mete, 28 Aralık 2026; kendi çizimimiz)
-CERCEVE = '<rect x="2" y="4.5" width="20" height="15" rx="2"/>'
+# Dillerin bayrakları (LANGS sırasıyla), kareyi kenarına kadar doldurur (Mete, 28 Aralık 2026). flag-icons çizimleri, MIT lisansı. Portekiz'inki küçük boy için sadeleştirildi
 BAYRAK = [
-    '<g fill="currentColor" stroke="none"><path d="M12.6 8.9a4.1 4.1 0 1 0 0 6.2 3.3 3.3 0 1 1 0-6.2z"/><path d="m16.2 9.6.75 1.55 1.7.25-1.25 1.2.3 1.7-1.5-.8-1.5.8.3-1.7-1.25-1.2 1.7-.25z"/></g>',  # Türkçe
-    '<path d="M12 4.5v15M2 12h20"/><path stroke-width="1.3" d="m3 5.3 5.6 4.2M21 5.3l-5.6 4.2M3 18.7l5.6-4.2M21 18.7l-5.6-4.2"/>',  # İngilizce
-    '<path d="M9 4.5v4.3M9 15.2v4.3"/><circle cx="9" cy="12" r="3.2"/>',  # Portekizce
-    '<path d="M2 12h20"/>',  # Endonezce
-    '<path d="M2 9.5h20M2 14.5h20"/>',  # Rusça
+    '<path fill="#e30a17" d="M0 0h512v512H0z"/><circle cx="212" cy="256" r="128" fill="#fff"/><circle cx="244" cy="256" r="102.4" fill="#e30a17"/><path fill="#fff" d="M312.2 256 428 218.4l-71.5 98.5V195.1l71.5 98.5z"/>',  # Türkçe
+    '<path fill="#012169" d="M0 0h512v512H0z"/><path fill="#fff" d="M0 0h72.4L512 439.6V512h-72.4L0 72.4Zm439.6 0H512v72.4L72.4 512H0v-72.4Z"/><path fill="#c8102e" d="M304.3 256 512 463.7V512L256 256ZM256 304.3 48.3 512H0l256-256ZM0 0l256 256h-48.3L0 48.3Zm463.7 0H512L256 256v-48.3Z"/><path fill="#fff" d="M170.7 0v512h170.7V0zM0 170.7v170.7h512V170.7z"/><path fill="#c8102e" d="M204.8 0v512h102.4V0zM0 204.8v102.4h512V204.8z"/>',  # İngilizce
+    '<path fill="#da291c" d="M0 0h512v512H0z"/><path fill="#046a38" d="M0 0h205v512H0z"/><circle cx="205" cy="256" r="104" fill="#ffe900"/><path fill="#fff" d="M141 188h128v76a64 64 0 0 1-128 0z"/><path fill="#da291c" fill-rule="evenodd" d="M141 188h128v76a64 64 0 0 1-128 0zm28 26v50a36 36 0 0 0 72 0v-50z"/>',  # Portekizce
+    '<path fill="#e70011" d="M0 0h512v512H0z"/><path fill="#fff" d="M0 256h512v256H0Z"/>',  # Endonezce
+    '<path fill="#fff" d="M0 0h512v512H0z"/><path fill="#0039a6" d="M0 170.7h512V512H0z"/><path fill="#d52b1e" d="M0 341.3h512V512H0z"/>',  # Rusça
 ]
 # "En Çok Atıf Alan Çalışmalar" simgeleri: çalışmanın filozofu (static/simge/<ad>.webp, _uretici/atif_portre.py keser) ya da konusunu anlatan çizim (Lucide)
 ESER_PORTRE = {"pla": "platon", "tek": "herbert-marcuse", "dr": "axel-honneth", "ihe": "herbert-marcuse", "cf": "gareth-matthews",
                "yl": "niccolo-machiavelli", "hab": "jurgen-habermas", "heg": "georg-wilhelm-friedrich-hegel"}
 ESER_CIZIM = {None: '<path d="m16 6 4 14"/><path d="M12 6v14"/><path d="M8 8v12"/><path d="M4 4v16"/>'}  # None: kalan çalışmalar
-def bayrak(i, renk):
-    return f'<span class="cit-tur cit-bayrak" style="--tur:{renk}" aria-hidden="true"><svg viewBox="0 0 24 24">{CERCEVE}{BAYRAK[i]}</svg></span>'
+def bayrak(i):
+    return f'<span class="cit-tur cit-bayrak" aria-hidden="true"><svg viewBox="0 0 512 512">{BAYRAK[i]}</svg></span>'
 def eser_simge(x, renk):
     if x in ESER_CIZIM:
         return f'<span class="cit-tur" style="--tur:{renk}" aria-hidden="true"><svg viewBox="0 0 24 24">{ESER_CIZIM[x]}</svg></span>'
@@ -157,7 +156,7 @@ CSS = """<style>
 .cit-list li{position:relative;margin:0 0 1.35rem;padding-left:2.9rem;min-height:2rem;overflow-wrap:anywhere}
 .cit-simgeler{position:absolute}
 .cit-pie li .cit-tur{width:1.75rem;height:1.75rem}
-.cit-pie .cit-bayrak svg{width:1.25rem!important;height:1.25rem!important;stroke-width:1.7}
+.cit-pie .cit-bayrak{overflow:hidden;position:relative;background:none}.cit-pie .cit-bayrak svg{width:100%!important;height:100%!important;stroke:none}.cit-pie .cit-bayrak::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 0 1px rgba(15,23,42,.16)}
 .cit-pie .cit-portre{overflow:hidden;background:color-mix(in srgb,var(--tur) 42%,#fff)}
 .cit-pie .cit-portre img{display:block;width:100%;height:100%;margin:0;border-radius:0}
 .cit-list .cit-tur{--vurgu:#2563eb;position:absolute;left:0;top:.15rem;width:2rem;height:2rem;border-radius:.5rem;color:var(--vurgu);background:color-mix(in srgb,var(--vurgu) 11%,transparent)}
@@ -198,7 +197,7 @@ for lang, t in T.items():
     base = "/yayinlar/" if lang == "tr" else "/en/publications/"
     top = [(x, n) for x, n in WC if n >= 4]; rest = [n for x, n in WC if n < 4]
     wn = [f'<a href="{base}{SLUG[x]}/" title="{html.escape(W[x])}" aria-label="{html.escape(kisa(W[x]) + ": " + W[x])}">{html.escape(kisa(W[x]), quote=False)}</a>' for x, _ in top] + [t["rest"].format(len(rest))]
-    out.append('<div class="cit-pies">' + pasta(t["bylang"], *sirala(LANGS[lang], DIL), tr=lang == "tr", simgeler=[bayrak(i, PAL[n]) for n, i in enumerate(sorted(range(5), key=lambda i: -DIL[i]))]) + pasta(t["bytype"], *sirala(TYPES[lang], TUR), tr=lang == "tr", simgeler=[simge(i, TUR_RENK[i]) for i in TUR_SIRA])
+    out.append('<div class="cit-pies">' + pasta(t["bylang"], *sirala(LANGS[lang], DIL), tr=lang == "tr", simgeler=[bayrak(i) for i in sorted(range(5), key=lambda i: -DIL[i])]) + pasta(t["bytype"], *sirala(TYPES[lang], TUR), tr=lang == "tr", simgeler=[simge(i, TUR_RENK[i]) for i in TUR_SIRA])
                + pasta(t["bywork"], wn, [n for _, n in top] + [sum(rest)], tr=lang == "tr", simgeler=[eser_simge(x, PAL[n]) for n, x in enumerate([x for x, _ in top] + [None])]) + '</div>')
     for y in sorted(years, reverse=True):
         out.append(f'\n## {y} ({t["n"](counts[y]).title() if lang == "en" else t["n"](counts[y]).replace("atıf", "Atıf")}) {{#y{y}}}\n')
