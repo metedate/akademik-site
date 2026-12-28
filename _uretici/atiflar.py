@@ -81,6 +81,7 @@ def dil(a):
     if re.search(r"Budaya konsumerisme", a, re.I): return 3
     m = re.match(r"^.*?\(\d{4}[^)]*\)\. (.*?)(?:[.?] [A-ZÇĞİÖŞÜ]|\[| \(Tez)", a)
     ti = m.group(1) if m else a
+    if re.search(r"\b(the|of)\b", ti, re.I): return 1  # İngilizce başlıkta Türkçe harfli özel ad geçebilir (Yusuf Atılgan)
     if re.search(r"[çğıöşüÇĞİÖŞÜâî]", ti) or re.search(r"\b(ve|bir|üzerine|bağlamında)\b", ti, re.I): return 0
     if re.search(r"\b(the|of|and|in|on|for|a)\b", ti, re.I): return 1
     return 0

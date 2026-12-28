@@ -1,4 +1,4 @@
-# Kaynak: Atıf Takibi > 01 Tüm Atıflar (A, B, C sütunları), 23.12.2026 itibarıyla. Satır başına bir atıf.
+# Kaynak: Atıf Takibi > 01 Tüm Atıflar (A, B, C sütunları), 28.12.2026 itibarıyla. Satır başına bir atıf.
 W = {
  "ayd": "Aydınlanma",
  "mef": "Burjuva Kültürü ve Faşist Sanatın Eleştirisi: Herbert Marcuse’de Kültürün Olumlayıcı Karakteri ve Istvan Szabo’nun Mefisto’su",
@@ -70,6 +70,7 @@ R = [
 ("2024","pla","Vatandaş, C. (2024). Modern çöküş: İnsanın modern halleri. Pınar Yayınları."),
 ("2024","pla","Ağar, Ş. (2024). Başar Başarır öykülerinde tematik kullanımlar [Yüksek lisans tezi, Hatay Mustafa Kemal Üniversitesi]. https://avesis.mku.edu.tr/yonetilen-tez/c04ada01-d0df-4c21-9f0b-141f8f1551ba/basar-basarir-oykulerinde-tematik-kullanimlar"),
 ("2024","tek","Dalkılıç, B. (2024). Eleştirel teori ve kültür endüstrisi: Dijital çağda yeniden okumak [Yüksek lisans tezi, İstanbul Üniversitesi]. SOBİAD."),
+("2024","tek","Dursun, A. S. (2024). Özal dönemi kültür politikaları: TRT üzerinden bir değerlendirme [Yüksek lisans tezi, İstanbul Medipol Üniversitesi]. https://avesis.medipol.edu.tr/advisingTheses/details/6dda3d33-9622-4c98-a7fa-a74380ace668/oai"),
 ("2024","tek","Keskin, B. (2024). Tek boyutlu insan ve iletişimde teknolojik rasyonalite (Tez No. 859938) [Yüksek lisans tezi, Yozgat Bozok Üniversitesi]. YÖK Ulusal Tez Merkezi."),
 ("2024","tek","Kılıç, M. (2024). Socio-political analysis of AI-based discrimination in the meta-surveillance universe. In M. Kılıç & S. Bozkuş Kahyaoğlu (Eds.), Algorithmic discrimination and ethical perspective of artificial intelligence (pp. 17–32). Springer. https://doi.org/10.1007/978-981-99-6327-0_2"),
 ("2024","tek","Sever, O. (2024). Bilim ve teknoloji karşıtlığında reaksiyoner tutum. Birey ve Toplum Sosyal Bilimler Dergisi, 14(2), 1–20. https://doi.org/10.20493/birtop.1575790"),
