@@ -25,10 +25,4 @@ The photograph was taken in Uşak, which is my hometown too. Gülse Birsel tells
 
 ![The same photograph, coloured later](cumhuriyet-fotografi-1-renkli.jpg#tam "A copy of the photograph that was coloured later. The man in the dark suit and tie, below the banner on the left, is Kamil Kabalak, the mayor of Uşak.")
 
-For Birsel that poor but proud town is also a family town, the one Birsel’s father came from. The full column is at the links below.
-
-## Sources
-
-- **The photograph:** Hüsnü Kazım Özler, 1933. The original is in the Uşak City History Museum.
-- **Gülse Birsel's column:** [“Uşaklı bir ailenin hikâyesi... Benim ailemin...”, Hürriyet, 23 September 2015 (in Turkish)](https://www.hurriyet.com.tr/yazarlar/gulse-birsel/usakli-bir-ailenin-hik-yesi-benim-ailemin-30143458) and [Hürriyet Daily News (in English)](https://hurriyetdailynews.com/opinion/gulse-birsel/this-is-how-turkey-won-the-republic-88961)
-- **The court case (in Turkish):** [Yeni Asır, 2010](https://www.yeniasir.com.tr/izmir/2010/01/10/cumhuriyet_fotografi_polatlinin_degil_usakin) and [Cumhuriyet](https://www.cumhuriyet.com.tr/turkiye/29-ekim-iste-cumhuriyeti-biz-boyle-kazandik-fotografinin-hikayesi-1880496)
+For Birsel that poor but proud town is also a family town, the one Birsel’s father came from.
