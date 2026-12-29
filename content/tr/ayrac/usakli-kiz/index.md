@@ -10,7 +10,7 @@ reading_time: false
 share: false
 translationKey: "ayrac-usakli-kiz"
 description: "Uşaklı bir gelin adayına seslenen bu şarkıyı kim yazdı? Ortada bir aşk hikâyesi, bir besteci adı ve Yunanca bir akraba var."
-parca: {"id": "usakli-kiz", "tur": "not", "kapak": "usakli-kiz-kapak.jpg", "baslik": "Uşaklı Kız", "alt_baslik": "Bir Şarkının Peşinde", "metin": "Uşaklı bir gelin adayına seslenen bu şarkıyı kim yazdı? Ortada bir aşk hikâyesi, bir besteci adı ve Yunanca bir akraba var.", "kapak_aciklama": "17. yüzyıldan bir Uşak halısından ayrıntı. The Metropolitan Museum of Art."}
+parca: {"id": "usakli-kiz", "tur": "not", "kapak": "usakli-kiz-kapak.jpg", "baslik": "Uşaklı Kız", "alt_baslik": "Bir Şarkının Peşinde", "metin": "Uşaklı bir gelin adayına seslenen bu şarkıyı kim yazdı? Ortada bir aşk hikâyesi, bir besteci adı ve Yunanca bir akraba var.", "kapak_aciklama": "Holbein'ın resmettiği bir Anadolu halısı. Elçiler (1533) tablosundan ayrıntı, The National Gallery, Londra."}
 ---
 
 Uşaklı Kız, gelin olmaya hazırlanan bir kıza seslenen ve Uşak'ın adını taşıyan bir şarkı. Peki bunu kim yazdı, kimin için yazdı?
@@ -26,6 +26,8 @@ Uşak'ta anlatılan hikâye şöyle. 1909'da, benim de çocukluğumu geçirdiği
 {{< video-oynat site="youtube" id="1U14KE4wHu8" baslik="Uşaklı Kız ve Mia Melahrini" oran="16/9" kapak="usakli-kiz-video.jpg" kapak_not="Kapak: 17. yüzyıldan bir Uşak halısından ayrıntı, The Metropolitan Museum of Art." >}}
 
 Çiğdem Aslan da Uşaklı Kız'ı 2013'te çıkan Mortissa albümünde söyledi.
+
+![Holbein'ın Elçiler tablosu: yeşil perde önünde duran iki adam, aralarında üzerine halı serilmiş raflarda küreler, aletler ve bir ud](usakli-kiz-2-elciler.jpg#tam "Hans Holbein, Elçiler, 1533. Kapaktaki halı üst rafın üzerinde. The National Gallery, Londra.")
 
 ## Bir Şarkı, İki Kıyı
 

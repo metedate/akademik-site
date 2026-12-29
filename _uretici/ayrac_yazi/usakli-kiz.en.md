@@ -12,6 +12,8 @@ The song also has a relative across the sea. It is called "Mia Melahrini", a dar
 
 Çiğdem Aslan also sang Uşaklı Kız on the album Mortissa, released in 2013.
 
+![Holbein's painting The Ambassadors: two men before a green curtain, and between them shelves with a carpet, globes, instruments and a lute](usakli-kiz-2-elciler.jpg#tam "Hans Holbein the Younger, The Ambassadors, 1533. The carpet on the cover lies on the upper shelf. The National Gallery, London.")
+
 ## One Song, Two Shores
 
 On one shore we call the same tune Uşaklı Kız, and on the other Mia Melahrini. It is nice to wonder who took it from whom, but perhaps it is more interesting that a song could cross to the other side so easily. It must mean that there were people over there who did not find it strange and felt that it was close to them.

@@ -10,7 +10,7 @@ reading_time: false
 share: false
 translationKey: "ayrac-usakli-kiz"
 description: "Who wrote this song to a bride-to-be from Uşak? There is a love story, a composer's name and a Greek relative."
-parca: {"id": "usakli-kiz", "tur": "not", "kapak": "usakli-kiz-kapak.jpg", "baslik": "Uşaklı Kız", "alt_baslik": "On the Trail of a Song", "metin": "Who wrote this song to a bride-to-be from Uşak? There is a love story, a composer's name and a Greek relative.", "kapak_aciklama": "Detail of a 17th-century Ushak carpet. The Metropolitan Museum of Art."}
+parca: {"id": "usakli-kiz", "tur": "not", "kapak": "usakli-kiz-kapak.jpg", "baslik": "Uşaklı Kız", "alt_baslik": "On the Trail of a Song", "metin": "Who wrote this song to a bride-to-be from Uşak? There is a love story, a composer's name and a Greek relative.", "kapak_aciklama": "An Anatolian carpet as Holbein painted it. Detail of The Ambassadors (1533), The National Gallery, London."}
 ---
 
 Uşaklı Kız means "the girl from Uşak". It is a song addressed to a girl who is about to become a bride. So who wrote it, and for whom?
@@ -26,6 +26,8 @@ The song also has a relative across the sea. It is called "Mia Melahrini", a dar
 {{< video-oynat site="youtube" id="1U14KE4wHu8" baslik="Uşaklı Kız and Mia Melahrini" oran="16/9" kapak="usakli-kiz-video.jpg" kapak_not="Cover: detail of a 17th-century Ushak carpet, The Metropolitan Museum of Art." >}}
 
 Çiğdem Aslan also sang Uşaklı Kız on the album Mortissa, released in 2013.
+
+![Holbein's painting The Ambassadors: two men before a green curtain, and between them shelves with a carpet, globes, instruments and a lute](usakli-kiz-2-elciler.jpg#tam "Hans Holbein the Younger, The Ambassadors, 1533. The carpet on the cover lies on the upper shelf. The National Gallery, London.")
 
 ## One Song, Two Shores
 

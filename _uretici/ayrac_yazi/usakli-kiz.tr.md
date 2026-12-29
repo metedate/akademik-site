@@ -12,6 +12,8 @@ Uşak'ta anlatılan hikâye şöyle. 1909'da, benim de çocukluğumu geçirdiği
 
 Çiğdem Aslan da Uşaklı Kız'ı 2013'te çıkan Mortissa albümünde söyledi.
 
+![Holbein'ın Elçiler tablosu: yeşil perde önünde duran iki adam, aralarında üzerine halı serilmiş raflarda küreler, aletler ve bir ud](usakli-kiz-2-elciler.jpg#tam "Hans Holbein, Elçiler, 1533. Kapaktaki halı üst rafın üzerinde. The National Gallery, Londra.")
+
 ## Bir Şarkı, İki Kıyı
 
 Aynı ezgiye bir kıyıda Uşaklı Kız, öbür kıyıda Mia Melahrini diyoruz. Kimin kimden aldığını merak etmek güzel ama belki daha ilginci, bir şarkının karşıya bu kadar kolay geçebilmesi. Demek ki orada onu yadırgamayan, kendine yakın bulan birileri vardı.
