@@ -2,9 +2,32 @@
 <script>
 (() => {
   if (!document.querySelector('.video-dugme')) return;
+  let x;
+  /* X'in kendi betiği yalnız ilk basışta yüklenir */
+  const xYukle = () => x || (x = new Promise((tamam, hata) => {
+    const s = document.createElement('script');
+    s.src = 'https://platform.twitter.com/widgets.js';
+    s.onload = () => window.twttr.ready(tamam);
+    s.onerror = () => { x = null; s.remove(); hata(); };
+    document.head.append(s);
+  }));
   document.addEventListener('click', (e) => {
     const d = e.target.closest('.video-dugme');
     if (!d) return;
+    if (d.dataset.xVideo) {
+      /* Yalnız video: gönderi metni görünmez */
+      if (d.disabled) return;
+      d.disabled = true;
+      const kap = document.createElement('div');
+      kap.className = 'video-xkap';
+      d.after(kap);
+      const geri = () => { kap.remove(); d.hidden = false; d.disabled = false; };
+      xYukle()
+        .then((tw) => tw.widgets.createVideo(d.dataset.xVideo, kap, { lang: d.dataset.dil, dnt: true, align: 'center' }))
+        .then((el) => { if (el) d.hidden = true; else geri(); })
+        .catch(geri);
+      return;
+    }
     const f = document.createElement('iframe');
     f.src = d.dataset.kare;
     f.title = d.dataset.baslik;
@@ -13,15 +36,6 @@
     f.style.cssText = d.style.cssText;
     d.replaceWith(f);
     f.focus();
-  });
-  /* X kendi yüksekliğini bildirir */
-  addEventListener('message', (e) => {
-    if (e.origin !== 'https://platform.twitter.com') return;
-    const h = e.data?.['twttr.embed']?.params?.[0]?.height;
-    if (!h) return;
-    document.querySelectorAll('.video-x iframe').forEach((f) => {
-      if (f.contentWindow === e.source) { f.style.aspectRatio = 'auto'; f.style.height = `${h}px`; }
-    });
   });
 })();
 </script>

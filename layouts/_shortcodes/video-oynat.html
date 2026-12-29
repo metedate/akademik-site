@@ -4,11 +4,11 @@
 {{- $x := eq (.Get "site") "x" -}}
 {{- $id := .Get "id" -}}
 {{- $ad := cond $x "X" "YouTube" -}}
-{{- $kare := cond $x (printf "https://platform.twitter.com/embed/Tweet.html?id=%s&dnt=true&lang=%s" $id .Page.Lang) (printf "https://www.youtube-nocookie.com/embed/%s?autoplay=1&rel=0" $id) -}}
+{{- $kare := printf "https://www.youtube-nocookie.com/embed/%s?autoplay=1&rel=0" $id -}}
 {{- $sayfa := cond $x (printf "https://x.com/i/status/%s" $id) (printf "https://www.youtube.com/watch?v=%s" $id) -}}
 {{- $kapak := "" }}{{ with .Get "kapak" }}{{ $r := resources.Get (printf "ayrac/%s" .) }}{{ if not $r }}{{ errorf "video-oynat: %s assets/ayrac içinde yok" . }}{{ end }}{{ $kapak = $r.Resize "1100x webp q80" }}{{ end -}}
 <figure class="video-kutu{{ if $x }} video-x{{ end }}">
-  <button type="button" class="video-dugme" data-kare="{{ $kare }}" data-baslik="{{ .Get "baslik" }}" style="{{ printf "aspect-ratio: %s" (.Get "oran" | default "16/9") | safeCSS }}">
+  <button type="button" class="video-dugme" {{ if $x }}data-x-video="{{ $id }}" data-dil="{{ .Page.Lang }}"{{ else }}data-kare="{{ $kare }}"{{ end }} data-baslik="{{ .Get "baslik" }}" style="{{ printf "aspect-ratio: %s" (.Get "oran" | default "16/9") | safeCSS }}">
     {{ with $kapak }}<img class="video-kapak" src="{{ .RelPermalink }}" width="{{ .Width }}" height="{{ .Height }}" alt="" loading="lazy">{{ end }}
     <span class="video-uc" aria-hidden="true"></span>
     <span class="video-baslik">{{ .Get "baslik" }}</span>

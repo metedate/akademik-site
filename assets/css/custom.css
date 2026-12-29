@@ -1119,6 +1119,8 @@ main.ayrac { max-width: 67rem; margin: 0 auto; padding: 2.5rem 1.5rem 3rem; }
 .video-kutu :is(.video-dugme, iframe) { display: block; width: 100%; border: 0; border-radius: .5rem; }
 .video-kutu .video-dugme { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .7rem; padding: 1rem; background: #1e2a4a; color: #fff; cursor: pointer; text-align: center; }
 .video-kutu .video-dugme { position: relative; overflow: hidden; }
+.video-kutu .video-dugme[hidden] { display: none; }
+.video-xkap > * { margin: 0 auto !important; }
 .video-dugme > span { position: relative; z-index: 1; }
 .video-kutu .video-kapak { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; object-fit: cover; filter: brightness(.5); }
 .video-kapak-not { display: block; margin-top: .25rem; font-size: .8rem; opacity: .75; }
