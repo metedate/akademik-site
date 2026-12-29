@@ -1,6 +1,6 @@
 ![George Orwell, black-and-white portrait](yazi-dersleri-1-orwell.jpg#sag "George Orwell in 1943, in a photograph from a National Union of Journalists accreditation.")
 
-Everyone who writes meets this question at some point. Does this sentence really say what I mean? The English writer George Orwell and the German philosopher Theodor W. Adorno both give very good advice on it.
+Everyone who writes meets this question at some point. Does this sentence really say what I mean? The English writer George Orwell and the [German philosopher Theodor W. Adorno](/en/bookmark/frankfurt-okulu/) both give very good advice on it.
 
 Orwell's is in his essay "Politics and the English Language", which came out in the magazine *Horizon* in 1946. A careful writer, he says, asks at least four questions in every sentence.
 

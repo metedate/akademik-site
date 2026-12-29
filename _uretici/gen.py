@@ -121,6 +121,8 @@ EK = {"klu-ansiklopedi-maddeleri": [
   ("Ansiklopedi Sitesi", "Encyclopedia Website", "https://www.klufelsefe.com/", "hero/globe-alt")]}
 # Her maddesinin ayrı DOI'si olan kayıt
 MADDE_DOI = {"klu-ansiklopedi-maddeleri": [("Aydınlanma", "10.5281/zenodo.25460905"), ("Berlin, Isaiah", "10.5281/zenodo.25460907"), ("Frankfurt Okulu", "10.5281/zenodo.25460909")]}
+# Maddelerin sitede okunan hali (Ayraç yazıları)
+SITEDE = {"klu-ansiklopedi-maddeleri": [("Aydınlanma", "Enlightenment", "aydinlanma"), ("Isaiah Berlin", "Isaiah Berlin", "isaiah-berlin"), ("Frankfurt Okulu", "The Frankfurt School", "frankfurt-okulu")]}
 CEVIRMEN = {"neden-dusunmeliyiz": ["N. P. Boyacı", "Kurtul Gülenç", "Mete Han Arıtürk"], "iklim-krizindeki-etik-guclukler": ["Mete Han Arıtürk"]}
 def ld(p, lang, d):
     """schema.org kaydı: makale ScholarlyArticle, bölüm Chapter, kitap Book, tez Thesis, dergi görevi Periodical."""
@@ -227,6 +229,9 @@ def pub_page(p, lang):
         if p["slug"] in MADDE_DOI:
             isbn += "".join(f"  \n**DOI ({ad}):** [{m}](https://doi.org/{m})" for ad, m in MADDE_DOI[p["slug"]])
         body.insert(0, isbn)
+    if p["slug"] in SITEDE:
+        body.insert(1, ("**Sitede Okuyun:** " if lang == "tr" else "**Read on This Site:** ") + ", ".join(
+            f"[{tr if lang == 'tr' else en}]({'/ayrac/' if lang == 'tr' else '/en/bookmark/'}{i}/)" for tr, en, i in SITEDE[p["slug"]]))
     if os.path.exists(pdf):
         body.append(f"[{'PDF Olarak İndir' if lang == 'tr' else 'Download PDF'}]({pdf_url(p)})")
     if p.get("ozet"):

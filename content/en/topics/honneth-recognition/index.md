@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-27
+lastmod: 2026-12-29
 etiketler: [{"ad": "Axel Honneth", "url": "/en/tag/axel-honneth/"}, {"ad": "Critical Theory and the Frankfurt School", "url": "/en/tag/critical-theory/"}, {"ad": "Recognition", "url": "/en/tag/recognition/"}]
 title: "Axel Honneth and Recognition"
 description: "A short introduction to Axel Honneth's theory of recognition, with publications, talks and the doctoral dissertation of Mete Han Arıtürk."
@@ -13,7 +13,7 @@ tanitim: "Why do people want to be recognized, and what happens when they are no
 pdf: {"ad": "Dissertation in Turkish (PDF)", "url": "/yayinlar/doktora-tezi-honneth/doktora-tezi-honneth.pdf"}
 sayi: {"yayin": 6, "konusma": 5}
 giris_baslik: "The Theory of Recognition in Brief"
-giris: ["Axel Honneth is a leading figure of the third generation of the Frankfurt School. He takes the idea of recognition from Hegel's Jena writings and turns to George Herbert Mead's social psychology to free it from metaphysics.", "According to Honneth, people can have a sound relation to themselves only when others recognize them. Social conflicts have their basis in the violation of this expectation. When many people share the experience of disregard, it can turn into a struggle for recognition."]
+giris: ["Axel Honneth is a leading figure of the third generation of the [Frankfurt School](/en/bookmark/frankfurt-okulu/). He takes the idea of recognition from Hegel's Jena writings and turns to George Herbert Mead's social psychology to free it from metaphysics.", "According to Honneth, people can have a sound relation to themselves only when others recognize them. Social conflicts have their basis in the violation of this expectation. When many people share the experience of disregard, it can turn into a struggle for recognition."]
 bicimler: [{"ad": "Love", "var": "Self-confidence", "yok": "Physical abuse"}, {"ad": "Rights", "var": "Self-respect", "yok": "Denial of rights and exclusion"}, {"ad": "Solidarity", "var": "Self-esteem", "yok": "Humiliation"}]
 ilgili: []
 konular: [{"ad": "Machiavelli and Political Philosophy", "url": "/en/topics/machiavelli-political-philosophy/"}, {"ad": "Philosophy of Technology and AI Ethics", "url": "/en/topics/technology-ai-ethics/"}, {"ad": "Philosophy of Childhood and P4C", "url": "/en/topics/philosophy-of-childhood-p4c/"}]

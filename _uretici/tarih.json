@@ -28,7 +28,7 @@
 "2026-12-27"
 ],
 "en/bookmark/_index.md": [
-"c36622e9be0efc5a",
+"3b6d3570dd1fc196",
 "2026-12-29"
 ],
 "en/bookmark/algernona-cicekler/index.md": [
@@ -38,6 +38,10 @@
 "en/bookmark/aristoteles-okulu/index.md": [
 "cdbda675d062fcce",
 "2026-12-27"
+],
+"en/bookmark/aydinlanma/index.md": [
+"e14903e7c055bd89",
+"2026-12-29"
 ],
 "en/bookmark/baslangic-kitaplari/index.md": [
 "c94014893eef6522",
@@ -56,12 +60,16 @@
 "2026-12-29"
 ],
 "en/bookmark/disco-elysium/index.md": [
-"db7785a4816d11b3",
-"2026-12-27"
+"6a801f2d05cde1eb",
+"2026-12-29"
 ],
 "en/bookmark/felsefe-mimleri/index.md": [
 "fa51389727e4b2e5",
 "2026-12-27"
+],
+"en/bookmark/frankfurt-okulu/index.md": [
+"bb74f7120bcaa7f0",
+"2026-12-29"
 ],
 "en/bookmark/ghost-in-the-shell/index.md": [
 "bf5113c321bc062e",
@@ -79,6 +87,10 @@
 "551eb226ef4785f5",
 "2026-12-28"
 ],
+"en/bookmark/isaiah-berlin/index.md": [
+"525eac8d7e3b1f8d",
+"2026-12-29"
+],
 "en/bookmark/maus/index.md": [
 "47821e92faaf86e8",
 "2026-12-26"
@@ -92,7 +104,7 @@
 "2026-12-26"
 ],
 "en/bookmark/yazi-dersleri/index.md": [
-"3b04bd72e7e02a19",
+"c8087109c3e8c56e",
 "2026-12-29"
 ],
 "en/citations/index.md": [
@@ -220,7 +232,7 @@
 "2026-12-27"
 ],
 "en/glossary/index.md": [
-"0a2ba81ec11eb7be",
+"27965d8c3b84947f",
 "2026-12-29"
 ],
 "en/openarchive/_index.md": [
@@ -620,8 +632,8 @@
 "2026-12-27"
 ],
 "en/publications/klu-ansiklopedi-maddeleri/index.md": [
-"11c7323268e2c0c8",
-"2026-12-27"
+"24afbb2e661e3a2b",
+"2026-12-29"
 ],
 "en/publications/lisans-tezi-devlet-toplum/index.md": [
 "f324c361645cb236",
@@ -720,8 +732,8 @@
 "2026-12-27"
 ],
 "en/tag/_index.md": [
-"66c28215d491153f",
-"2026-12-28"
+"784c052f6f102565",
+"2026-12-29"
 ],
 "en/tag/ai-ethics/index.md": [
 "3a9b0c9636c36823",
@@ -740,8 +752,8 @@
 "2026-12-27"
 ],
 "en/tag/axel-honneth/index.md": [
-"818909fcd0d2bbad",
-"2026-12-27"
+"ce45e412218937a5",
+"2026-12-29"
 ],
 "en/tag/brian-fay/index.md": [
 "7b4bba28bf119bea",
@@ -764,8 +776,8 @@
 "2026-12-28"
 ],
 "en/tag/critical-theory/index.md": [
-"e269a35e2f777a88",
-"2026-12-27"
+"130e4b32bc80ff13",
+"2026-12-29"
 ],
 "en/tag/critique-of-civilization/index.md": [
 "86fb4f6c130e42cf",
@@ -788,8 +800,8 @@
 "2026-12-27"
 ],
 "en/tag/enlightenment/index.md": [
-"418b61562d2c80b3",
-"2026-12-27"
+"33f30bba1387dff2",
+"2026-12-29"
 ],
 "en/tag/environmental-philosophy/index.md": [
 "4dadb5d34e0866f7",
@@ -808,8 +820,8 @@
 "2026-12-27"
 ],
 "en/tag/freedom/index.md": [
-"164418ce5ccb1d92",
-"2026-12-27"
+"2be0b6ea69e8bfcb",
+"2026-12-29"
 ],
 "en/tag/friedrich-nietzsche/index.md": [
 "afb9153d80689f9e",
@@ -836,8 +848,8 @@
 "2026-12-29"
 ],
 "en/tag/herbert-marcuse/index.md": [
-"6381c6db1fa84b9f",
-"2026-12-27"
+"514d4336d49035a6",
+"2026-12-29"
 ],
 "en/tag/hermeneutics/index.md": [
 "3dcc51c3e1f365bd",
@@ -856,36 +868,36 @@
 "2026-12-27"
 ],
 "en/tag/immanuel-kant/index.md": [
-"ffc74e08c3d328b8",
-"2026-12-27"
+"779d5795868ba127",
+"2026-12-29"
 ],
 "en/tag/intersubjectivity/index.md": [
 "d1e2121b6e669e2a",
 "2026-12-27"
 ],
 "en/tag/isaiah-berlin/index.md": [
-"0a04bba827dc2112",
-"2026-12-28"
+"e07198e150f9378d",
+"2026-12-29"
 ],
 "en/tag/jean-jacques-rousseau/index.md": [
-"1a78dec5ec62bc54",
-"2026-12-27"
+"01cb5228e442305d",
+"2026-12-29"
 ],
 "en/tag/jeremy-bentham/index.md": [
 "389738b16b25950f",
 "2026-12-28"
 ],
 "en/tag/john-locke/index.md": [
-"6ace2b35e03847ea",
-"2026-12-27"
+"792ea798d99c8f9d",
+"2026-12-29"
 ],
 "en/tag/john-rawls/index.md": [
 "384298cbe82c4df8",
 "2026-12-27"
 ],
 "en/tag/jurgen-habermas/index.md": [
-"689f9cd18b1f280e",
-"2026-12-27"
+"20e9a05b45ece2c1",
+"2026-12-29"
 ],
 "en/tag/justice/index.md": [
 "819be5d91700d70e",
@@ -916,8 +928,8 @@
 "2026-12-27"
 ],
 "en/tag/max-horkheimer/index.md": [
-"d3f6e7258ac4f5f7",
-"2026-12-27"
+"86afcab57c16a38d",
+"2026-12-29"
 ],
 "en/tag/michel-foucault/index.md": [
 "bfe24388b98c800d",
@@ -980,8 +992,8 @@
 "2026-12-27"
 ],
 "en/tag/pluralism/index.md": [
-"6b6178d87852365b",
-"2026-12-27"
+"ec0f198d258898a7",
+"2026-12-29"
 ],
 "en/tag/reason-of-state-and-machiavellism/index.md": [
 "70706e1a365ca882",
@@ -1028,8 +1040,8 @@
 "2026-12-27"
 ],
 "en/tag/theodor-w-adorno/index.md": [
-"3aa86aeb6d516806",
-"2026-12-27"
+"6be654242cc020a9",
+"2026-12-29"
 ],
 "en/tag/thomas-hobbes/index.md": [
 "f22ce215319d49db",
@@ -1056,8 +1068,8 @@
 "2026-12-27"
 ],
 "en/topics/honneth-recognition/index.md": [
-"a7430be06968c557",
-"2026-12-27"
+"eca77612da3d2187",
+"2026-12-29"
 ],
 "en/topics/machiavelli-political-philosophy/index.md": [
 "34abddf61522df26",
@@ -1396,7 +1408,7 @@
 "2026-12-28"
 ],
 "tr/ayrac/_index.md": [
-"54faa814d3844216",
+"fa4069a2eef12dec",
 "2026-12-29"
 ],
 "tr/ayrac/algernona-cicekler/index.md": [
@@ -1406,6 +1418,10 @@
 "tr/ayrac/aristoteles-okulu/index.md": [
 "88519d2116cac37a",
 "2026-12-27"
+],
+"tr/ayrac/aydinlanma/index.md": [
+"b6f9e33aa72b5664",
+"2026-12-29"
 ],
 "tr/ayrac/baslangic-kitaplari/index.md": [
 "e76528a0e831b1d7",
@@ -1424,12 +1440,16 @@
 "2026-12-29"
 ],
 "tr/ayrac/disco-elysium/index.md": [
-"34a9a790942d7272",
-"2026-12-27"
+"2d70aa9014d89459",
+"2026-12-29"
 ],
 "tr/ayrac/felsefe-mimleri/index.md": [
 "fb3e269f00e3f07f",
 "2026-12-27"
+],
+"tr/ayrac/frankfurt-okulu/index.md": [
+"566643541b30b802",
+"2026-12-29"
 ],
 "tr/ayrac/ghost-in-the-shell/index.md": [
 "ec20e8e5ac0b1c73",
@@ -1447,6 +1467,10 @@
 "76251237f32e92df",
 "2026-12-28"
 ],
+"tr/ayrac/isaiah-berlin/index.md": [
+"60e9a9bcb6e01180",
+"2026-12-29"
+],
 "tr/ayrac/maus/index.md": [
 "eb7237c7c5acb2ed",
 "2026-12-26"
@@ -1460,7 +1484,7 @@
 "2026-12-26"
 ],
 "tr/ayrac/yazi-dersleri/index.md": [
-"aa3b68008c1b8a29",
+"0a30f23a51cb4f5a",
 "2026-12-29"
 ],
 "tr/ders/fel207/index.md": [
@@ -1496,8 +1520,8 @@
 "2026-12-27"
 ],
 "tr/etiket/_index.md": [
-"a9c81c5ad667dfd9",
-"2026-12-28"
+"20253c2bd73b4ec2",
+"2026-12-29"
 ],
 "tr/etiket/adalet/index.md": [
 "ec87fa1b50ea22f9",
@@ -1512,12 +1536,12 @@
 "2026-12-27"
 ],
 "tr/etiket/axel-honneth/index.md": [
-"b8a1ff7d4229e710",
-"2026-12-27"
+"55418da92dadb982",
+"2026-12-29"
 ],
 "tr/etiket/aydinlanma/index.md": [
-"b97ca57c889efb3f",
-"2026-12-27"
+"c51bb639158f4122",
+"2026-12-29"
 ],
 "tr/etiket/bilim-felsefesi/index.md": [
 "d68d38c7ce3736e5",
@@ -1544,8 +1568,8 @@
 "2026-12-27"
 ],
 "tr/etiket/cogulculuk/index.md": [
-"35b86806429372a2",
-"2026-12-27"
+"50217cf6eb0d340b",
+"2026-12-29"
 ],
 "tr/etiket/cokkulturluluk/index.md": [
 "cfb0e2df849ed498",
@@ -1576,8 +1600,8 @@
 "2026-12-27"
 ],
 "tr/etiket/elestirel-teori/index.md": [
-"444d85fca44d73f2",
-"2026-12-27"
+"5b04990f1f96a30a",
+"2026-12-29"
 ],
 "tr/etiket/etik/index.md": [
 "63f880ec705e08ab",
@@ -1616,8 +1640,8 @@
 "2026-12-29"
 ],
 "tr/etiket/herbert-marcuse/index.md": [
-"01bbee82ec25838b",
-"2026-12-27"
+"5fa6a1b186b0f6ac",
+"2026-12-29"
 ],
 "tr/etiket/hermeneutik/index.md": [
 "c059abe5c9da25db",
@@ -1636,36 +1660,36 @@
 "2026-12-27"
 ],
 "tr/etiket/immanuel-kant/index.md": [
-"ad9d1a347199ed68",
-"2026-12-27"
+"407d26fe5e3e39f4",
+"2026-12-29"
 ],
 "tr/etiket/insan-haklari/index.md": [
 "207d96d93fbfa420",
 "2026-12-27"
 ],
 "tr/etiket/isaiah-berlin/index.md": [
-"fef935e9c3618281",
-"2026-12-28"
+"ac6d221f33a84c36",
+"2026-12-29"
 ],
 "tr/etiket/jean-jacques-rousseau/index.md": [
-"820dbe4b3e0bcf31",
-"2026-12-27"
+"8562b15cb3492fec",
+"2026-12-29"
 ],
 "tr/etiket/jeremy-bentham/index.md": [
 "8bf3144e46376487",
 "2026-12-28"
 ],
 "tr/etiket/john-locke/index.md": [
-"6f3a82e384816d8a",
-"2026-12-27"
+"89c1013ea4b2aa78",
+"2026-12-29"
 ],
 "tr/etiket/john-rawls/index.md": [
 "e49aee7e63570a05",
 "2026-12-27"
 ],
 "tr/etiket/jurgen-habermas/index.md": [
-"7b6cf9b4c192bbfd",
-"2026-12-27"
+"60d3eb9a827e89d3",
+"2026-12-29"
 ],
 "tr/etiket/kapitalizm/index.md": [
 "8927e517d91e1345",
@@ -1700,8 +1724,8 @@
 "2026-12-27"
 ],
 "tr/etiket/max-horkheimer/index.md": [
-"aad7d1aac42a7386",
-"2026-12-27"
+"fb25641049db3916",
+"2026-12-29"
 ],
 "tr/etiket/michel-foucault/index.md": [
 "e2b7edb454829606",
@@ -1728,8 +1752,8 @@
 "2026-12-27"
 ],
 "tr/etiket/ozgurluk/index.md": [
-"d820e51837bce7e2",
-"2026-12-27"
+"7548fba87ecec8de",
+"2026-12-29"
 ],
 "tr/etiket/oznelerarasilik/index.md": [
 "be24fb6f57fc69b9",
@@ -1780,8 +1804,8 @@
 "2026-12-27"
 ],
 "tr/etiket/theodor-w-adorno/index.md": [
-"feea021ca68b6a2c",
-"2026-12-27"
+"958451a452322492",
+"2026-12-29"
 ],
 "tr/etiket/thomas-hobbes/index.md": [
 "9ebe767e005f5dae",
@@ -1920,8 +1944,8 @@
 "2026-12-27"
 ],
 "tr/konular/honneth-taninma/index.md": [
-"fc655db5f7752333",
-"2026-12-27"
+"e17991daaf89f3d9",
+"2026-12-29"
 ],
 "tr/konular/machiavelli-siyaset-felsefesi/index.md": [
 "ef3bbeb3146a8903",
@@ -1940,7 +1964,7 @@
 "2026-12-27"
 ],
 "tr/sozluk/index.md": [
-"e9653d2d0163285f",
+"0f503d851d8e6de5",
 "2026-12-29"
 ],
 "tr/testler/_index.md": [
@@ -2084,8 +2108,8 @@
 "2026-12-27"
 ],
 "tr/yayinlar/klu-ansiklopedi-maddeleri/index.md": [
-"23630b40307daa6c",
-"2026-12-27"
+"9e76942e5b0bc5c3",
+"2026-12-29"
 ],
 "tr/yayinlar/lisans-tezi-devlet-toplum/index.md": [
 "e6570fb00fbe0712",

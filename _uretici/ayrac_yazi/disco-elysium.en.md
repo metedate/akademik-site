@@ -6,7 +6,7 @@ It is the story of a detective who wakes up hungover with no memory, but it isn'
 
 ![The detective and Kim standing side by side in a snowy square](disco-elysium-2-karli-meydan.jpg "The detective and his partner Kim in the snowy square.")
 
-It was the first time in my life I had seen a game talk about critical theory. Because it is set in an invented world, what you meet is not the Frankfurt School but the Gottwald School, which looks a lot like it. A communist student you can meet later in the game explains that, for this school, intellectuals cannot bring about a revolution and can only criticise capitalism from within. He calls it "the most depressing school of communism". And the game manages all this without ever wearing you out.
+It was the first time in my life I had seen a game talk about critical theory. Because it is set in an invented world, what you meet is not [the Frankfurt School](/en/bookmark/frankfurt-okulu/) but the Gottwald School, which looks a lot like it. A communist student you can meet later in the game explains that, for this school, intellectuals cannot bring about a revolution and can only criticise capitalism from within. He calls it "the most depressing school of communism". And the game manages all this without ever wearing you out.
 
 ![An equestrian statue rearing up against orange clouds](disco-elysium-3-atli-heykel.jpg "The world of the game is painted like an oil painting.")
 

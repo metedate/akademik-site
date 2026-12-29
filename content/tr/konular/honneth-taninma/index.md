@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-27
+lastmod: 2026-12-29
 etiketler: [{"ad": "Axel Honneth", "url": "/etiket/axel-honneth/"}, {"ad": "Eleştirel Teori ve Frankfurt Okulu", "url": "/etiket/elestirel-teori/"}, {"ad": "Tanınma", "url": "/etiket/taninma/"}]
 title: "Axel Honneth ve Tanınma"
 description: "Axel Honneth'in tanınma kuramına kısa bir giriş, Mete Han Arıtürk'ün bu konudaki yayınları, konuşmaları ve doktora tezi."
@@ -13,7 +13,7 @@ tanitim: "İnsan neden sayılmak ister, sayılmadığında ne olur? Bu sayfada H
 pdf: {"ad": "Doktora Tezi (PDF)", "url": "/yayinlar/doktora-tezi-honneth/doktora-tezi-honneth.pdf"}
 sayi: {"yayin": 6, "konusma": 5}
 giris_baslik: "Kısaca Tanınma Kuramı"
-giris: ["Axel Honneth, Frankfurt Okulu'nun üçüncü kuşağının önde gelen ismidir. Tanınma düşüncesini Hegel'in Jena dönemi yazılarından alır ve metafizikten arındırmak için George Herbert Mead'in sosyal psikolojisine başvurur.", "Ona göre insan kendisiyle sağlıklı bir ilişkiyi ancak başkaları onu tanıdığında kurabilir. Toplumsal çatışmaların temelinde de bu beklentinin kırılması yatar. Sayılmama deneyimi ortaklaştığında bir tanınma mücadelesine dönüşebilir."]
+giris: ["Axel Honneth, [Frankfurt Okulu](/ayrac/frankfurt-okulu/)'nun üçüncü kuşağının önde gelen ismidir. Tanınma düşüncesini Hegel'in Jena dönemi yazılarından alır ve metafizikten arındırmak için George Herbert Mead'in sosyal psikolojisine başvurur.", "Ona göre insan kendisiyle sağlıklı bir ilişkiyi ancak başkaları onu tanıdığında kurabilir. Toplumsal çatışmaların temelinde de bu beklentinin kırılması yatar. Sayılmama deneyimi ortaklaştığında bir tanınma mücadelesine dönüşebilir."]
 bicimler: [{"ad": "Sevgi", "var": "Öz-güven", "yok": "Şiddet ve taciz"}, {"ad": "Haklar", "var": "Öz-saygı", "yok": "Haklardan yoksun bırakılma ve dışlanma"}, {"ad": "Dayanışma", "var": "Öz-değer", "yok": "Aşağılanma"}]
 ilgili: []
 konular: [{"ad": "Machiavelli ve Siyaset Felsefesi", "url": "/konular/machiavelli-siyaset-felsefesi/"}, {"ad": "Teknoloji Felsefesi ve Yapay Zekâ Etiği", "url": "/konular/teknoloji-yapay-zeka/"}, {"ad": "Çocukluk Felsefesi ve P4C", "url": "/konular/cocukluk-felsefesi-p4c/"}]
