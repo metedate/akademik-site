@@ -12,7 +12,7 @@ The song also has a relative across the sea. It is called "Mia Melahrini", a dar
 
 Çiğdem Aslan also sang Uşaklı Kız on the album Mortissa, released in 2013.
 
-![Holbein's painting The Ambassadors: two men before a green curtain, and between them shelves with a carpet, globes, instruments and a lute](usakli-kiz-2-elciler.jpg#tam "Hans Holbein the Younger, The Ambassadors, 1533. The carpet on the cover lies on the upper shelf. The National Gallery, London.")
+![A large room with a woman seated with a baby in her arms, visitors, and on the right a table covered with a red carpet](usakli-kiz-2-metsu.jpg#tam "Gabriël Metsu, The Visit to the Nursery, 1661. The carpet on the cover lies on the table to the right. The Metropolitan Museum of Art, New York.")
 
 ## One Song, Two Shores
 
@@ -34,6 +34,7 @@ So, as two nations that have shared the land where philosophy was born, I hope w
 
 ## Sources
 
+- **The carpet on the cover:** [The Met, Islamic Carpets in European Paintings](https://www.metmuseum.org/essays/islamic-carpets-in-european-paintings)
 - **The story told in Uşak (in Turkish):** [Uşak Yerel Tarih TV](http://usakyereltarih.web.tv/video/usakli-kizrum-gencin-turk-kiza-askizembetikorumcaturkce__5bju4vuqlmc)
 - **Nebiloğlu (in Turkish):** [TDV Encyclopaedia of Islam](https://islamansiklopedisi.org.tr/nebiloglu-ismail-hakki) and [a biography at Musiki Klavuzu](https://musikiklavuzu.net/?%2Fblog%2Fbestekarlar%2Fismail-hakki-nebioglu-1893-1965=)
 - **The Greek song:** [GreekLyrics](https://www.greeklyrics.gr/songs/lidia-giota-mia-melaxrini) and [Joe Graziosi's comparison video](https://www.youtube.com/watch?v=1U14KE4wHu8)

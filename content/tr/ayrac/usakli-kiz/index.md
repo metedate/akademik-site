@@ -10,7 +10,7 @@ reading_time: false
 share: false
 translationKey: "ayrac-usakli-kiz"
 description: "Uşaklı bir gelin adayına seslenen bu şarkıyı kim yazdı? Ortada bir aşk hikâyesi, bir besteci adı ve Yunanca bir akraba var."
-parca: {"id": "usakli-kiz", "tur": "not", "kapak": "usakli-kiz-kapak.jpg", "baslik": "Uşaklı Kız", "alt_baslik": "Bir Şarkının Peşinde", "metin": "Uşaklı bir gelin adayına seslenen bu şarkıyı kim yazdı? Ortada bir aşk hikâyesi, bir besteci adı ve Yunanca bir akraba var.", "kapak_aciklama": "Holbein'ın resmettiği bir Anadolu halısı. Elçiler (1533) tablosundan ayrıntı, The National Gallery, Londra."}
+parca: {"id": "usakli-kiz", "tur": "not", "kapak": "usakli-kiz-kapak.jpg", "baslik": "Uşaklı Kız", "alt_baslik": "Bir Şarkının Peşinde", "metin": "Uşaklı bir gelin adayına seslenen bu şarkıyı kim yazdı? Ortada bir aşk hikâyesi, bir besteci adı ve Yunanca bir akraba var.", "kapak_aciklama": "Madalyonlu Uşak halısı. Gabriël Metsu, Bebek Odasına Ziyaret (1661) tablosundan ayrıntı, The Metropolitan Museum of Art, New York."}
 ---
 
 Uşaklı Kız, gelin olmaya hazırlanan bir kıza seslenen ve Uşak'ın adını taşıyan bir şarkı. Peki bunu kim yazdı, kimin için yazdı?
@@ -27,7 +27,7 @@ Uşak'ta anlatılan hikâye şöyle. 1909'da, benim de çocukluğumu geçirdiği
 
 Çiğdem Aslan da Uşaklı Kız'ı 2013'te çıkan Mortissa albümünde söyledi.
 
-![Holbein'ın Elçiler tablosu: yeşil perde önünde duran iki adam, aralarında üzerine halı serilmiş raflarda küreler, aletler ve bir ud](usakli-kiz-2-elciler.jpg#tam "Hans Holbein, Elçiler, 1533. Kapaktaki halı üst rafın üzerinde. The National Gallery, Londra.")
+![Geniş bir salonda bebeği kucağında oturan bir kadın, ziyarete gelenler ve sağda üzerine kırmızı bir halı serilmiş masa](usakli-kiz-2-metsu.jpg#tam "Gabriël Metsu, Bebek Odasına Ziyaret, 1661. Kapaktaki halı sağdaki masanın üzerinde. The Metropolitan Museum of Art, New York.")
 
 ## Bir Şarkı, İki Kıyı
 
@@ -49,6 +49,7 @@ Dolayısıyla felsefenin doğduğu toprakları birlikte paylaşmış iki millet 
 
 ## Kaynaklar
 
+- **Kapaktaki halı (İngilizce):** [The Met, Avrupa resminde İslam halıları](https://www.metmuseum.org/essays/islamic-carpets-in-european-paintings)
 - **Uşak'ta anlatılan hikâye:** [Uşak Yerel Tarih TV](http://usakyereltarih.web.tv/video/usakli-kizrum-gencin-turk-kiza-askizembetikorumcaturkce__5bju4vuqlmc)
 - **Nebiloğlu:** [TDV İslâm Ansiklopedisi](https://islamansiklopedisi.org.tr/nebiloglu-ismail-hakki) ve [Musiki Klavuzu'ndaki biyografisi](https://musikiklavuzu.net/?%2Fblog%2Fbestekarlar%2Fismail-hakki-nebioglu-1893-1965=)
 - **Yunanca şarkı:** [GreekLyrics](https://www.greeklyrics.gr/songs/lidia-giota-mia-melaxrini) ve [Joe Graziosi'nin karşılaştırma videosu](https://www.youtube.com/watch?v=1U14KE4wHu8)
