@@ -21,7 +21,7 @@ Uşak'ta anlatılan hikâye şöyledir. 1909'da, benim de çocukluğumu geçirdi
 
 İşin bir de başka tarafı vardır. Bayan Nedime Birses'in okuduğu eski kaydı YouTube'a yükleyen kişi, besteci olarak İsmail Hakkı Nebiloğlu'nun adını verir. Nebiloğlu (1893-1965) İstanbul doğumlu, savaşta gözlerini kaybetmiş ve beş yüz kadar şarkı yazmış bir bestecidir. Ne var ki onu anlatan ansiklopedi maddesinde ve biyografide Uşaklı Kız'ın adı geçmez.
 
-Şarkının karşı kıyıda bir akrabası da vardır. Adı "Mia Melahrini"dir, yani bir esmer kız. Giota Lidia'nın sesinden dinlenen bu şarkı için Joe Graziosi, ilk kez 1950'lerin sonunda plağa okunduğunu ve bir Türk şarkısından uyarlandığını söyler. Yunanca şarkı sözü sitesi GreekLyrics'te ise müzik Stellakis Perpiniadis, söz Panagiotis Kokontinis adına kayıtlıdır. Graziosi'nin iki şarkıyı yan yana getirdiği videoyu aşağıdan izleyebilirsiniz.
+Şarkının karşı kıyıda bir akrabası da vardır. Adı "Mia Melahrini", yani bir esmer kız. Giota Lidia'nın sesinden dinlenen bu şarkı için Joe Graziosi, ilk kez 1950'lerin sonunda plağa okunduğunu ve bir Türk şarkısından uyarlandığını söyler. Yunanca şarkı sözü sitesi GreekLyrics'te ise müzik Stellakis Perpiniadis, söz Panagiotis Kokontinis adına kayıtlıdır. Graziosi'nin iki şarkıyı yan yana getirdiği videoyu aşağıdan izleyebilirsiniz.
 
 {{< video-oynat site="youtube" id="1U14KE4wHu8" baslik="Uşaklı Kız ve Mia Melahrini" oran="16/9" kapak="usakli-kiz-video.jpg" kapak_not="Kapak: 17. yüzyıldan bir Uşak halısından ayrıntı, The Metropolitan Museum of Art." >}}
 
