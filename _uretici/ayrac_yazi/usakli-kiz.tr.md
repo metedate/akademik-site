@@ -22,7 +22,7 @@ Bugün Yunanlarla ayrı yaşıyoruz. Oysa felsefenin doğduğu yer diye anlattı
 
 Sık sık yemeklerin kime ait olduğu yüzünden kavga etmemiz de sanırım bundan. Baklava kimin, dolma kimin, adı cacık mı tzatziki mi? İnsan hiç tanımadığı biriyle bunun kavgasını etmez. Bu kadar çok tartışıyorsak aynı sofradan kalkmış olmamızdandır. Thales her şeyin sudan geldiğini söylemişti. Biz olsak büyük ihtimalle önce suyun kimin olduğunu tartışırdık.
 
-Amcam uzun yıllar Uşak'ta Kültür ve Turizm Müdürlüğü yaptı. O yıllarda Selanik'e bir ziyaret düzenlemişler ve orada şaşırdığı bir şeyle karşılaşmış. Geleceklerini haber alan Uşaklılar Derneği, yani mübadeleyle Uşak'tan Yunanistan'a göçenlerin derneği, onları ağırlamak istemiş ve tarhana çorbası ikram etmiş. Amcam çorbanın Uşak'ın meşhur tarhanasının aynısı olduğunu söyledi.
+Aynı sofradan kalktığımızı gösteren bir hikâye bizim ailede de anlatılır. Amcam uzun yıllar Uşak'ta Kültür ve Turizm Müdürlüğü yaptı. O yıllarda Selanik'e bir ziyaret düzenlemişler ve orada şaşırdığı bir şeyle karşılaşmış. Geleceklerini haber alan Uşaklılar Derneği, yani mübadeleyle Uşak'tan Yunanistan'a göçenlerin derneği, onları ağırlamak istemiş ve tarhana çorbası ikram etmiş. Amcam çorbanın Uşak'ın meşhur tarhanasının aynısı olduğunu söyledi.
 
 Aralarında nükteli bir konuşma da geçmiş. Dernektekiler, Uşak'a geldiklerinde hiç kilise göremediklerini söylemişler. Hazır cevap bir adam olan amcam da "Ben de sabahtan beri Selanik'i geziyorum ama bir cami gördüğümü söyleyemem" demiş.
 
