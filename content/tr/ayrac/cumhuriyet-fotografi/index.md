@@ -16,9 +16,13 @@ parca: {"id": "cumhuriyet-fotografi", "tur": "not", "kapak": "cumhuriyet-fotogra
 
 ![Cumhuriyet Bayramı'nda bayraklar, kağnılar ve "Cümhuriyeti biz böyle kazandık" pankartıyla poz veren kalabalık, renklendirilmiş](cumhuriyet-fotografi-1-renkli.jpg#tam "Fotoğrafın sonradan renklendirilmiş bir kopyası. Pankartın sol altındaki koyu takım elbiseli ve kravatlı adam, Uşak Belediye Başkanı Kamil Kabalak.")
 
-Cevabı 2015'te Gülse Birsel yazdı, çünkü bu biraz da onun ailesinin hikâyesi. Fotoğraf 1933'ün Cumhuriyet Bayramı'nda, benim de memleketim olan Uşak'ta çekilmiş. Deklanşöre basan, şehrin ilk fotoğrafçısı Hüsnü Kazım Özler, yani "Foto Kazım". Ceketli ve kravatlı adam o sırada Uşak'ın belediye başkanı olan Kamil Kabalak. O da Birsel'in babasının kuzeni.
+Fotoğraf benim de memleketim olan Uşak'ta çekilmiş. Gülse Birsel hikâyeyi şöyle anlatıyor:
 
-1990'ların başında Birsel'in babası fotoğrafı evde buluyor ve Kabalak'ın Ankara'daki oğluna gönderiyor. Fotoğraf oradan Genelkurmay arşivine gidiyor ama kayda 1929'da Ankara'da çekilmiş diye geçiyor. 2007'de Kabalak'ın yeğeni Tuğgeneral Zeki Güngör, dayısının fotoğrafını bir askerî tesiste bu yazıyla görünce dava açıyor. Sonunda fotoğrafın Uşak'ta çekildiği tespit ediliyor.
+>"1933 yılının Cumhuriyet Bayramı’nda çekiliyor. Uşak’ın ilk fotoğrafçısı Hüsnü Kazım Özler tarafından. Babamın deyimiyle 'Foto Kazım'.
+Fotoğrafta gördüğünüz siyah ceketli, kravatlı adam, babamın kuzeni! Dedem Mücahit Asım’ın eşinin (yani babaannemin) dayısının oğlu Kamil Kabalak. Uşak o zaman Kütahya’ya bağlı bir ilçe ve Kamil Bey de o ilçenin belediye başkanı.
+>1990’ların başında babam bu fotoğrafı evde buluyor! Resimdeki kuzeni Kamil Kabalak’ın oğlu Hasan Kabalak’a, Ankara’ya yolluyor. Onlar da Genelkurmay Başkanlığı’nın arşivine gönderiyorlar. Fakat arşive yanlışlıkla Ankara’da 1929’da çekilmiş diye kaydediliyor. 2007 yılında, fotoğraftaki Kamil Kabalak’ın yeğeni, (maalesef çok yakın zamanda rahmetli olan) Tuğgeneral Zeki Güngör, dayısının bulunduğu resmi, bir askeri tesiste “Ankara–1929” yazısıyla görüyor. Düzeltilmesi için dava açıyor. Fotoğrafın Uşak’ta çekildiği tespit ediliyor."
+>
+> (Gülse Birsel, "Uşaklı bir ailenin hikâyesi... Benim ailemin...", Hürriyet, 23 Eylül 2015)
 
 ![Aynı fotoğrafın siyah beyaz baskısı](cumhuriyet-fotografi-2-siyah-beyaz.jpg#tam "Siyah beyaz baskı. Fotoğrafın aslı Uşak Kent Tarihi Müzesi'nde, onu müzeye Özler'in çocukları bağışlamış.")
 
