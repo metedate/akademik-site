@@ -1,8 +1,8 @@
 ---
 lastmod: 2026-12-29
 etiketler: [{"ad": "Teknoloji Felsefesi", "url": "/etiket/teknoloji-felsefesi/"}, {"ad": "Yapay Zekâ Etiği", "url": "/etiket/yapay-zeka-etigi/"}]
-title: "Yapabildiklerimizden İbaret miyiz?"
-seo: {"title": "Yapabildiklerimizden İbaret miyiz? Yapay Zekâ ve Kendimize Verdiğimiz Değer | {brand}"}
+title: "Yapabildiklerimizden mi İbaretiz?"
+seo: {"title": "Yapabildiklerimizden mi İbaretiz? Yapay Zekâ ve Kendimize Verdiğimiz Değer | {brand}"}
 yayin: "2026-12-29"
 type: "ayrac"
 show_date: false
@@ -10,7 +10,7 @@ reading_time: false
 share: false
 translationKey: "ayrac-yapay-zeka-ve-deger"
 description: "Yapay zekâ işimizi değil de kendimize değer verme sebebimizi elimizden alırsa ne olur?"
-parca: {"id": "yapay-zeka-ve-deger", "tur": "not", "kapak": "yapay-zeka-ve-deger-kapak.jpg", "baslik": "Yapabildiklerimizden İbaret miyiz?", "alt_baslik": "Yapay Zekâ ve Kendimize Verdiğimiz Değer", "metin": "Yapay zekâ işimizi değil de kendimize değer verme sebebimizi elimizden alırsa ne olur?", "kapak_aciklama": "Satranç oynayan 'Türk', 1783 tarihli bir gravürden ayrıntı."}
+parca: {"id": "yapay-zeka-ve-deger", "tur": "not", "kapak": "yapay-zeka-ve-deger-kapak.jpg", "baslik": "Yapabildiklerimizden mi İbaretiz?", "alt_baslik": "Yapay Zekâ ve Kendimize Verdiğimiz Değer", "metin": "Yapay zekâ işimizi değil de kendimize değer verme sebebimizi elimizden alırsa ne olur?", "kapak_aciklama": "Satranç oynayan 'Türk', 1783 tarihli bir gravürden ayrıntı."}
 ---
 
 Yapay zekâ konuşulurken çoğunlukla işimizi elimizden alıp almayacağını soruyoruz. Hakan Giray X'te paylaştığı bir videoda soruyu bir adım öteye taşıyor. Ya kendimize değer verme sebebimizi elimizden alırsa?
