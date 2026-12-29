@@ -16,7 +16,7 @@ KAVRAM = [
    en=dict(baslik="Recognition", asil="Anerkennung", tanim=[
      "For Honneth, a person can have a positive relation to themselves only when others recognize them. Recognition takes three forms. Love is the basis of self-confidence, rights are the basis of self-respect, and solidarity is the basis of self-esteem.",
      "When recognition is withheld, the person experiences disrespect. Its forms are physical abuse, the denial of rights and humiliation. Honneth finds these experiences behind many social conflicts."])),
- dict(ad="diyalektik", konu=None, yayin="doktora-tezi-honneth", dusunur="Hegel",
+ dict(ad="diyalektik", konu=None, yayin="doktora-tezi-honneth", dusunur="G. W. F. Hegel",
    tr=dict(baslik="Diyalektik", asil="Dialektik", tanim=[
      "Hegel’de diyalektik, bir düşüncenin ya da bilinç biçiminin kendi içindeki gerilim yüzünden karşıtına dönmesi ve bu karşıtlığın daha kapsamlı bir kavrayışta aşılmasıdır. Aşılan şey çöpe atılmaz, hem ortadan kalkar hem korunur (Aufhebung). Tanınma tartışmalarında bunun en bilinen örneği efendi ile köle arasındaki mücadeledir. Honneth bu sahneden bir tanınma mücadelesi çıkarır.",
      "Diyalektik çoğu zaman tez, antitez ve sentez diye üç adımda anlatılır. Oysa Hegel kendi yöntemine bu adları vermez. Terimleri 1794’te Fichte kullanmıştı. Üçlünün Hegel’e yapışmasında da Heinrich Moritz Chalybäus’un 1837’de yayımlanan felsefe tarihi kitabının payı büyüktür. Kalıp kolay akılda kalır ama Hegel’in anlattığı hareketi dışarıdan uygulanan bir şemaya çevirebilir."], kaynaklar=KAYNAK_DIYALEKTIK),
