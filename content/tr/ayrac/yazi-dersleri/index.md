@@ -14,7 +14,7 @@ parca: {"id": "yazi-dersleri", "tur": "not", "kapak": "yazi-dersleri-kapak.jpg",
 
 ![George Orwell, siyah beyaz portre](yazi-dersleri-1-orwell.jpg#sag "George Orwell 1943'te. Fotoğraf, gazeteciler sendikasının verdiği bir kimlik belgesinden.")
 
-Yazı yazan herkes bir yerde şu soruyla karşılaşıyor. Bu cümle gerçekten söylemek istediğimi söylüyor mu? İngiliz yazar George Orwell ile Alman filozof Theodor W. Adorno'nun bu konuda çok güzel öğütleri var.
+Yazı yazan herkes bir yerde şu soruyla karşılaşıyor. Bu cümle gerçekten söylemek istediğimi söylüyor mu? İngiliz yazar George Orwell ile [Alman filozof Theodor W. Adorno](/ayrac/frankfurt-okulu/)'nun bu konuda çok güzel öğütleri var.
 
 Orwell'inkiler 1946'da *Horizon* dergisinde çıkan "Politics and the English Language" denemesinde. Ona göre titiz bir yazar her cümlede kendine en az dört soru sorar.
 

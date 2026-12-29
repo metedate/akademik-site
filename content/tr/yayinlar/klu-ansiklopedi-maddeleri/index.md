@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-27
+lastmod: 2026-12-29
 description: "KLÜ Felsefe Ansiklopedisi’nin ikinci baskısı için yazılan üç madde, modern toplum ve siyaset düşüncesinin üç durağını anlatır. “Aydınlanma” maddesi Kant’ın…"
 translationKey: yayin-klu-ansiklopedi-maddeleri
 etiketler: [{"ad": "Immanuel Kant", "url": "/etiket/immanuel-kant/"}, {"ad": "Max Horkheimer", "url": "/etiket/max-horkheimer/"}, {"ad": "Isaiah Berlin", "url": "/etiket/isaiah-berlin/"}, {"ad": "Eleştirel Teori ve Frankfurt Okulu", "url": "/etiket/elestirel-teori/"}, {"ad": "Özgürlük", "url": "/etiket/ozgurluk/"}, {"ad": "Aydınlanma", "url": "/etiket/aydinlanma/"}, {"ad": "Çoğulculuk", "url": "/etiket/cogulculuk/"}]
@@ -61,6 +61,8 @@ links:
 **DOI (Aydınlanma):** [10.5281/zenodo.25460905](https://doi.org/10.5281/zenodo.25460905)  
 **DOI (Berlin, Isaiah):** [10.5281/zenodo.25460907](https://doi.org/10.5281/zenodo.25460907)  
 **DOI (Frankfurt Okulu):** [10.5281/zenodo.25460909](https://doi.org/10.5281/zenodo.25460909)
+
+**Sitede Okuyun:** [Aydınlanma](/ayrac/aydinlanma/), [Isaiah Berlin](/ayrac/isaiah-berlin/), [Frankfurt Okulu](/ayrac/frankfurt-okulu/)
 
 ## Özet
 

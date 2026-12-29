@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-27
+lastmod: 2026-12-29
 description: "The three entries written for the second edition of KLÜ Felsefe Ansiklopedisi (KLÜ Encyclopedia of Philosophy) deal with three stages of modern social and…"
 translationKey: yayin-klu-ansiklopedi-maddeleri
 etiketler: [{"ad": "Immanuel Kant", "url": "/en/tag/immanuel-kant/"}, {"ad": "Max Horkheimer", "url": "/en/tag/max-horkheimer/"}, {"ad": "Isaiah Berlin", "url": "/en/tag/isaiah-berlin/"}, {"ad": "Critical Theory and the Frankfurt School", "url": "/en/tag/critical-theory/"}, {"ad": "Freedom", "url": "/en/tag/freedom/"}, {"ad": "Enlightenment", "url": "/en/tag/enlightenment/"}, {"ad": "Pluralism", "url": "/en/tag/pluralism/"}]
@@ -53,6 +53,8 @@ links:
 **DOI (Aydınlanma):** [10.5281/zenodo.25460905](https://doi.org/10.5281/zenodo.25460905)  
 **DOI (Berlin, Isaiah):** [10.5281/zenodo.25460907](https://doi.org/10.5281/zenodo.25460907)  
 **DOI (Frankfurt Okulu):** [10.5281/zenodo.25460909](https://doi.org/10.5281/zenodo.25460909)
+
+**Read on This Site:** [Enlightenment](/en/bookmark/aydinlanma/), [Isaiah Berlin](/en/bookmark/isaiah-berlin/), [The Frankfurt School](/en/bookmark/frankfurt-okulu/)
 
 ## Abstract
 

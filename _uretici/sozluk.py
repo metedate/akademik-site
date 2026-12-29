@@ -86,14 +86,29 @@ KAVRAM = [
    en=dict(baslik="Weighted Meta-Decision Engine", asil="WMDE", tanim=[
      "Ethical theories may recommend different actions in the same case. In this method the AI produces a separate proposal for each theory, and people evaluate the proposals and determine their weight. The final recommendation is formed with these weights.",
      "The article demonstrates the method on the dilemma in Ursula K. Le Guin’s story The Ones Who Walk Away from Omelas. The method is designed to support decisions, and moral authority stays with people."])),
+ dict(ad="frankfurt-okulu", konu="honneth", yayin="klu-ansiklopedi-maddeleri", ayrac="frankfurt-okulu", dusunur="Max Horkheimer",
+   tr=dict(baslik="Frankfurt Okulu", asil="Frankfurter Schule", tanim=[
+     "1923’te Frankfurt’ta kurulan Toplumsal Araştırmalar Enstitüsü ile ilişkilendirilen felsefi ve toplumsal teori geleneğidir. Zamanla “Eleştirel Teori” diye anılır. Temel hedefi tahakkümü azaltıp özgürlüğü artıran bir toplum felsefesi geliştirmektir."]),
+   en=dict(baslik="Frankfurt School", asil="Frankfurter Schule", tanim=[
+     "This is the tradition of philosophy and social theory associated with the Institute for Social Research, founded in Frankfurt in 1923. In time it came to be called “Critical Theory”. Its chief aim is to develop a philosophy of society that reduces domination and increases freedom."])),
+ dict(ad="aydinlanma", konu=None, yayin="klu-ansiklopedi-maddeleri", ayrac="aydinlanma", dusunur="Immanuel Kant",
+   tr=dict(baslik="Aydınlanma", asil="Aufklärung", tanim=[
+     "18. yüzyıl düşünürlerinin kendi çağlarına verdikleri addır. Belirli öğretilerden çok bir düşünme biçimiyle tanınır. Merkezinde akıl vardır. Bu akıl hazır hakikatlerin deposu değil, verileri, gelenekleri ve otoriteleri çözümleyen bir güçtür. En bilinen tanım denemesi Kant’ın 1784 tarihli “Aydınlanma Nedir?” yazısıdır."]),
+   en=dict(baslik="Enlightenment", asil="Aufklärung", tanim=[
+     "This is the name that thinkers of the eighteenth century gave to their own age. It is marked by a way of thinking more than by particular doctrines. Reason stands at its centre, understood as a power that analyses data, traditions and authorities and not as a store of ready truths. The best known attempt to define it is Kant’s essay of 1784, “What Is Enlightenment?”."])),
+ dict(ad="negatif-pozitif-ozgurluk", konu=None, yayin="klu-ansiklopedi-maddeleri", ayrac="isaiah-berlin", dusunur="Isaiah Berlin",
+   tr=dict(baslik="Negatif ve Pozitif Özgürlük", asil="negative and positive liberty", tanim=[
+     "Isaiah Berlin’in ayrımıdır. Negatif özgürlük, başkalarının kasıtlı müdahalesi olmadan hareket edebileceğimiz alandır. Pozitif özgürlük ise kişinin kendi kendisinin efendisi olma isteğidir. Berlin ikincisinin tiranlığa gerekçe yapılabildiğini düşünür ve siyasi ideal olarak ilkini daha güvenli bulur."]),
+   en=dict(baslik="Negative and Positive Liberty", asil="negative and positive liberty", tanim=[
+     "This is Isaiah Berlin’s distinction. Negative liberty is the area within which we can act without deliberate interference by others. Positive liberty is a person’s wish to be their own master. Berlin thinks that the second can be turned into a justification for tyranny, and he finds the first safer as a political ideal."])),
 ]
 SAYFA = dict(
  tr=dict(ad="sozluk", on="/sozluk/", title="Kavram Sözlüğü", seo="Kavram Sözlüğü: Tanınma, Virtù, Kendilik Kaygısı ve Diğerleri",
-   description="Tanınma, virtù, kendilik kaygısı, teknolojik rasyonalite ve yedi kavram daha. Mete Han Arıtürk'ün yayınlarından derlenen kısa tanımlar.",
-   giris="Yayınlarımda sık geçen on bir kavramı burada kısaca açıkladım. Her tanımın altında kavramı ayrıntılı ele aldığım çalışmanın bağlantısı var."),
+   description="Tanınma, virtù, kendilik kaygısı, teknolojik rasyonalite ve on kavram daha. Mete Han Arıtürk'ün yayınlarından derlenen kısa tanımlar.",
+   giris="Yayınlarımda sık geçen on dört kavramı burada kısaca açıkladım. Her tanımın altında kavramı ayrıntılı ele aldığım çalışmanın bağlantısı var."),
  en=dict(ad="glossary", on="/en/glossary/", title="Glossary of Concepts", seo="Glossary: Recognition, Virtù, Care of the Self and More",
-   description="Recognition, virtù, care of the self, technological rationality and seven more concepts. Short definitions drawn from publications by Mete Han Arıtürk.",
-   giris="Here I explain eleven concepts that often appear in my publications. Below each definition there is a link to the work in which I discuss the concept in detail."))
+   description="Recognition, virtù, care of the self, technological rationality and ten more concepts. Short definitions drawn from publications by Mete Han Arıtürk.",
+   giris="Here I explain fourteen concepts that often appear in my publications. Below each definition there is a link to the work in which I discuss the concept in detail."))
 
 # Alfabe sırası: Türkçede ç, ğ, ı, ö, ş, ü kendi yerinde durur
 HARF = {h: i for i, h in enumerate("abcçdefgğhıijklmnoöpqrsştuüvwxyz")}
@@ -110,6 +125,7 @@ def yaz(site, lang):
         liste.append(dict(ad=k["ad"], **k[lang], dusunur=k.get("dusunur_" + lang, k["dusunur"]), yil=p["date"][:4],
             yayin=p.get("title") or p.get("title_" + lang), yayin_en=p.get("en_title", "") if lang == "en" else "", yayin_dil=own(p),
             url=("/yayinlar/" if lang == "tr" else "/en/publications/") + k["yayin"] + "/",
+            devam=("/ayrac/" if lang == "tr" else "/en/bookmark/") + k["ayrac"] + "/" if k.get("ayrac") else "",
             konu=dict(ad=ko[lang]["title"], url=konu.SEC[lang][1] + ko["ad"][lang] + "/") if ko else None))
     d = os.path.join(site, "content", lang, s["ad"]); shutil.rmtree(d, ignore_errors=True); os.makedirs(d)
     ld = {"@context": "https://schema.org", "@type": "DefinedTermSet", "name": s["title"], "inLanguage": lang, "url": "https://metehanariturk.com" + s["on"],

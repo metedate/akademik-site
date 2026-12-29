@@ -6,7 +6,7 @@ Oyun, akşamdan kalma ve hafızasını yitirmiş hâlde uyanan bir dedektifin hi
 
 ![Karlı meydanda yan yana duran dedektif ile Kim](disco-elysium-2-karli-meydan.jpg "Dedektif ile ortağı Kim karlı meydanda.")
 
-Hayatımda ilk defa eleştirel teoriden bahseden bir oyun gördüm. Oyun kendi uydurduğu bir dünyada geçtiği için karşınıza Frankfurt Okulu değil, onu çok andıran Gottwald Okulu çıkıyor. İlerleyen günlerde tanışabileceğiniz komünist bir öğrencinin anlattığına göre bu okul, aydınların devrim yapamayacağını, kapitalizmi ancak içeriden eleştirebileceğini savunuyor. Öğrenciye sorarsanız komünizmin en iç karartıcı okulu bu. Üstelik oyun bütün bunları insanı hiç bunaltmadan anlatıyor.
+Hayatımda ilk defa eleştirel teoriden bahseden bir oyun gördüm. Oyun kendi uydurduğu bir dünyada geçtiği için karşınıza [Frankfurt Okulu](/ayrac/frankfurt-okulu/) değil, onu çok andıran Gottwald Okulu çıkıyor. İlerleyen günlerde tanışabileceğiniz komünist bir öğrencinin anlattığına göre bu okul, aydınların devrim yapamayacağını, kapitalizmi ancak içeriden eleştirebileceğini savunuyor. Öğrenciye sorarsanız komünizmin en iç karartıcı okulu bu. Üstelik oyun bütün bunları insanı hiç bunaltmadan anlatıyor.
 
 ![Turuncu bulutların önünde şaha kalkmış bir atlı heykel](disco-elysium-3-atli-heykel.jpg "Oyunun dünyası yağlı boya bir tablo gibi çizilmiş.")
 

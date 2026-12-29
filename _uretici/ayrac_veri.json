@@ -1,4 +1,58 @@
 [
+{
+ "id": "frankfurt-okulu",
+ "tarih": "2026-12-29",
+ "tur": "not",
+ "kapak": "frankfurt-okulu-kapak.jpg",
+ "tr": {
+  "baslik": "Frankfurt Okulu",
+  "alt_baslik": "Ansiklopedi Maddesi",
+  "metin": "1923'te bir enstitüyle başlayan, Habermas ve Honneth'e uzanan gelenek. Eleştirel Teori neyin peşinde?",
+  "kapak_aciklama": "Max Horkheimer, gravür portre."
+ },
+ "en": {
+  "baslik": "The Frankfurt School",
+  "alt_baslik": "Encyclopedia Entry",
+  "metin": "A tradition that began with an institute in 1923 and runs to Habermas and Honneth. What is Critical Theory after?",
+  "kapak_aciklama": "Max Horkheimer, engraved portrait."
+ }
+},
+{
+ "id": "aydinlanma",
+ "tarih": "2026-12-29",
+ "tur": "not",
+ "kapak": "aydinlanma-kapak.jpg",
+ "tr": {
+  "baslik": "Aydınlanma",
+  "alt_baslik": "Ansiklopedi Maddesi",
+  "metin": "Kant sorusunu 1784'te sordu. Peki tek bir Aydınlanma mı var, yoksa birçok Aydınlanma mı?",
+  "kapak_aciklama": "Lemonnier'nin salon tablosundan bir ayrıntı (1812)."
+ },
+ "en": {
+  "baslik": "Enlightenment",
+  "alt_baslik": "Encyclopedia Entry",
+  "metin": "Kant asked the question in 1784. But was there one Enlightenment, or were there many?",
+  "kapak_aciklama": "A detail of Lemonnier's painting of the salon (1812)."
+ }
+},
+{
+ "id": "isaiah-berlin",
+ "tarih": "2026-12-29",
+ "tur": "not",
+ "kapak": "berlin-isaiah-kapak.jpg",
+ "tr": {
+  "baslik": "Isaiah Berlin",
+  "alt_baslik": "Ansiklopedi Maddesi",
+  "metin": "Bir şeyden özgür olmak ile bir şey için özgür olmak aynı şey mi? Berlin bu ayrımıyla tanınır.",
+  "kapak_aciklama": "Isaiah Berlin, gravür portre."
+ },
+ "en": {
+  "baslik": "Isaiah Berlin",
+  "alt_baslik": "Encyclopedia Entry",
+  "metin": "Is being free from something the same as being free to do something? Berlin is known for this distinction.",
+  "kapak_aciklama": "Isaiah Berlin, engraved portrait."
+ }
+},
  {
   "id": "usakli-kiz",
   "tarih": "2026-12-29",
