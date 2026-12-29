@@ -1,6 +1,7 @@
 # Ayraç bölümünü (TR /ayrac/, EN /en/bookmark/) ayrac_veri.json'dan üretir. arsiv.py çağırır, zincire ayrıca eklenmez.
 # Yeni parça: listeye bir kayıt ekle, zinciri çalıştır. Bölüm ve menü bağlantısı ilk kayıtla birlikte kendiliğinden açılır.
 #   {"id": "kisa-ad", "tarih": "2026-12-23", "tur": TURLER'den biri,
+#    "ek": ["felsefe", "sanat"],  (isteğe bağlı: Felsefe ya da Sanat & Kültür süzgecinde de görünsün)
 #    "kapak": "dosya.jpg",       (çizgi roman, kitap, dizi, anime, oyun: kartta ve sayfada kapak. Kartta başka kapak isteniyorsa tr ya da en içine "kart_kapak",
 #                                bir dilin kapağı bütünüyle farklıysa o dilin içine "kapak")
 #                                Kapağın üzerine gelince çıkacak açıklama istenirse tr ve en içine "kapak_aciklama" yazılır
@@ -32,6 +33,7 @@
 import os, re, json, shutil, datetime
 BURA = os.path.dirname(os.path.abspath(__file__))
 TURLER = ("cizgiroman", "kitap", "film", "dizi", "anime", "oyun", "soz", "infografik", "not")
+EK = ("felsefe", "sanat")  # ikinci süzgeç: parça kendi türünün yanında bunlarda da görünür
 DIL = {
  "tr": ("ayrac", "Ayraç",
         "Ayraç, sonra dönmek istediğimiz sayfayı unutmamak için kitabın arasına konur. Ben de dönüp yeniden bakmak istediğim çizgi romanları, kitapları, filmleri, dizileri, oyunları ve sözleri burada ayırıyorum.",
@@ -57,6 +59,7 @@ def denetle(site, veri):
         assert ad not in gorulen, f"Ayraç: {ad} iki kez var"
         gorulen.add(ad)
         assert k["tur"] in TURLER, f"Ayraç: {ad} türü tanınmıyor"
+        assert set(k.get("ek", [])) <= set(EK), f"Ayraç: {ad} ek süzgeci tanınmıyor"
         datetime.date.fromisoformat(k["tarih"])
         assert "tr" in k or "en" in k, f"Ayraç: {ad} için metin yok"
         assert not k.get("kapak") or os.path.exists(os.path.join(site, "assets/ayrac", k["kapak"])), f"Ayraç: {k.get('kapak')} assets/ayrac içinde yok"
@@ -142,7 +145,7 @@ def yaz(site):
         parcalar = []
         for k in veri:
             if dil not in k: continue
-            p = {a: k[a] for a in ("id", "tur", "kapak", "gorsel", "film", "gravur") if k.get(a)}
+            p = {a: k[a] for a in ("id", "tur", "ek", "kapak", "gorsel", "film", "gravur") if k.get(a)}
             if k.get("film"):
                 f, d = filmler[k["film"]], duzeltme.get(k["film"], {})
                 p["baslik"] = d.get("tr") or d.get("ad") or f["ad"] if dil == "tr" else d.get("en") or f.get("en") or f["ad"]
@@ -153,7 +156,7 @@ def yaz(site):
                 assert p.get("baslik"), f"Ayraç: {k['id']} ({dil}) sayfasının başlığı yok"
                 duz = " ".join(re.sub(r"\[([^\]]*)\]\([^)]*\)|[*_`]", r"\1", p.get("metin", "")).split())
                 if len(duz) > 158: duz = duz[:158].rsplit(" ", 1)[0].rstrip(",;:") + "…"
-                dosya(f"{K}/{k['id']}/index.md", dict(title=p["baslik"], seo=dict(title=arama_basligi(p, dil) + " | {brand}"), yayin=k["tarih"], **ortak, translationKey="ayrac-" + k["id"], description=duz, parca=p),
+                dosya(f"{K}/{k['id']}/index.md", dict(title=p["baslik"], seo=dict(title=arama_basligi(p, dil) + " | {brand}"), yayin=k["tarih"], **ortak, translationKey="ayrac-" + k["id"], description=duz, parca={a: b for a, b in p.items() if a != "ek"}),
                       "\n" + open(yazi, encoding="utf-8").read().strip() + "\n")
                 p = p | dict(sayfa=True); sayfa += 1
             if p.get("kart_kapak"): p = p | dict(kapak=p["kart_kapak"])

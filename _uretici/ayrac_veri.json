@@ -2,7 +2,7 @@
 {
  "id": "frankfurt-okulu",
  "tarih": "2026-12-29",
- "tur": "not",
+ "tur": "not", "ek": ["felsefe"],
  "kapak": "frankfurt-okulu-kapak.jpg",
  "tr": {
   "baslik": "Frankfurt Okulu",
@@ -20,7 +20,7 @@
 {
  "id": "aydinlanma",
  "tarih": "2026-12-29",
- "tur": "not",
+ "tur": "not", "ek": ["felsefe"],
  "kapak": "aydinlanma-kapak.jpg",
  "tr": {
   "baslik": "Aydınlanma",
@@ -38,7 +38,7 @@
 {
  "id": "isaiah-berlin",
  "tarih": "2026-12-29",
- "tur": "not",
+ "tur": "not", "ek": ["felsefe"],
  "kapak": "berlin-isaiah-kapak.jpg",
  "tr": {
   "baslik": "Isaiah Berlin",
@@ -56,7 +56,7 @@
  {
   "id": "usakli-kiz",
   "tarih": "2026-12-29",
-  "tur": "not",
+  "tur": "not", "ek": ["sanat"],
   "kapak": "usakli-kiz-kapak.jpg",
   "tr": {
    "baslik": "Uşaklı Kız",
@@ -74,7 +74,7 @@
  {
   "id": "yapay-zeka-ve-deger",
   "tarih": "2026-12-29",
-  "tur": "not",
+  "tur": "not", "ek": ["felsefe"],
   "kapak": "yapay-zeka-ve-deger-kapak.jpg",
   "tr": {
    "baslik": "Yapabildiklerimizden mi İbaretiz?",
@@ -92,7 +92,7 @@
  {
   "id": "populizm-kotu-soz",
   "tarih": "2026-12-29",
-  "tur": "not",
+  "tur": "not", "ek": ["felsefe"],
   "kapak": "populizm-kotu-soz-kapak.jpg",
   "tr": {
    "baslik": "Popülizm Nasıl Kötü Bir Söz Oldu?",
@@ -144,7 +144,7 @@
  {
   "id": "baslangic-kitaplari",
   "tarih": "2026-12-29",
-  "tur": "not",
+  "tur": "not", "ek": ["felsefe"],
   "kapak": "baslangic-kitaplari-kapak.jpg",
   "tr": {
    "baslik": "Felsefeye Başlamak İçin Kitaplar",
@@ -163,7 +163,7 @@
  {
   "id": "cumhuriyet-fotografi",
   "tarih": "2026-12-29",
-  "tur": "not",
+  "tur": "not", "ek": ["sanat"],
   "kapak": "cumhuriyet-fotografi-kapak.jpg",
   "tr": {
    "baslik": "Cumhuriyet'i Biz Böyle Kazandık",
@@ -199,7 +199,7 @@
  {
   "id": "gravur-galerisi",
   "tarih": "2026-12-27",
-  "tur": "not",
+  "tur": "not", "ek": ["sanat"],
   "kapak": "gravur-galerisi-kapak.jpg",
   "tr": {
    "baslik": "Gravür Galerisi",
@@ -1348,7 +1348,7 @@
  {
   "id": "felsefe-mimleri",
   "tarih": "2026-12-25",
-  "tur": "not",
+  "tur": "not", "ek": ["sanat"],
   "kapak": "felsefe-mimleri-kapak.jpg",
   "tr": {
    "baslik": "Felsefe “Mim”leri",
@@ -2073,7 +2073,7 @@
  {
   "id": "aristoteles-okulu",
   "tarih": "2026-12-24",
-  "tur": "not",
+  "tur": "not", "ek": ["sanat"],
   "kapak": "aristoteles-okulu-kapak.jpg",
   "tr": {
    "baslik": "Aristoteles'in İskender'e Ders Verdiği Okul",

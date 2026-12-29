@@ -10,8 +10,10 @@
   (dict "tur" (slice "oyun") "tr" "Oyunlar" "en" "Video Games")
   (dict "tur" (slice "soz") "tr" "Sözler" "en" "Quotations")
   (dict "tur" (slice "infografik") "tr" "İnfografikler" "en" "Infographics")
+  (dict "tur" (slice "felsefe") "tr" "Felsefe" "en" "Philosophy")
+  (dict "tur" (slice "sanat") "tr" "Sanat & Kültür" "en" "Art & Culture")
   (dict "tur" (slice "not") "tr" "Notlar" "en" "Notes") }}
-{{ $turler := slice }}{{ range .Params.parcalar }}{{ $turler = $turler | append .tur }}{{ end }}{{ $turler = uniq $turler }}
+{{ $turler := slice }}{{ range .Params.parcalar }}{{ $turler = $turler | append .tur }}{{ range .ek }}{{ $turler = $turler | append . }}{{ end }}{{ end }}{{ $turler = uniq $turler }}
 <main id="icerik" class="ayrac w-full min-w-0" data-pagefind-body>
   <h1>{{ .Title }}</h1>
   <p class="ayrac-giris">{{ .Params.giris }}</p>
@@ -29,7 +31,7 @@
     {{ partial "ayrac-soz-kart.html" (dict "p" . "tr" $tr) }}
     {{ continue }}{{ end }}
     {{ $p := . }}
-    <article class="ayrac-parca" id="{{ .id }}" data-tur="{{ .tur }}">
+    <article class="ayrac-parca" id="{{ .id }}" data-tur="{{ .tur }}{{ range .ek }} {{ . }}{{ end }}">
       {{ if not (or .kapak .film) }}<p class="ayrac-tur">{{ index $adlar .tur }}</p>{{ end }}
       {{/* Kart, varsa kendi sayfasını, yoksa filmi Sinema sayfasında açar */}}
       {{ $adres := "" }}{{ if .sayfa }}{{ $adres = printf "%s%s/" $.RelPermalink .id }}{{ else if .film }}{{ $adres = printf "%s?film=%s" (cond $tr "/sinema/" "/en/cinema/") .film }}{{ end }}
@@ -64,7 +66,7 @@
   const son = document.createElement('div');
   son.setAttribute('aria-hidden', 'true');
   liste.after(son);
-  const uygun = () => kartlar.filter((k) => !tur || tur.split(' ').includes(k.dataset.tur));
+  const uygun = () => kartlar.filter((k) => !tur || k.dataset.tur.split(' ').some((t) => tur.split(' ').includes(t)));
   const goster = () => {
     const u = uygun(), gor = new Set(u.slice(0, acik));
     kartlar.forEach((k) => { k.hidden = !gor.has(k); });
