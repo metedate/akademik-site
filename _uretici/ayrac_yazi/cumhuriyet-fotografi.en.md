@@ -1,6 +1,6 @@
 You have probably seen the photograph with the banner "This is how we won the Republic". It became one of the symbols of the Turkish War of Independence. But where was it taken?
 
-![A crowd posing on Republic Day with flags, ox carts and the banner "Cümhuriyeti biz böyle kazandık", colourised](cumhuriyet-fotografi-1-renkli.jpg#tam "A copy of the photograph that was coloured later. The man in the dark suit and tie, below the banner on the left, is Kamil Kabalak, the mayor of Uşak.")
+![A crowd posing on Republic Day with flags, ox carts and the banner "Cümhuriyeti biz böyle kazandık", black and white](cumhuriyet-fotografi-2-siyah-beyaz.jpg#tam "A black-and-white print. The original is in the Uşak City History Museum, given by Özler's children.")
 
 The photograph was taken in Uşak, which is my hometown too. Gülse Birsel tells the story like this:
 
@@ -9,7 +9,7 @@ The photograph was taken in Uşak, which is my hometown too. Gülse Birsel tells
 >
 > (Gülse Birsel, "This is how Turkey won the Republic", Hürriyet Daily News)
 
-![The same photograph in black and white](cumhuriyet-fotografi-2-siyah-beyaz.jpg#tam "A black-and-white print. The original is in the Uşak City History Museum, given by Özler's children.")
+![The same photograph, coloured later](cumhuriyet-fotografi-1-renkli.jpg#tam "A copy of the photograph that was coloured later. The man in the dark suit and tie, below the banner on the left, is Kamil Kabalak, the mayor of Uşak.")
 
 For Birsel that poor but proud town is also a family town, the one Birsel’s father came from. The full column is at the links below.
 

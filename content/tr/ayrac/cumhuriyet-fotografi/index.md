@@ -14,7 +14,7 @@ parca: {"id": "cumhuriyet-fotografi", "tur": "not", "kapak": "cumhuriyet-fotogra
 
 "Cumhuriyeti biz böyle kazandık" pankartlı fotoğrafı görmüşsünüzdür. Kurtuluş Savaşı'nın simgelerinden biri oldu. Peki nerede çekildi?
 
-![Cumhuriyet Bayramı'nda bayraklar, kağnılar ve "Cümhuriyeti biz böyle kazandık" pankartıyla poz veren kalabalık, renklendirilmiş](cumhuriyet-fotografi-1-renkli.jpg#tam "Fotoğrafın sonradan renklendirilmiş bir kopyası. Pankartın sol altındaki koyu takım elbiseli ve kravatlı adam, Uşak Belediye Başkanı Kamil Kabalak.")
+![Cumhuriyet Bayramı'nda bayraklar, kağnılar ve "Cümhuriyeti biz böyle kazandık" pankartıyla poz veren kalabalık, siyah beyaz](cumhuriyet-fotografi-2-siyah-beyaz.jpg#tam "Siyah beyaz baskı. Fotoğrafın aslı Uşak Kent Tarihi Müzesi'nde, onu müzeye Özler'in çocukları bağışlamış.")
 
 Fotoğraf benim de memleketim olan Uşak'ta çekilmiş. Gülse Birsel hikâyeyi şöyle anlatıyor:
 
@@ -24,7 +24,7 @@ Fotoğrafta gördüğünüz siyah ceketli, kravatlı adam, babamın kuzeni! Dede
 >
 > (Gülse Birsel, "Uşaklı bir ailenin hikâyesi... Benim ailemin...", Hürriyet, 23 Eylül 2015)
 
-![Aynı fotoğrafın siyah beyaz baskısı](cumhuriyet-fotografi-2-siyah-beyaz.jpg#tam "Siyah beyaz baskı. Fotoğrafın aslı Uşak Kent Tarihi Müzesi'nde, onu müzeye Özler'in çocukları bağışlamış.")
+![Aynı fotoğrafın sonradan renklendirilmiş kopyası](cumhuriyet-fotografi-1-renkli.jpg#tam "Fotoğrafın sonradan renklendirilmiş bir kopyası. Pankartın sol altındaki koyu takım elbiseli ve kravatlı adam, Uşak Belediye Başkanı Kamil Kabalak.")
 
 Birsel o yoksul ama gururlu şehri anlatırken kısaca "Yani babamın memleketi" diyor. Yazının tamamı aşağıdaki bağlantılarda.
 
