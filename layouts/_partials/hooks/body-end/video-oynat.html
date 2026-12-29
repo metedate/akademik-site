@@ -15,17 +15,22 @@
     const d = e.target.closest('.video-dugme');
     if (!d) return;
     if (d.dataset.xVideo) {
-      /* Yalnız video: gönderi metni görünmez */
+      /* X'in yalnız videoyu gösteren gömmesi: data-media-max-width ve /video/1. Gönderi metni görünmez */
       if (d.disabled) return;
       d.disabled = true;
       const kap = document.createElement('div');
       kap.className = 'video-xkap';
-      d.after(kap);
-      const geri = () => { kap.remove(); d.hidden = false; d.disabled = false; };
+      const alinti = document.createElement('blockquote');
+      alinti.className = 'twitter-tweet';
+      Object.assign(alinti.dataset, { mediaMaxWidth: '560', dnt: 'true', lang: d.dataset.dil });
+      const bag = document.createElement('a');
+      bag.href = `https://twitter.com/i/status/${d.dataset.xVideo}/video/1`;
+      bag.textContent = d.dataset.baslik;
+      alinti.append(bag);
+      kap.append(alinti);
       xYukle()
-        .then((tw) => tw.widgets.createVideo(d.dataset.xVideo, kap, { lang: d.dataset.dil, dnt: true, align: 'center' }))
-        .then((el) => { if (el) d.hidden = true; else geri(); })
-        .catch(geri);
+        .then((tw) => { d.after(kap); d.hidden = true; return tw.widgets.load(kap); })
+        .catch(() => { kap.remove(); d.hidden = false; d.disabled = false; });
       return;
     }
     const f = document.createElement('iframe');

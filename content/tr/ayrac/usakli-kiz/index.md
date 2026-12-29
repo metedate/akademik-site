@@ -15,7 +15,7 @@ parca: {"id": "usakli-kiz", "tur": "not", "kapak": "usakli-kiz-kapak.jpg", "basl
 
 Uşaklı Kız, gelin olmaya hazırlanan bir kıza seslenen ve Uşak'ın adını taşıyan bir şarkı. Peki bunu kim yazdı, kimin için yazdı?
 
-Uşak'ta anlatılan hikâye şöyle. 1909'da Küçük Çarşı'da haşhaş yağı satan, müzikle de uğraşan Dimitri adında Rum bir genç, halı dokuyan bir Türk kızına âşık oluyor. Onunla evlenemeyince bu şarkıyı yazıyor. 1922'den sonra da Selanik'e gidiyor. Güzel bir hikâye ama anlatanlar bir belge göstermiyor, o yüzden rivayet diye okumak gerekiyor.
+Uşak'ta anlatılan hikâye şöyle. 1909'da, benim de çocukluğumu geçirdiğim Küçük Çarşı'da haşhaş yağı satan, müzikle de uğraşan Dimitri adında Rum bir genç, halı dokuyan bir Türk kızına âşık oluyor. Onunla evlenemeyince bu şarkıyı yazıyor. 1922'den sonra da Selanik'e gidiyor. Güzel bir hikâye ama anlatanlar bir belge göstermiyor, o yüzden rivayet diye okumak gerekiyor.
 
 ![Halı tezgâhının başında dokuyan kadınlar ve kızlar, iki yanlarında ayakta duran iki adam](usakli-kiz-1-tezgah.jpg#tam "Türkiye'de tezgâh başında halı dokuyanlar. Kitapta fotoğrafın nerede çekildiği yazmıyor. Rosa Belle Holt, Rugs: Oriental and Occidental, 1901.")
 
@@ -26,6 +26,24 @@ Uşak'ta anlatılan hikâye şöyle. 1909'da Küçük Çarşı'da haşhaş yağ�
 {{< video-oynat site="youtube" id="1U14KE4wHu8" baslik="Uşaklı Kız ve Mia Melahrini" oran="16/9" kapak="usakli-kiz-video.jpg" kapak_not="Kapak: 17. yüzyıldan bir Uşak halısından ayrıntı, The Metropolitan Museum of Art." >}}
 
 Çiğdem Aslan da Uşaklı Kız'ı 2013'te çıkan Mortissa albümünde söyledi.
+
+## Bir Şarkı, İki Kıyı
+
+Aynı ezgiye bir kıyıda Uşaklı Kız, öbür kıyıda Mia Melahrini diyoruz. Kimin kimden aldığını merak etmek güzel ama belki daha ilginci, bir şarkının karşıya bu kadar kolay geçebilmesi. Demek ki orada onu yadırgamayan, kendine yakın bulan birileri vardı.
+
+Bugün Yunanlarla ayrı yaşıyoruz. Oysa felsefenin doğduğu yer diye anlattığımız Miletos bugün Aydın'ın Didim ilçesinde. Thales, Anaksimandros ve Anaksimenes her şeyin kaynağını orada sordu. Miletos'tan beraberce şarkıların söylendiği Uşak'a kadar ortak bir kültürümüz var. Bir şarkının tapusu da olmaz, kim söylüyorsa o an onundur.
+
+Sık sık yemeklerin kime ait olduğu yüzünden kavga etmemiz de sanırım bundan. Baklava kimin, dolma kimin, adı cacık mı tzatziki mi? İnsan hiç tanımadığı biriyle bunun kavgasını etmez. Bu kadar çok tartışıyorsak aynı sofradan kalkmış olmamızdandır. Thales her şeyin sudan geldiğini söylemişti. Biz olsak büyük ihtimalle önce suyun kimin olduğunu tartışırdık.
+
+Amcam uzun yıllar Uşak'ta Kültür ve Turizm Müdürlüğü yaptı. O yıllarda Selanik'e bir ziyaret düzenlemişler ve orada şaşırdığı bir şeyle karşılaşmış. Geleceklerini haber alan Uşaklılar Derneği, yani mübadeleyle Uşak'tan Yunanistan'a göçenlerin derneği, onları ağırlamak istemiş ve tarhana çorbası ikram etmiş. Amcam çorbanın Uşak'ın meşhur tarhanasının aynısı olduğunu söyledi.
+
+Aralarında nükteli bir konuşma da geçmiş. Dernektekiler, Uşak'a geldiklerinde hiç kilise göremediklerini söylemişler. Hazır cevap bir adam olan amcam da "Ben de sabahtan beri Selanik'i geziyorum ama bir cami gördüğümü söyleyemem" demiş.
+
+Bence buradan çıkaracağımız ders, ayrıldıktan sonra da birbirimizin kültürüne ve birbirimizden kalanlara sahip çıkmamız gerektiği. Yemeklerimize, şarkılarımıza nasıl sahip çıkıyorsak ötekinin bizde kalan mirasına da öyle sahip çıkmak insanlık mirası adına değerli olur. Umarım iki millet de artık bu konuda daha hassas davranmaya başlamıştır.
+
+Felsefenin doğduğu topraklarda insanın "Bana felsefe yapma" sözünü duyması ise acı. Felsefede belki en ileri topluluklar Yunanlar ile biz Türkler olmalıydık. Geldiğimiz noktada bunu söylemek zor. Oysa felsefe de şarkı gibi, birlikte yapılınca güzelleşiyor. Pek çok Yunan felsefeci arkadaşım oldu. Yurt dışındaki konferanslarda ne zaman karşılaşsak birbirimize çok sıcak davrandık, başka milletlerden meslektaşlarla pek olmadığı kadar.
+
+Dolayısıyla felsefenin doğduğu toprakları birlikte paylaşmış iki millet olarak umarım ileride daha güzel günler yaşarız. Belki o zaman yine aynı sofraya oturur, baklavanın kimin olduğunu da felsefe yaparak tartışırız.
 
 ## Kaynaklar
 
