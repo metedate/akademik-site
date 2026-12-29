@@ -823,9 +823,9 @@ main.ayrac { max-width: 67rem; margin: 0 auto; padding: 2.5rem 1.5rem 3rem; }
 .ayrac-parca.soz-gorselli .soz-paragraf blockquote { padding-right: 0; font-size: .88rem; line-height: 1.45; }
 .soz-gorselli .soz-paragraf p:not(.soz-ceviren) { margin-top: .6rem; }
 /* Dizeli kart (şiir): her dize kendi satırındadır, sığmayan dizenin devamı içeriden başlar */
-.soz-gorselli .soz-dizeli { grid-template-columns: 24.5% minmax(0, 1fr); gap: 1.1rem; }
+.soz-gorselli .soz-dizeli:lang(en) { grid-template-columns: 24.5% minmax(0, 1fr); gap: 1.1rem; }
 .soz-dizeli blockquote span { display: block; padding-left: 1.4em; text-indent: -1.4em; }
-.ayrac-parca.soz-gorselli .soz-dizeli blockquote { margin-right: -.7rem; font-size: .84rem; line-height: 1.75; }
+.ayrac-parca.soz-gorselli .soz-dizeli blockquote { margin-right: -.7rem; font-size: .83rem; line-height: 1.75; }
 .ayrac-parca.soz-gorselli .soz-dizeli blockquote:lang(en) { font-size: .8rem; }
 .ayrac-parca.soz-gorselli .soz-genis blockquote:lang(en) { font-size: .745rem; line-height: 1.9; }
 @media (max-width: 760px) { .ayrac-parca.soz-kart blockquote { font-size: 1.22rem; } }
@@ -851,8 +851,8 @@ main.ayrac { max-width: 67rem; margin: 0 auto; padding: 2.5rem 1.5rem 3rem; }
   .ayrac-parca.soz-gorselli .soz-paragraf blockquote { font-size: 4.65cqi; }
   .soz-gorselli li p { margin-top: 2.6cqi; font-size: 4.5cqi; }
   .soz-gorselli li .soz-ceviren { font-size: 4.1cqi; }
-  .soz-gorselli .soz-dizeli { grid-template-columns: minmax(0, 1fr); gap: 3.4cqi; }
-  .soz-gorselli .soz-dizeli figure img { max-height: 40cqi; }
+  .soz-gorselli .soz-dizeli:lang(tr), .soz-gorselli .soz-dizeli:lang(en) { grid-template-columns: minmax(0, 1fr); gap: 3.4cqi; }
+  .soz-gorselli .soz-dizeli figure img { max-height: 44cqi; }
   .ayrac-parca.soz-gorselli .soz-dizeli blockquote:lang(tr), .ayrac-parca.soz-gorselli .soz-dizeli blockquote:lang(en) { margin-right: 0; font-size: 4.15cqi; line-height: 1.6; }
 }
 :is(.ayrac, .akis) .soz-alt button:focus-visible { outline-color: #1d4ed8; outline-offset: 0; }
