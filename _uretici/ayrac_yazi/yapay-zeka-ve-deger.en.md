@@ -4,6 +4,8 @@ When we talk about AI, we mostly ask whether it will take our jobs. In a video p
 
 The video starts from a post on X by Nicolas Bustamante, who works on AI at Microsoft. Bustamante says that a new model easily solved an engineering problem he had spent three days on, and that mathematician friends are going through something similar. He lies awake thinking of the evenings and weekends he spent working, away from his wife and daughter. He now feels that he is the one holding up the AI agents, someone who just approves whatever arrives.
 
+![A figure in a turban seated behind a cabinet with a chessboard on it](yapay-zeka-ve-deger-1-turk.jpg#tam "The chess-playing 'Turk' that Wolfgang von Kempelen showed in 1770. People took it for a machine, but a person was hidden inside the cabinet. Engraving from Karl Gottlieb von Windisch's book of 1783.")
+
 He still says that he loves this progress. What worries him is the millions who have no time to take it all in. His suggestion is that we should ground our sense of our own worth in who we are and not in what we achieve. As he sees it, however clever an intelligence becomes, it cannot live his life for him.
 
 ## Sources

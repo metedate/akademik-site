@@ -80,7 +80,7 @@ def denetle(site, veri):
             for o in k[dil].get("odalar", []):
                 for f, alt in o["foto"]: assert alt and os.path.exists(os.path.join(site, "assets/ayrac", f)), f"Ayraç: {f} yok ya da sözlü karşılığı boş"
             gorsel = k[dil].get("gorsel") or k.get("gorsel")
-            assert gorsel or k["tur"] != "infografik", f"Ayraç: {ad} ({dil}) görseli yok"
+            assert gorsel or k.get("kapak") or k["tur"] != "infografik", f"Ayraç: {ad} ({dil}) görseli yok"
             if gorsel:
                 assert os.path.exists(os.path.join(site, "assets/ayrac", gorsel)), f"Ayraç: {gorsel} assets/ayrac içinde yok"
                 assert k[dil].get("alt"), f"Ayraç: {ad} ({dil}) görselin sözlü karşılığı (alt) yok"

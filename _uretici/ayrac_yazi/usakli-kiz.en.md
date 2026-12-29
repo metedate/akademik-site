@@ -2,9 +2,13 @@ Uşaklı Kız means "the girl from Uşak". It is a song addressed to a girl who 
 
 This is the story told in Uşak. In 1909 a young Greek Orthodox man called Dimitri, who sold poppy-seed oil in the Küçük Çarşı market and also made music, falls in love with a Turkish girl who weaves carpets. He cannot marry her, so he writes this song. After 1922 he leaves for Thessaloniki. It is a lovely story, but those who tell it show no document, so it is best read as a local legend.
 
+![Women and girls weaving at a carpet loom with a man standing on either side](usakli-kiz-1-tezgah.jpg#tam "Carpet weavers at the loom in Turkey. The book does not say where the photograph was taken. Rosa Belle Holt, Rugs: Oriental and Occidental, 1901.")
+
 There is another side to it. The person who uploaded an old recording by Bayan Nedime Birses to YouTube names İsmail Hakkı Nebiloğlu as the composer. Nebiloğlu (1893–1965) was born in Istanbul, lost his sight in war and wrote around five hundred songs. Yet neither the encyclopaedia entry nor the biography of him linked below mentions Uşaklı Kız.
 
-The song also has a relative across the sea. It is called "Mia Melahrini", a dark-haired girl, and it can be heard in Giota Lidia's voice. According to Joe Graziosi, it was first recorded in the late 1950s and was adapted from a Turkish song. The Greek lyrics site GreekLyrics, however, credits the music to Stellakis Perpiniadis and the words to Panagiotis Kokontinis.
+The song also has a relative across the sea. It is called "Mia Melahrini", a dark-haired girl, and it can be heard in Giota Lidia's voice. According to Joe Graziosi, it was first recorded in the late 1950s and was adapted from a Turkish song. The Greek lyrics site GreekLyrics, however, credits the music to Stellakis Perpiniadis and the words to Panagiotis Kokontinis. You can watch Graziosi's video, which puts the two songs side by side, below.
+
+{{< video-oynat site="youtube" id="1U14KE4wHu8" baslik="Uşaklı Kız and Mia Melahrini" oran="16/9" kapak="usakli-kiz-video.jpg" kapak_not="Cover: detail of a 17th-century Ushak carpet, The Metropolitan Museum of Art." >}}
 
 Çiğdem Aslan also sang Uşaklı Kız on the album Mortissa, released in 2013.
 

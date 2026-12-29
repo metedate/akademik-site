@@ -26,7 +26,7 @@ The courses I teach in the Department of Philosophy at Afyon Kocatepe University
 
 This semester I also teach Supervised Research (FEL701) and Thesis Preparation (FEL705, FEL707 and FEL708) in the MA programme.
 
-You can check your grasp of the topics with the [quizzes](/en/quizzes/), and the [Glossary of Concepts](/en/glossary/) has short definitions of the main concepts. When you write a paper, you may also find [the skeleton of a paper](/en/bookmark/#makale-yapisi) useful.
+You can check your grasp of the topics with the [quizzes](/en/quizzes/), and the [Glossary of Concepts](/en/glossary/) has short definitions of the main concepts. When you write a paper, you may also find [the skeleton of a paper](/en/bookmark/makale-yapisi/) useful.
 
 ## Courses Taught in Previous Semesters
 

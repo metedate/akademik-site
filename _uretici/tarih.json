@@ -28,7 +28,7 @@
 "2026-12-27"
 ],
 "en/bookmark/_index.md": [
-"716dc710e3612a47",
+"80450d0a7b1b8b9e",
 "2026-12-29"
 ],
 "en/bookmark/algernona-cicekler/index.md": [
@@ -60,7 +60,7 @@
 "2026-12-27"
 ],
 "en/bookmark/felsefe-mimleri/index.md": [
-"2380be07ab7b3dbd",
+"6d8a1aef35603e75",
 "2026-12-29"
 ],
 "en/bookmark/ghost-in-the-shell/index.md": [
@@ -79,6 +79,10 @@
 "551eb226ef4785f5",
 "2026-12-28"
 ],
+"en/bookmark/makale-yapisi/index.md": [
+"03572e56dbdf5be0",
+"2026-12-29"
+],
 "en/bookmark/maus/index.md": [
 "47821e92faaf86e8",
 "2026-12-26"
@@ -88,11 +92,11 @@
 "2026-12-27"
 ],
 "en/bookmark/populizm-kotu-soz/index.md": [
-"8f9fdc4abec2507a",
+"3959871406e08aa5",
 "2026-12-29"
 ],
 "en/bookmark/usakli-kiz/index.md": [
-"32e03750c6194714",
+"52b0f3047dbb78fb",
 "2026-12-29"
 ],
 "en/bookmark/vinland-saga/index.md": [
@@ -100,7 +104,7 @@
 "2026-12-26"
 ],
 "en/bookmark/yapay-zeka-ve-deger/index.md": [
-"10d257ee46e479c0",
+"d7e4df1a02d81ab9",
 "2026-12-29"
 ],
 "en/bookmark/yazi-dersleri/index.md": [
@@ -144,7 +148,7 @@
 "2026-12-27"
 ],
 "en/courses/index.md": [
-"7844365acd5aa4ef",
+"87f7870588d0920e",
 "2026-12-29"
 ],
 "en/cv.md": [
@@ -1408,7 +1412,7 @@
 "2026-12-28"
 ],
 "tr/ayrac/_index.md": [
-"cd3982073e7db09e",
+"758fbc7fdc39f930",
 "2026-12-29"
 ],
 "tr/ayrac/algernona-cicekler/index.md": [
@@ -1440,7 +1444,7 @@
 "2026-12-27"
 ],
 "tr/ayrac/felsefe-mimleri/index.md": [
-"15a24e7e4eceed14",
+"0590bcbb6d6ae84a",
 "2026-12-29"
 ],
 "tr/ayrac/ghost-in-the-shell/index.md": [
@@ -1459,6 +1463,10 @@
 "76251237f32e92df",
 "2026-12-28"
 ],
+"tr/ayrac/makale-yapisi/index.md": [
+"a6674acb0efbcc42",
+"2026-12-29"
+],
 "tr/ayrac/maus/index.md": [
 "eb7237c7c5acb2ed",
 "2026-12-26"
@@ -1468,11 +1476,11 @@
 "2026-12-27"
 ],
 "tr/ayrac/populizm-kotu-soz/index.md": [
-"3349ead821f0b3ef",
+"f482fc725aeadbd8",
 "2026-12-29"
 ],
 "tr/ayrac/usakli-kiz/index.md": [
-"9a3629810eef5a5b",
+"81f103d11a6ff3fa",
 "2026-12-29"
 ],
 "tr/ayrac/vinland-saga/index.md": [
@@ -1480,7 +1488,7 @@
 "2026-12-26"
 ],
 "tr/ayrac/yapay-zeka-ve-deger/index.md": [
-"994c8f88a84ca833",
+"5288f37abc410b76",
 "2026-12-29"
 ],
 "tr/ayrac/yazi-dersleri/index.md": [
@@ -1516,7 +1524,7 @@
 "2026-12-27"
 ],
 "tr/dersler/index.md": [
-"a772536a9f8cdf70",
+"220e6b695741e1a1",
 "2026-12-29"
 ],
 "tr/etiket/_index.md": [

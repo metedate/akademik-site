@@ -3,64 +3,70 @@
   "id": "usakli-kiz",
   "tarih": "2026-12-29",
   "tur": "not",
+  "kapak": "usakli-kiz-kapak.jpg",
   "tr": {
    "baslik": "Uşaklı Kız",
    "alt_baslik": "Bir Şarkının Peşinde",
-   "metin": "Uşaklı bir gelin adayına seslenen bu şarkıyı kim yazdı? Ortada bir aşk hikâyesi, bir besteci adı ve Yunanca bir akraba var."
+   "metin": "Uşaklı bir gelin adayına seslenen bu şarkıyı kim yazdı? Ortada bir aşk hikâyesi, bir besteci adı ve Yunanca bir akraba var.",
+   "kapak_aciklama": "17. yüzyıldan bir Uşak halısından ayrıntı. The Metropolitan Museum of Art."
   },
   "en": {
    "baslik": "Uşaklı Kız",
    "alt_baslik": "On the Trail of a Song",
-   "metin": "Who wrote this song to a bride-to-be from Uşak? There is a love story, a composer's name and a Greek relative."
+   "metin": "Who wrote this song to a bride-to-be from Uşak? There is a love story, a composer's name and a Greek relative.",
+   "kapak_aciklama": "Detail of a 17th-century Ushak carpet. The Metropolitan Museum of Art."
   }
  },
  {
   "id": "yapay-zeka-ve-deger",
   "tarih": "2026-12-29",
   "tur": "not",
+  "kapak": "yapay-zeka-ve-deger-kapak.jpg",
   "tr": {
    "baslik": "Yapabildiklerimizden İbaret miyiz?",
    "alt_baslik": "Yapay Zekâ ve Kendimize Verdiğimiz Değer",
-   "metin": "Yapay zekâ işimizi değil de kendimize değer verme sebebimizi elimizden alırsa ne olur?"
+   "metin": "Yapay zekâ işimizi değil de kendimize değer verme sebebimizi elimizden alırsa ne olur?",
+   "kapak_aciklama": "Satranç oynayan 'Türk', 1783 tarihli bir gravürden ayrıntı."
   },
   "en": {
    "baslik": "Are We Only What We Can Do?",
    "alt_baslik": "AI and the Value We Give Ourselves",
-   "metin": "What if AI takes away, beyond our jobs, our reason for valuing ourselves?"
+   "metin": "What if AI takes away, beyond our jobs, our reason for valuing ourselves?",
+   "kapak_aciklama": "The chess-playing 'Turk', detail of an engraving of 1783."
   }
  },
  {
   "id": "populizm-kotu-soz",
   "tarih": "2026-12-29",
   "tur": "not",
+  "kapak": "populizm-kotu-soz-kapak.jpg",
   "tr": {
    "baslik": "Popülizm Nasıl Kötü Bir Söz Oldu?",
    "alt_baslik": "Thomas Frank'in Kitabı Üzerine",
-   "metin": "1890'larda Amerikalı çiftçiler Popülist adını kendileri seçmişti. Sonra bu kelimeye ne oldu?"
+   "metin": "1890'larda Amerikalı çiftçiler Popülist adını kendileri seçmişti. Sonra bu kelimeye ne oldu?",
+   "kapak_aciklama": "William Jennings Bryan. The First Battle adlı kitabındaki portresi, 1896 kampanyasından."
   },
   "en": {
    "baslik": "How Did Populism Become an Insult?",
    "alt_baslik": "On Thomas Frank's Book",
-   "metin": "In the 1890s American farmers chose the name Populist for themselves. What happened to the word after that?"
+   "metin": "In the 1890s American farmers chose the name Populist for themselves. What happened to the word after that?",
+   "kapak_aciklama": "William Jennings Bryan. The portrait in his book The First Battle, on the campaign of 1896."
   }
  },
  {
   "id": "makale-yapisi",
   "tarih": "2026-12-29",
   "tur": "infografik",
+  "kapak": "makale-yapisi-kapak.jpg",
   "tr": {
    "baslik": "Bir Makalenin İskeleti",
    "metin": "Veriye dayanan çalışmaların düzeni. Felsefede yöntem ve bulgular çoğu kez olmaz ama girişteki üç adım orada da işe yarar.",
-   "gorsel": "makale-yapisi-tr.png",
-   "kaynak": "Girişteki üç adım John Swales'in [CARS modelinden](https://libguides.usc.edu/writingguide/CARS).",
-   "alt": "Kum saati biçiminde makale şeması. Sırayla özet, giriş, literatür taraması, yöntem, bulgular, tartışma, sonuç, teşekkür ve kaynakça. Girişte üç adım var: alanı belirlemek, boşluğu göstermek ve boşluğu doldurmak. Yanlarda her adım için İngilizce kalıp cümleler yazıyor."
+   "kapak_aciklama": "Albrecht Dürer, Yazı Yazan Erasmus, 1526 tarihli gravürden. The Metropolitan Museum of Art."
   },
   "en": {
    "baslik": "The Skeleton of a Paper",
    "metin": "How data-based studies are laid out. Philosophy often has no method or findings section, but the three opening moves still help.",
-   "gorsel": "makale-yapisi-en.png",
-   "kaynak": "The three moves in the introduction come from John Swales's [CARS model](https://libguides.usc.edu/writingguide/CARS).",
-   "alt": "An hourglass-shaped diagram of a paper: abstract, introduction, literature review, methodology, results, discussion, conclusion, acknowledgements and references. The introduction has three moves: establishing a territory, establishing a niche and occupying the niche. Sample sentence openings for each step stand at the side."
+   "kapak_aciklama": "Albrecht Dürer, Erasmus of Rotterdam at his writing desk, engraving of 1526. The Metropolitan Museum of Art."
   }
  },
  {
