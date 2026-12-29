@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-27
+lastmod: 2026-12-29
 show_date: false
 reading_time: false
 share: false
@@ -26,7 +26,7 @@ date: 2026-12-20
 
 Bu dönem yüksek lisans programında Uzmanlık Alan Dersi (FEL701) ile Tez Hazırlık Çalışması (FEL705, FEL707 ve FEL708) derslerini de yürütüyorum.
 
-Konuları kendi kendinize yoklamak için [testlere](/testler/), kavramların kısa tanımları için [Kavram Sözlüğü](/sozluk/) sayfasına bakabilirsiniz.
+Konuları kendi kendinize yoklamak için [testlere](/testler/), kavramların kısa tanımları için [Kavram Sözlüğü](/sozluk/) sayfasına bakabilirsiniz. Makale yazarken [bir makalenin iskeletine](/ayrac/#makale-yapisi) de göz atabilirsiniz.
 
 ## Önceki Dönemlerde Verilen Dersler
 

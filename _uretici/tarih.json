@@ -28,7 +28,7 @@
 "2026-12-27"
 ],
 "en/bookmark/_index.md": [
-"c36622e9be0efc5a",
+"716dc710e3612a47",
 "2026-12-29"
 ],
 "en/bookmark/algernona-cicekler/index.md": [
@@ -44,8 +44,8 @@
 "2026-12-29"
 ],
 "en/bookmark/burclar/index.md": [
-"2f1b81aea4f2542c",
-"2026-12-26"
+"34cf7d55336d1adf",
+"2026-12-29"
 ],
 "en/bookmark/calisma-odalari/index.md": [
 "326b0f816f4c1b34",
@@ -60,8 +60,8 @@
 "2026-12-27"
 ],
 "en/bookmark/felsefe-mimleri/index.md": [
-"fa51389727e4b2e5",
-"2026-12-27"
+"2380be07ab7b3dbd",
+"2026-12-29"
 ],
 "en/bookmark/ghost-in-the-shell/index.md": [
 "bf5113c321bc062e",
@@ -87,9 +87,21 @@
 "f5177425bc91aa98",
 "2026-12-27"
 ],
+"en/bookmark/populizm-kotu-soz/index.md": [
+"8f9fdc4abec2507a",
+"2026-12-29"
+],
+"en/bookmark/usakli-kiz/index.md": [
+"32e03750c6194714",
+"2026-12-29"
+],
 "en/bookmark/vinland-saga/index.md": [
 "8c7052a6ddadfe61",
 "2026-12-26"
+],
+"en/bookmark/yapay-zeka-ve-deger/index.md": [
+"10d257ee46e479c0",
+"2026-12-29"
 ],
 "en/bookmark/yazi-dersleri/index.md": [
 "3b04bd72e7e02a19",
@@ -132,8 +144,8 @@
 "2026-12-27"
 ],
 "en/courses/index.md": [
-"5ec7a4e9e7e6d31b",
-"2026-12-27"
+"7844365acd5aa4ef",
+"2026-12-29"
 ],
 "en/cv.md": [
 "af4d660092969248",
@@ -516,8 +528,8 @@
 "2026-12-27"
 ],
 "en/privacy/index.md": [
-"86ad73f9344467dc",
-"2026-12-27"
+"f6481f9b16376302",
+"2026-12-29"
 ],
 "en/publications/_index.md": [
 "a3047f88a843405f",
@@ -720,12 +732,12 @@
 "2026-12-27"
 ],
 "en/tag/_index.md": [
-"66c28215d491153f",
-"2026-12-28"
+"642c085184338af4",
+"2026-12-29"
 ],
 "en/tag/ai-ethics/index.md": [
-"3a9b0c9636c36823",
-"2026-12-27"
+"0247983782ab8af5",
+"2026-12-29"
 ],
 "en/tag/alexis-de-tocqueville/index.md": [
 "94ee2b2b1582a939",
@@ -736,8 +748,8 @@
 "2026-12-27"
 ],
 "en/tag/art-and-culture/index.md": [
-"4213dc033ef5e024",
-"2026-12-27"
+"1a65a68bd594eec9",
+"2026-12-29"
 ],
 "en/tag/axel-honneth/index.md": [
 "818909fcd0d2bbad",
@@ -972,8 +984,8 @@
 "2026-12-28"
 ],
 "en/tag/philosophy-of-technology/index.md": [
-"66ede589ae0e93cd",
-"2026-12-27"
+"fd0770bf869a5af3",
+"2026-12-29"
 ],
 "en/tag/plato/index.md": [
 "db6339d7e3a71fc5",
@@ -1008,8 +1020,8 @@
 "2026-12-28"
 ],
 "en/tag/social-and-political-philosophy/index.md": [
-"63ef395b7d326a18",
-"2026-12-27"
+"60ad3c6a1878e337",
+"2026-12-29"
 ],
 "en/tag/social-contract/index.md": [
 "ebdaad51b5cbd4da",
@@ -1396,7 +1408,7 @@
 "2026-12-28"
 ],
 "tr/ayrac/_index.md": [
-"54faa814d3844216",
+"cd3982073e7db09e",
 "2026-12-29"
 ],
 "tr/ayrac/algernona-cicekler/index.md": [
@@ -1412,8 +1424,8 @@
 "2026-12-29"
 ],
 "tr/ayrac/burclar/index.md": [
-"7224165810f70932",
-"2026-12-26"
+"afce9e6be67128f4",
+"2026-12-29"
 ],
 "tr/ayrac/calisma-odalari/index.md": [
 "26288cfafd485a43",
@@ -1428,8 +1440,8 @@
 "2026-12-27"
 ],
 "tr/ayrac/felsefe-mimleri/index.md": [
-"fb3e269f00e3f07f",
-"2026-12-27"
+"15a24e7e4eceed14",
+"2026-12-29"
 ],
 "tr/ayrac/ghost-in-the-shell/index.md": [
 "ec20e8e5ac0b1c73",
@@ -1455,9 +1467,21 @@
 "a7a32d236f8f0802",
 "2026-12-27"
 ],
+"tr/ayrac/populizm-kotu-soz/index.md": [
+"3349ead821f0b3ef",
+"2026-12-29"
+],
+"tr/ayrac/usakli-kiz/index.md": [
+"9a3629810eef5a5b",
+"2026-12-29"
+],
 "tr/ayrac/vinland-saga/index.md": [
 "45f74d98eecaa8f8",
 "2026-12-26"
+],
+"tr/ayrac/yapay-zeka-ve-deger/index.md": [
+"994c8f88a84ca833",
+"2026-12-29"
 ],
 "tr/ayrac/yazi-dersleri/index.md": [
 "aa3b68008c1b8a29",
@@ -1492,12 +1516,12 @@
 "2026-12-27"
 ],
 "tr/dersler/index.md": [
-"df5719862ea09f96",
-"2026-12-27"
+"a772536a9f8cdf70",
+"2026-12-29"
 ],
 "tr/etiket/_index.md": [
-"a9c81c5ad667dfd9",
-"2026-12-28"
+"6eaf2a42234b363e",
+"2026-12-29"
 ],
 "tr/etiket/adalet/index.md": [
 "ec87fa1b50ea22f9",
@@ -1756,8 +1780,8 @@
 "2026-12-27"
 ],
 "tr/etiket/sanat-ve-kultur/index.md": [
-"8e1feeca517992ac",
-"2026-12-27"
+"3a385bc92da4633b",
+"2026-12-29"
 ],
 "tr/etiket/seneca/index.md": [
 "38d8fa75bc54816c",
@@ -1772,8 +1796,8 @@
 "2026-12-27"
 ],
 "tr/etiket/teknoloji-felsefesi/index.md": [
-"e9f227103b6bcc7c",
-"2026-12-27"
+"f4895ba7dc8265e0",
+"2026-12-29"
 ],
 "tr/etiket/teknolojik-rasyonalite/index.md": [
 "50e9422f148813e6",
@@ -1800,8 +1824,8 @@
 "2026-12-27"
 ],
 "tr/etiket/toplum-ve-siyaset-felsefesi/index.md": [
-"5377a6a6cf45eab3",
-"2026-12-27"
+"6af3a7c2c15f778c",
+"2026-12-29"
 ],
 "tr/etiket/toplumsal-patolojiler/index.md": [
 "67c92299adab9852",
@@ -1828,8 +1852,8 @@
 "2026-12-27"
 ],
 "tr/etiket/yapay-zeka-etigi/index.md": [
-"8bb2f3c13fe6673c",
-"2026-12-27"
+"a2b9ad023a620ac0",
+"2026-12-29"
 ],
 "tr/etkinlik/antikcagdan-gunumuze-politika-felsefesi/index.md": [
 "11fd06d9eb138867",
@@ -1932,8 +1956,8 @@
 "2026-12-27"
 ],
 "tr/kvkk/index.md": [
-"954f357fc196f0ab",
-"2026-12-27"
+"166ad1e8d6b79c74",
+"2026-12-29"
 ],
 "tr/ozgecmis.md": [
 "9bc7592548bd144c",

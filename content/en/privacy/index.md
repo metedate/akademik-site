@@ -1,12 +1,12 @@
 ---
-lastmod: 2026-12-27
+lastmod: 2026-12-29
 show_date: false
 reading_time: false
 share: false
 description: "Privacy notice for metehanariturk.com: which personal data the site processes, why, where it goes, and your rights."
 translationKey: gizlilik
 title: "Privacy Notice"
-date: 2026-12-22
+date: 2026-12-29
 ---
 
 This notice explains which personal data I process when you visit metehanariturk.com or fill in one of its forms, and why. It is given under Article 10 of the Turkish Personal Data Protection Law No. 6698 (KVKK).
@@ -27,7 +27,7 @@ I ask for your name, your e-mail address, and the subject and text of your messa
 
 ### Visiting the Site
 
-The site is published through Cloudflare, which processes your IP address in order to deliver the pages and protect the site. I count visits with Cloudflare Web Analytics, which does not use cookies. Fonts are served from the site itself. The map on the Contact page is loaded from Google Maps. When you open that page, Google receives your IP address and the map may use its own cookies.
+The site is published through Cloudflare, which processes your IP address in order to deliver the pages and protect the site. I count visits with Cloudflare Web Analytics, which does not use cookies. Fonts are served from the site itself. The map on the Contact page is loaded from Google Maps. When you open that page, Google receives your IP address and the map may use its own cookies. YouTube and X videos in some posts are loaded only when you press play. Google or X then receives your IP address and may use its own cookies.
 
 ### Cookies
 

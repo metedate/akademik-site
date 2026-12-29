@@ -1,0 +1,16 @@
+{{- /* Tıklayınca yüklenen video: sayfa açılırken YouTube ya da X'e istek gitmez, dosya indirilmez.
+   Kullanım: {{< video-oynat site="youtube|x" id="..." baslik="..." oran="16/9" >}}. Betiği layouts/_partials/hooks/body-end/video-oynat.html */ -}}
+{{- $tr := eq .Page.Lang "tr" -}}
+{{- $x := eq (.Get "site") "x" -}}
+{{- $id := .Get "id" -}}
+{{- $ad := cond $x "X" "YouTube" -}}
+{{- $kare := cond $x (printf "https://platform.twitter.com/embed/Tweet.html?id=%s&dnt=true&lang=%s" $id .Page.Lang) (printf "https://www.youtube-nocookie.com/embed/%s?autoplay=1&rel=0" $id) -}}
+{{- $sayfa := cond $x (printf "https://x.com/i/status/%s" $id) (printf "https://www.youtube.com/watch?v=%s" $id) -}}
+<figure class="video-kutu{{ if $x }} video-x{{ end }}">
+  <button type="button" class="video-dugme" data-kare="{{ $kare }}" data-baslik="{{ .Get "baslik" }}" style="{{ printf "aspect-ratio: %s" (.Get "oran" | default "16/9") | safeCSS }}">
+    <span class="video-uc" aria-hidden="true"></span>
+    <span class="video-baslik">{{ .Get "baslik" }}</span>
+    <span class="video-uyari">{{ if $tr }}Oynatınca {{ cond $x "X'ten" "YouTube'dan" }} yüklenir{{ else }}Loads from {{ $ad }} when you press play{{ end }}</span>
+  </button>
+  <figcaption><a href="{{ $sayfa }}" target="_blank" rel="noopener">{{ if $tr }}{{ cond $x "X'te Aç" "YouTube'da Aç" }}{{ else }}Open on {{ $ad }}{{ end }}</a></figcaption>
+</figure>

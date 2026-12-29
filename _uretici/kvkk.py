@@ -10,7 +10,7 @@ share: false
 description: "metehanariturk.com'da hangi kişisel verilerin neden işlendiğini, nereye aktarıldığını ve haklarınızı anlatan KVKK aydınlatma metni."
 translationKey: gizlilik
 title: "KVKK Aydınlatma Metni"
-date: 2026-12-22
+date: 2026-12-29
 ---
 
 Bu metin, metehanariturk.com'u ziyaret ettiğinizde ya da sitedeki formları doldurduğunuzda hangi kişisel verilerinizi neden işlediğimi anlatır. 6698 sayılı Kişisel Verilerin Korunması Kanunu'nun (KVKK) 10. maddesi uyarınca hazırlanmıştır.
@@ -35,7 +35,7 @@ Notlar yalnız AKÜ öğrencilerine açık olduğu için okul e-posta adresinizi
 
 ### Site Ziyareti
 
-Site Cloudflare üzerinden yayımlanır. Cloudflare, sayfaları size ulaştırmak ve siteyi korumak için IP adresinizi işler. Ziyaret sayılarını çerez kullanmayan Cloudflare Web Analytics ile ölçüyorum. Yazı tipleri sitenin kendi sunucusundan gelir. İletişim sayfasındaki harita Google Haritalar'dan yüklenir. O sayfayı açtığınızda IP adresiniz Google'a ulaşır ve harita kendi çerezlerini kullanabilir.
+Site Cloudflare üzerinden yayımlanır. Cloudflare, sayfaları size ulaştırmak ve siteyi korumak için IP adresinizi işler. Ziyaret sayılarını çerez kullanmayan Cloudflare Web Analytics ile ölçüyorum. Yazı tipleri sitenin kendi sunucusundan gelir. İletişim sayfasındaki harita Google Haritalar'dan yüklenir. O sayfayı açtığınızda IP adresiniz Google'a ulaşır ve harita kendi çerezlerini kullanabilir. Bazı yazılardaki YouTube ve X videoları ancak oynat düğmesine bastığınızda yüklenir. O zaman IP adresiniz Google'a ya da X'e ulaşır ve bu şirketler kendi çerezlerini kullanabilir.
 
 ### Çerezler
 
@@ -71,7 +71,7 @@ share: false
 description: "Privacy notice for metehanariturk.com: which personal data the site processes, why, where it goes, and your rights."
 translationKey: gizlilik
 title: "Privacy Notice"
-date: 2026-12-22
+date: 2026-12-29
 ---
 
 This notice explains which personal data I process when you visit metehanariturk.com or fill in one of its forms, and why. It is given under Article 10 of the Turkish Personal Data Protection Law No. 6698 (KVKK).
@@ -96,7 +96,7 @@ The notes are open to AKÜ students only, so I ask for your university e-mail ad
 
 ### Visiting the Site
 
-The site is published through Cloudflare, which processes your IP address in order to deliver the pages and protect the site. I count visits with Cloudflare Web Analytics, which does not use cookies. Fonts are served from the site itself. The map on the Contact page is loaded from Google Maps. When you open that page, Google receives your IP address and the map may use its own cookies.
+The site is published through Cloudflare, which processes your IP address in order to deliver the pages and protect the site. I count visits with Cloudflare Web Analytics, which does not use cookies. Fonts are served from the site itself. The map on the Contact page is loaded from Google Maps. When you open that page, Google receives your IP address and the map may use its own cookies. YouTube and X videos in some posts are loaded only when you press play. Google or X then receives your IP address and may use its own cookies.
 
 ### Cookies
 

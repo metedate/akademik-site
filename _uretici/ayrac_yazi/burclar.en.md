@@ -22,7 +22,9 @@ When we think a reading was written just for us, it gets even easier to believe.
 
 ![Three groups get the same text. Those told it fits everybody give it 3.24, those who think it is based on year and month 3.76, and those who think it is based on the exact day 4.38](burclar-2-ayni-yazi-en.png#sigdir=f7f3e8 "The only thing that changed in Snyder's experiment was what the text was said to be based on.")
 
-Richard Dawkins tries out a small version of this in his 2007 documentary. He has 20 people picked at random read the horoscope for Capricorn as if it were for their own sign. As many of them say it fits as say it doesn't.
+Richard Dawkins tries out a small version of this in his 2007 documentary. He has 20 people picked at random read the horoscope for Capricorn as if it were for their own sign. As many of them say it fits as say it doesn't. The part where Dawkins deals with astrology is below, with Turkish subtitles.
+
+{{< video-oynat site="youtube" id="CoZ-NRsGWKw" baslik="Richard Dawkins on astrology (Turkish subtitles)" oran="4/3" >}}
 
 So can astrologers really tell what someone is like from a birth chart? The physicist Shawn Carlson tested that too, and the results came out in Nature in 1985. The astrologers are given a birth chart along with three personality profiles, and they have to work out which profile belongs to the chart. They were expected to get at least half of them right, but they manage only a third. Drawing lots would have given much the same result.
 

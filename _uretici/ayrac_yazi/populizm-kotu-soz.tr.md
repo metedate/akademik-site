@@ -1,0 +1,12 @@
+Bugün birine popülist demek pek iltifat sayılmaz. Oysa bu adı ilk taşıyanlar onu kendileri seçmişti. 1890'larda Amerika'da Halk Partisi'nde birleşen çiftçiler demiryollarının denetlenmesini, para sisteminin değişmesini ve çiftçiye ucuz kredi verilmesini istiyor, yer yer siyah çiftçilerle de ittifak kuruyordu.
+
+Amerikalı yazar Thomas Frank, 2020'de çıkan The People, No adlı kitabında bu kelimenin nasıl kötü bir söze dönüştüğünü anlatıyor. Gazeteci Matt Taibbi de kitabı uzun bir yazıyla tanıttı. Frank'in anlattığına göre 1896'da Popülistlerin de desteklediği William Jennings Bryan, büyük şirketlerin parasını arkasına alan William McKinley'ye yeniliyor. O yıllarda kurulan suçlayıcı dil 1936'da Franklin Roosevelt'e karşı yeniden ortaya çıkıyor. Savaştan sonra da Richard Hofstadter gibi liberal tarihçiler popülizmi akıldışılık ve bağnazlıkla birlikte anıyor.
+
+Frank'e göre popülizm karşıtlığı şunu söylüyor. Halkın alt kesimleri akılsızdır, onlara söz hakkı tanıyan bir demokrasi de tehlikelidir. Frank ile Taibbi bugün bu sesin liberallerden yükseldiğini düşünüyor.
+
+Popülizme başka yerden bakanlar da var. Jan-Werner Müller, Popülizm Nedir? adlı kitabında popülistlerin halkı yalnız kendilerinin temsil ettiğini öne sürdüğünü, bu yüzden çoğulculuğa karşı durduklarını savunuyor. İki kitabı yan yana okumak iyi bir başlangıç olur.
+
+## Kaynaklar
+
+- **Tanıtım yazısı (İngilizce):** [Matt Taibbi, Racket News, 2020](https://www.racket.news/p/kansas-should-go-f-itself)
+- **Kitaplar:** Thomas Frank, The People, No: A Brief History of Anti-Populism (2020) ve Jan-Werner Müller, Popülizm Nedir? (2016)

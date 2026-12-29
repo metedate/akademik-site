@@ -22,7 +22,9 @@ Bir yorumun bize özel yazıldığını düşününce inanmamız daha da kolayla
 
 ![Üç gruba da aynı yazı veriliyor. Genel bir yorum olduğunu duyanlar 3,24, yıla ve aya göre hazırlandığını sananlar 3,76, güne göre de hazırlandığını sananlar 4,38 puan veriyor](burclar-2-ayni-yazi-tr.png#sigdir=f7f3e8 "Snyder'in deneyinde değişen tek şey, yazının neye göre hazırlandığıydı.")
 
-Richard Dawkins de 2007'deki belgeselinde bunun küçük bir denemesini yapıyor. Rastgele seçilen 20 kişiye Oğlak burcunun yorumunu kendi burçlarının yorumuymuş gibi okutuyor. Bana uyuyor diyenlerle uymuyor diyenlerin sayısı eşit çıkıyor.
+Richard Dawkins de 2007'deki belgeselinde bunun küçük bir denemesini yapıyor. Rastgele seçilen 20 kişiye Oğlak burcunun yorumunu kendi burçlarının yorumuymuş gibi okutuyor. Bana uyuyor diyenlerle uymuyor diyenlerin sayısı eşit çıkıyor. Dawkins'in astrolojiyi ele aldığı bölümü Türkçe altyazıyla aşağıdan izleyebilirsiniz.
+
+{{< video-oynat site="youtube" id="CoZ-NRsGWKw" baslik="Richard Dawkins, Astroloji Üzerine" oran="4/3" >}}
 
 Peki astrologlar doğum haritasına bakıp insanı gerçekten tanıyabiliyor mu? Fizikçi Shawn Carlson bunu da denemiş, sonuçlar 1985'te Nature dergisinde yayımlanmış. Astrologlara bir doğum haritası, yanında da üç kişilik profili veriliyor ve haritanın hangisine ait olduğunu bulmaları isteniyor. En az yarısını bilmeleri beklenirken ancak üçte birini biliyorlar. Kura çekseler de aşağı yukarı aynı sonuç çıkardı.
 

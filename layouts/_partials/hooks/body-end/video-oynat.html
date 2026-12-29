@@ -1,0 +1,27 @@
+{{- /* video-oynat kısa kodu: düğmeye basılınca çerçeve eklenir */ -}}
+<script>
+(() => {
+  if (!document.querySelector('.video-dugme')) return;
+  document.addEventListener('click', (e) => {
+    const d = e.target.closest('.video-dugme');
+    if (!d) return;
+    const f = document.createElement('iframe');
+    f.src = d.dataset.kare;
+    f.title = d.dataset.baslik;
+    f.allow = 'autoplay; encrypted-media; fullscreen; picture-in-picture';
+    f.allowFullscreen = true;
+    f.style.cssText = d.style.cssText;
+    d.replaceWith(f);
+    f.focus();
+  });
+  /* X kendi yüksekliğini bildirir */
+  addEventListener('message', (e) => {
+    if (e.origin !== 'https://platform.twitter.com') return;
+    const h = e.data?.['twttr.embed']?.params?.[0]?.height;
+    if (!h) return;
+    document.querySelectorAll('.video-x iframe').forEach((f) => {
+      if (f.contentWindow === e.source) { f.style.aspectRatio = 'auto'; f.style.height = `${h}px`; }
+    });
+  });
+})();
+</script>
