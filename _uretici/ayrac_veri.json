@@ -1,5 +1,56 @@
 [
  {
+  "id": "yazi-dersleri",
+  "tarih": "2026-12-29",
+  "tur": "not",
+  "kapak": "yazi-dersleri-kapak.jpg",
+  "tr": {
+   "baslik": "Orwell ve Adorno'dan Yazı Dersleri",
+   "alt_baslik": "İyi Yazmak Üzerine",
+   "metin": "George Orwell ve Theodor Adorno iyi yazmak için ne öğütlüyor? İkisini yan yana koydum.",
+   "kapak_aciklama": "Theodor W. Adorno, gravür portre."
+  },
+  "en": {
+   "baslik": "Writing Advice from Orwell and Adorno",
+   "alt_baslik": "On Writing Well",
+   "metin": "What do George Orwell and Theodor Adorno advise us to do in order to write well? I put them side by side.",
+   "kapak_aciklama": "Theodor W. Adorno, engraved portrait."
+  }
+ },
+ {
+  "id": "baslangic-kitaplari",
+  "tarih": "2026-12-29",
+  "tur": "not",
+  "kapak": "baslangic-kitaplari-kapak.jpg",
+  "tr": {
+   "baslik": "Felsefeye Başlamak İçin Kitaplar",
+   "alt_baslik": "On Dört Öneri",
+   "metin": "Roman, klasik metin, bilim kitabı. Felsefeye nereden başlayacağını soranlar için on dört kitap.",
+   "kapak_aciklama": "Platon, gravür portre."
+  },
+  "en": {
+   "baslik": "Books to Start Philosophy With",
+   "alt_baslik": "Fourteen Suggestions",
+   "metin": "Novels, classic texts and books on science. Fourteen books for anyone asking where to start.",
+   "kapak_aciklama": "Plato, engraved portrait."
+  }
+ },
+ {
+  "id": "cumhuriyet-fotografi",
+  "tarih": "2026-12-29",
+  "tur": "not",
+  "tr": {
+   "baslik": "Cumhuriyet'i Biz Böyle Kazandık",
+   "alt_baslik": "Uşak'tan Bir Fotoğrafın Hikâyesi",
+   "metin": "O ünlü pankartlı fotoğraf nerede çekildi? Kayda yanlış geçen yeri düzelttirmek için dava açmak gerekti."
+  },
+  "en": {
+   "baslik": "This Is How We Won the Republic",
+   "alt_baslik": "The Story of a Photograph from Uşak",
+   "metin": "Where was the famous photograph with the banner taken? It took a court case to correct the record."
+  }
+ },
+ {
   "id": "imkansiz",
   "tarih": "2026-12-29",
   "tur": "not",
@@ -748,6 +799,11 @@
      "Doğru sözler güzel değildir, güzel sözler doğru değildir.",
      "Laozi",
      "Daodejing, 81"
+    ],
+    [
+     "Bedensel duygular içinde yalnız acı, insan için suyu hiç tükenmeyen, gemiyle geçilebilen bir nehir gibidir ve onu denize götürür.",
+     "Walter Benjamin",
+     "Psikofizik Sorunu Üzerine Taslak, 1922–1923"
     ]
    ]
   },
@@ -783,6 +839,11 @@
      "True words are not beautiful. Beautiful words are not true.",
      "Laozi",
      "Daodejing, 81"
+    ],
+    [
+     "Of all bodily feelings, pain alone is for human beings like a navigable river that never runs dry and carries them to the sea.",
+     "Walter Benjamin",
+     "Outline of the Psychophysical Problem, 1922–1923"
     ]
    ]
   }

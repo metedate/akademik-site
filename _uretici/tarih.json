@@ -28,8 +28,8 @@
 "2026-12-27"
 ],
 "en/bookmark/_index.md": [
-"25718d095d24d6ba",
-"2026-12-28"
+"d61aa5b2bb46c30b",
+"2026-12-29"
 ],
 "en/bookmark/algernona-cicekler/index.md": [
 "422af98c13ceb2f6",
@@ -39,6 +39,10 @@
 "cdbda675d062fcce",
 "2026-12-27"
 ],
+"en/bookmark/baslangic-kitaplari/index.md": [
+"89403faaf637d2e5",
+"2026-12-29"
+],
 "en/bookmark/burclar/index.md": [
 "2f1b81aea4f2542c",
 "2026-12-26"
@@ -46,6 +50,10 @@
 "en/bookmark/calisma-odalari/index.md": [
 "326b0f816f4c1b34",
 "2026-12-26"
+],
+"en/bookmark/cumhuriyet-fotografi/index.md": [
+"2ba1fb087af83e66",
+"2026-12-29"
 ],
 "en/bookmark/disco-elysium/index.md": [
 "db7785a4816d11b3",
@@ -82,6 +90,10 @@
 "en/bookmark/vinland-saga/index.md": [
 "8c7052a6ddadfe61",
 "2026-12-26"
+],
+"en/bookmark/yazi-dersleri/index.md": [
+"40f68340f3fdf021",
+"2026-12-29"
 ],
 "en/citations/index.md": [
 "989e39ebf4a77993",
@@ -1384,8 +1396,8 @@
 "2026-12-28"
 ],
 "tr/ayrac/_index.md": [
-"9bfbfc1d08940899",
-"2026-12-28"
+"efc7df0798e6032b",
+"2026-12-29"
 ],
 "tr/ayrac/algernona-cicekler/index.md": [
 "9e14a965fe197926",
@@ -1395,6 +1407,10 @@
 "88519d2116cac37a",
 "2026-12-27"
 ],
+"tr/ayrac/baslangic-kitaplari/index.md": [
+"df0392b142b7ad24",
+"2026-12-29"
+],
 "tr/ayrac/burclar/index.md": [
 "7224165810f70932",
 "2026-12-26"
@@ -1402,6 +1418,10 @@
 "tr/ayrac/calisma-odalari/index.md": [
 "26288cfafd485a43",
 "2026-12-26"
+],
+"tr/ayrac/cumhuriyet-fotografi/index.md": [
+"bfcb8fc5ac11c5a2",
+"2026-12-29"
 ],
 "tr/ayrac/disco-elysium/index.md": [
 "34a9a790942d7272",
@@ -1438,6 +1458,10 @@
 "tr/ayrac/vinland-saga/index.md": [
 "45f74d98eecaa8f8",
 "2026-12-26"
+],
+"tr/ayrac/yazi-dersleri/index.md": [
+"e4b769cba8272145",
+"2026-12-29"
 ],
 "tr/ders/fel207/index.md": [
 "aecf3cf76f1ab947",
