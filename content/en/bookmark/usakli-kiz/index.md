@@ -27,13 +27,13 @@ The song also has a relative across the sea. It is called "Mia Melahrini", a dar
 
 Çiğdem Aslan also sang Uşaklı Kız on the album Mortissa, released in 2013.
 
-![A large room with a woman seated with a baby in her arms, visitors, and on the right a table covered with a red carpet](usakli-kiz-2-metsu.jpg#tam "Gabriël Metsu, The Visit to the Nursery, 1661. The carpet on the cover lies on the table to the right. The Metropolitan Museum of Art, New York.")
-
 ## One Song, Two Shores
 
 On one shore we call the same tune Uşaklı Kız, and on the other Mia Melahrini. It is nice to wonder who took it from whom, but perhaps it is more interesting that a song could cross to the other side so easily. It must mean that there were people over there who did not find it strange and felt that it was close to them.
 
 Today we live apart from the Greeks. Yet Miletus, which we describe as the birthplace of philosophy, is now in the Didim district of Aydın. It was there that Thales, Anaximander and Anaximenes asked about the source of everything. From Miletus to Uşak, where songs were sung together, we have a shared culture. Nor can anyone hold the title deed to a song. It belongs to whoever is singing it at that moment.
+
+![A large room with a woman seated with a baby in her arms, visitors, and on the right a table covered with a red carpet](usakli-kiz-2-metsu.jpg#tam "Gabriël Metsu, The Visit to the Nursery, 1661. The Ushak carpet on the cover lies on the table to the right. The Metropolitan Museum of Art, New York.")
 
 That, I think, is also why we so often quarrel over whose food is whose. Whose is baklava, whose is dolma, is it cacık or tzatziki? Nobody has this kind of quarrel with a complete stranger. If we argue about it so much, it must be because we got up from the same table. Thales said that everything comes from water. We would most probably have started by arguing over whose water it was.
 
@@ -49,7 +49,7 @@ So, as two nations that have shared the land where philosophy was born, I hope w
 
 ## Sources
 
-- **The carpet on the cover:** [The Met, Islamic Carpets in European Paintings](https://www.metmuseum.org/essays/islamic-carpets-in-european-paintings)
+- **The Ushak carpet on the cover:** [The Met, Islamic Carpets in European Paintings](https://www.metmuseum.org/essays/islamic-carpets-in-european-paintings)
 - **The story told in Uşak (in Turkish):** [Uşak Yerel Tarih TV](http://usakyereltarih.web.tv/video/usakli-kizrum-gencin-turk-kiza-askizembetikorumcaturkce__5bju4vuqlmc)
 - **Nebiloğlu (in Turkish):** [TDV Encyclopaedia of Islam](https://islamansiklopedisi.org.tr/nebiloglu-ismail-hakki) and [a biography at Musiki Klavuzu](https://musikiklavuzu.net/?%2Fblog%2Fbestekarlar%2Fismail-hakki-nebioglu-1893-1965=)
 - **The Greek song:** [GreekLyrics](https://www.greeklyrics.gr/songs/lidia-giota-mia-melaxrini) and [Joe Graziosi's comparison video](https://www.youtube.com/watch?v=1U14KE4wHu8)

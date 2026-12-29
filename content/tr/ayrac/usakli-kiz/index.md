@@ -27,13 +27,13 @@ Uşak'ta anlatılan hikâye şöyle. 1909'da, benim de çocukluğumu geçirdiği
 
 Çiğdem Aslan da Uşaklı Kız'ı 2013'te çıkan Mortissa albümünde söyledi.
 
-![Geniş bir salonda bebeği kucağında oturan bir kadın, ziyarete gelenler ve sağda üzerine kırmızı bir halı serilmiş masa](usakli-kiz-2-metsu.jpg#tam "Gabriël Metsu, Bebek Odasına Ziyaret, 1661. Kapaktaki halı sağdaki masanın üzerinde. The Metropolitan Museum of Art, New York.")
-
 ## Bir Şarkı, İki Kıyı
 
 Aynı ezgiye bir kıyıda Uşaklı Kız, öbür kıyıda Mia Melahrini diyoruz. Kimin kimden aldığını merak etmek güzel ama belki daha ilginci, bir şarkının karşıya bu kadar kolay geçebilmesi. Demek ki orada onu yadırgamayan, kendine yakın bulan birileri vardı.
 
 Bugün Yunanlarla ayrı yaşıyoruz. Oysa felsefenin doğduğu yer diye anlattığımız Miletos bugün Aydın'ın Didim ilçesinde. Thales, Anaksimandros ve Anaksimenes her şeyin kaynağını orada sordu. Miletos'tan beraberce şarkıların söylendiği Uşak'a kadar ortak bir kültürümüz var. Bir şarkının tapusu da olmaz, kim söylüyorsa o an onundur.
+
+![Geniş bir salonda bebeği kucağında oturan bir kadın, ziyarete gelenler ve sağda üzerine kırmızı bir halı serilmiş masa](usakli-kiz-2-metsu.jpg#tam "Gabriël Metsu, Bebek Odasına Ziyaret, 1661. Kapaktaki Uşak halısı sağdaki masanın üzerinde. The Metropolitan Museum of Art, New York.")
 
 Sık sık yemeklerin kime ait olduğu yüzünden kavga etmemiz de sanırım bundan. Baklava kimin, dolma kimin, adı cacık mı tzatziki mi? İnsan hiç tanımadığı biriyle bunun kavgasını etmez. Bu kadar çok tartışıyorsak aynı sofradan kalkmış olmamızdandır. Thales her şeyin sudan geldiğini söylemişti. Biz olsak büyük ihtimalle önce suyun kimin olduğunu tartışırdık.
 
@@ -49,7 +49,7 @@ Dolayısıyla felsefenin doğduğu toprakları birlikte paylaşmış iki millet 
 
 ## Kaynaklar
 
-- **Kapaktaki halı (İngilizce):** [The Met, Avrupa resminde İslam halıları](https://www.metmuseum.org/essays/islamic-carpets-in-european-paintings)
+- **Kapaktaki Uşak halısı (İngilizce):** [The Met, Avrupa resminde İslam halıları](https://www.metmuseum.org/essays/islamic-carpets-in-european-paintings)
 - **Uşak'ta anlatılan hikâye:** [Uşak Yerel Tarih TV](http://usakyereltarih.web.tv/video/usakli-kizrum-gencin-turk-kiza-askizembetikorumcaturkce__5bju4vuqlmc)
 - **Nebiloğlu:** [TDV İslâm Ansiklopedisi](https://islamansiklopedisi.org.tr/nebiloglu-ismail-hakki) ve [Musiki Klavuzu'ndaki biyografisi](https://musikiklavuzu.net/?%2Fblog%2Fbestekarlar%2Fismail-hakki-nebioglu-1893-1965=)
 - **Yunanca şarkı:** [GreekLyrics](https://www.greeklyrics.gr/songs/lidia-giota-mia-melaxrini) ve [Joe Graziosi'nin karşılaştırma videosu](https://www.youtube.com/watch?v=1U14KE4wHu8)
