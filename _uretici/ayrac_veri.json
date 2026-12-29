@@ -1,5 +1,257 @@
 [
 {
+ "id": "shakespeare-soneler",
+ "tarih": "2026-12-29",
+ "tur": "soz",
+ "ek": [
+  "sanat"
+ ],
+ "tr": {
+  "baslik": "Shakespeare'den Soneler",
+  "gorsel_kaynak": "Özgün çizim",
+  "dize": true,
+  "sozler": [
+   [
+    "Seni bir yaz gününe benzetmek mi, ne gezer?\nÇok daha güzelsin sen, çok daha cana yakın:\nTaze tomurcukları sert rüzgârlar örseler,\nKısacıktır süresi yeryüzünde bir yazın…",
+    "William Shakespeare",
+    "Soneler, 18, 1609",
+    {
+     "gorsel": "sone-18.png",
+     "zemin": "#2a5f49",
+     "yazi": "#ffffff",
+     "cizim": true,
+     "ceviren": "Çeviren: Talat Sait Halman, İş Bankası Kültür Yayınları"
+    }
+   ],
+   [
+    "Öyle bir servettir ki sevgini anmak bile,\nSultanlarla yer değiş deseler de nafile.",
+    "William Shakespeare",
+    "Soneler, 29, 1609",
+    {
+     "gorsel": "sone-29.png",
+     "zemin": "#4f3371",
+     "yazi": "#ffffff",
+     "cizim": true,
+     "ceviren": "Çeviren: Talat Sait Halman, İş Bankası Kültür Yayınları"
+    }
+   ],
+   [
+    "Ama, sevgili dostum, seni andım mı yeter:\nBütün yitenler döner, bütün acılar biter.",
+    "William Shakespeare",
+    "Soneler, 30, 1609",
+    {
+     "gorsel": "sone-30.png",
+     "zemin": "#5a3a2b",
+     "yazi": "#ffffff",
+     "cizim": true,
+     "ceviren": "Çeviren: Talat Sait Halman, İş Bankası Kültür Yayınları"
+    }
+   ],
+   [
+    "Dinen dalgalar gibi kayalık kıyılarda\nSonlarına koşuşur ömrümüzün anları,\nHızla yuvarlanırlar çırpınarak art arda\nTutmak istercesine öne atılanları.",
+    "William Shakespeare",
+    "Soneler, 60, 1609",
+    {
+     "gorsel": "sone-60.png",
+     "zemin": "#236473",
+     "yazi": "#ffffff",
+     "cizim": true,
+     "ceviren": "Çeviren: Talat Sait Halman, İş Bankası Kültür Yayınları"
+    }
+   ],
+   [
+    "İşte zorba, sanatın ağzına tıkaç tıkmış.\nİşte hüküm sürüyor çılgınlık bilgiçlikle,\nİşte en saf gerçeğin adı saflığa çıkmış,\nİşte kötü bey olmuş, iyi kötüye köle…",
+    "William Shakespeare",
+    "Soneler, 66, 1609",
+    {
+     "gorsel": "sone-66.png",
+     "zemin": "#3d404c",
+     "yazi": "#ffffff",
+     "cizim": true,
+     "ceviren": "Çeviren: Talat Sait Halman, İş Bankası Kültür Yayınları"
+    }
+   ],
+   [
+    "Bak, göreceksin bende başladığını güzün:\nAyaza karşı titrer dallardaki yapraklar,\nSararır, tek tük kalır, düşerler bütün bütün;\nKuş sesleri kesilmiş, yıkık boş tapınaklar.",
+    "William Shakespeare",
+    "Soneler, 73, 1609",
+    {
+     "gorsel": "sone-73.png",
+     "zemin": "#8a4423",
+     "yazi": "#ffffff",
+     "cizim": true,
+     "ceviren": "Çeviren: Talat Sait Halman, İş Bankası Kültür Yayınları"
+    }
+   ],
+   [
+    "Ah, güzellik sürmez ki; sanki bir saat kolu:\nHırsızlama yürürken gidişini görmek zor.\nBelki sendeki renk de, çoktan tuttu da yolu,\nBenim gözüm yerinde sanarak aldanıyor.",
+    "William Shakespeare",
+    "Soneler, 104, 1609",
+    {
+     "gorsel": "sone-104.png",
+     "zemin": "#55663a",
+     "yazi": "#ffffff",
+     "cizim": true,
+     "ceviren": "Çeviren: Talat Sait Halman, İş Bankası Kültür Yayınları"
+    }
+   ],
+   [
+    "Hayır, sevgi besbelli sağlam bir nirengidir,\nBoraları gözler de sallanmaz, göğüs gerer,\nGemilere yön veren yıldızların dengidir,\nDeğeri bilinmeden başı ta göğe erer.",
+    "William Shakespeare",
+    "Soneler, 116, 1609",
+    {
+     "gorsel": "sone-116.png",
+     "zemin": "#23415f",
+     "yazi": "#ffffff",
+     "cizim": true,
+     "ceviren": "Çeviren: Talat Sait Halman, İş Bankası Kültür Yayınları"
+    }
+   ],
+   [
+    "Sevgilimin gözleri değil güneşin dengi,\nMercan daha kırmızı onun dudaklarından;\nKar beyaz da ne diye onun göğsü külrengi,\nSaçlar simse fışkırmış kara teller başından.",
+    "William Shakespeare",
+    "Soneler, 130, 1609",
+    {
+     "gorsel": "sone-130.png",
+     "zemin": "#93382f",
+     "yazi": "#ffffff",
+     "cizim": true,
+     "ceviren": "Çeviren: Talat Sait Halman, İş Bankası Kültür Yayınları"
+    }
+   ],
+   [
+    "Yalan söyler dururuz, ben ona, o da bana:\nTatlı dille sararız aybımızı yalana.",
+    "William Shakespeare",
+    "Soneler, 138, 1609",
+    {
+     "gorsel": "sone-138.png",
+     "zemin": "#6a2b42",
+     "yazi": "#ffffff",
+     "cizim": true,
+     "ceviren": "Çeviren: Talat Sait Halman, İş Bankası Kültür Yayınları"
+    }
+   ]
+  ]
+ },
+ "en": {
+  "baslik": "From Shakespeare's Sonnets",
+  "gorsel_kaynak": "Original drawing",
+  "dize": true,
+  "sozler": [
+   [
+    "Shall I compare thee to a summer’s day?\nThou art more lovely and more temperate:\nRough winds do shake the darling buds of May,\nAnd summer’s lease hath all too short a date.",
+    "William Shakespeare",
+    "Sonnet 18, 1609",
+    {
+     "gorsel": "sone-18.png",
+     "zemin": "#2a5f49",
+     "yazi": "#ffffff",
+     "cizim": true
+    }
+   ],
+   [
+    "For thy sweet love remembered such wealth brings\nThat then I scorn to change my state with kings.",
+    "William Shakespeare",
+    "Sonnet 29, 1609",
+    {
+     "gorsel": "sone-29.png",
+     "zemin": "#4f3371",
+     "yazi": "#ffffff",
+     "cizim": true
+    }
+   ],
+   [
+    "But if the while I think on thee, dear friend,\nAll losses are restored, and sorrows end.",
+    "William Shakespeare",
+    "Sonnet 30, 1609",
+    {
+     "gorsel": "sone-30.png",
+     "zemin": "#5a3a2b",
+     "yazi": "#ffffff",
+     "cizim": true
+    }
+   ],
+   [
+    "Like as the waves make towards the pebbled shore,\nSo do our minutes hasten to their end,\nEach changing place with that which goes before,\nIn sequent toil all forwards do contend.",
+    "William Shakespeare",
+    "Sonnet 60, 1609",
+    {
+     "gorsel": "sone-60.png",
+     "zemin": "#236473",
+     "yazi": "#ffffff",
+     "cizim": true
+    }
+   ],
+   [
+    "And art made tongue-tied by authority,\nAnd folly, doctor-like, controlling skill,\nAnd simple truth miscalled simplicity,\nAnd captive good attending captain ill…",
+    "William Shakespeare",
+    "Sonnet 66, 1609",
+    {
+     "gorsel": "sone-66.png",
+     "zemin": "#3d404c",
+     "yazi": "#ffffff",
+     "cizim": true
+    }
+   ],
+   [
+    "That time of year thou mayst in me behold,\nWhen yellow leaves, or none, or few do hang\nUpon those boughs which shake against the cold,\nBare ruined choirs where late the sweet birds sang.",
+    "William Shakespeare",
+    "Sonnet 73, 1609",
+    {
+     "gorsel": "sone-73.png",
+     "zemin": "#8a4423",
+     "yazi": "#ffffff",
+     "cizim": true
+    }
+   ],
+   [
+    "Ah, yet doth beauty, like a dial hand,\nSteal from his figure, and no pace perceived;\nSo your sweet hue, which methinks still doth stand,\nHath motion, and mine eye may be deceived…",
+    "William Shakespeare",
+    "Sonnet 104, 1609",
+    {
+     "gorsel": "sone-104.png",
+     "zemin": "#55663a",
+     "yazi": "#ffffff",
+     "cizim": true
+    }
+   ],
+   [
+    "O no, it is an ever-fixed mark,\nThat looks on tempests and is never shaken;\nIt is the star to every wandering bark,\nWhose worth’s unknown, although his height be taken.",
+    "William Shakespeare",
+    "Sonnet 116, 1609",
+    {
+     "gorsel": "sone-116.png",
+     "zemin": "#23415f",
+     "yazi": "#ffffff",
+     "cizim": true
+    }
+   ],
+   [
+    "My mistress’ eyes are nothing like the sun;\nCoral is far more red than her lips’ red;\nIf snow be white, why then her breasts are dun;\nIf hairs be wires, black wires grow on her head.",
+    "William Shakespeare",
+    "Sonnet 130, 1609",
+    {
+     "gorsel": "sone-130.png",
+     "zemin": "#93382f",
+     "yazi": "#ffffff",
+     "cizim": true
+    }
+   ],
+   [
+    "Therefore I lie with her, and she with me,\nAnd in our faults by lies we flattered be.",
+    "William Shakespeare",
+    "Sonnet 138, 1609",
+    {
+     "gorsel": "sone-138.png",
+     "zemin": "#6a2b42",
+     "yazi": "#ffffff",
+     "cizim": true
+    }
+   ]
+  ]
+ }
+},
+{
  "id": "frankfurt-okulu",
  "tarih": "2026-12-29",
  "tur": "not", "ek": ["felsefe"],

@@ -12,6 +12,7 @@
 # Söz kartı: "tur": "soz" kaydında tr ve en içine "baslik" ve "sozler": [["söz", "kişi", "eser ve yeri"], ...] yazılır, birbiriyle ilişkili 5-10 söz.
 #   Kartın tamamı saman kâğıdıdır, tıklayınca sıradaki söz gelir. Metin, kaynak ve kendi sayfası olmaz. Yalnız metinde yeri doğrulanmış söz konur.
 #   Görselli söz kartı: her sözün sonuna {"gorsel": "dosya.png", "zemin": "#renk", "yazi": "#renk", "ceviren": "..."} eklenir, dile "gorsel_kaynak" yazılır (görselin üzerine gelince çıkar). Söz birkaç cümle olabilir, 330 karakteri geçmesin. Kart boyu sabittir (3:2, telefonda 4:5), sığmayan söz kısaltılır. Çeviri bize aitse Türkçe baskısı varsa Türkçe adı, yoksa özgün adı, "ceviren" alanına da yalnız özgün yayınevi yazılır. Görseli biz çizdiysek "cizim": true eklenir, kaynak yazısı çıkmaz.
+#   Şiir kartı: görselli söz kartında tr ve en içine "dize": true yazılır, dizeler söz içinde \n ile ayrılır ve kartta alt alta kalır (2 ya da 4 dize).
 #   Gravürlü söz kartı: kayda "gravur": "ad" yazılır (assets/ayrac/gravur/ad.webp). Solda gravür, altında başlık durur: tek kişinin sözleriyse kişinin adı, birkaç kişininse konunun adı.
 #   Yeni gravürün büyük boy aslı _uretici/gravur/ad.png olarak saklanır, saydam hâlini _uretici/gravur.py üretir.
 # Kendi sayfası: ayrac_yazi/KISA-AD.tr.md ve ayrac_yazi/KISA-AD.en.md. Dosya varsa kart /ayrac/KISA-AD/ sayfasını açar.
@@ -73,6 +74,7 @@ def denetle(site, veri):
                 assert len(k[dil]["sozler"]) > 1 and all(len(s) in (3, 4) and all(s) for s in k[dil]["sozler"]), f"Ayraç: {ad} ({dil}) her sözde söz, kişi ve yer bulunmalı"
                 for s in k[dil]["sozler"]:
                     if len(s) == 4: assert os.path.exists(os.path.join(site, "assets/ayrac", s[3]["gorsel"])) and s[3].get("zemin") and s[3].get("yazi") and k[dil].get("gorsel_kaynak"), f"Ayraç: {ad} ({dil}) görselli sözün dosyası, renkleri ya da görsel kaynağı eksik"
+                    if k[dil].get("dize"): assert len(s) == 4 and 2 <= len(s[0].split("\n")) <= 4, f"Ayraç: {ad} ({dil}) şiir kartında her söz 2-4 dize olmalı ve görseli bulunmalı"
                 continue
             assert k["tur"] == "infografik" or k[dil].get("metin"), f"Ayraç: {ad} ({dil}) metni boş"
             assert k["tur"] != "soz" or k[dil].get("kaynak"), f"Ayraç: {ad} ({dil}) sözün kaynağı yok"
