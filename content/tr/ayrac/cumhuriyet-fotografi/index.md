@@ -30,6 +30,6 @@ Birsel o yoksul ama gururlu şehri anlatırken kısaca "Yani babamın memleketi"
 
 ## Kaynaklar
 
-- **Fotoğraf:** Hüsnü Kazım Özler, 1933. Aslı Uşak Kent Tarihi Müzesi'nde: [Sözcü](https://www.sozcu.com.tr/o-sembol-fotografin-tescilli-hikayesi-wp6553850)
+- **Fotoğraf:** Hüsnü Kazım Özler, 1933. Aslı Uşak Kent Tarihi Müzesi'nde.
 - **Gülse Birsel'in yazısı:** [“Uşaklı bir ailenin hikâyesi... Benim ailemin...”, Hürriyet, 23 Eylül 2015](https://www.hurriyet.com.tr/yazarlar/gulse-birsel/usakli-bir-ailenin-hik-yesi-benim-ailemin-30143458) ve [İngilizcesi, Hürriyet Daily News](https://hurriyetdailynews.com/opinion/gulse-birsel/this-is-how-turkey-won-the-republic-88961)
 - **Dava ve yer tartışması:** [Yeni Asır, 2010](https://www.yeniasir.com.tr/izmir/2010/01/10/cumhuriyet_fotografi_polatlinin_degil_usakin) ve [Cumhuriyet](https://www.cumhuriyet.com.tr/turkiye/29-ekim-iste-cumhuriyeti-biz-boyle-kazandik-fotografinin-hikayesi-1880496)
