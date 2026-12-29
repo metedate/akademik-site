@@ -3,12 +3,13 @@
       # sonrası virgülle ayrılır: sayı en büyük genişliktir (piksel). sag yazının başındaki görseli ilk iki paragrafın sağına yaslar. ust alttan kırpar.
       sigdir=renk (ör. sigdir=ffffff) görseli kesmeden o zemin rengindeki çerçeveye sığdırır, yazılı görsel ve çizimler için.
       kitap listedeki kitap kapağıdır: kesilmez, küçük durur, yazı sağından akar (yayın listesindeki kapaklar gibi).
+      tam görseli kendi oranında, kesmeden ve çerçevesiz gösterir (fotoğraflar için).
       Aynı paragraftaki iki görsel yan yana, üç ve fazlası ikişerli durur */ -}}
 {{- $d := split .Destination "#" -}}{{- $r := resources.Get (printf "ayrac/%s" (index $d 0)) -}}
 {{- if not $r }}{{ errorf "Ayraç: %s assets/ayrac içinde yok" .Destination }}{{ end -}}
-{{- $sag := false }}{{ $kitap := false }}{{ $en := 0 }}{{ $yer := "Center" }}{{ $zemin := "" -}}
+{{- $sag := false }}{{ $kitap := false }}{{ $tam := false }}{{ $en := 0 }}{{ $yer := "Center" }}{{ $zemin := "" -}}
 {{- if gt (len $d) 1 }}{{ range split (index $d 1) "," -}}
-  {{- if eq . "sag" }}{{ $sag = true }}{{ else if eq . "kitap" }}{{ $kitap = true }}{{ else if eq . "ust" }}{{ $yer = "Top" }}{{ else if hasPrefix . "sigdir=" }}{{ $zemin = strings.TrimPrefix "sigdir=" . }}{{ else }}{{ $en = int . }}{{ end -}}
+  {{- if eq . "sag" }}{{ $sag = true }}{{ else if eq . "kitap" }}{{ $kitap = true }}{{ else if eq . "tam" }}{{ $tam = true }}{{ else if eq . "ust" }}{{ $yer = "Top" }}{{ else if hasPrefix . "sigdir=" }}{{ $zemin = strings.TrimPrefix "sigdir=" . }}{{ else }}{{ $en = int . }}{{ end -}}
 {{- end }}{{ end -}}
 {{- if $kitap -}}
 {{- $k := $r.Fit "200x300 webp q85" -}}
@@ -16,8 +17,9 @@
 {{- else -}}
 {{- $o := div 2.0 3 -}}
 {{- if ge $r.Width $r.Height }}{{ $o = cond (in (slice "film" "dizi" "anime") .Page.Params.parca.tur) (div 16.0 9) 1.5 }}{{ end -}}
+{{- if $tam }}{{ $o = div (float $r.Width) $r.Height }}{{ end -}}
 {{- $k := $r -}}
-{{- if $zemin -}}
+{{- if or $zemin $tam -}}
   {{- $k = $r.Resize (printf "%dx webp q85" (math.Min $r.Width 1400 | int)) -}}
 {{- else -}}
   {{- $w := math.Min 1400 (math.Min $r.Width (mul $r.Height $o)) -}}
