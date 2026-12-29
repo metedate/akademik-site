@@ -16,7 +16,7 @@ parca: {"id": "cumhuriyet-fotografi", "tur": "not", "kapak": "cumhuriyet-fotogra
 
 ![Cumhuriyet Bayramı'nda bayraklar, kağnılar ve "Cümhuriyeti biz böyle kazandık" pankartıyla poz veren kalabalık, siyah beyaz](cumhuriyet-fotografi-2-siyah-beyaz.jpg#tam "Siyah beyaz baskı. Fotoğrafın aslı Uşak Kent Tarihi Müzesi'nde, onu müzeye Özler'in çocukları bağışlamış.")
 
-Fotoğraf benim de memleketim olan Uşak'ta çekilmiş. Gülse Birsel hikâyeyi şöyle anlatıyor:
+Fotoğraf benim de memleketim olan Uşak'ta çekilmiş. Gülse Birsel hikâyeyi şöyle anlatır:
 
 >"1933 yılının Cumhuriyet Bayramı’nda çekiliyor. Uşak’ın ilk fotoğrafçısı Hüsnü Kazım Özler tarafından. Babamın deyimiyle 'Foto Kazım'.
 Fotoğrafta gördüğünüz siyah ceketli, kravatlı adam, babamın kuzeni! Dedem Mücahit Asım’ın eşinin (yani babaannemin) dayısının oğlu Kamil Kabalak. Uşak o zaman Kütahya’ya bağlı bir ilçe ve Kamil Bey de o ilçenin belediye başkanı.
@@ -26,4 +26,4 @@ Fotoğrafta gördüğünüz siyah ceketli, kravatlı adam, babamın kuzeni! Dede
 
 ![Aynı fotoğrafın sonradan renklendirilmiş kopyası](cumhuriyet-fotografi-1-renkli.jpg#tam "Fotoğrafın sonradan renklendirilmiş bir kopyası. Pankartın sol altındaki koyu takım elbiseli ve kravatlı adam, Uşak Belediye Başkanı Kamil Kabalak.")
 
-Birsel o yoksul ama gururlu şehri anlatırken kısaca "Yani babamın memleketi" diyor.
+Birsel o yoksul ama gururlu şehri anlatırken kısaca "Yani babamın memleketi" der.
