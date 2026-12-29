@@ -16,6 +16,7 @@
 # Yazı içinde görsel: ![sözlü karşılığı](dosya.jpg "üzerine gelince çıkan açıklama"). Bütün görseller assets/ayrac/ içinde durur.
 #   Oran sabittir, şablon kendisi uygular: yatay 3:2, dikey 2:3, film, dizi ve anime sahnesi 16:9. Fazlası ortadan kırpılır.
 #   dosya.jpg#560 en büyük genişlik (piksel), #ust alttan kırpar, #sigdir=ffffff kesmeden o zemin renginde çerçeveye sığdırır (kitap sayfası, çizgi roman, tablo, yazılı görsel).
+#   dosya.jpg#kitap listedeki kitap kapağıdır: kesilmez, küçük durur, maddenin yazısı sağından akar.
 #   Birden çok ayar virgülle ayrılır: #560,sigdir=f9f5e9. Yazının ilk satırına konan dosya.jpg#sag, ilk iki paragrafın sağında durur.
 #   Art arda satırlardaki (arada boş satır yok) iki görsel yan yana, üç ve fazlası ikişerli dizilir.
 # Felsefe Mimleri: yeni mim için görsel (Türkçesi -tr, İngilizcesi -en) assets/ayrac içine konur, 3:2 hazırlanır, ayrac_yazi/felsefe-mimleri.*.md sonuna boş satır bırakmadan bir görsel satırı eklenir.

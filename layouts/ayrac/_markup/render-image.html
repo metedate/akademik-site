@@ -2,13 +2,18 @@
       Oran sabittir: yatay görsel 3:2, dikey görsel 2:3, film, dizi ve anime sahnesi 16:9. Fazlası ortadan kırpılır.
       # sonrası virgülle ayrılır: sayı en büyük genişliktir (piksel). sag yazının başındaki görseli ilk iki paragrafın sağına yaslar. ust alttan kırpar.
       sigdir=renk (ör. sigdir=ffffff) görseli kesmeden o zemin rengindeki çerçeveye sığdırır, yazılı görsel ve çizimler için.
+      kitap listedeki kitap kapağıdır: kesilmez, küçük durur, yazı sağından akar (yayın listesindeki kapaklar gibi).
       Aynı paragraftaki iki görsel yan yana, üç ve fazlası ikişerli durur */ -}}
 {{- $d := split .Destination "#" -}}{{- $r := resources.Get (printf "ayrac/%s" (index $d 0)) -}}
 {{- if not $r }}{{ errorf "Ayraç: %s assets/ayrac içinde yok" .Destination }}{{ end -}}
-{{- $sag := false }}{{ $en := 0 }}{{ $yer := "Center" }}{{ $zemin := "" -}}
+{{- $sag := false }}{{ $kitap := false }}{{ $en := 0 }}{{ $yer := "Center" }}{{ $zemin := "" -}}
 {{- if gt (len $d) 1 }}{{ range split (index $d 1) "," -}}
-  {{- if eq . "sag" }}{{ $sag = true }}{{ else if eq . "ust" }}{{ $yer = "Top" }}{{ else if hasPrefix . "sigdir=" }}{{ $zemin = strings.TrimPrefix "sigdir=" . }}{{ else }}{{ $en = int . }}{{ end -}}
+  {{- if eq . "sag" }}{{ $sag = true }}{{ else if eq . "kitap" }}{{ $kitap = true }}{{ else if eq . "ust" }}{{ $yer = "Top" }}{{ else if hasPrefix . "sigdir=" }}{{ $zemin = strings.TrimPrefix "sigdir=" . }}{{ else }}{{ $en = int . }}{{ end -}}
 {{- end }}{{ end -}}
+{{- if $kitap -}}
+{{- $k := $r.Fit "200x300 webp q85" -}}
+<img class="ayrac-kitap" src="{{ $k.RelPermalink }}" width="{{ $k.Width }}" height="{{ $k.Height }}" alt="{{ .Text }}" loading="lazy">
+{{- else -}}
 {{- $o := div 2.0 3 -}}
 {{- if ge $r.Width $r.Height }}{{ $o = cond (in (slice "film" "dizi" "anime") .Page.Params.parca.tur) (div 16.0 9) 1.5 }}{{ end -}}
 {{- $k := $r -}}
@@ -18,4 +23,4 @@
   {{- $w := math.Min 1400 (math.Min $r.Width (mul $r.Height $o)) -}}
   {{- $k = $r.Fill (printf "%dx%d %s webp q85" (math.Round $w | int) (math.Round (div $w $o) | int) $yer) -}}
 {{- end -}}
-<span class="ayrac-kare{{ if $sag }} ayrac-sag{{ end }}{{ if $zemin }} ayrac-sigan{{ end }}"{{ with .Title }} tabindex="0" role="group" aria-label="{{ if eq site.Language.Lang "tr" }}Notlu Fotoğraf{{ else }}Annotated Photo{{ end }}"{{ end }} style="--o: {{ $o }}{{ with $zemin }}; --zemin: #{{ . }}{{ end }}{{ with $en }}; max-width: {{ . }}px{{ end }}"><img src="{{ $k.RelPermalink }}" width="{{ $k.Width }}" height="{{ $k.Height }}" alt="{{ .Text }}" loading="lazy">{{ with .Title }}<span class="ayrac-aciklama">{{ . }}</span>{{ end }}</span>
+<span class="ayrac-kare{{ if $sag }} ayrac-sag{{ end }}{{ if $zemin }} ayrac-sigan{{ end }}"{{ with .Title }} tabindex="0" role="group" aria-label="{{ if eq site.Language.Lang "tr" }}Notlu Fotoğraf{{ else }}Annotated Photo{{ end }}"{{ end }} style="--o: {{ $o }}{{ with $zemin }}; --zemin: #{{ . }}{{ end }}{{ with $en }}; max-width: {{ . }}px{{ end }}"><img src="{{ $k.RelPermalink }}" width="{{ $k.Width }}" height="{{ $k.Height }}" alt="{{ .Text }}" loading="lazy">{{ with .Title }}<span class="ayrac-aciklama">{{ . }}</span>{{ end }}</span>{{- end -}}

@@ -728,6 +728,11 @@ main.ayrac { max-width: 67rem; margin: 0 auto; padding: 2.5rem 1.5rem 3rem; }
 .ayrac-yazi blockquote p + p { margin-top: .6rem; }
 .ayrac-yazi :is(ul, ol) { padding-left: 1.4rem; list-style: disc; }
 .ayrac-yazi ol { list-style: decimal; }
+/* Listedeki kitap kapağı (#kitap): yayın listesindeki kapaklarla aynı ölçü ve gölge */
+.ayrac-yazi ul:has(.ayrac-kitap) { padding-left: 0; list-style: none; }
+.ayrac-yazi li:has(> .ayrac-kitap) { display: flow-root; margin-bottom: 1.4rem; }
+.ayrac-kitap { float: left; width: 84px; height: auto; margin: .3rem 1.25rem 0 0; border-radius: 3px; box-shadow: 0 6px 16px -6px rgba(2,8,23,.6); }
+@media (max-width: 560px) { .ayrac-kitap { width: 68px; margin-right: 1rem; } }
 .ayrac-yazi p:has(> .ayrac-kare) { display: flex; gap: 1rem; margin: 1.8rem 0; }
 .ayrac-kare { display: block; position: relative; flex: calc(var(--o) * 10) 1 0; min-width: 0; overflow: hidden; border: 1px solid var(--cizgi); border-radius: .5rem; }
 .ayrac-yazi p:has(> .ayrac-sag) { float: right; width: 18.1rem; margin: .4rem 0 1.8rem 2rem; }

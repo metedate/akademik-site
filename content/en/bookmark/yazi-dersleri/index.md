@@ -12,6 +12,8 @@ description: "What do George Orwell and Theodor Adorno advise us to do in order 
 parca: {"id": "yazi-dersleri", "tur": "not", "kapak": "yazi-dersleri-kapak.jpg", "baslik": "Writing Advice from Orwell and Adorno", "alt_baslik": "On Writing Well", "metin": "What do George Orwell and Theodor Adorno advise us to do in order to write well? I put them side by side.", "kapak_aciklama": "Theodor W. Adorno, engraved portrait."}
 ---
 
+![George Orwell, black-and-white portrait](yazi-dersleri-1-orwell.jpg#sag "George Orwell in 1943, in a photograph from a National Union of Journalists accreditation.")
+
 Everyone who writes meets this question at some point. Does this sentence really say what I mean? The English writer George Orwell and the German philosopher Theodor W. Adorno both give very good advice on it.
 
 Orwell's is in his essay "Politics and the English Language", which came out in the magazine *Horizon* in 1946. A careful writer, he says, asks at least four questions in every sentence.
@@ -34,6 +36,8 @@ Then he gives six rules.
 
 The last rule leaves a way out of the whole list.
 
+![Theodor W. Adorno shaking hands with Max Horkheimer](yazi-dersleri-2-adorno.jpg "Heidelberg, April 1964. Adorno is in front on the right and Max Horkheimer on the left. Jürgen Habermas is behind on the right, with a hand in his hair. Photo: Jeremy J. Shapiro, CC BY-SA 3.0.")
+
 Adorno's advice is in section 51 of *Minima Moralia*, called "Memento". The book was published in 1951. Here are some of the things he says there.
 
 - Check in every text and every paragraph that the main idea stands out clearly.
@@ -47,5 +51,5 @@ Both of them want us to avoid stale phrases. Where they part is more interesting
 
 ## Sources
 
-- **Orwell:** [Wikipedia](https://en.wikipedia.org/wiki/Politics_and_the_English_Language) and [Writing Classes, 6 questions and 6 rules](https://www.writingclasses.com/toolbox/tips-masters/george-orwell-6-questions-6-rules)
+- **Orwell:** [the full essay “Politics and the English Language”, The Orwell Foundation](https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/politics-and-the-english-language/) and [Writing Classes, 6 questions and 6 rules](https://www.writingclasses.com/toolbox/tips-masters/george-orwell-6-questions-6-rules)
 - **Adorno:** [Minima Moralia, section 51](https://www.read.seas.harvard.edu/~kohler/z/adornoonwriting.html) and [A Working Library](https://aworkinglibrary.com/writing/excellent-writing-advice-from-adorno)

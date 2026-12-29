@@ -39,15 +39,18 @@
   "id": "cumhuriyet-fotografi",
   "tarih": "2026-12-29",
   "tur": "not",
+  "kapak": "cumhuriyet-fotografi-kapak.jpg",
   "tr": {
    "baslik": "Cumhuriyet'i Biz Böyle Kazandık",
    "alt_baslik": "Uşak'tan Bir Fotoğrafın Hikâyesi",
-   "metin": "O ünlü pankartlı fotoğraf nerede çekildi? Kayda yanlış geçen yeri düzelttirmek için dava açmak gerekti."
+   "metin": "O ünlü pankartlı fotoğraf nerede çekildi? Kayda yanlış geçen yeri düzelttirmek için dava açmak gerekti.",
+   "kapak_aciklama": "Fotoğraftan bir ayrıntı: pankart ve Uşak Belediye Başkanı."
   },
   "en": {
    "baslik": "This Is How We Won the Republic",
    "alt_baslik": "The Story of a Photograph from Uşak",
-   "metin": "Where was the famous photograph with the banner taken? It took a court case to correct the record."
+   "metin": "Where was the famous photograph with the banner taken? It took a court case to correct the record.",
+   "kapak_aciklama": "A detail of the photograph: the banner and the mayor of Uşak."
   }
  },
  {

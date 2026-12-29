@@ -11,6 +11,10 @@ Kayıt alanları, görsel ayarları ve yeni parça ekleme `_uretici/ayrac.py` ba
 
 Oran sabittir: yatay 3:2, dikey 2:3, film, dizi ve anime sahnesi 16:9. Kitap sayfası, çizgi roman, tablo ve yazılı görseller kesilmez, zemin rengiyle çerçeveye sığdırılır (`sigdir`).
 
+Kitap listelerinde her maddenin başına o baskının kapağı konur (`#kitap`): TR sayfasında Türkçe baskının, EN sayfasında İngilizce baskının. Kapak gözle doğrulanır.
+
+Karttaki görsel kaydın `kapak` alanıdır. Yeni yazıda `kapak` boş bırakılmaz, yazı içine de açıklamalı (üzerine gelince okunan) görseller konur.
+
 ## Gravürler
 
 - Sarı söz kartlarında gravür durur: tek kişinin sözleriyse portresi ve adı, birkaç kişininse konuyu anlatan sahne ve konunun adı.

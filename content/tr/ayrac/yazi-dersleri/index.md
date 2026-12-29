@@ -12,6 +12,8 @@ description: "George Orwell ve Theodor Adorno iyi yazmak için ne öğütlüyor?
 parca: {"id": "yazi-dersleri", "tur": "not", "kapak": "yazi-dersleri-kapak.jpg", "baslik": "Orwell ve Adorno'dan Yazı Dersleri", "alt_baslik": "İyi Yazmak Üzerine", "metin": "George Orwell ve Theodor Adorno iyi yazmak için ne öğütlüyor? İkisini yan yana koydum.", "kapak_aciklama": "Theodor W. Adorno, gravür portre."}
 ---
 
+![George Orwell, siyah beyaz portre](yazi-dersleri-1-orwell.jpg#sag "George Orwell 1943'te. Fotoğraf, gazeteciler sendikasının verdiği bir kimlik belgesinden.")
+
 Yazı yazan herkes bir yerde şu soruyla karşılaşıyor. Bu cümle gerçekten söylemek istediğimi söylüyor mu? İngiliz yazar George Orwell ile Alman filozof Theodor W. Adorno'nun bu konuda çok güzel öğütleri var.
 
 Orwell'inkiler 1946'da *Horizon* dergisinde çıkan "Politics and the English Language" denemesinde. Ona göre titiz bir yazar her cümlede kendine en az dört soru sorar.
@@ -34,6 +36,8 @@ Sonra da altı kural koyar.
 
 Sonuncu kural bütün listeye bir kaçış kapısı bırakıyor.
 
+![Theodor W. Adorno ile Max Horkheimer tokalaşıyor](yazi-dersleri-2-adorno.jpg "Heidelberg, Nisan 1964. Önde sağda Adorno, solda Max Horkheimer, arkada sağda elini saçına götüren Jürgen Habermas. Fotoğraf: Jeremy J. Shapiro, CC BY-SA 3.0.")
+
 Adorno'nun öğütleri *Minima Moralia*'nın "Memento" başlıklı 51. parçasında. Kitap 1951'de yayımlandı. Orada söylediklerinden birkaçı şöyle.
 
 - Her metinde, her paragrafta ana fikir açıkça görünüyor mu diye bak.
@@ -47,5 +51,5 @@ Adorno'nun öğütleri *Minima Moralia*'nın "Memento" başlıklı 51. parçası
 
 ## Kaynaklar
 
-- **Orwell:** [Vikipedi (İngilizce)](https://en.wikipedia.org/wiki/Politics_and_the_English_Language) ve [Writing Classes, 6 soru ve 6 kural](https://www.writingclasses.com/toolbox/tips-masters/george-orwell-6-questions-6-rules)
+- **Orwell:** [“Politics and the English Language” denemesinin tamamı, The Orwell Foundation](https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/politics-and-the-english-language/) ve [Writing Classes, 6 soru ve 6 kural](https://www.writingclasses.com/toolbox/tips-masters/george-orwell-6-questions-6-rules)
 - **Adorno:** [Minima Moralia, 51. parça (İngilizce)](https://www.read.seas.harvard.edu/~kohler/z/adornoonwriting.html) ve [A Working Library](https://aworkinglibrary.com/writing/excellent-writing-advice-from-adorno)
