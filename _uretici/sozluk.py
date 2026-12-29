@@ -5,6 +5,9 @@ import konu
 from apa import own
 from pubs import PUBS
 
+KAYNAK_DIYALEKTIK = [["Julie E. Maybee, “Hegel’s Dialectics”, Stanford Encyclopedia of Philosophy", "https://plato.stanford.edu/archives/win2019/entries/hegel-dialectics/"],
+     ["Gustav E. Mueller, “The Hegel Legend of ‘Thesis-Antithesis-Synthesis’”, Journal of the History of Ideas 19 (1958): 411–414", "https://doi.org/10.2307/2708045"]]
+
 KAVRAM = [
  dict(ad="taninma", konu="honneth", yayin="doktora-tezi-honneth", dusunur="Axel Honneth",
    tr=dict(baslik="Tanınma", asil="Anerkennung", tanim=[
@@ -13,6 +16,13 @@ KAVRAM = [
    en=dict(baslik="Recognition", asil="Anerkennung", tanim=[
      "For Honneth, a person can have a positive relation to themselves only when others recognize them. Recognition takes three forms. Love is the basis of self-confidence, rights are the basis of self-respect, and solidarity is the basis of self-esteem.",
      "When recognition is withheld, the person experiences disrespect. Its forms are physical abuse, the denial of rights and humiliation. Honneth finds these experiences behind many social conflicts."])),
+ dict(ad="diyalektik", konu=None, yayin="doktora-tezi-honneth", dusunur="Hegel",
+   tr=dict(baslik="Diyalektik", asil="Dialektik", tanim=[
+     "Hegel’de diyalektik, bir düşüncenin ya da bilinç biçiminin kendi içindeki gerilim yüzünden karşıtına dönmesi ve bu karşıtlığın daha kapsamlı bir kavrayışta aşılmasıdır. Aşılan şey çöpe atılmaz, hem ortadan kalkar hem korunur (Aufhebung). Tanınma tartışmalarında bunun en bilinen örneği efendi ile köle arasındaki mücadeledir. Honneth bu sahneden bir tanınma mücadelesi çıkarır.",
+     "Diyalektik çoğu zaman tez, antitez ve sentez diye üç adımda anlatılır. Oysa Hegel kendi yöntemine bu adları vermez. Terimleri 1794’te Fichte kullanmıştı. Üçlünün Hegel’e yapışmasında da Heinrich Moritz Chalybäus’un 1837’de yayımlanan felsefe tarihi kitabının payı büyüktür. Kalıp kolay akılda kalır ama Hegel’in anlattığı hareketi dışarıdan uygulanan bir şemaya çevirebilir."], kaynaklar=KAYNAK_DIYALEKTIK),
+   en=dict(baslik="Dialectic", asil="Dialektik", tanim=[
+     "In Hegel, dialectic is the movement in which a thought or a form of consciousness turns into its opposite because of a tension within it, and the opposition is then overcome in a wider understanding. What is overcome is not thrown away. It is cancelled and preserved at once (Aufhebung). In debates on recognition the best known example is the struggle between master and slave. Honneth draws a struggle for recognition from this scene.",
+     "Dialectic is often taught in three steps, as thesis, antithesis and synthesis. But Hegel does not give his own method these names. Fichte had used the terms in 1794, and Heinrich Moritz Chalybäus’s history of philosophy of 1837 did much to attach the triad to Hegel. The formula is easy to remember, but it can turn the movement that Hegel describes into a scheme applied from outside."], kaynaklar=KAYNAK_DIYALEKTIK)),
  dict(ad="virtu", konu="machiavelli", yayin="normatif-felsefeden-real-politige", dusunur="Niccolò Machiavelli",
    tr=dict(baslik="Virtù", asil="virtù", tanim=[
      "Sözcük “erdem” diye çevrilir ama Machiavelli onu birden çok anlamda kullanır. Bazı yerlerde bildiğimiz erdemi, bazı yerlerde siyasal yeteneği, yararlılığı ya da gücü anlatır.",
@@ -79,11 +89,11 @@ KAVRAM = [
 ]
 SAYFA = dict(
  tr=dict(ad="sozluk", on="/sozluk/", title="Kavram Sözlüğü", seo="Kavram Sözlüğü: Tanınma, Virtù, Kendilik Kaygısı ve Diğerleri",
-   description="Tanınma, virtù, kendilik kaygısı, teknolojik rasyonalite ve altı kavram daha. Mete Han Arıtürk'ün yayınlarından derlenen kısa tanımlar.",
-   giris="Yayınlarımda sık geçen on kavramı burada kısaca açıkladım. Her tanımın altında kavramı ayrıntılı ele aldığım çalışmanın bağlantısı var."),
+   description="Tanınma, virtù, kendilik kaygısı, teknolojik rasyonalite ve yedi kavram daha. Mete Han Arıtürk'ün yayınlarından derlenen kısa tanımlar.",
+   giris="Yayınlarımda sık geçen on bir kavramı burada kısaca açıkladım. Her tanımın altında kavramı ayrıntılı ele aldığım çalışmanın bağlantısı var."),
  en=dict(ad="glossary", on="/en/glossary/", title="Glossary of Concepts", seo="Glossary: Recognition, Virtù, Care of the Self and More",
-   description="Recognition, virtù, care of the self, technological rationality and six more concepts. Short definitions drawn from publications by Mete Han Arıtürk.",
-   giris="Here I explain ten concepts that often appear in my publications. Below each definition there is a link to the work in which I discuss the concept in detail."))
+   description="Recognition, virtù, care of the self, technological rationality and seven more concepts. Short definitions drawn from publications by Mete Han Arıtürk.",
+   giris="Here I explain eleven concepts that often appear in my publications. Below each definition there is a link to the work in which I discuss the concept in detail."))
 
 # Alfabe sırası: Türkçede ç, ğ, ı, ö, ş, ü kendi yerinde durur
 HARF = {h: i for i, h in enumerate("abcçdefgğhıijklmnoöpqrsştuüvwxyz")}

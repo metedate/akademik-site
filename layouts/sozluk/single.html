@@ -21,6 +21,7 @@
           <div>
             {{ range .tanim }}<p class="sozluk-tanim">{{ . }}</p>{{ end }}
             <p class="sozluk-kaynak"><span data-pagefind-ignore>{{ if $tr }}Ayrıntısı:{{ else }}In detail:{{ end }}</span> <a href="{{ .url }}"{{ if and (not $tr) (eq .yayin_dil "tr") }} lang="tr"{{ end }}>{{ .yayin }}</a>{{ with .yayin_en }} [{{ . }}]{{ end }} ({{ .yil }})</p>
+            {{ with .kaynaklar }}<p class="sozluk-kaynak"><span data-pagefind-ignore>{{ if $tr }}Kaynaklar:{{ else }}Sources:{{ end }}</span> {{ range $i, $k := . }}{{ if $i }}; {{ end }}<a href="{{ index $k 1 }}" lang="en">{{ index $k 0 }}</a>{{ end }}</p>{{ end }}
             {{ with .konu }}<p class="sozluk-kaynak"><span data-pagefind-ignore>{{ if $tr }}Konu sayfası:{{ else }}Topic page:{{ end }}</span> <a href="{{ .url }}">{{ .ad }}</a></p>{{ end }}
           </div>
         </section>
