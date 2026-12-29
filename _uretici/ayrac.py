@@ -1,7 +1,8 @@
 # Ayraç bölümünü (TR /ayrac/, EN /en/bookmark/) ayrac_veri.json'dan üretir. arsiv.py çağırır, zincire ayrıca eklenmez.
 # Yeni parça: listeye bir kayıt ekle, zinciri çalıştır. Bölüm ve menü bağlantısı ilk kayıtla birlikte kendiliğinden açılır.
 #   {"id": "kisa-ad", "tarih": "2026-12-23", "tur": TURLER'den biri,
-#    "kapak": "dosya.jpg",       (çizgi roman, kitap, dizi, anime, oyun: kartta ve sayfada kapak. Kartta başka kapak isteniyorsa tr ya da en içine "kart_kapak")
+#    "kapak": "dosya.jpg",       (çizgi roman, kitap, dizi, anime, oyun: kartta ve sayfada kapak. Kartta başka kapak isteniyorsa tr ya da en içine "kart_kapak",
+#                                bir dilin kapağı bütünüyle farklıysa o dilin içine "kapak")
 #                                Kapağın üzerine gelince çıkacak açıklama istenirse tr ve en içine "kapak_aciklama" yazılır
 #    "film": "tt0405094",        (yalnız film: afiş, ad ve yönetmen Sinema sayfasının verisinden gelir)
 #    "gorsel": "dosya.png",      (infografikte zorunlu. İki dilde ayrı görsel gerekiyorsa tr ve en içine yazılır)
@@ -74,6 +75,7 @@ def denetle(site, veri):
             assert k["tur"] != "soz" or k[dil].get("kaynak"), f"Ayraç: {ad} ({dil}) sözün kaynağı yok"
             assert k.get("film") or k["tur"] in ("soz", "not") or k[dil].get("baslik"), f"Ayraç: {ad} ({dil}) başlığı yok"
             assert not k[dil].get("kart_kapak") or os.path.exists(os.path.join(site, "assets/ayrac", k[dil]["kart_kapak"])), f"Ayraç: {ad} ({dil}) kart kapağı assets/ayrac içinde yok"
+            assert not k[dil].get("kapak") or os.path.exists(os.path.join(site, "assets/ayrac", k[dil]["kapak"])), f"Ayraç: {ad} ({dil}) kapağı assets/ayrac içinde yok"
             for g in k[dil].get("portreler", []):
                 assert all(g.get(a) for a in ("ad", "yil", "soz", "yer")) and os.path.exists(os.path.join(site, "assets/ayrac/gravur", g["gravur"] + ".webp")), f"Ayraç: {g.get('ad')} portresinin görseli ya da bilgisi eksik"
             if k[dil].get("portreler"): k[dil]["portreler"].sort(key=dogum)

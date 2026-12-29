@@ -96,13 +96,14 @@
    "baslik": "Felsefeye Başlamak İçin Kitaplar",
    "alt_baslik": "On Dört Öneri",
    "metin": "Roman, klasik metin, bilim kitabı. Felsefeye nereden başlayacağını soranlar için on dört kitap.",
-   "kapak_aciklama": "Platon, gravür portre."
+   "kapak_aciklama": "Listedeki kitaplardan bir kolaj. Ortada Descartes, Platon ve Camus var."
   },
   "en": {
    "baslik": "Books to Start Philosophy With",
    "alt_baslik": "Fourteen Suggestions",
    "metin": "Novels, classic texts and books on science. Fourteen books for anyone asking where to start.",
-   "kapak_aciklama": "Plato, engraved portrait."
+   "kapak": "baslangic-kitaplari-kapak-en.jpg",
+   "kapak_aciklama": "A collage of books from the list, with Descartes, Plato and Camus in the middle."
   }
  },
  {

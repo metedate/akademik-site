@@ -9,7 +9,7 @@ reading_time: false
 share: false
 translationKey: "ayrac-baslangic-kitaplari"
 description: "Roman, klasik metin, bilim kitabı. Felsefeye nereden başlayacağını soranlar için on dört kitap."
-parca: {"id": "baslangic-kitaplari", "tur": "not", "kapak": "baslangic-kitaplari-kapak.jpg", "baslik": "Felsefeye Başlamak İçin Kitaplar", "alt_baslik": "On Dört Öneri", "metin": "Roman, klasik metin, bilim kitabı. Felsefeye nereden başlayacağını soranlar için on dört kitap.", "kapak_aciklama": "Platon, gravür portre."}
+parca: {"id": "baslangic-kitaplari", "tur": "not", "kapak": "baslangic-kitaplari-kapak.jpg", "baslik": "Felsefeye Başlamak İçin Kitaplar", "alt_baslik": "On Dört Öneri", "metin": "Roman, klasik metin, bilim kitabı. Felsefeye nereden başlayacağını soranlar için on dört kitap.", "kapak_aciklama": "Listedeki kitaplardan bir kolaj. Ortada Descartes, Platon ve Camus var."}
 ---
 
 Felsefeye nereden başlanır? Bu soruya tek bir cevap yok. Aşağıdaki listede roman da var, klasik metin de, bilim üzerine kitap da. İstediğiniz yerden başlayabilirsiniz.

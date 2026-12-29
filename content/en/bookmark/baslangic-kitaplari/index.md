@@ -9,7 +9,7 @@ reading_time: false
 share: false
 translationKey: "ayrac-baslangic-kitaplari"
 description: "Novels, classic texts and books on science. Fourteen books for anyone asking where to start."
-parca: {"id": "baslangic-kitaplari", "tur": "not", "kapak": "baslangic-kitaplari-kapak.jpg", "baslik": "Books to Start Philosophy With", "alt_baslik": "Fourteen Suggestions", "metin": "Novels, classic texts and books on science. Fourteen books for anyone asking where to start.", "kapak_aciklama": "Plato, engraved portrait."}
+parca: {"id": "baslangic-kitaplari", "tur": "not", "kapak": "baslangic-kitaplari-kapak-en.jpg", "baslik": "Books to Start Philosophy With", "alt_baslik": "Fourteen Suggestions", "metin": "Novels, classic texts and books on science. Fourteen books for anyone asking where to start.", "kapak_aciklama": "A collage of books from the list, with Descartes, Plato and Camus in the middle."}
 ---
 
 Where should one start with philosophy? There is no single answer. This list has novels, classic texts and books on science, and you can begin wherever you like.
