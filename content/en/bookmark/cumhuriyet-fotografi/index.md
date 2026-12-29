@@ -27,5 +27,5 @@ For Birsel that poor but proud town is also a family town, the one Birsel’s fa
 ## Sources
 
 - **The photograph (source in Turkish):** Hüsnü Kazım Özler, 1933. The original is in the Uşak City History Museum: [Sözcü](https://www.sozcu.com.tr/o-sembol-fotografin-tescilli-hikayesi-wp6553850)
-- **Gülse Birsel's column, 2015:** [Hürriyet Daily News](https://hurriyetdailynews.com/opinion/gulse-birsel/this-is-how-turkey-won-the-republic-88961) and [Serbestiyet (in Turkish)](https://serbestiyet.com/haberler/erdoganin-kutlama-mesajindaki-cumhuriyeti-boyle-kazandik-fotografinin-hikayesi-o-fotografi-babam-evde-buldu-146732/)
+- **Gülse Birsel's column:** [“Uşaklı bir ailenin hikâyesi... Benim ailemin...”, Hürriyet, 23 September 2015 (in Turkish)](https://www.hurriyet.com.tr/yazarlar/gulse-birsel/usakli-bir-ailenin-hik-yesi-benim-ailemin-30143458) and [Hürriyet Daily News (in English)](https://hurriyetdailynews.com/opinion/gulse-birsel/this-is-how-turkey-won-the-republic-88961)
 - **The court case (in Turkish):** [Yeni Asır, 2010](https://www.yeniasir.com.tr/izmir/2010/01/10/cumhuriyet_fotografi_polatlinin_degil_usakin) and [Cumhuriyet](https://www.cumhuriyet.com.tr/turkiye/29-ekim-iste-cumhuriyeti-biz-boyle-kazandik-fotografinin-hikayesi-1880496)
