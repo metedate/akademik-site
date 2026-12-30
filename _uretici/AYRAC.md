@@ -24,7 +24,7 @@ Ses samimi ve konuşma dilidir, akademik metin değildir. Bu kurallar yeni yazı
 9. Kişi adı ilk geçişte tam, sonra soyadıyla yazılır.
 10. Terim ilk geçtiği yerde kısaca açıklanır ve yazı boyunca aynı kalır. Gereksiz yabancı sözcük parantezi konmaz. Yabancı eserin Türkçe adı varsa o yazılır.
 11. Çift tırnak yalnız alıntıda, kavram vurgusu tek tırnakla. Tam cümle alıntıda nokta tırnağın içinde, parça alıntıda dışında durur.
-12. Kitap, film, dizi, anime, oyun, dergi ve tablo adları Türkçede de İngilizcede de italiktir (`*Prens*'in`, ek italiğin dışında), karttaki tanıtım (`metin`) dahil. Makale, deneme ve şiir adları çift tırnakta kalır. Başlıklar, söz kartları ve görselin üzerine gelince çıkan açıklamalar düz yazılır. Oralarda biçim işlemez.
+12. Kitap, film, dizi, anime, oyun, dergi ve tablo adları Türkçede de İngilizcede de italiktir (`*Prens*'in`, ek italiğin dışında), karttaki tanıtım (`metin`) dahil. Makale, deneme, şiir ve şarkı adları çift tırnakta kalır. Başlıklar, söz kartları ve görselin üzerine gelince çıkan açıklamalar düz yazılır. Oralarda biçim işlemez.
 
 **Kuruluş**
 
