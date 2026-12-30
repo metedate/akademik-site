@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-29
+lastmod: 2026-12-30
 title: "Burçlar Neden Hep Bizi Anlatır?"
 seo: {"title": "Burçlar Neden Hep Bizi Anlatır? Forer Etkisi Üzerine | {brand}"}
 yayin: "2026-12-24"
@@ -40,7 +40,7 @@ Richard Dawkins de 2007'deki belgeselinde bunun küçük bir denemesini yapar. R
 
 {{< video-oynat site="youtube" id="CoZ-NRsGWKw" baslik="Richard Dawkins, Astroloji Üzerine" oran="4/3" >}}
 
-Peki astrologlar doğum haritasına bakıp insanı gerçekten tanıyabilir mi? Fizikçi Shawn Carlson bunu da denemiş, sonuçlar 1985'te Nature dergisinde yayımlanmış. Astrologlara bir doğum haritası, yanında da üç kişilik profili verilir ve haritanın hangisine ait olduğunu bulmaları istenir. En az yarısını bilmeleri beklenirken ancak üçte birini bilirler. Kura çekseler de aşağı yukarı aynı sonuç çıkardı.
+Peki astrologlar doğum haritasına bakıp insanı gerçekten tanıyabilir mi? Fizikçi Shawn Carlson bunu da denemiş, sonuçlar 1985'te *Nature* dergisinde yayımlanmış. Astrologlara bir doğum haritası, yanında da üç kişilik profili verilir ve haritanın hangisine ait olduğunu bulmaları istenir. En az yarısını bilmeleri beklenirken ancak üçte birini bilirler. Kura çekseler de aşağı yukarı aynı sonuç çıkardı.
 
 ![Karl Popper, Bertram Forer, C. R. Snyder ve Richard Dawkins'in siyah beyaz portreleri](burclar-3-dusunurler-ve-bilim-insanlari.jpg "Karl Popper, Bertram Forer, C. R. Snyder ve Richard Dawkins.")
 

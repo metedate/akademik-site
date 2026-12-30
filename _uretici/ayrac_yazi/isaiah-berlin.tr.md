@@ -15,7 +15,7 @@
 
 *[Aydınlanma](/ayrac/aydinlanma/) ve Karşı-Aydınlanma*. Berlin, Aydınlanma’nın özgürlükçü ideallerini savunurken, onun evrensel akıl ve tüm sorunların tek bir doğru çözümü olduğu yönündeki monist inancını eleştirmiştir. Buna karşılık, Giambattista Vico, J.G. Herder ve J.G. Hamann gibi Karşı-Aydınlanma düşünürlerinin çalışmalarına büyük ilgi göstermiştir. Bu düşünürlerin, kültürlerin ve değerlerin tarihsel biricikliğini, ifadeciliği (expressivism) ve çoğulculuğu vurgulamalarını takdir etmiştir.
 
-*Kirpi ve Tilki.* Edebiyat ve felsefe eleştirisinde sıkça kullanılan bir metaforu The Hedgehog and the Fox (Kirpi ve Tilki) denemesinde popüler hale getirmiştir. Antik Yunan şairi Archilochus’tan alıntıladığı “Tilki pek çok şey bilir, ama kirpi tek bir büyük şey bilir” dizesinden yola çıkarak düşünürleri ikiye ayırır: Tek bir merkezi vizyon etrafında (kirpi gibi) düşünenler (Platon, Hegel, Dostoyevski) ve pek çok farklı deneyimi ve fikri (tilki gibi) takip edenler (Aristoteles, Shakespeare, Tolstoy).
+*Kirpi ve Tilki.* Edebiyat ve felsefe eleştirisinde sıkça kullanılan bir metaforu *The Hedgehog and the Fox* (Kirpi ve Tilki) denemesinde popüler hale getirmiştir. Antik Yunan şairi Archilochus’tan alıntıladığı “Tilki pek çok şey bilir, ama kirpi tek bir büyük şey bilir” dizesinden yola çıkarak düşünürleri ikiye ayırır: Tek bir merkezi vizyon etrafında (kirpi gibi) düşünenler (Platon, Hegel, Dostoyevski) ve pek çok farklı deneyimi ve fikri (tilki gibi) takip edenler (Aristoteles, Shakespeare, Tolstoy).
 
 ## Kaynakça
 
@@ -27,4 +27,4 @@
 
 ## Kaynak
 
-Bu yazı [KLÜ Felsefe Ansiklopedisi](/yayinlar/klu-ansiklopedi-maddeleri/)'nin 2. basımına (Pinhan Yayıncılık, İstanbul, Mart 2026, ss. 85–86) yazdığım maddedir: [klufelsefe.com/kelime/berlin-isaiah](https://www.klufelsefe.com/kelime/berlin-isaiah/)
+Bu yazı [*KLÜ Felsefe Ansiklopedisi*](/yayinlar/klu-ansiklopedi-maddeleri/)'nin 2. basımına (Pinhan Yayıncılık, İstanbul, Mart 2026, ss. 85–86) yazdığım maddedir: [klufelsefe.com/kelime/berlin-isaiah](https://www.klufelsefe.com/kelime/berlin-isaiah/)

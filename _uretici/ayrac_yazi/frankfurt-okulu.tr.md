@@ -26,4 +26,4 @@ Terim, 1923'te Frankfurt'ta Toplumsal Araştırmalar Enstitüsü (*Institut für
 
 ## Kaynak
 
-Bu yazı [KLÜ Felsefe Ansiklopedisi](/yayinlar/klu-ansiklopedi-maddeleri/)'nin 2. basımına (Pinhan Yayıncılık, İstanbul, Mart 2026, ss. 238–239) yazdığım maddedir: [klufelsefe.com/kelime/frankfurt-okulu](https://www.klufelsefe.com/kelime/frankfurt-okulu/)
+Bu yazı [*KLÜ Felsefe Ansiklopedisi*](/yayinlar/klu-ansiklopedi-maddeleri/)'nin 2. basımına (Pinhan Yayıncılık, İstanbul, Mart 2026, ss. 238–239) yazdığım maddedir: [klufelsefe.com/kelime/frankfurt-okulu](https://www.klufelsefe.com/kelime/frankfurt-okulu/)

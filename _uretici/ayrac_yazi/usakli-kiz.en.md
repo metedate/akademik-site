@@ -10,7 +10,7 @@ The song also has a relative across the sea. It is called "Mia Melahrini", a dar
 
 {{< video-oynat site="youtube" id="1U14KE4wHu8" baslik="Uşaklı Kız and Mia Melahrini" oran="16/9" kapak="usakli-kiz-video.jpg" kapak_not="Cover: detail of a 17th-century Ushak carpet, The Metropolitan Museum of Art." >}}
 
-Çiğdem Aslan also sang Uşaklı Kız on the album Mortissa, released in 2013.
+Çiğdem Aslan also sang Uşaklı Kız on the album *Mortissa*, released in 2013.
 
 ## One Song, Two Shores
 
@@ -36,6 +36,6 @@ So, as two nations that have shared the land where philosophy was born, I hope w
 
 - **The Ushak carpet on the cover:** [The Met, Islamic Carpets in European Paintings](https://www.metmuseum.org/essays/islamic-carpets-in-european-paintings)
 - **The story told in Uşak (in Turkish):** [Uşak Yerel Tarih TV](http://usakyereltarih.web.tv/video/usakli-kizrum-gencin-turk-kiza-askizembetikorumcaturkce__5bju4vuqlmc)
-- **Nebiloğlu (in Turkish):** [TDV Encyclopaedia of Islam](https://islamansiklopedisi.org.tr/nebiloglu-ismail-hakki) and [a biography at Musiki Klavuzu](https://musikiklavuzu.net/?%2Fblog%2Fbestekarlar%2Fismail-hakki-nebioglu-1893-1965=)
+- **Nebiloğlu (in Turkish):** [*TDV Encyclopaedia of Islam*](https://islamansiklopedisi.org.tr/nebiloglu-ismail-hakki) and [a biography at Musiki Klavuzu](https://musikiklavuzu.net/?%2Fblog%2Fbestekarlar%2Fismail-hakki-nebioglu-1893-1965=)
 - **The Greek song:** [GreekLyrics](https://www.greeklyrics.gr/songs/lidia-giota-mia-melaxrini) and [Joe Graziosi's comparison video](https://www.youtube.com/watch?v=1U14KE4wHu8)
-- **Çiğdem Aslan:** [Mortissa, 2013](https://cigdemaslan.bandcamp.com/track/usakli-kiz)
+- **Çiğdem Aslan:** [*Mortissa*, 2013](https://cigdemaslan.bandcamp.com/track/usakli-kiz)

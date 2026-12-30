@@ -38,4 +38,4 @@ Adorno'nun öğütleri *Minima Moralia*'nın "Memento" başlıklı 51. parçası
 ## Kaynaklar
 
 - **Orwell:** [“Politics and the English Language” denemesinin tamamı, The Orwell Foundation](https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/politics-and-the-english-language/) ve [Writing Classes, 6 soru ve 6 kural](https://www.writingclasses.com/toolbox/tips-masters/george-orwell-6-questions-6-rules)
-- **Adorno:** [Minima Moralia, 51. parça (İngilizce)](https://www.read.seas.harvard.edu/~kohler/z/adornoonwriting.html) ve [A Working Library](https://aworkinglibrary.com/writing/excellent-writing-advice-from-adorno)
+- **Adorno:** [*Minima Moralia*, 51. parça (İngilizce)](https://www.read.seas.harvard.edu/~kohler/z/adornoonwriting.html) ve [A Working Library](https://aworkinglibrary.com/writing/excellent-writing-advice-from-adorno)

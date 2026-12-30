@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-29
+lastmod: 2026-12-30
 etiketler: [{"ad": "John Locke", "url": "/en/tag/john-locke/"}, {"ad": "Jean-Jacques Rousseau", "url": "/en/tag/jean-jacques-rousseau/"}, {"ad": "Immanuel Kant", "url": "/en/tag/immanuel-kant/"}, {"ad": "Enlightenment", "url": "/en/tag/enlightenment/"}]
 title: "Enlightenment"
 seo: {"title": "Enlightenment: Encyclopedia Entry | {brand}"}
@@ -52,4 +52,4 @@ See also [the Frankfurt School](/en/bookmark/frankfurt-okulu/) on the critique o
 
 ## Source
 
-This is my translation of the entry that I wrote in Turkish for the 2nd edition of the [KLÜ Felsefe Ansiklopedisi](/en/publications/klu-ansiklopedi-maddeleri/) (Pinhan Yayıncılık, İstanbul, March 2026, pp. 58–60): [klufelsefe.com/kelime/aydinlanma](https://www.klufelsefe.com/kelime/aydinlanma/)
+This is my translation of the entry that I wrote in Turkish for the 2nd edition of the [*KLÜ Felsefe Ansiklopedisi*](/en/publications/klu-ansiklopedi-maddeleri/) (Pinhan Yayıncılık, İstanbul, March 2026, pp. 58–60): [klufelsefe.com/kelime/aydinlanma](https://www.klufelsefe.com/kelime/aydinlanma/)

@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-29
+lastmod: 2026-12-30
 title: "Vinland Saga"
 seo: {"title": "Vinland Saga (Anime, 2019) | {brand}"}
 yayin: "2026-12-23"
@@ -12,7 +12,7 @@ description: "Bir çocuk, babasını öldüren adamı öldürebilmek için onun 
 parca: {"id": "vinland-saga", "tur": "anime", "kapak": "vinland-saga-afis.jpg", "baslik": "Vinland Saga", "alt_baslik": "Shūhei Yabuta, 2019", "metin": "Bir çocuk, babasını öldüren adamı öldürebilmek için onun yanında savaşır. Peki bu şiddet döngüsü nasıl kırılır?", "kunye": [["Yönetmen", "Shūhei Yabuta"], ["Senaryo", "Hiroshi Seko"], ["Uyarlandığı Eser", "Makoto Yukimura'nın aynı adlı mangası (2005-2025, 29 cilt)"], ["Stüdyo", "Wit Studio (1. sezon), MAPPA (2. sezon)"], ["İlk Yayın", "8 Temmuz 2019, NHK"], ["Sezon", "2 sezon, 48 bölüm (2019 ve 2023)"], ["Dil", "Japonca, Netflix'te Türkçe altyazı"]]}
 ---
 
-İnsanlık kendini bildi bileli adaletin yerini bulması, kahramanın intikamını alması insanda bir sevinç uyandırır. Vinland Saga da şiddet, intikam ve güç üzerine kurulmuş bir yapımdır. Ama ikinci sezonuyla birlikte inanılmaz bir değişim geçirir.
+İnsanlık kendini bildi bileli adaletin yerini bulması, kahramanın intikamını alması insanda bir sevinç uyandırır. *Vinland Saga* da şiddet, intikam ve güç üzerine kurulmuş bir yapımdır. Ama ikinci sezonuyla birlikte inanılmaz bir değişim geçirir.
 
 ![Yerde oturmuş, elindeki hançere bakan sarı saçlı çocuk](vinland-saga-1-cocuk-thorfinn.jpg "Thorfinn çocukken, elinde hançeriyle (1. sezon).")
 
@@ -26,4 +26,4 @@ Askeladd da bunu bilir, yanında büyüyen çocuğun kendisini öldürmek istedi
 
 Fazlasını anlatıp alacağınız keyfi azaltmak istemem ama ikinci sezona geçince bambaşka bir şey izlersiniz. Pasif direniş nedir, sivil itaatsizlik nedir, hayatın anlamı nedir, bu şiddet döngüsü nasıl kırılır? Dizi, insanı bunlar üzerine çok düşündüren bir yapıma dönüşür.
 
-İki sezon birbirinden çok farklıdır ve size eylemsizliğin bazen çok büyük bir eylem, sessizliğin de bazen en yüksek ses olabileceğini hissettirir. Bu, 1984'teki "Savaş barıştır, özgürlük köleliktir" gibi bir şey değildir. Burada onu gerçekten hissedersiniz.
+İki sezon birbirinden çok farklıdır ve size eylemsizliğin bazen çok büyük bir eylem, sessizliğin de bazen en yüksek ses olabileceğini hissettirir. Bu, *1984*’teki "Savaş barıştır, özgürlük köleliktir" gibi bir şey değildir. Burada onu gerçekten hissedersiniz.

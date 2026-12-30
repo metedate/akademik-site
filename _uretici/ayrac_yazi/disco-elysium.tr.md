@@ -1,4 +1,4 @@
-Disco Elysium şimdiye kadar oynadığım en felsefi oyun olabilir. Felsefi temaları birçok oyunda hissederiz. Beyond Good & Evil iyiyle kötüyü kimin belirlediğini sorar, Braid'in küçük karakteri zamanı geri alarak bölümleri geçerken pişmanlıkla uğraşır. Yakın dönemden Clair Obscur: Expedition 33'te de ölüm, yas ve yaratıcının sorumluluğu vardır.
+*Disco Elysium* şimdiye kadar oynadığım en felsefi oyun olabilir. Felsefi temaları birçok oyunda hissederiz. *Beyond Good & Evil* iyiyle kötüyü kimin belirlediğini sorar, *Braid*'in küçük karakteri zamanı geri alarak bölümleri geçerken pişmanlıkla uğraşır. Yakın dönemden *Clair Obscur: Expedition 33*'te de ölüm, yas ve yaratıcının sorumluluğu vardır.
 
 ![Dağılmış bir otel odasının ortasında ayakta duran dedektif](disco-elysium-1-dagilmis-oda.jpg "Dedektif oyunun başında, dağılmış odasında uyanır.")
 

@@ -1,4 +1,4 @@
-İnsanlık kendini bildi bileli adaletin yerini bulması, kahramanın intikamını alması insanda bir sevinç uyandırır. Vinland Saga da şiddet, intikam ve güç üzerine kurulmuş bir yapımdır. Ama ikinci sezonuyla birlikte inanılmaz bir değişim geçirir.
+İnsanlık kendini bildi bileli adaletin yerini bulması, kahramanın intikamını alması insanda bir sevinç uyandırır. *Vinland Saga* da şiddet, intikam ve güç üzerine kurulmuş bir yapımdır. Ama ikinci sezonuyla birlikte inanılmaz bir değişim geçirir.
 
 ![Yerde oturmuş, elindeki hançere bakan sarı saçlı çocuk](vinland-saga-1-cocuk-thorfinn.jpg "Thorfinn çocukken, elinde hançeriyle (1. sezon).")
 
@@ -12,4 +12,4 @@ Askeladd da bunu bilir, yanında büyüyen çocuğun kendisini öldürmek istedi
 
 Fazlasını anlatıp alacağınız keyfi azaltmak istemem ama ikinci sezona geçince bambaşka bir şey izlersiniz. Pasif direniş nedir, sivil itaatsizlik nedir, hayatın anlamı nedir, bu şiddet döngüsü nasıl kırılır? Dizi, insanı bunlar üzerine çok düşündüren bir yapıma dönüşür.
 
-İki sezon birbirinden çok farklıdır ve size eylemsizliğin bazen çok büyük bir eylem, sessizliğin de bazen en yüksek ses olabileceğini hissettirir. Bu, 1984'teki "Savaş barıştır, özgürlük köleliktir" gibi bir şey değildir. Burada onu gerçekten hissedersiniz.
+İki sezon birbirinden çok farklıdır ve size eylemsizliğin bazen çok büyük bir eylem, sessizliğin de bazen en yüksek ses olabileceğini hissettirir. Bu, *1984*'teki "Savaş barıştır, özgürlük köleliktir" gibi bir şey değildir. Burada onu gerçekten hissedersiniz.

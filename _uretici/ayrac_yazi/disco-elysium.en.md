@@ -1,4 +1,4 @@
-Disco Elysium may be the most philosophical game I have ever played. Plenty of games have a touch of philosophy about them. Beyond Good & Evil asks who gets to decide what is good and what is evil, and the little hero of Braid wrestles with regret as he rewinds time to get through each level. More recently, Clair Obscur: Expedition 33 has dealt with death, grief and what a creator is responsible for.
+*Disco Elysium* may be the most philosophical game I have ever played. Plenty of games have a touch of philosophy about them. *Beyond Good & Evil* asks who gets to decide what is good and what is evil, and the little hero of *Braid* wrestles with regret as he rewinds time to get through each level. More recently, *Clair Obscur: Expedition 33* has dealt with death, grief and what a creator is responsible for.
 
 ![The detective standing in the middle of a wrecked hotel room](disco-elysium-1-dagilmis-oda.jpg "The detective wakes up in his wrecked room at the start of the game.")
 

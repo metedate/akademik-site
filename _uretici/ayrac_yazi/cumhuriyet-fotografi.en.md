@@ -7,7 +7,7 @@ The photograph was taken in Uşak, which is my hometown too. Gülse Birsel tells
 > "Let me tell you about the story of the photograph. It was shot on Republic Day in 1933 by the first photographer of Uşak, Hüsnü Kazım Özler. The man you see with the tie and jacket is my father’s cousin, Kamil Kabalak, who was the mayor of Uşak.
 > My father found this photograph in the early 1990s at home. He sent it to Ankara to Hasan Kabalak, the son of Kamil Kabalak. They sent it to the archives of the General Chief of Staff. But in the archives it was mistakenly registered as having been shot in Ankara in 1929. In 2007, Brig.-Gen. Zeki Güngör, the cousin of Kamil Kabalak, saw the picture in a military establishment and filed a legal case for its correction. It was then established that the photograph was taken in Uşak."
 >
-> (Gülse Birsel, "This is how Turkey won the Republic", Hürriyet Daily News)
+> (Gülse Birsel, "This is how Turkey won the Republic", *Hürriyet Daily News*)
 
 ![The same photograph, coloured later](cumhuriyet-fotografi-1-renkli.jpg#tam "A copy of the photograph that was coloured later. The man in the dark suit and tie, below the banner on the left, is Kamil Kabalak, the mayor of Uşak.")
 

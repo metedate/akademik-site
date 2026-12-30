@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-29
+lastmod: 2026-12-30
 etiketler: [{"ad": "Etik", "url": "/etiket/etik/"}, {"ad": "Felsefe ve Edebiyat", "url": "/etiket/felsefe-ve-edebiyat/"}, {"ad": "Mutluluk", "url": "/etiket/mutluluk/"}]
 title: "Algernon'a Çiçekler"
 seo: {"title": "Algernon'a Çiçekler (Kitap, 1966) | {brand}"}
@@ -33,6 +33,6 @@ Sonra Charlie noktalamayı keşfeder, cümleleri uzar, dili giderek düzelir. Ze
 
 ![Kitaptan bir bölüm. Charlie bütün noktalama işaretlerini cümlelerin içine gelişigüzel serpiştirir](algernona-cicekler-5-noktalama-tr.jpg#560,sigdir=f9f5e9 "Charlie noktalama işaretlerini yeni öğrenmiş (s. 45).")
 
-Pluribus'la da benzer bir yanı vardır. Orada herkes bir virüsle mutlu olur, Carol ise kendisi olmaktan vazgeçmek istemediği için bu mutluluğu reddeder. Charlie de hiçbir şeyin farkında değilken daha mutlu görünür ama öğrenmekten vazgeçmez. İkisi de aynı yere gelir. Mutlu olmak için neyden vazgeçerdiniz?
+*Pluribus*’la da benzer bir yanı vardır. Orada herkes bir virüsle mutlu olur, Carol ise kendisi olmaktan vazgeçmek istemediği için bu mutluluğu reddeder. Charlie de hiçbir şeyin farkında değilken daha mutlu görünür ama öğrenmekten vazgeçmez. İkisi de aynı yere gelir. Mutlu olmak için neyden vazgeçerdiniz?
 
 Öykü olarak 1959'da yazılmış ama ülkemizde sanırım yeni popüler oldu, ben de ilk kez karşılaştım. Çok akıcı bir kitap, çok hızlı bitirdim.
