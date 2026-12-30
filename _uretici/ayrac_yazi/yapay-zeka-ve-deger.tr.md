@@ -2,11 +2,11 @@ Yapay zekâ konuşulurken çoğunlukla işimizi elimizden alıp almayacağını 
 
 {{< video-oynat site="x" id="2136127438555906085" baslik="Hakan Giray'ın videosu" oran="4/3" >}}
 
-Çıkış noktası, Microsoft'ta yapay zekâ üzerine çalışan Nicolas Bustamante'nin X'te yazdığı bir metindir. Bustamante üç gün uğraştığı bir mühendislik problemini yeni bir modelin kolayca çözdüğünü anlatır. Matematikçi arkadaşları da benzer şeyler yaşıyormuş. Gece uyuyamaz, eşinden ve kızından uzakta çalışarak geçirdiği akşamları ve hafta sonlarını düşünür. Artık yapay zekâ ajanlarının işini tıkayan halka kendisidir, önüne gelene onay veren biri gibi hisseder.
+Çıkış noktası, Microsoft'ta yapay zekâ üzerine çalışan Nicolas Bustamante'nin X'te yazdığı bir metindir. Bustamante üç gün uğraştığı bir mühendislik problemini yeni bir modelin kolayca çözdüğünü anlatır. Matematikçi arkadaşları da benzer şeyler yaşıyormuş. Gece uyuyamaz, eşinden ve kızından uzakta çalışarak geçirdiği akşamları ve hafta sonlarını düşünür. Artık yapay zekâ ajanlarını yavaşlatanın kendisi olduğunu düşünür, kendini önüne gelene onay veren biri gibi hisseder.
 
 ![Bir dolabın arkasında, satranç tahtasının başında oturan sarıklı bir figür](yapay-zeka-ve-deger-1-turk.jpg#tam "Wolfgang von Kempelen'in 1770'te gösterdiği, satranç oynayan 'Türk'. Makine sanılıyordu ama dolabın içinde bir insan saklanıyordu. Karl Gottlieb von Windisch'in 1783 tarihli kitabındaki gravür.")
 
-Yine de bu gelişmeyi sevdiğini söyler. Kaygısı, olup biteni sindirecek vakti bulamayan milyonlardır. Önerdiği çıkış, kendimize verdiğimiz değeri başardıklarımıza değil kim olduğumuza dayandırmaktır. Ona göre ne kadar akıllı olursa olsun bir zekâ onun yerine hayatını yaşayamaz.
+Yine de bu gelişmeyi sevdiğini söyler. Onu kaygılandıran, olup biteni sindirecek vakti bulamayan milyonlarca insandır. Önerdiği çıkış, kendimize verdiğimiz değeri başardıklarımıza değil kim olduğumuza dayandırmaktır. Ne kadar akıllı olursa olsun hiçbir zekânın onun yerine hayatını yaşayamayacağını söyler.
 
 ## Kaynaklar
 

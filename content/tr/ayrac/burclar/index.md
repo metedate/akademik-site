@@ -20,7 +20,7 @@ Bir de şöyle düşünelim. Dünyada yaklaşık 8,3 milyar insan var. Bunu 12 b
 
 ![Koç'tan Balık'a on iki burcun siyah beyaz ahşap baskı resimleri](burclar-4-on-iki-burc.jpg "On iki burcu gösteren, 16. yüzyıldan kalma bir ahşap baskı.")
 
-"Hayır, ben öyle biri değilim" dediğinizde bu sefer yükselen burcunuz sorulur. O da uymazsa doğduğunuz saat sorulur, dakika sorulur, neredeyse saniyesi sorulur ve iş içinden çıkılmaz bir hâle gelir. Sonunda burçlar her zaman haklı çıkar. Popper'ın sahte bilim dediği şey de burada aklımıza gelir. Ona göre bir şeyin bilimsel olabilmesi için yanlışlanabilir olması, yani yanlış çıkma ihtimalinin bulunması lazım. Astronomi ile astroloji arasındaki fark da budur. Popper'a göre astrologlar yorumlarını o kadar muğlak tutar ki yanlış çıkmaları neredeyse imkânsızdır. Buna da falcı numarası der.
+"Hayır, ben öyle biri değilim" dediğinizde bu sefer yükselen burcunuz sorulur. O da uymazsa doğduğunuz saat sorulur, dakika sorulur, neredeyse saniyesi sorulur ve iş içinden çıkılmaz bir hâle gelir. Sonunda burçlar her zaman haklı çıkar. Karl Popper'ın 'sahte bilim' dediği şey de burada aklımıza gelir. Ona göre bir şeyin bilimsel olabilmesi için yanlışlanabilir olması, yani yanlış çıkma ihtimalinin bulunması lazım. Astronomi ile astroloji arasındaki fark da budur. Astrologlar ise yorumlarını o kadar muğlak tutar ki yanlış çıkmaları neredeyse imkânsızdır. Popper buna falcı numarası der.
 
 Peki bununla ilgili psikoloji alanında çok ilginç deneyler yapıldığını biliyor muydunuz? Onlara geçmeden önce şunu bir okuyun.
 

@@ -6,7 +6,7 @@ Felsefeye nereden başlanır? Bu soruya tek bir cevap yoktur. Aşağıdaki liste
 - ![Kitap kapağı: Konuk Kız](baslangic-kitaplari-beauvoir.jpg#kitap) **Simone de Beauvoir, *Konuk Kız*:** Bir çiftin hayatına giren genç bir kadın üzerinden başkasının bilinciyle yaşamayı anlatan bir roman.
 - ![Kitap kapağı: Yabancı](baslangic-kitaplari-camus.jpg#kitap) **Albert Camus, *Yabancı*:** Meursault'nun hikâyesi, saçma üzerine düşünmeye iyi bir giriş.
 - ![Kitap kapağı: Bilim Dedikleri](baslangic-kitaplari-chalmers.jpg#kitap) **Alan F. Chalmers, *Bilim Dedikleri*:** Bir bilgiyi bilimsel yapanın ne olduğunu adım adım sorar.
-- ![Kitap kapağı: Gen Bencildir](baslangic-kitaplari-dawkins.jpg#kitap) **Richard Dawkins, *Gen Bencildir*:** Evrimi genin gözünden anlatır. "Mim" sözcüğü de bu kitaptan çıktı.
+- ![Kitap kapağı: Gen Bencildir](baslangic-kitaplari-dawkins.jpg#kitap) **Richard Dawkins, *Gen Bencildir*:** Evrimi genin gözünden anlatır. 'Mim' sözcüğü de bu kitaptan çıktı.
 - ![Kitap kapağı: Brainstorms](baslangic-kitaplari-dennett.jpg#kitap) **Daniel Dennett, *Brainstorms*:** Zihin ve psikoloji üzerine denemeler. Türkçe çevirisine rastlayamadım.
 - ![Kitap kapağı: İlk Felsefe Üzerine Meditasyonlar](baslangic-kitaplari-descartes.jpg#kitap) **René Descartes, *İlk Felsefe Üzerine Meditasyonlar*:** Her şeyden kuşku duyarak işe başlayıp sağlam bir dayanak arar.
 - ![Kitap kapağı: Anlama Yetisinin Yönetimi Üzerine](baslangic-kitaplari-locke.jpg#kitap) **John Locke, *Anlama Yetisinin Yönetimi Üzerine*:** İyi düşünmenin yolları ve kötü düşünme alışkanlıkları üzerine kısa bir kitap.

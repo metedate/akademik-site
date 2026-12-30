@@ -1,4 +1,4 @@
-Film 2029'da geçer. İnsanlar zihinlerini doğrudan ağa bağlayabilir, bedenlerinin parçalarını makineyle değiştirebilir. Binbaşı Motoko Kusanagi'nin bedeni ise baştan aşağı yapaydır, kendinden geriye beyni kalmıştır. Kamu güvenliği için çalışan 9. Şube'de görevlidir ve ekibiyle birlikte Kuklacı denen, insanların zihnine sızan bir bilgisayar korsanını arar. Adındaki "ghost" da insanın benliği, yani o kabuğun içindeki hayalettir.
+Film 2029'da geçer. İnsanlar zihinlerini doğrudan ağa bağlayabilir, bedenlerinin parçalarını makineyle değiştirebilir. Binbaşı Motoko Kusanagi'nin bedeni ise baştan aşağı yapaydır, kendinden geriye beyni kalmıştır. Kamu güvenliği için çalışan 9. Şube'de görevlidir ve ekibiyle birlikte Kuklacı denen, insanların zihnine sızan bir bilgisayar korsanını arar. Adındaki 'ghost' da insanın benliği, yani o kabuğun içindeki hayalettir.
 
 ![Kusanagi başını eğmiş oturuyor, yanında gözleri mercekli Batou](ghost-in-the-shell-1-kusanagi-ve-batou.jpg "Kusanagi ve ekip arkadaşı Batou.")
 
@@ -6,7 +6,7 @@ Bilinçli olmak nedir? İnsan olmak nedir? Düşünen bir makineyi insandan ayı
 
 ![Kablolara bağlı, kaplaması henüz kapanmamış yapay bir baş](ghost-in-the-shell-2-yapay-beden.jpg "Yapay bir beden parça parça bir araya geliyor.")
 
-Mangası daha da eski. Masamune Shirow'un çizdiği seri 1989'da Japonya'da, *Young Magazine*'in ek dergisinde yayımlanmaya başladı ve 1991'de kitap olarak çıktı. Yani bu eser ortaya konmaya başlayalı otuz yılı çoktan geçti. Shirow, *Ghost in the Shell* adıyla Arthur Koestler'in *The Ghost in the Machine* kitabına selam gönderir. Mangada Kusanagi ile 9. Şube'nin peşine düştüğü ayrı ayrı olaylar anlatılır, Kuklacı da bunlardan biridir. Film onun hikâyesini merkeze alır.
+Mangası daha da eski. Masamune Shirow'un çizdiği seri 1989'da Japonya'da, *Young Magazine*'in ek dergisinde yayımlanmaya başladı ve 1991'de kitap olarak çıktı. Yani serinin başlamasının üzerinden otuz yıldan fazla geçti. Shirow, *Ghost in the Shell* adıyla Arthur Koestler'in *The Ghost in the Machine* kitabına selam gönderir. Mangada Kusanagi ile 9. Şube'nin peşine düştüğü ayrı ayrı olaylar anlatılır, Kuklacı da bunlardan biridir. Film onun hikâyesini merkeze alır.
 
 ![Gece, gökdelenlerin önünde oturan Kusanagi](ghost-in-the-shell-3-sehir.jpg "Kusanagi, filmin geçtiği şehre bakarken.")
 

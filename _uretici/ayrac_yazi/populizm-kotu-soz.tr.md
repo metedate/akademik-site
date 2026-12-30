@@ -2,7 +2,7 @@ Bugün birine popülist demek pek iltifat sayılmaz. Oysa bu adı ilk taşıyanl
 
 ![Bayraklarla süslenmiş bir meydanda, kürsünün çevresini dolduran şapkalı büyük bir kalabalık](populizm-kotu-soz-1-miting.jpg#tam "Bryan'ın 1896 kampanyasından bir miting, Phillipsburg, New Jersey. Bryan'ın The First Battle adlı kitabından.")
 
-Amerikalı yazar Thomas Frank, 2020'de çıkan *The People, No* adlı kitabında bu kelimenin nasıl kötü bir söze dönüştüğünü anlatır. Gazeteci Matt Taibbi de kitabı uzun bir yazıyla tanıtmıştır. Frank'in anlattığına göre 1896'da Popülistlerin de desteklediği William Jennings Bryan, büyük şirketlerin parasını arkasına alan William McKinley'ye yenilir. O yıllarda kurulan suçlayıcı dil 1936'da Franklin Roosevelt'e karşı yeniden ortaya çıkar. Savaştan sonra da Richard Hofstadter gibi liberal tarihçiler popülizmi akıldışılık ve bağnazlıkla birlikte anar.
+Amerikalı yazar Thomas Frank, 2020'de çıkan *The People, No* adlı kitabında bu kelimenin nasıl kötü bir söze dönüştüğünü anlatır. Gazeteci Matt Taibbi de kitabı uzun bir yazıyla tanıtmıştır. 1896'da Popülistlerin de desteklediği William Jennings Bryan, büyük şirketlerin parasını arkasına alan William McKinley'ye yenilir. O yıllarda kurulan suçlayıcı dil 1936'da Franklin Roosevelt'e karşı yeniden ortaya çıkar. Savaştan sonra da Richard Hofstadter gibi liberal tarihçiler popülizmi akıldışılık ve bağnazlıkla birlikte anar.
 
 ![1896 başkanlık seçiminin eyalet eyalet sonuç haritası](populizm-kotu-soz-2-harita.jpg#tam "1896 seçimi. Koyu eyaletleri McKinley'nin Cumhuriyetçileri, açık eyaletleri Bryan'ı destekleyen Demokratlar, Popülistler ve Gümüşçüler aldı. Taralı eyaletler bölündü. Bryan'ın The First Battle adlı kitabından.")
 

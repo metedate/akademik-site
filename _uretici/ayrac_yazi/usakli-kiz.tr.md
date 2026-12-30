@@ -1,12 +1,12 @@
 Uşaklı Kız, gelin olmaya hazırlanan bir kıza seslenen ve Uşak'ın adını taşıyan bir şarkıdır. Peki bunu kim yazdı, kimin için yazdı?
 
-Uşak'ta anlatılan hikâye şöyledir. 1909'da, benim de çocukluğumu geçirdiğim Küçük Çarşı'da haşhaş yağı satan, müzikle de uğraşan Dimitri adında Rum bir genç, halı dokuyan bir Türk kızına âşık olur. Onunla evlenemeyince bu şarkıyı yazar. 1922'den sonra da Selanik'e gider. Güzel bir hikâye ama anlatanlar bir belge göstermez, o yüzden rivayet diye okumak gerekir.
+Uşak'ta şöyle bir hikâye anlatılır. 1909'da, benim de çocukluğumu geçirdiğim Küçük Çarşı'da haşhaş yağı satan, müzikle de uğraşan Dimitri adında Rum bir genç, halı dokuyan bir Türk kızına âşık olur. Onunla evlenemeyince bu şarkıyı yazar. 1922'den sonra da Selanik'e gider. Güzel bir hikâye ama anlatanlar bir belge göstermez, o yüzden rivayet diye okumak gerekir.
 
 ![Halı tezgâhının başında dokuyan kadınlar ve kızlar, iki yanlarında ayakta duran iki adam](usakli-kiz-1-tezgah.jpg#tam "Türkiye'de tezgâh başında halı dokuyanlar. Kitapta fotoğrafın nerede çekildiği yazmıyor. Rosa Belle Holt, Rugs: Oriental and Occidental, 1901.")
 
 İşin bir de başka tarafı vardır. Bayan Nedime Birses'in okuduğu eski kaydı YouTube'a yükleyen kişi, besteci olarak İsmail Hakkı Nebiloğlu'nun adını verir. Nebiloğlu (1893-1965) İstanbul doğumlu, savaşta gözlerini kaybetmiş ve beş yüz kadar şarkı yazmış bir bestecidir. Ne var ki onu anlatan ansiklopedi maddesinde ve biyografide Uşaklı Kız'ın adı geçmez.
 
-Şarkının karşı kıyıda bir akrabası da vardır. Adı "Mia Melahrini", yani bir esmer kız. Giota Lidia'nın sesinden dinlenen bu şarkı için Joe Graziosi, ilk kez 1950'lerin sonunda plağa okunduğunu ve bir Türk şarkısından uyarlandığını söyler. Yunanca şarkı sözü sitesi GreekLyrics'te ise müzik Stellakis Perpiniadis, söz Panagiotis Kokontinis adına kayıtlıdır. Graziosi'nin iki şarkıyı yan yana getirdiği videoyu aşağıdan izleyebilirsiniz.
+Şarkının karşı kıyıda bir akrabası da vardır. Adı "Mia Melahrini", yani bir esmer kız. Joe Graziosi, Giota Lidia'nın sesinden dinlenen bu şarkının ilk kez 1950'lerin sonunda plağa okunduğunu ve bir Türk şarkısından uyarlandığını söyler. Yunanca şarkı sözü sitesi GreekLyrics'te ise müzik Stellakis Perpiniadis, söz Panagiotis Kokontinis adına kayıtlıdır. Graziosi'nin iki şarkıyı yan yana getirdiği videoyu aşağıdan izleyebilirsiniz.
 
 {{< video-oynat site="youtube" id="1U14KE4wHu8" baslik="Uşaklı Kız ve Mia Melahrini" oran="16/9" kapak="usakli-kiz-video.jpg" kapak_not="Kapak: 17. yüzyıldan bir Uşak halısından ayrıntı, The Metropolitan Museum of Art." >}}
 

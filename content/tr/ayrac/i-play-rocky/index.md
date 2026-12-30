@@ -16,13 +16,13 @@ parca: {"id": "i-play-rocky", "tur": "film", "kapak": "i-play-rocky-afis.jpg", "
 
 ![Bereli, eşofmanlı Stallone diz çökmüş, büyük köpeği Butkus'a bakıyor](i-play-rocky-1-butkus.jpg#ust "Stallone ile köpeği Butkus.")
 
-Stallone dışarıdan bakılınca İngilizcede "meathead" dedikleri, bizim kas yığını diyeceğimiz biri gibi görülüyordu. Filmde de bir stüdyo yöneticisi ondan böyle söz eder, babası ise ona film yıldızı olacak tip olmadığını söyler. Gerçek hayatta da anlattığına göre babasından şiddet görmüş, annesi de onu hiç istememiş. Parasız kalmış, bir dönem köpeğiyle birlikte Penn İstasyonu'nda yerde uyumuş, sonunda o köpeği de satmış.
+Stallone dışarıdan bakılınca İngilizcede 'meathead' dedikleri, bizim kas yığını diyeceğimiz biri gibi görülüyordu. Filmde de bir stüdyo yöneticisi ondan böyle söz eder, babası ise ona film yıldızı olacak tip olmadığını söyler. Gerçek hayatta da anlattığına göre babasından şiddet görmüş, annesi de onu hiç istememiş. Parasız kalmış, bir dönem köpeğiyle birlikte Penn İstasyonu'nda yerde uyumuş, sonunda o köpeği de satmış.
 
 Kimse ona inanmazken *Rocky*’yi birkaç günde yazar. Yapımcılar senaryoyu beğenir ama başrolde ünlü birini isterler. O rolden vazgeçsin diye teklif 360.000 dolara kadar çıkar, o dönem için inanılmaz bir paradır. Cebinde hiçbir şey olmayan adam bunu reddeder. Filmde senaryoyu 20.000 dolara, haftada 350 dolar oyunculuk ücretiyle verir, yeter ki Rocky'yi kendisi oynasın. İnsan kendi yazdığı senaryoda oynayabilir mi diye konuşulurken örnek olarak *Yurttaş Kane*’in Orson Welles'i verilir. Stallone da sonunda *Rocky* ile hem senaryo hem erkek oyuncu dalında Oscar'a aday oldu. Aynı filmle bunu Welles'ten sonra ilk başaran oydu.
 
 ![Elleri sargılı Ippolito ile boks eldivenli James bir bankta yan yana oturuyor](i-play-rocky-2-ring-kenari.jpg "Anthony Ippolito ve Carl Weathers'ı oynayan Stephan James.")
 
-Stallone'u oynayan Anthony Ippolito ona inanılmaz benziyor. Film için kendisine gidildiğinde Stallone yapımcılığa girmemiş ama bir tavsiyede bulunmuş, onu tanınmamış birinin oynamasını istemiş. Çünkü *Rocky*’yi çekerken kendisi de hiç kimseydi. Ippolito gerçekten çok iyi bir iş çıkarmış, ileride de çok başarılı olacağını düşünüyorum.
+Stallone'u oynayan Anthony Ippolito ona inanılmaz benziyor. Filmi yapanlar kapısını çaldığında Stallone yapımcı olmamış ama bir tavsiyede bulunmuş, kendisini tanınmamış birinin oynamasını istemiş. Çünkü *Rocky*’yi çekerken kendisi de hiç kimseydi. Ippolito gerçekten çok iyi bir iş çıkarmış, ileride de çok başarılı olacağını düşünüyorum.
 
 Rolü almakla iş bitmez. Filmde Stallone'un koşarken tendonu zedelenir, donmuş etleri yumruklarken elinin kemikleri kırılır. Doktor dinlenmesini söyler, o sete döner. Çünkü çekim aksarsa yerine başkası geçebilir. Gerçekte de son maçın çekiminde kaburgaları zedelenmiş, *Rocky II*’de ise göğüs kası yırtılmış ve ameliyat olmuş.
 

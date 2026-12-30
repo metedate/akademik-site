@@ -33,7 +33,7 @@ Adorno'nun öğütleri *Minima Moralia*'nın "Memento" başlıklı 51. parçası
 - Kalıp söz öbeklerinden uzak dur.
 - İçine düşen küçük bir kuşkuyu ciddiye al.
 
-İkisi de kalıplaşmış sözlerden kaçınmayı ister. Ayrıldıkları yer daha ilginçtir. Orwell kısalığın ve yalınlığın peşindedir. Adorno da gereksizi atmayı ister ama bir cümlede fazla ileri gitmekten çekinen ihtiyata karşı çıkar. Ona göre bir metne "fazla güzel yazılmış" diye kuşkuyla bakmak da yanlıştır çünkü söylenmek isteneni tam söyleyen anlatım zaten güzeldir.
+İkisi de kalıplaşmış sözlerden kaçınmayı ister. Ayrıldıkları yer daha ilginçtir. Orwell kısalığın ve yalınlığın peşindedir. Adorno da gereksizi atmayı ister ama bir cümlede fazla ileri gitmekten çekinen ihtiyata karşı çıkar. Bir metne "fazla güzel yazılmış" diye kuşkuyla bakmayı da yanlış bulur çünkü söylenmek isteneni tam söyleyen anlatım zaten güzeldir.
 
 ## Kaynaklar
 
