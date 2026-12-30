@@ -130,6 +130,9 @@ def arama_basligi(p, dil):
         return f"{b} ({TUR[dil][p['tur']]}{', ' + yil[0] if yil else ''})"
     return b + ("" if not alt else " " if b[-1] in "?!" else ": ") + alt
 
+# İtalikten, bağlantıdan ya da tırnaktan sonra gelen kesme işareti Hugo'da açılış tırnağına dönüşüyor (*Rocky*'yi), doğru işaret baştan konur.
+kesme = lambda m: re.sub(r"(?<=[*)\]\"”])'(?=[a-zçğıöşü])", "’", m)
+
 def yaz(site):
     veri = json.load(open(os.path.join(BURA, "ayrac_veri.json"), encoding="utf-8"))
     denetle(site, veri)
@@ -153,13 +156,14 @@ def yaz(site):
                 p["baslik"] = d.get("tr") or d.get("ad") or f["ad"] if dil == "tr" else d.get("en") or f.get("en") or f["ad"]
                 p["alt_baslik"] = ", ".join(d.get("yonetmen") or f["yonetmen"]) + f", {f['yil']}"
             p |= k[dil]
+            if p.get("metin"): p["metin"] = kesme(p["metin"])
             yazi = os.path.join(BURA, "ayrac_yazi", f"{k['id']}.{dil}.md")
             if os.path.exists(yazi):
                 assert p.get("baslik"), f"Ayraç: {k['id']} ({dil}) sayfasının başlığı yok"
                 duz = " ".join(re.sub(r"\[([^\]]*)\]\([^)]*\)|[*_`]", r"\1", p.get("metin", "")).split())
                 if len(duz) > 158: duz = duz[:158].rsplit(" ", 1)[0].rstrip(",;:") + "…"
                 dosya(f"{K}/{k['id']}/index.md", dict(title=p["baslik"], seo=dict(title=arama_basligi(p, dil) + " | {brand}"), yayin=k["tarih"], **ortak, translationKey="ayrac-" + k["id"], description=duz, parca={a: b for a, b in p.items() if a != "ek"}),
-                      "\n" + open(yazi, encoding="utf-8").read().strip() + "\n")
+                      "\n" + kesme(open(yazi, encoding="utf-8").read()).strip() + "\n")
                 p = p | dict(sayfa=True); sayfa += 1
             if p.get("kart_kapak"): p = p | dict(kapak=p["kart_kapak"])
             parcalar.append({a: b for a, b in p.items() if a not in ("kunye", "kart_kapak", "kapak_aciklama", "odalar", "portreler")})

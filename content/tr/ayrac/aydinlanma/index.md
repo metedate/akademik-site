@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-29
+lastmod: 2026-12-30
 etiketler: [{"ad": "John Locke", "url": "/etiket/john-locke/"}, {"ad": "Jean-Jacques Rousseau", "url": "/etiket/jean-jacques-rousseau/"}, {"ad": "Immanuel Kant", "url": "/etiket/immanuel-kant/"}, {"ad": "Aydınlanma", "url": "/etiket/aydinlanma/"}]
 title: "Aydınlanma"
 seo: {"title": "Aydınlanma: Ansiklopedi Maddesi | {brand}"}
@@ -38,7 +38,7 @@ Bu metodolojik ideal, Descartes'ın tümdengelimci yönteminden ziyade, Newton'u
 
 *Aydınlanma Üzerine Akademik Tartışmalar.* Aydınlanma'nın nasıl anlaşılması gerektiği, modern fikirler tarihinin temel tartışmalarından biridir.
 
-- *Tekil Aydınlanma Görüşü*: Ernst Cassirer (Aydınlanma Felsefesi) ve Peter Gay gibi erken dönem tarihçileri, Aydınlanma'yı ‘felsefi ruhun fenomenolojisi’ veya ‘küçük bir filozoflar sürüsünün’ eseri olarak, bütüncül ve tekil bir olgu şeklinde ele almıştır. Dan Edelstein da Aydınlanma'nın tekil, seküler ve ‘Paris yapımı’ olduğunu, ‘Modernler’ ve ‘Antikler’ arasındaki tartışmadan doğduğunu ve buradan Avrupa'ya yayıldığını savunur.
+- *Tekil Aydınlanma Görüşü*: Ernst Cassirer (*Aydınlanma Felsefesi*) ve Peter Gay gibi erken dönem tarihçileri, Aydınlanma'yı ‘felsefi ruhun fenomenolojisi’ veya ‘küçük bir filozoflar sürüsünün’ eseri olarak, bütüncül ve tekil bir olgu şeklinde ele almıştır. Dan Edelstein da Aydınlanma'nın tekil, seküler ve ‘Paris yapımı’ olduğunu, ‘Modernler’ ve ‘Antikler’ arasındaki tartışmadan doğduğunu ve buradan Avrupa'ya yayıldığını savunur.
 - *Çoğul Aydınlanmalar Görüşü*: J.G.A. Pocock gibi ‘Cambridge Okulu’ tarihçileri, tek bir ‘Aydınlanma’ (the Enlightenment) fikrine karşı çıkarak, farklı ‘söylemler’ temelinde gelişen çoğul ‘Aydınlanmalar’ (enlightenments) olduğunu öne sürmüştür (örn. Radikal, Ilımlı, İskoç, Alman).
 - *Pratik Odaklı Görüş*: Bazı akademisyenler ise Aydınlanma'yı sadece elitlerin fikirlerine odaklanarak anlamanın yetersiz olduğunu belirtir. Bu görüş, kamusal alanın ortaya çıkışı, salonlar ve kulüpler, ansiklopedi ve roman gibi yeni edebi türler ve yeni teknolojiler gibi pratiklere odaklanmanın önemini vurgular. Örneğin, devrim öncesi Boston'daki Amerikan Aydınlanması, Fransız anlatısına ihtiyaç duymadan, Britanya hukuk geleneği ve klasik cumhuriyetçilik temelinde kendi siyasi direnişini (Amerikan Devrimi) oluşturmuştur.
 
@@ -47,9 +47,9 @@ Ayrıca bakınız: [Frankfurt Okulu](/ayrac/frankfurt-okulu/) (Aydınlanma eleş
 ## Kaynakça
 
 - Cassirer, Ernst. *The Philosophy of the Enlightenment*. Çeviren Fritz C. A. Koelln ve James P. Pettegrove. Boston: Beacon Press, 1955.
-- Schmidt, James. *‘Enlightenment as Concept and Context’*. Journal of the History of Ideas 75, sy. 4 (2014): 677-685.
-- Warner, William B. *‘The Enlightenment: A (French) Restoration’*. The Eighteenth Century 54, sy. 3 (2013): 415-419.
+- Schmidt, James. "Enlightenment as Concept and Context". *Journal of the History of Ideas* 75, sy. 4 (2014): 677-685.
+- Warner, William B. "The Enlightenment: A (French) Restoration". *The Eighteenth Century* 54, sy. 3 (2013): 415-419.
 
 ## Kaynak
 
-Bu yazı [KLÜ Felsefe Ansiklopedisi](/yayinlar/klu-ansiklopedi-maddeleri/)'nin 2. basımına (Pinhan Yayıncılık, İstanbul, Mart 2026, ss. 58–60) yazdığım maddedir: [klufelsefe.com/kelime/aydinlanma](https://www.klufelsefe.com/kelime/aydinlanma/)
+Bu yazı [*KLÜ Felsefe Ansiklopedisi*](/yayinlar/klu-ansiklopedi-maddeleri/)’nin 2. basımına (Pinhan Yayıncılık, İstanbul, Mart 2026, ss. 58–60) yazdığım maddedir: [klufelsefe.com/kelime/aydinlanma](https://www.klufelsefe.com/kelime/aydinlanma/)

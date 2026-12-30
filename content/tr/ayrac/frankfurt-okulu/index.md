@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-29
+lastmod: 2026-12-30
 etiketler: [{"ad": "Max Horkheimer", "url": "/etiket/max-horkheimer/"}, {"ad": "Theodor W. Adorno", "url": "/etiket/theodor-w-adorno/"}, {"ad": "Herbert Marcuse", "url": "/etiket/herbert-marcuse/"}, {"ad": "Jürgen Habermas", "url": "/etiket/jurgen-habermas/"}, {"ad": "Axel Honneth", "url": "/etiket/axel-honneth/"}, {"ad": "Eleştirel Teori ve Frankfurt Okulu", "url": "/etiket/elestirel-teori/"}]
 title: "Frankfurt Okulu"
 seo: {"title": "Frankfurt Okulu: Ansiklopedi Maddesi | {brand}"}
@@ -41,4 +41,4 @@ Terim, 1923'te Frankfurt'ta Toplumsal Araştırmalar Enstitüsü (*Institut für
 
 ## Kaynak
 
-Bu yazı [KLÜ Felsefe Ansiklopedisi](/yayinlar/klu-ansiklopedi-maddeleri/)'nin 2. basımına (Pinhan Yayıncılık, İstanbul, Mart 2026, ss. 238–239) yazdığım maddedir: [klufelsefe.com/kelime/frankfurt-okulu](https://www.klufelsefe.com/kelime/frankfurt-okulu/)
+Bu yazı [*KLÜ Felsefe Ansiklopedisi*](/yayinlar/klu-ansiklopedi-maddeleri/)’nin 2. basımına (Pinhan Yayıncılık, İstanbul, Mart 2026, ss. 238–239) yazdığım maddedir: [klufelsefe.com/kelime/frankfurt-okulu](https://www.klufelsefe.com/kelime/frankfurt-okulu/)

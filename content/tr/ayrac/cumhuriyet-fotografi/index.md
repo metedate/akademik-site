@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-29
+lastmod: 2026-12-30
 title: "Cumhuriyet'i Biz Böyle Kazandık"
 seo: {"title": "Cumhuriyet'i Biz Böyle Kazandık: Uşak'tan Bir Fotoğrafın Hikâyesi | {brand}"}
 yayin: "2026-12-29"
@@ -16,14 +16,14 @@ parca: {"id": "cumhuriyet-fotografi", "tur": "not", "kapak": "cumhuriyet-fotogra
 
 ![Cumhuriyet Bayramı'nda bayraklar, kağnılar ve "Cümhuriyeti biz böyle kazandık" pankartıyla poz veren kalabalık, siyah beyaz](cumhuriyet-fotografi-2-siyah-beyaz.jpg#tam "Siyah beyaz baskı. Fotoğrafın aslı Uşak Kent Tarihi Müzesi'nde, onu müzeye Özler'in çocukları bağışlamış.")
 
-Fotoğraf benim de memleketim olan Uşak'ta çekilmiş. Gülse Birsel hikâyeyi şöyle anlatıyor:
+Fotoğraf benim de memleketim olan Uşak'ta çekilmiş. Gülse Birsel hikâyeyi şöyle anlatır:
 
 >"1933 yılının Cumhuriyet Bayramı’nda çekiliyor. Uşak’ın ilk fotoğrafçısı Hüsnü Kazım Özler tarafından. Babamın deyimiyle 'Foto Kazım'.
 Fotoğrafta gördüğünüz siyah ceketli, kravatlı adam, babamın kuzeni! Dedem Mücahit Asım’ın eşinin (yani babaannemin) dayısının oğlu Kamil Kabalak. Uşak o zaman Kütahya’ya bağlı bir ilçe ve Kamil Bey de o ilçenin belediye başkanı.
 >1990’ların başında babam bu fotoğrafı evde buluyor! Resimdeki kuzeni Kamil Kabalak’ın oğlu Hasan Kabalak’a, Ankara’ya yolluyor. Onlar da Genelkurmay Başkanlığı’nın arşivine gönderiyorlar. Fakat arşive yanlışlıkla Ankara’da 1929’da çekilmiş diye kaydediliyor. 2007 yılında, fotoğraftaki Kamil Kabalak’ın yeğeni, (maalesef çok yakın zamanda rahmetli olan) Tuğgeneral Zeki Güngör, dayısının bulunduğu resmi, bir askeri tesiste “Ankara–1929” yazısıyla görüyor. Düzeltilmesi için dava açıyor. Fotoğrafın Uşak’ta çekildiği tespit ediliyor."
 >
-> (Gülse Birsel, "Uşaklı bir ailenin hikâyesi... Benim ailemin...", Hürriyet, 23 Eylül 2015)
+> (Gülse Birsel, "Uşaklı bir ailenin hikâyesi... Benim ailemin...", *Hürriyet*, 23 Eylül 2015)
 
 ![Aynı fotoğrafın sonradan renklendirilmiş kopyası](cumhuriyet-fotografi-1-renkli.jpg#tam "Fotoğrafın sonradan renklendirilmiş bir kopyası. Pankartın sol altındaki koyu takım elbiseli ve kravatlı adam, Uşak Belediye Başkanı Kamil Kabalak.")
 
-Birsel o yoksul ama gururlu şehri anlatırken kısaca "Yani babamın memleketi" diyor.
+Birsel o yoksul ama gururlu şehri anlatırken kısaca "Yani babamın memleketi" der.

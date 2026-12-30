@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-29
+lastmod: 2026-12-30
 etiketler: [{"ad": "Max Horkheimer", "url": "/en/tag/max-horkheimer/"}, {"ad": "Theodor W. Adorno", "url": "/en/tag/theodor-w-adorno/"}, {"ad": "Herbert Marcuse", "url": "/en/tag/herbert-marcuse/"}, {"ad": "Jürgen Habermas", "url": "/en/tag/jurgen-habermas/"}, {"ad": "Axel Honneth", "url": "/en/tag/axel-honneth/"}, {"ad": "Critical Theory and the Frankfurt School", "url": "/en/tag/critical-theory/"}]
 title: "The Frankfurt School"
 seo: {"title": "The Frankfurt School: Encyclopedia Entry | {brand}"}
@@ -41,4 +41,4 @@ The term refers to the tradition of philosophy and social theory associated with
 
 ## Source
 
-This is my translation of the entry that I wrote in Turkish for the 2nd edition of the [KLÜ Felsefe Ansiklopedisi](/en/publications/klu-ansiklopedi-maddeleri/) (Pinhan Yayıncılık, İstanbul, March 2026, pp. 238–239): [klufelsefe.com/kelime/frankfurt-okulu](https://www.klufelsefe.com/kelime/frankfurt-okulu/)
+This is my translation of the entry that I wrote in Turkish for the 2nd edition of the [*KLÜ Felsefe Ansiklopedisi*](/en/publications/klu-ansiklopedi-maddeleri/) (Pinhan Yayıncılık, İstanbul, March 2026, pp. 238–239): [klufelsefe.com/kelime/frankfurt-okulu](https://www.klufelsefe.com/kelime/frankfurt-okulu/)

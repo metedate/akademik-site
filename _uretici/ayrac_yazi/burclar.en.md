@@ -26,7 +26,7 @@ Richard Dawkins tries out a small version of this in his 2007 documentary. He ha
 
 {{< video-oynat site="youtube" id="CoZ-NRsGWKw" baslik="Richard Dawkins on astrology (Turkish subtitles)" oran="4/3" >}}
 
-So can astrologers really tell what someone is like from a birth chart? The physicist Shawn Carlson tested that too, and the results came out in Nature in 1985. The astrologers are given a birth chart along with three personality profiles, and they have to work out which profile belongs to the chart. They were expected to get at least half of them right, but they manage only a third. Drawing lots would have given much the same result.
+So can astrologers really tell what someone is like from a birth chart? The physicist Shawn Carlson tested that too, and the results came out in *Nature* in 1985. The astrologers are given a birth chart along with three personality profiles, and they have to work out which profile belongs to the chart. They were expected to get at least half of them right, but they manage only a third. Drawing lots would have given much the same result.
 
 ![Black-and-white portraits of Karl Popper, Bertram Forer, C. R. Snyder and Richard Dawkins](burclar-3-dusunurler-ve-bilim-insanlari.jpg "Karl Popper, Bertram Forer, C. R. Snyder and Richard Dawkins.")
 

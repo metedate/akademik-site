@@ -1,4 +1,4 @@
-For as long as there have been people, seeing justice done and the hero take his revenge has brought us a certain joy. Vinland Saga is built on violence, revenge and power too. But with its second series it goes through an incredible change.
+For as long as there have been people, seeing justice done and the hero take his revenge has brought us a certain joy. *Vinland Saga* is built on violence, revenge and power too. But with its second series it goes through an incredible change.
 
 ![A fair-haired boy sitting on the ground, looking at the dagger in his hands](vinland-saga-1-cocuk-thorfinn.jpg "Thorfinn as a boy, dagger in hand (series one).")
 
@@ -12,4 +12,4 @@ Askeladd knows this too. He is well aware that the boy growing up beside him wan
 
 I don't want to say more and spoil your enjoyment, but once you get to the second series you are watching something else entirely. What is passive resistance? What is civil disobedience? What is the meaning of life, and how do you break this cycle of violence? It turns into a work that really makes you think about these things.
 
-The two series are very different from each other, and they leave you with a feeling. Sometimes doing nothing can be a very great act, and sometimes silence can be the loudest sound of all. This is not like "War is peace, freedom is slavery" in 1984. Here you really do feel it.
+The two series are very different from each other, and they leave you with a feeling. Sometimes doing nothing can be a very great act, and sometimes silence can be the loudest sound of all. This is not like "War is peace, freedom is slavery" in *1984*. Here you really do feel it.

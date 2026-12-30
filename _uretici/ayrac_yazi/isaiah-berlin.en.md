@@ -27,4 +27,4 @@
 
 ## Source
 
-This is my translation of the entry that I wrote in Turkish for the 2nd edition of the [KLÜ Felsefe Ansiklopedisi](/en/publications/klu-ansiklopedi-maddeleri/) (Pinhan Yayıncılık, İstanbul, March 2026, pp. 85–86): [klufelsefe.com/kelime/berlin-isaiah](https://www.klufelsefe.com/kelime/berlin-isaiah/)
+This is my translation of the entry that I wrote in Turkish for the 2nd edition of the [*KLÜ Felsefe Ansiklopedisi*](/en/publications/klu-ansiklopedi-maddeleri/) (Pinhan Yayıncılık, İstanbul, March 2026, pp. 85–86): [klufelsefe.com/kelime/berlin-isaiah](https://www.klufelsefe.com/kelime/berlin-isaiah/)

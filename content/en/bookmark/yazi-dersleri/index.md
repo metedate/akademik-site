@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-29
+lastmod: 2026-12-30
 title: "Writing Advice from Orwell and Adorno"
 seo: {"title": "Writing Advice from Orwell and Adorno: On Writing Well | {brand}"}
 yayin: "2026-12-29"
@@ -52,4 +52,4 @@ Both of them want us to avoid stale phrases. Where they part is more interesting
 ## Sources
 
 - **Orwell:** [the full essay “Politics and the English Language”, The Orwell Foundation](https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/politics-and-the-english-language/) and [Writing Classes, 6 questions and 6 rules](https://www.writingclasses.com/toolbox/tips-masters/george-orwell-6-questions-6-rules)
-- **Adorno:** [Minima Moralia, section 51](https://www.read.seas.harvard.edu/~kohler/z/adornoonwriting.html) and [A Working Library](https://aworkinglibrary.com/writing/excellent-writing-advice-from-adorno)
+- **Adorno:** [*Minima Moralia*, section 51](https://www.read.seas.harvard.edu/~kohler/z/adornoonwriting.html) and [A Working Library](https://aworkinglibrary.com/writing/excellent-writing-advice-from-adorno)

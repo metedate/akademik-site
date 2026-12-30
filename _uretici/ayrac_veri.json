@@ -313,7 +313,7 @@
   "tr": {
    "baslik": "Uşaklı Kız",
    "alt_baslik": "Bir Şarkının Peşinde",
-   "metin": "Uşaklı bir gelin adayına seslenen bu şarkıyı kim yazdı? Ortada bir aşk hikâyesi, bir besteci adı ve Yunanca bir akraba var.",
+   "metin": "Uşaklı bir gelin adayına seslenen bu şarkıyı kim yazdı? Ortada bir aşk hikâyesi, bir besteci adı ve Yunanca bir akraba vardır.",
    "kapak_aciklama": "Madalyonlu Uşak halısı. Gabriël Metsu, Bebek Odasına Ziyaret (1661) tablosundan ayrıntı, The Metropolitan Museum of Art, New York."
   },
   "en": {
@@ -383,7 +383,7 @@
   "tr": {
    "baslik": "Orwell ve Adorno'dan Yazı Dersleri",
    "alt_baslik": "İyi Yazmak Üzerine",
-   "metin": "George Orwell ve Theodor Adorno iyi yazmak için ne öğütlüyor? İkisini yan yana koydum.",
+   "metin": "George Orwell ve Theodor Adorno iyi yazmak için ne öğütler? İkisini yan yana koydum.",
    "kapak_aciklama": "Theodor W. Adorno, gravür portre."
   },
   "en": {
@@ -1605,7 +1605,7 @@
   "tr": {
    "baslik": "Felsefe “Mim”leri",
    "alt_baslik": "“Mim” Kelimesi Üzerine",
-   "metin": "“Mim” kelimesi nereden geliyor? Kısaca onu anlattım, altına da felsefeyle ilgili komik görseller koydum."
+   "metin": "“Mim” kelimesi nereden gelir? Kısaca onu anlattım, altına da felsefeyle ilgili komik görseller koydum."
   },
   "en": {
    "baslik": "Philosophy Memes",
@@ -2346,7 +2346,7 @@
   "tr": {
    "baslik": "Burçlar Neden Hep Bizi Anlatır?",
    "alt_baslik": "Forer Etkisi Üzerine",
-   "metin": "Burçlarda çok tembelsiniz, çok cimrisiniz gibi şeyler pek yazmaz. Psikolojide bununla ilgili yapılmış çok ilginç deneyler var.",
+   "metin": "Burçlarda çok tembelsiniz, çok cimrisiniz gibi şeyler pek yazmaz. Psikolojide bununla ilgili yapılmış çok ilginç deneyler vardır.",
    "kapak_aciklama": "On iki burcu gösteren, 16. yüzyıldan kalma bir ahşap baskı."
   },
   "en": {
@@ -2616,7 +2616,7 @@
   "tr": {
    "baslik": "Algernon'a Çiçekler",
    "alt_baslik": "Daniel Keyes, 1966",
-   "metin": "Charlie bir ameliyatla günden güne zekileşiyor. Peki zekileştikçe daha mı mutlu oluyor?",
+   "metin": "Charlie bir ameliyatla günden güne zekileşir. Peki zekileştikçe daha mı mutlu olur?",
    "kunye": [
     [
      "Yazan",
@@ -2677,7 +2677,7 @@
   "tr": {
    "baslik": "Vinland Saga",
    "alt_baslik": "Shūhei Yabuta, 2019",
-   "metin": "Bir çocuk, babasını öldüren adamı öldürebilmek için onun yanında savaşıyor. Peki bu şiddet döngüsü nasıl kırılır?",
+   "metin": "Bir çocuk, babasını öldüren adamı öldürebilmek için onun yanında savaşır. Peki bu şiddet döngüsü nasıl kırılır?",
    "kunye": [
     [
      "Yönetmen",
@@ -2821,7 +2821,7 @@
   "film": "tt11995650",
   "tr": {
    "baslik": "I Play Rocky",
-   "metin": "Cebinde parası olmayan bir oyuncu bir senaryo yazıyor ve başrolü kimseye vermiyor. Rocky'nin nasıl çekildiğini anlatan bir film.",
+   "metin": "Cebinde parası olmayan bir oyuncu bir senaryo yazar ve başrolü kimseye vermez. *Rocky*'nin nasıl çekildiğini anlatan bir film.",
    "kunye": [
     [
      "Yönetmen",
@@ -2850,7 +2850,7 @@
    ]
   },
   "en": {
-   "metin": "An actor with no money writes a script and won't let anyone else play the lead. A film about how Rocky came to be made.",
+   "metin": "An actor with no money writes a script and won't let anyone else play the lead. A film about how *Rocky* came to be made.",
    "kunye": [
     [
      "Directed by",
@@ -2887,7 +2887,7 @@
   "tr": {
    "baslik": "Disco Elysium",
    "alt_baslik": "ZA/UM, 2019",
-   "metin": "Hafızasını yitirmiş bir dedektif bir cinayeti çözmeye çalışıyor. Bu arada ne düşündüğüne de siz karar veriyorsunuz.",
+   "metin": "Hafızasını yitirmiş bir dedektif bir cinayeti çözmeye çalışır. Bu arada ne düşündüğüne de siz karar verirsiniz.",
    "kunye": [
     [
      "Geliştiren",
@@ -2951,7 +2951,7 @@
   "tr": {
    "baslik": "Pluribus",
    "alt_baslik": "Vince Gilligan, 2025",
-   "metin": "Uzaydan gelen bir virüs herkesi mutlu ediyor. Peki mutlu olmak istemeyen biri kalırsa?",
+   "metin": "Uzaydan gelen bir virüs herkesi mutlu eder. Peki mutlu olmak istemeyen biri kalırsa?",
    "kunye": [
     [
      "Yaratan",
@@ -3012,7 +3012,7 @@
    "baslik": "Maus: Hayatta Kalanın Öyküsü",
    "alt_baslik": "Art Spiegelman, 1991",
    "kart_kapak": "maus-kapak-tr.jpg",
-   "metin": "Auschwitz'den sağ çıkan bir babanın hikâyesini oğlu çiziyor. Ama asıl soru kamptan sonra başlıyor.",
+   "metin": "Auschwitz'den sağ çıkan bir babanın hikâyesini oğlu çizer. Ama asıl soru kamptan sonra başlar.",
    "kunye": [
     [
      "Özgün Adı",

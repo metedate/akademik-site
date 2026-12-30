@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-27
+lastmod: 2026-12-30
 etiketler: [{"ad": "Ethics", "url": "/en/tag/ethics/"}, {"ad": "Philosophy and Literature", "url": "/en/tag/philosophy-and-literature/"}, {"ad": "Happiness", "url": "/en/tag/happiness/"}]
 title: "Flowers for Algernon"
 seo: {"title": "Flowers for Algernon (Book, 1966) | {brand}"}
@@ -33,6 +33,6 @@ Then Charlie discovers punctuation, his sentences grow longer and his writing ge
 
 ![A passage from the book. Charlie scatters every punctuation mark he knows through his sentences](algernona-cicekler-5-noktalama-en.jpg#560,sigdir=f9f5e9 "Charlie has just learnt about punctuation marks.")
 
-It has something in common with Pluribus as well. There, a virus makes everyone happy, and Carol turns that happiness down because she doesn't want to stop being herself. Charlie, too, seems happier when he has no idea what is going on, but he doesn't give up on learning. Both bring you to the same question. What would you give up to be happy?
+It has something in common with *Pluribus* as well. There, a virus makes everyone happy, and Carol turns that happiness down because she doesn't want to stop being herself. Charlie, too, seems happier when he has no idea what is going on, but he doesn't give up on learning. Both bring you to the same question. What would you give up to be happy?
 
 It was first written as a short story in 1959, but I think it has only recently become popular in Turkey, and this was the first time I had come across it. It reads very easily, and I finished it very quickly.

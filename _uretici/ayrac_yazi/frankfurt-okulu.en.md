@@ -26,4 +26,4 @@ The term refers to the tradition of philosophy and social theory associated with
 
 ## Source
 
-This is my translation of the entry that I wrote in Turkish for the 2nd edition of the [KLÜ Felsefe Ansiklopedisi](/en/publications/klu-ansiklopedi-maddeleri/) (Pinhan Yayıncılık, İstanbul, March 2026, pp. 238–239): [klufelsefe.com/kelime/frankfurt-okulu](https://www.klufelsefe.com/kelime/frankfurt-okulu/)
+This is my translation of the entry that I wrote in Turkish for the 2nd edition of the [*KLÜ Felsefe Ansiklopedisi*](/en/publications/klu-ansiklopedi-maddeleri/) (Pinhan Yayıncılık, İstanbul, March 2026, pp. 238–239): [klufelsefe.com/kelime/frankfurt-okulu](https://www.klufelsefe.com/kelime/frankfurt-okulu/)

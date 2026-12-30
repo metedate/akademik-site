@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-28
+lastmod: 2026-12-30
 etiketler: [{"ad": "Philosophy of Science", "url": "/en/tag/philosophy-of-science/"}]
 title: "They Didn't Know It Was Impossible"
 seo: {"title": "They Didn't Know It Was Impossible: On the Truth behind Some Famous Stories | {brand}"}
@@ -69,12 +69,12 @@ This story has changed in the telling as well. By the time it was going round in
 - **Fleming:** [his own paper, 1929](https://www.ndorms.ox.ac.uk/files/news/19290510_afleming_ontheantibacterilactionofculturesofapenicillium_bjep.pdf) and [Kevin Blake, "The Penicillin Myth", Asimov Press, 2025](https://press.asimov.com/articles/penicillin-myth)
 - **Pipkin:** [US patent 1,687,510, 1928](https://patents.google.com/patent/US1687510A/en), [the Supreme Court decision, 1945](https://www.law.cornell.edu/supremecourt/text/326/242) and [Dan Lewis, Now I Know, 2022](https://nowiknow.com/frosted-flakes-or-a-bright-idea/)
 - **Bell:** [Michael E. Gorman, University of Virginia](https://www2.iath.virginia.edu/albell/introduction.html), [Wikipedia](https://en.wikipedia.org/wiki/Alexander_Graham_Bell) and [US patent 174,465, 1876](https://patents.google.com/patent/US174465A/en)
-- **Semmelweis:** [Irvine Loudon, Journal of the Royal Society of Medicine, 2013](https://pmc.ncbi.nlm.nih.gov/articles/PMC3807776) and [Wikipedia](https://en.wikipedia.org/wiki/Ignaz_Semmelweis)
-- **Wegener:** [Smithsonian Magazine](https://www.smithsonianmag.com/science-nature/when-continental-drift-was-considered-pseudoscience-90353214/), [NASA Earth Observatory](https://science.nasa.gov/earth/earth-observatory/alfred-wegener/), [Discover](https://www.discovermagazine.com/continental-drift-a-revolutionary-theory-that-was-once-considered-42258) and [Wikipedia](https://en.wikipedia.org/wiki/Alfred_Wegener)
+- **Semmelweis:** [Irvine Loudon, *Journal of the Royal Society of Medicine*, 2013](https://pmc.ncbi.nlm.nih.gov/articles/PMC3807776) and [Wikipedia](https://en.wikipedia.org/wiki/Ignaz_Semmelweis)
+- **Wegener:** [*Smithsonian Magazine*](https://www.smithsonianmag.com/science-nature/when-continental-drift-was-considered-pseudoscience-90353214/), [NASA Earth Observatory](https://science.nasa.gov/earth/earth-observatory/alfred-wegener/), [*Discover*](https://www.discovermagazine.com/continental-drift-a-revolutionary-theory-that-was-once-considered-42258) and [Wikipedia](https://en.wikipedia.org/wiki/Alfred_Wegener)
 - **Young:** [ABC News, Australia, 2025](https://www.abc.net.au/news/2025-03-24/cliff-young-potato-farmer-who-ran-from-sydney-to-melbourne/105023078) and [Wikipedia](https://en.wikipedia.org/wiki/Cliff_Young_(athlete))
-- **Rice:** [Natalie Wolchover, Quanta Magazine, 2017](https://www.quantamagazine.org/marjorie-rices-secret-pentagons-20170711/)
+- **Rice:** [Natalie Wolchover, *Quanta Magazine*, 2017](https://www.quantamagazine.org/marjorie-rices-secret-pentagons-20170711/)
 - **Huffman:** [Mathematical Association of America](https://old.maa.org/press/periodicals/convergence/discovery-of-huffman-codes) and [Wikipedia](https://en.wikipedia.org/wiki/David_A._Huffman)
-- **Krapivin:** [Quanta Magazine, 2025](https://www.quantamagazine.org/undergraduate-upends-a-40-year-old-data-science-conjecture-20250210/)
-- **Dantzig:** [his interview in the College Mathematics Journal, 1986](https://www.cs.umd.edu/~gasarch/BLOGPAPERS/Albers-InterviewGeorgeB-1986.pdf) and [Snopes](https://www.snopes.com/college/homework/unsolvable.asp)
+- **Krapivin:** [*Quanta Magazine*, 2025](https://www.quantamagazine.org/undergraduate-upends-a-40-year-old-data-science-conjecture-20250210/)
+- **Dantzig:** [his interview in the *College Mathematics Journal*, 1986](https://www.cs.umd.edu/~gasarch/BLOGPAPERS/Albers-InterviewGeorgeB-1986.pdf) and [Snopes](https://www.snopes.com/college/homework/unsolvable.asp)
 
 This piece grew out of [a thread on Reddit](https://www.reddit.com/r/AskReddit/comments/1tm99fk/what_are_the_best_examples_of_he_didnt_know_it/). I haven't used the comments there as a source. I checked the stories against the sources above.

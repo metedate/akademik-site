@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-29
+lastmod: 2026-12-30
 etiketler: [{"ad": "Critical Theory and the Frankfurt School", "url": "/en/tag/critical-theory/"}, {"ad": "Ideology", "url": "/en/tag/ideology/"}]
 title: "Disco Elysium"
 seo: {"title": "Disco Elysium (Video Game, 2019) | {brand}"}
@@ -13,7 +13,7 @@ description: "A detective who has lost his memory is trying to solve a murder. W
 parca: {"id": "disco-elysium", "tur": "oyun", "kapak": "disco-elysium-kapak.jpg", "baslik": "Disco Elysium", "alt_baslik": "ZA/UM, 2019", "metin": "A detective who has lost his memory is trying to solve a murder. What goes on in his head is up to you.", "kunye": [["Developed by", "ZA/UM"], ["Written and Designed by", "Robert Kurvitz and his team"], ["First Released", "15 October 2019 (expanded edition, The Final Cut, 2021)"], ["Platforms", "Windows, macOS, PlayStation, Xbox, Nintendo Switch, Android"], ["Awards", "Four at The Game Awards 2019 and three BAFTAs in 2020"]]}
 ---
 
-Disco Elysium may be the most philosophical game I have ever played. Plenty of games have a touch of philosophy about them. Beyond Good & Evil asks who gets to decide what is good and what is evil, and the little hero of Braid wrestles with regret as he rewinds time to get through each level. More recently, Clair Obscur: Expedition 33 has dealt with death, grief and what a creator is responsible for.
+*Disco Elysium* may be the most philosophical game I have ever played. Plenty of games have a touch of philosophy about them. *Beyond Good & Evil* asks who gets to decide what is good and what is evil, and the little hero of *Braid* wrestles with regret as he rewinds time to get through each level. More recently, *Clair Obscur: Expedition 33* has dealt with death, grief and what a creator is responsible for.
 
 ![The detective standing in the middle of a wrecked hotel room](disco-elysium-1-dagilmis-oda.jpg "The detective wakes up in his wrecked room at the start of the game.")
 
