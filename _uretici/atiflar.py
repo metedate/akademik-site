@@ -129,7 +129,7 @@ YENI = {"https://doi.org/10.18491/beytulhikme.1950": "https://isamveri.org/pdfdr
         "https://www.undv2019vietnam.com/Subtheme-01/en/33.pdf#page=1": None}
 STATS = dict(h=7, i10=5)
 # atıf alan eser -> yayın sayfası
-SLUG = dict(pob="politics-of-being", ayd="klu-ansiklopedi-maddeleri", mef="marcuse-mefisto", cf="cocukluk-felsefesi", hab="habermas-gadamer",
+SLUG = dict(fey="feyerabend-demokratiklesme", pob="politics-of-being", ayd="klu-ansiklopedi-maddeleri", mef="marcuse-mefisto", cf="cocukluk-felsefesi", hab="habermas-gadamer",
   dr="doktora-tezi-honneth", ihe="human-emancipation-technology", fou="foucault-kendilik-kaygisi", pla="platon-kadin",
   pog="pogge-rawls", yl="yuksek-lisans-tezi-machiavelli", pp="player-piano", tek="teknoloji-caginda-rasyonalite",
   toc="tocqueville-demokrasi-egitim", bul="bulut-atlasi", eko="ekofeminist-teori", heg="hegelian-roots-honneth",

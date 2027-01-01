@@ -359,7 +359,7 @@ sections:
       title: {q(t['stats_title'])}
       text: {q(t['stats_text'])}
       items:
-        - statistic: "145"
+        - statistic: "146"
           description: {q(t['s1'])}
           icon: hero/chat-bubble-left-right
         - statistic: "7"
@@ -368,7 +368,7 @@ sections:
         - statistic: "5"
           description: {q(t['s3'])}
           icon: hero/chart-bar-square
-        - statistic: "20"
+        - statistic: "21"
           description: {q(t['s4'])}
           icon: hero/document-text
       link: {'atiflar/' if lang == 'tr' else 'citations/'}

@@ -1,5 +1,6 @@
-# Kaynak: Atıf Takibi > 01 Tüm Atıflar (A, B, C sütunları), 01.01.2027 itibarıyla. Satır başına bir atıf.
+# Kaynak: Atıf Takibi > 01 Tüm Atıflar (A, B, C sütunları), 02.01.2027 itibarıyla. Satır başına bir atıf.
 W = {
+ "fey": "Bilimsel Çoğulculuğun Politik Yansımaları: Feyerabend’in Bilim Anlayışında Araştırmanın Demokratikleşmesi",
  "pob": "The Politics of Being, the Being of Politics: A Critical Analysis of Political Ontology and New Ontologies of Becoming",
  "ayd": "Aydınlanma",
  "mef": "Burjuva Kültürü ve Faşist Sanatın Eleştirisi: Herbert Marcuse’de Kültürün Olumlayıcı Karakteri ve Istvan Szabo’nun Mefisto’su",
@@ -22,6 +23,7 @@ W = {
  "hoo": "Hoover Enstitüsünü Niccolò Machiavelli ve Harvey Mansfield Üzerinden Okumak",
 }
 R = [
+("2026","fey","Kelleci, D. (2026). Eğitim bilimlerinin felsefe ile ilişkisi. T. Altun (Ed.), Eğitim bilimine giriş içinde (ss. 53–78). Vizetek Yayıncılık. https://doi.org/10.54637/vizetek.9786253824211"),
 ("2026","ayd","Cengiz, E. (2026). Kutadgu Bilig’de adalet ve liyakat. Felsefe Dünyası, (84), 290–307. https://doi.org/10.58634/felsefedunyasi.1989751"),
 ("2026","mef","Ünal, M. F. (2026). The phenomenological curtain, paths, and the face: The poetic revelation of truth in Iranian cinema. Revista Cultura Científica, (24), 1174–1184. https://revistasjdc.com/2026-issue-24/the-phenomenological-curtain-paths-and-the-face-the-poetic-revelation-of-truth-in-iranian-cinema/"),
 ("2026","mef","Al Anwar, A. F. B., Dzikra, M. R. A., Sofian, R., Adiansyah, M. S., & Ulum, J. (2026). Budaya konsumerisme fashion Barat pada Generasi Z: Studi kepustakaan dalam perspektif Herbert Marcuse tentang false needs. Jurnal Ekonomi Bisnis dan Manajemen, 4(4), 365–380. https://doi.org/10.59024/jise.v4i4.2667"),
