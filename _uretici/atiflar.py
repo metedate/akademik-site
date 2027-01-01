@@ -129,7 +129,7 @@ YENI = {"https://doi.org/10.18491/beytulhikme.1950": "https://isamveri.org/pdfdr
         "https://www.undv2019vietnam.com/Subtheme-01/en/33.pdf#page=1": None}
 STATS = dict(h=7, i10=5)
 # atıf alan eser -> yayın sayfası
-SLUG = dict(ayd="klu-ansiklopedi-maddeleri", mef="marcuse-mefisto", cf="cocukluk-felsefesi", hab="habermas-gadamer",
+SLUG = dict(pob="politics-of-being", ayd="klu-ansiklopedi-maddeleri", mef="marcuse-mefisto", cf="cocukluk-felsefesi", hab="habermas-gadamer",
   dr="doktora-tezi-honneth", ihe="human-emancipation-technology", fou="foucault-kendilik-kaygisi", pla="platon-kadin",
   pog="pogge-rawls", yl="yuksek-lisans-tezi-machiavelli", pp="player-piano", tek="teknoloji-caginda-rasyonalite",
   toc="tocqueville-demokrasi-egitim", bul="bulut-atlasi", eko="ekofeminist-teori", heg="hegelian-roots-honneth",
@@ -137,10 +137,10 @@ SLUG = dict(ayd="klu-ansiklopedi-maddeleri", mef="marcuse-mefisto", cf="cocukluk
 SLUGS = {p["slug"] for p in PUBS}
 assert set(SLUG) == set(W) and set(SLUG.values()) <= SLUGS
 T = {
- "tr": dict(slug="atiflar", title="Atıflar", lead="Yayınlarıma yapılan atıfları yıllara göre burada topluyorum. Her künyenin altında hangi çalışmama atıf yapıldığı yazıyor. Liste Aralık 2026 itibarıyladır.",
+ "tr": dict(slug="atiflar", title="Atıflar", lead="Yayınlarıma yapılan atıfları yıllara göre burada topluyorum. Her künyenin altında hangi çalışmama atıf yapıldığı yazıyor. Liste Ocak 2027 itibarıyladır.",
             s=["Toplam Atıf", "h-indeksi", "i10-indeksi", "Atıf Alan Çalışma", "Atıf Yapan Yayın"], peryear="Yıllara Göre Atıflar",
             cited="Atıf Yapılan Çalışma", pdf="Atıf Sayfası (PDF)", dizin="SOBİAD Dizin Kaydı (PDF)", src="Kaynak", dist="Atıf Yapan Yayınların Dağılımı", bylang="Dile Göre", bytype="Türe Göre", bynit="Niteliğe Göre", bywork="En Çok Atıf Alan Çalışmalar", rest="Diğer {} Çalışma", n=lambda c: f"{c} atıf"),
- "en": dict(slug="citations", title="Citations", lead="This page lists the works that cite my publications, grouped by year. Under each reference you can see which of my works it cites. The list is current as of December 2026.",
+ "en": dict(slug="citations", title="Citations", lead="This page lists the works that cite my publications, grouped by year. Under each reference you can see which of my works it cites. The list is current as of January 2027.",
             s=["Total Citations", "h-index", "i10-index", "Cited Works", "Citing Publications"], peryear="Citations by Year",
             cited="Cites", pdf="Citing Pages (PDF)", dizin="SOBİAD Index Record (PDF)", src="Source", dist="Citing Publications at a Glance", bylang="By Language", bytype="By Type", bynit="By Index and Type", bywork="Most Cited Works", rest="{} Other Works", n=lambda c: f"{c} citation" + ("" if c == 1 else "s")),
 }
@@ -208,7 +208,7 @@ for lang, t in T.items():
         for apa in sorted(years[y], key=key):
             base = "/yayinlar/" if lang == "tr" else "/en/publications/"
             ws = "; ".join(f'<a href="{base}{SLUG[x]}/">{html.escape(W[x], quote=False)}</a>' for x in years[y][apa])
-            ref = kunye(apa)
+            ref = apa if re.match(r"[А-Яа-я]", apa) else kunye(apa)
             ref = ref if lang == "tr" else apa_en(ref)
             ks = list(dict.fromkeys(KAYIT.get(nk(apa), [])))
             mu = re.search(r"\s*(https?://\S+?)\.?$", ref)

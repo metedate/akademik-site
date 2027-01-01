@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-28
+lastmod: 2027-01-01
 description: "Doç. Dr. Mete Han Arıtürk, Afyon Kocatepe Üniversitesi Felsefe Bölümü. Toplum ve siyaset felsefesi, eleştirel teori, teknoloji ve çocukluk felsefesi."
 title: ''
 summary: ''
@@ -34,9 +34,9 @@ sections:
     id: citations
     content:
       title: "Atıflar"
-      text: "Sayılar Aralık 2026 itibarıyladır."
+      text: "Sayılar Ocak 2027 itibarıyladır."
       items:
-        - statistic: "144"
+        - statistic: "145"
           description: "Toplam Atıf"
           icon: hero/chat-bubble-left-right
         - statistic: "7"
@@ -45,7 +45,7 @@ sections:
         - statistic: "5"
           description: "i10-indeksi"
           icon: hero/chart-bar-square
-        - statistic: "19"
+        - statistic: "20"
           description: "Atıf Alan Çalışma"
           icon: hero/document-text
       link: atiflar/

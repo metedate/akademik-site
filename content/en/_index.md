@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-28
+lastmod: 2027-01-01
 description: "Assoc. Prof. Mete Han Arıtürk, Department of Philosophy, Afyon Kocatepe University. Social and political philosophy, critical theory, technology, childhood."
 title: ''
 summary: ''
@@ -34,9 +34,9 @@ sections:
     id: citations
     content:
       title: "Citations"
-      text: "Figures as of December 2026."
+      text: "Figures as of January 2027."
       items:
-        - statistic: "144"
+        - statistic: "145"
           description: "Total Citations"
           icon: hero/chat-bubble-left-right
         - statistic: "7"
@@ -45,7 +45,7 @@ sections:
         - statistic: "5"
           description: "i10-index"
           icon: hero/chart-bar-square
-        - statistic: "19"
+        - statistic: "20"
           description: "Cited Works"
           icon: hero/document-text
       link: citations/

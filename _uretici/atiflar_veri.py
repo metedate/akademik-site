@@ -1,5 +1,6 @@
-# Kaynak: Atıf Takibi > 01 Tüm Atıflar (A, B, C sütunları), 28.12.2026 itibarıyla. Satır başına bir atıf.
+# Kaynak: Atıf Takibi > 01 Tüm Atıflar (A, B, C sütunları), 01.01.2027 itibarıyla. Satır başına bir atıf.
 W = {
+ "pob": "The Politics of Being, the Being of Politics: A Critical Analysis of Political Ontology and New Ontologies of Becoming",
  "ayd": "Aydınlanma",
  "mef": "Burjuva Kültürü ve Faşist Sanatın Eleştirisi: Herbert Marcuse’de Kültürün Olumlayıcı Karakteri ve Istvan Szabo’nun Mefisto’su",
  "cf": "Çocukluk Felsefesi",
@@ -38,6 +39,7 @@ R = [
 ("2026","yl","Çelik, M. B. (2026). Devletin varoluş kaygısına iki yaklaşım: Mâverdî ve Machiavelli (Tez No. 1025711) [Yüksek lisans tezi, Ankara Sosyal Bilimler Üniversitesi]. Yükseköğretim Kurulu Ulusal Tez Merkezi."),
 ("2026","pp","Ryder, M. (2026). Science fiction and the future of war: Dangerous visions. Routledge. https://doi.org/10.4324/9781003596554"),
 ("2026","tek","İpekli, M. (2026). İnsan kaynakları yönetiminde rasyonellik söylemi ve anlamsız işlerin üretimi: Eleştirel bir inceleme (Tez No. 1029627) [Yüksek lisans tezi, Aydın Adnan Menderes Üniversitesi]. Yükseköğretim Kurulu Ulusal Tez Merkezi."),
+("2026","pob","Сенчищев, М. А. (2026). Спонтанный порядок и проблема субъекта в политической философии спекулятивного реализма: К концепции «темного порядка». Вестник Южно-Российского государственного технического университета (НПИ). Серия: Социально-экономические науки, 19(3), 159–174. https://doi.org/10.17213/2075-2067-2026-3-159-174"),
 ("2025","toc","Parlar, Y. (2025). Adam Smith ne kadar liberaldi? Piyasanın görünmez eli mi? Devletin görünür eli mi? DEÜ Edebiyat Fakültesi Dergisi, 12(1), 399–416. https://doi.org/10.69878/deuefad.1612950"),
 ("2025","bul","Turan, H., & Alyağut, P. (2025). Ahlakın soykütüğü bağlamında Nietzsche’de yaşam. M. Kaya (Ed.), Yaşam ile ölüm arasında felsefe içinde (ss. 131–143). Çizgi Kitabevi."),
 ("2025","cf","Acar, Ö. (2025). Helikopter ebeveynlerin proje çocuk yetiştirmeleri üzerine nitel bir çalışma (Tez No. 985605) [Doktora tezi, Afyon Kocatepe Üniversitesi]. YÖK Ulusal Tez Merkezi."),

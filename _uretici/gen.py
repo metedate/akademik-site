@@ -258,7 +258,7 @@ ris: {q(ris(p, ISBN.get(p["slug"])))}
 T = {
  "tr": dict(
    alan="Çalışma Alanları",
-   stats_title="Atıflar", stats_text="Sayılar Aralık 2026 itibarıyladır.",
+   stats_title="Atıflar", stats_text="Sayılar Ocak 2027 itibarıyladır.",
    s1="Toplam Atıf", s2="h-indeksi", s3="i10-indeksi", s4="Atıf Alan Çalışma",
    haber="Öne Çıkanlar", all_pubs="Tüm Yayınlar",
    contact="İletişim", visit="Adres", connect="Bağlantılar",
@@ -271,7 +271,7 @@ T = {
  ),
  "en": dict(
    alan="Research Areas",
-   stats_title="Citations", stats_text="Figures as of December 2026.",
+   stats_title="Citations", stats_text="Figures as of January 2027.",
    s1="Total Citations", s2="h-index", s3="i10-index", s4="Cited Works",
    haber="Highlights", all_pubs="All Publications",
    contact="Contact", visit="Address", connect="Profiles",
@@ -359,7 +359,7 @@ sections:
       title: {q(t['stats_title'])}
       text: {q(t['stats_text'])}
       items:
-        - statistic: "144"
+        - statistic: "145"
           description: {q(t['s1'])}
           icon: hero/chat-bubble-left-right
         - statistic: "7"
@@ -368,7 +368,7 @@ sections:
         - statistic: "5"
           description: {q(t['s3'])}
           icon: hero/chart-bar-square
-        - statistic: "19"
+        - statistic: "20"
           description: {q(t['s4'])}
           icon: hero/document-text
       link: {'atiflar/' if lang == 'tr' else 'citations/'}
