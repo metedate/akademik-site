@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-27
+lastmod: 2027-01-01
 description: "How human potential is imprisoned in contemporary capitalism is a central question for every social theory that claims to be critical. It can be made…"
 translationKey: yayin-teknoloji-caginda-rasyonalite
 etiketler: [{"ad": "Herbert Marcuse", "url": "/en/tag/herbert-marcuse/"}, {"ad": "Social and Political Philosophy", "url": "/en/tag/social-and-political-philosophy/"}, {"ad": "Critical Theory and the Frankfurt School", "url": "/en/tag/critical-theory/"}, {"ad": "Philosophy of Technology", "url": "/en/tag/philosophy-of-technology/"}, {"ad": "Capitalism", "url": "/en/tag/capitalism/"}, {"ad": "Technological Rationality", "url": "/en/tag/technological-rationality/"}]
@@ -57,5 +57,3 @@ There is a fundamental problem to be solved here. If we accept only the oppressi
 Bu çalışmada modern endüstri toplumlarında teknolojinin, bireylerin ve bir bütün olarak toplumun rasyonalitesini nasıl etkilediği ve bunun da ötesinde nasıl belirlediği incelenecektir. Bu inceleme Herbert Marcuse’nin Tek Boyutlu İnsan adlı eserinde ortaya koyduğu teknolojiye ilişkin görüşleri üzerinden yapılacaktır. Rasyonalite, bilgi ve deneyim arasındaki ilişki teknoloji üzerinden irdelenecek ve daha sonra Marcuse’nin ‘teknolojik rasyonalite’ kavramı Claus Offe’nin eleştirileri bağlamında çözümlenecektir. Son olarak Marcuse’nin teknoloji eleştirisi günümüzde ortaya çıkan toplumsal pratiklerle ele alınarak değerlendirilecektir.
 
 *Anahtar Kelimeler:* Teknoloji, Bilgi, Eleştiri, Pratik, Kapitalist Toplum, Politika, Rasyonalite
-
-[Download PDF](/yayinlar/teknoloji-caginda-rasyonalite/teknoloji-caginda-rasyonalite.pdf)

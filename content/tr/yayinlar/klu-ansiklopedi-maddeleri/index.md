@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-29
+lastmod: 2027-01-01
 description: "KLÜ Felsefe Ansiklopedisi’nin ikinci baskısı için yazılan üç madde, modern toplum ve siyaset düşüncesinin üç durağını anlatır. “Aydınlanma” maddesi Kant’ın…"
 translationKey: yayin-klu-ansiklopedi-maddeleri
 etiketler: [{"ad": "Immanuel Kant", "url": "/etiket/immanuel-kant/"}, {"ad": "Max Horkheimer", "url": "/etiket/max-horkheimer/"}, {"ad": "Isaiah Berlin", "url": "/etiket/isaiah-berlin/"}, {"ad": "Eleştirel Teori ve Frankfurt Okulu", "url": "/etiket/elestirel-teori/"}, {"ad": "Özgürlük", "url": "/etiket/ozgurluk/"}, {"ad": "Aydınlanma", "url": "/etiket/aydinlanma/"}, {"ad": "Çoğulculuk", "url": "/etiket/cogulculuk/"}]
@@ -79,5 +79,3 @@ The three entries written for the second edition of KLÜ Felsefe Ansiklopedisi (
 The entry on Isaiah Berlin covers his life, his distinction between negative and positive liberty, his value pluralism, his writings on the Counter-Enlightenment, and his image of the hedgehog and the fox. The entry on the Frankfurt School runs from the Institute founded in 1923 to the present day. Its subjects are Critical Theory, which Horkheimer defined in 1937 by its emancipatory aim, the years of exile, the critique of the Enlightenment, and the later generations of the school.
 
 *Keywords:* Enlightenment, Kant, Isaiah Berlin, Negative and Positive Liberty, Value Pluralism, Frankfurt School, Critical Theory
-
-[PDF Olarak İndir](/yayinlar/klu-ansiklopedi-maddeleri/klu-ansiklopedi-maddeleri.pdf)

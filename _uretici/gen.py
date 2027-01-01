@@ -232,7 +232,7 @@ def pub_page(p, lang):
     if p["slug"] in SITEDE:
         body.insert(1, ("**Sitede Okuyun:** " if lang == "tr" else "**Read on This Site:** ") + ", ".join(
             f"[{tr if lang == 'tr' else en}]({'/ayrac/' if lang == 'tr' else '/en/bookmark/'}{i}/)" for tr, en, i in SITEDE[p["slug"]]))
-    if os.path.exists(pdf):
+    if p["cat"] not in ("makale", "bolum", "tez") and os.path.exists(pdf):
         body.append(f"[{'PDF Olarak İndir' if lang == 'tr' else 'Download PDF'}]({pdf_url(p)})")
     if p.get("ozet"):
         body.insert(0, "Bu çalışmanın yalnız özeti yayımlanmıştır (kongre özet kitabı)." if lang == "tr" else "Only the abstract of this paper was published (conference book of abstracts).")

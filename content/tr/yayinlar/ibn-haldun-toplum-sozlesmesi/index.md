@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-27
+lastmod: 2027-01-01
 description: "İbn Haldun’un politik vizyonu Hobbes ve Locke’un toplum sözleşmesi kuramlarıyla karşılaştırıldığında ne görülür? Bölüm bu soruyu Jaan Islam’ın 2016 tarihli…"
 translationKey: yayin-ibn-haldun-toplum-sozlesmesi
 etiketler: [{"ad": "İbn Haldun", "url": "/etiket/ibn-haldun/"}, {"ad": "Thomas Hobbes", "url": "/etiket/thomas-hobbes/"}, {"ad": "John Locke", "url": "/etiket/john-locke/"}, {"ad": "Toplum ve Siyaset Felsefesi", "url": "/etiket/toplum-ve-siyaset-felsefesi/"}, {"ad": "Toplum Sözleşmesi", "url": "/etiket/toplum-sozlesmesi/"}]
@@ -53,5 +53,3 @@ links:
 What do we see when we compare Ibn Khaldun’s political vision with the social contract theories of Hobbes and Locke? The chapter takes up this question with Jaan Islam’s 2016 article "Contrasting Political Theory in the East and West" as its critical guide. According to Islam, Ibn Khaldun’s model rests on an external standard, whereas the standard in Hobbes and Locke is arbitrary and can change. For this reason he finds the two Western models short-sighted and argues that they cannot explain global moral problems. The comparison is valuable because it goes beyond the European canon. It leans, however, towards Ibn Khaldun and overshadows Hobbes’s analysis of the state of nature and sovereign authority as well as Locke’s doctrine of natural rights and consent. To read the three thinkers together, we need an assessment that is more balanced and more inclusive.
 
 *Keywords:* Ibn Khaldun, Thomas Hobbes, John Locke, Social Contract, State of Nature, Comparative Political Philosophy
-
-[PDF Olarak İndir](/yayinlar/ibn-haldun-toplum-sozlesmesi/ibn-haldun-toplum-sozlesmesi.pdf)

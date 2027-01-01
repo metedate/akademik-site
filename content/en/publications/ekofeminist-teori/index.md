@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-27
+lastmod: 2027-01-01
 description: "Humanity keeps trying to overcome environmental problems with solutions that look temporary or permanent, but these efforts fall short as long as the…"
 translationKey: yayin-ekofeminist-teori
 etiketler: [{"ad": "Environmental Philosophy and the Climate Crisis", "url": "/en/tag/environmental-philosophy/"}, {"ad": "Feminism and Women", "url": "/en/tag/feminism/"}]
@@ -46,5 +46,3 @@ Humanity keeps trying to overcome environmental problems with solutions that loo
 İnsanlık çevre sorunlarını geçici ya da kalıcı görünen çözümlerle aşmaya çalışıyor ama ortak zihniyet dönüşmedikçe bu çabalar yetersiz kalıyor. Ekofeminizm bu dönüşümün kadını ve doğayı birlikte düşünmeden gerçekleşemeyeceğini savunur, zira ikisini boyunduruk altına alan aynı güç ilişkileridir. Bölüm önce ekolojik sorunları ve bunlara karşı yürütülen küresel çözüm arayışlarını özetler. Ardından Carolyn Merchant, Val Plumwood ve Ynestra King gibi düşünürler üzerinden ekofeminist teorinin temel tezlerini izler ve kültürel ekofeminizmin bu arayışlara ne katabileceğini sorar. Kültürel ekofeminizme göre kadınla doğa arasında yüzyıllardır süren ve ikisini de ikincil bir role indiren ilişki tarihsel bir tuhaflıktan ibaret değildir, doğal dünyayla sürdürülebilir bir birliktelik kurmamızı engelleyen sistemik bir sorundur. Kadınların özgürleşmesi ile ekolojik dengenin yeniden kurulması birbirine bağlıdır ve bu yol, kadına ve doğaya ilişkin yerleşik düşünce kalıplarının felsefi olarak gözden geçirilmesini gerektirir.
 
 *Anahtar Kelimeler:* Ekofeminizm, Kültürel Ekofeminizm, Kadın ve Doğa, Tahakküm, İklim Krizi, Çevre Felsefesi
-
-[Download PDF](/yayinlar/ekofeminist-teori/ekofeminist-teori.pdf)

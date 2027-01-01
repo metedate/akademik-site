@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-27
+lastmod: 2027-01-01
 description: "Nearly five hundred years have passed since the death of Niccolò Machiavelli, and the debate on his works has not died down. The chapter follows two…"
 translationKey: yayin-normatif-felsefeden-real-politige
 etiketler: [{"ad": "Niccolò Machiavelli", "url": "/en/tag/machiavelli/"}, {"ad": "Social and Political Philosophy", "url": "/en/tag/social-and-political-philosophy/"}, {"ad": "Republic and the Common Good", "url": "/en/tag/republic-and-common-good/"}]
@@ -50,5 +50,3 @@ Niccolò Machiavelli’nin ölümünün üzerinden beş yüz yıla yakın zaman 
 İki eserde iki ayrı öğreti yoktur. Machiavelli prenslikleri ve cumhuriyetleri olgulara dayanan tarihsel bir çözümlemeyle inceler ve insanlara kötülüğü öğretmez, var olan kötülüğü gösterir. Tercihi de cumhuriyetten yanadır, zira insanın bencil doğası ancak orada ortak iyiye yönlendirilebilir.
 
 *Anahtar Kelimeler:* Niccolò Machiavelli, Prens, Söylevler, Siyaset ve Ahlak, Cumhuriyet, Ortak İyi, Real-Politik
-
-[Download PDF](/yayinlar/normatif-felsefeden-real-politige/normatif-felsefeden-real-politige.pdf)

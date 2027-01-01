@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-27
+lastmod: 2027-01-01
 description: "It can safely be said that the number of studies on the improvement of the conditions of women from antiquity to modern times is quite insufficient. In this…"
 translationKey: yayin-platon-kadin
 etiketler: [{"ad": "Plato", "url": "/en/tag/plato/"}, {"ad": "Feminism and Women", "url": "/en/tag/feminism/"}]
@@ -44,5 +44,3 @@ It can safely be said that the number of studies on the improvement of the condi
 Antikçağ’dan modern dönemlere değin kadınların mevcut durumlarının iyileştirilmesine dair çalışmaların sayısının oldukça yetersiz kaldığını söylemek yanlış olmayacaktır. Bu bağlamda siyaset felsefesinin kurucu metinlerinden olan Devlet’in hem yazıldığı dönem hem de takip eden iki milenyuma yakın süre hesaba katıldığında kadınların toplumdaki rolü ve konumu üzerine oldukça radikal ve yenilikçi fikirleri barındırdığı açıktır. Bu çalışmada Platon’un diğer çalışmaları da hesaba katılmakla birlikte özellikle Devlet adlı eseri nezdinde nasıl olup da kimi düşünürlerce hem bir mizojinist hem de bir kadın hakları savunucusu sayıldığı; hem bir kadın düşmanı hem de proto-feminist olarak görülebildiği incelenecek ve Platon bu bağlamda yeniden ele alınacaktır.
 
 *Anahtar Kelimeler:* Platon, Kadın Hakları, Devlet, Feminizm, Mizojini
-
-[Download PDF](/yayinlar/platon-kadin/platon-kadin.pdf)

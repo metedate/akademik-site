@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-27
+lastmod: 2027-01-01
 description: "Bu çalışmada modern endüstri toplumlarında teknolojinin, bireylerin ve bir bütün olarak toplumun rasyonalitesini nasıl etkilediği ve bunun da ötesinde nasıl…"
 translationKey: yayin-teknoloji-caginda-rasyonalite
 etiketler: [{"ad": "Herbert Marcuse", "url": "/etiket/herbert-marcuse/"}, {"ad": "Toplum ve Siyaset Felsefesi", "url": "/etiket/toplum-ve-siyaset-felsefesi/"}, {"ad": "Eleştirel Teori ve Frankfurt Okulu", "url": "/etiket/elestirel-teori/"}, {"ad": "Teknoloji Felsefesi", "url": "/etiket/teknoloji-felsefesi/"}, {"ad": "Kapitalizm", "url": "/etiket/kapitalizm/"}, {"ad": "Teknolojik Rasyonalite", "url": "/etiket/teknolojik-rasyonalite/"}]
@@ -65,5 +65,3 @@ According to Offe, these three theses are consistent with each other, but Marcus
 There is a fundamental problem to be solved here. If we accept only the oppressive, central and ideological functions of technological devices, then an idea to which authoritarian governments appeal, namely that opposition movements or rebel groups organized over the internet are directed from a centre described as an imperialist or external power, becomes defensible. In other words, does Marcuse’s technological determinism serve to legitimize the talk of "foreign powers or imperialist enemies" to which authoritarian powers frequently resort? Is it possible to think of an alternative to the negative judgements that the concept of technological rationality brings with it, and within what framework could this question be answered? The conclusion of the study seeks answers to these questions.
 
 *Keywords:* Technology, Knowledge, Criticism, Practice, Capitalist Society, Politics, Rationality
-
-[PDF Olarak İndir](/yayinlar/teknoloji-caginda-rasyonalite/teknoloji-caginda-rasyonalite.pdf)

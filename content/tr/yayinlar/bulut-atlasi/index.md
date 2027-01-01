@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-27
+lastmod: 2027-01-01
 description: "David Mitchell’in Bulut Atlası altı öyküyü iç içe geçirir. Her biri ayrı bir türde yazılmış öyküler 1850’de Chatham Adaları’nda başlar, kıyamet sonrası bir…"
 translationKey: yayin-bulut-atlasi
 etiketler: [{"ad": "Friedrich Nietzsche", "url": "/etiket/friedrich-nietzsche/"}, {"ad": "David Mitchell ve Bulut Atlası", "url": "/etiket/david-mitchell/"}, {"ad": "Etik", "url": "/etiket/etik/"}, {"ad": "Felsefe ve Edebiyat", "url": "/etiket/felsefe-ve-edebiyat/"}]
@@ -57,5 +57,3 @@ David Mitchell’s Cloud Atlas nests six stories within one another. Each is wri
 Lynda Ng claims that there is no way out of the cycle of predation in the novel. The characters, however, resist oppression for the sake of others, and every life that recurs comes back with small differences. Hope appears in these differences. The novel can therefore also be read as a utopia in which the cycle of violence could end once oppressor and oppressed, and human beings and nature, are seen as one.
 
 *Keywords:* David Mitchell, Cloud Atlas, Nietzsche, Eternal Recurrence, Will to Power, Cyclical Time, Altruism
-
-[PDF Olarak İndir](/yayinlar/bulut-atlasi/bulut-atlasi.pdf)

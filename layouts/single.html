@@ -39,7 +39,7 @@
       {{ end }}
 
       {{ if $is_pub }}<div class="pub-hero"><div class="pub-hero-txt">{{ end }}
-      <h1 class="{{ if $has_overlap_icon }}mt-12{{ else }}mt-2{{ end }} text-4xl font-bold tracking-tight text-slate-900 dark:text-slate-100" data-pagefind-meta="title{{ if $is_pub }}, yil:{{ .Date.Year }}{{ end }}" data-pagefind-body>
+      <h1 class="{{ if $has_overlap_icon }}mt-12{{ else }}mt-2{{ end }} text-4xl font-bold tracking-tight text-slate-900 dark:text-slate-100" data-pagefind-meta="title{{ if $is_pub }}, yil:{{ .Date.Year }}{{ with index hugo.Data.atiflar .Lang (path.Base (strings.TrimSuffix "/" .RelPermalink)) }}, atif:{{ len . }}{{ end }}{{ end }}" data-pagefind-body>
         {{/* Inline icon before title if specified */}}
         {{ if $cover }}
           {{ $icon_config := .Params.cover.icon | default (dict) }}
@@ -353,7 +353,7 @@
         {{ end }}
         {{ .Content }}
       </div>
-      {{ if $is_pub }}{{ partial "video.html" . }}{{ partial "kareler.html" . }}{{ end }}
+      {{ if $is_pub }}{{ partial "video.html" . }}{{ partial "kareler.html" . }}{{ partial "eser-atiflari.html" . }}{{ end }}
 
 
     </main>

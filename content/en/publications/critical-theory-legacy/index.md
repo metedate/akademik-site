@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-27
+lastmod: 2027-01-01
 description: "This article examines the intellectual legacy of the Frankfurt School and Critical Theory, focusing on its origins, transformations, and intergenerational…"
 translationKey: yayin-critical-theory-legacy
 etiketler: [{"ad": "Immanuel Kant", "url": "/en/tag/immanuel-kant/"}, {"ad": "G. W. F. Hegel", "url": "/en/tag/hegel/"}, {"ad": "Karl Marx", "url": "/en/tag/karl-marx/"}, {"ad": "Max Horkheimer", "url": "/en/tag/max-horkheimer/"}, {"ad": "Theodor W. Adorno", "url": "/en/tag/theodor-w-adorno/"}, {"ad": "Jürgen Habermas", "url": "/en/tag/jurgen-habermas/"}, {"ad": "Axel Honneth", "url": "/en/tag/axel-honneth/"}, {"ad": "Critical Theory and the Frankfurt School", "url": "/en/tag/critical-theory/"}, {"ad": "Recognition", "url": "/en/tag/recognition/"}, {"ad": "Social Pathologies", "url": "/en/tag/social-pathologies/"}, {"ad": "Capitalism", "url": "/en/tag/capitalism/"}, {"ad": "Communicative Action", "url": "/en/tag/communicative-action/"}]
@@ -55,5 +55,3 @@ This article examines the intellectual legacy of the Frankfurt School and Critic
 Bu makale, Frankfurt Okulu ve Eleştirel Kuram’ın entelektüel mirasını, kökenlerini, geçirdiği dönüşümleri ve kuşaklararası diyalogları incelemektedir. Okulun temel amacı, modern kapitalist toplumların yarattığı toplumsal patolojileri ve çelişkileri felsefi bir zeminde analiz etmek ve eleştirmektir. Kant, Hegel, Marx gibi filozofların yanı sıra psikanaliz ve Weberci rasyonelleşme tartışmalarından beslenen Okul, tarihsel bağlamı, kapitalizmin kültürel formlarını ve yeni toplumsal öznellik biçimlerini ele almıştır. Makale, Horkheimer ve Adorno gibi ilk kuşak düşünürlerin modernite ve tahakküm eleştirilerinden başlayarak, Habermas’ın iletişimsel eylem kuramıyla ikinci kuşağın getirdiği yeniliklere ve son olarak Axel Honneth’in tanınma teorisiyle üçüncü kuşağın katkılarına odaklanmaktadır. Honneth’in, önceki kuşakların (özellikle ilk kuşağın kötümserliği ve Habermas’ın kuramının göz ardı ettiği ahlaki deneyimler) eksikliklerine bir yanıt olarak tanınma mücadelesini Eleştirel Kuram’ın merkezine yerleştirmesi ve kurama yeni bir normatif temel sağlama çabası vurgulanmaktadır. Tanınma teorisi, toplumsal çatışmaların ve özgürleşme mücadelelerinin temelinde yatan ahlaki boyutları ve öznelerarası ilişkilerin önemini ortaya koymaktadır.
 
 *Anahtar Kelimeler:* Frankfurt Okulu, Eleştirel Teori, Toplumsal Patoloji, Tanınma Teorisi, Kapitalizm
-
-[Download PDF](/en/publications/critical-theory-legacy/critical-theory-legacy.pdf)

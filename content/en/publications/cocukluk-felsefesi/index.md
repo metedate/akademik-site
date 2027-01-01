@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-27
+lastmod: 2027-01-01
 description: "The philosophy of childhood is a new field, and it has to determine its relation both to philosophy for children and to the other disciplines that study the…"
 translationKey: yayin-cocukluk-felsefesi
 etiketler: [{"ad": "Philippe Ariès", "url": "/en/tag/philippe-aries/"}, {"ad": "Gareth Matthews", "url": "/en/tag/gareth-matthews/"}, {"ad": "Philosophy of Childhood", "url": "/en/tag/philosophy-of-childhood/"}]
@@ -46,5 +46,3 @@ The philosophy of childhood is a new field, and it has to determine its relation
 Çocukluk felsefesi yeni bir alandır ve hem çocuklarla yapılan felsefeyle hem de çocuğu inceleyen öteki disiplinlerle ilişkisini belirlemesi gerekir. Bölüm Gareth Matthews’un bu alan için saydığı beş öğeden yola çıkar ve Philippe Ariès’in Orta Çağ’da çocukluğa ilişkin tezini tartışır. David Kennedy The Well of Being’de psikolojinin, sosyolojinin ve pedagojinin çocuğu pozitif bilimin nesnesi olarak ele aldığını söyler. Bu eleştiri ciddiye alınırsa çocukluğu yalnız bilimsel bir nesne, geçmişi de yalnız geride bırakılmış bir aşama saymaktan vazgeçmek gerekir. Felsefe çocuğun düşüncelerini ve resimlerini eksik bir yetişkinliğin işaretleri olarak değil, kendi içinde tamamlanmış ürünler olarak görmeyi önerir. Böyle bir bakış çocuğu olduğu kadar yetişkini de özgürleştirir.
 
 *Anahtar Kelimeler:* Çocukluk Felsefesi, Gareth Matthews, Philippe Ariès, David Kennedy, Orta Çağ’da Çocukluk, Çocuk ve Yetişkin
-
-[Download PDF](/yayinlar/cocukluk-felsefesi/cocukluk-felsefesi.pdf)

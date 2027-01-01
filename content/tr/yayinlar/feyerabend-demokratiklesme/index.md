@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-27
+lastmod: 2027-01-01
 description: "II. Dünya Savaşı sonrası Avusturya’sında ampirizm ve bilimsel yöntem üzerine yazmaya başlayan Feyerabend, önceleri mantıksal pozitivizmle uyum gösterse de…"
 translationKey: yayin-feyerabend-demokratiklesme
 etiketler: [{"ad": "Paul Feyerabend", "url": "/etiket/paul-feyerabend/"}, {"ad": "Bilim Felsefesi", "url": "/etiket/bilim-felsefesi/"}, {"ad": "Demokrasi", "url": "/etiket/demokrasi/"}, {"ad": "Paradigma ve Eşölçülemezlik", "url": "/etiket/paradigma-ve-esolculemezlik/"}, {"ad": "Çoğulculuk", "url": "/etiket/cogulculuk/"}]
@@ -54,5 +54,3 @@ II. Dünya Savaşı sonrası Avusturya’sında ampirizm ve bilimsel yöntem üz
 Beginning his career in Austria after World War II with his writings on empiricism and scientific method, Feyerabend had initially written compatibly with logical positivism; but he later criticized these views and questioned the methodological standards of Western science. He argued that the claimed universality of Western science was ideological and that science could exist in many ways. Feyerabend’s methodological anarchism suggests that science progresses not through strict universal standards but through contingencies, leaps, and unforeseen events. He believes that pluralism of scientific methods is essential for the development of knowledge, and each culture should be allowed to determine its own scientific practice. According to Feyerabend, the framework of scientific research varies according to different historical and cultural conditions, necessitating the addition of contextual rules to absolute ones. He further criticizes the dominance of military, economic and political powers on science. This paper attempts to analyze the foundations of Feyerabend’s views on the influence of historical values and contextual inputs in the formation of universal scientific theories. Subsequently, the article will seek to deal with the question as to whether the philosopher is an enemy of science or a significant rational critic of scientism, on the background of the relevant debates.
 
 *Keywords:* Paul Feyerabend, enemy of science, methodological anarchism, scientific pluralism, contextual rules, incommensurability
-
-[PDF Olarak İndir](/yayinlar/feyerabend-demokratiklesme/feyerabend-demokratiklesme.pdf)

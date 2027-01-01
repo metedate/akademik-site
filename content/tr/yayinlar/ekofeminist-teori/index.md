@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-27
+lastmod: 2027-01-01
 description: "İnsanlık çevre sorunlarını geçici ya da kalıcı görünen çözümlerle aşmaya çalışıyor ama ortak zihniyet dönüşmedikçe bu çabalar yetersiz kalıyor. Ekofeminizm…"
 translationKey: yayin-ekofeminist-teori
 etiketler: [{"ad": "Çevre Felsefesi ve İklim Krizi", "url": "/etiket/cevre-felsefesi/"}, {"ad": "Feminizm ve Kadın", "url": "/etiket/feminizm/"}]
@@ -53,5 +53,3 @@ links:
 Humanity keeps trying to overcome environmental problems with solutions that look temporary or permanent, but these efforts fall short as long as the collective mentality does not change. Ecofeminism argues that this change cannot take place unless women and nature are thought of together, because the same relations of power subjugate both. The chapter first outlines the ecological problems of our time and the global search for solutions. It then follows the main theses of ecofeminist theory through thinkers such as Carolyn Merchant, Val Plumwood and Ynestra King, and asks what cultural ecofeminism can add to that search. According to cultural ecofeminism, the centuries-old relation between women and nature, which has reduced both to a secondary role, is more than a historical oddity. It is a systemic problem that keeps us from living sustainably with the natural world. The liberation of women and the restoration of ecological balance depend on each other, and both require a philosophical revision of the settled ways in which we think about women and nature.
 
 *Keywords:* Ecofeminism, Cultural Ecofeminism, Women and Nature, Domination, Climate Crisis, Environmental Philosophy
-
-[PDF Olarak İndir](/yayinlar/ekofeminist-teori/ekofeminist-teori.pdf)

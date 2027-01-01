@@ -183,7 +183,11 @@ CSS = """<style>
 .cit-list .ln{display:block;font-size:.9em;margin-top:.15rem;line-height:1.9}
 .cit-list .w{display:block;font-size:.9em;opacity:.75;margin-top:.2rem}
 </style>"""
+# Tek kaynaktan hem genel liste hem yayın sayfaları üretilir.
+adet = dict(WC)
+veri = {"simgeler": SIMGELER}
 for lang, t in T.items():
+    eserler = veri[lang] = {}
     out = [f'---\ntitle: "{t["title"]}"\ndate: 2026-12-20\n---\n', CSS, SIMGELER, '<div class="cit-stats">']
     for lab, val in zip(t["s"], [total, STATS["h"], STATS["i10"], works, pubs]):
         out.append(f'<div><b>{val}</b>{lab}</div>')
@@ -207,7 +211,10 @@ for lang, t in T.items():
         out.append('<ul class="cit-list">')
         for apa in sorted(years[y], key=key):
             base = "/yayinlar/" if lang == "tr" else "/en/publications/"
-            ws = "; ".join(f'<a href="{base}{SLUG[x]}/">{html.escape(W[x], quote=False)}</a>' for x in years[y][apa])
+            ws = "; ".join(
+                f'<a href="{base}{SLUG[x]}/">{html.escape(W[x], quote=False)}</a> '
+                f'<a href="{base}{SLUG[x]}/#atiflar">({t["n"](adet[x])})</a>'
+                for x in years[y][apa])
             ref = apa if re.match(r"[А-Яа-я]", apa) else kunye(apa)
             ref = ref if lang == "tr" else apa_en(ref)
             ks = list(dict.fromkeys(KAYIT.get(nk(apa), [])))
@@ -221,10 +228,18 @@ for lang, t in T.items():
             pdfs = [f'<a href="/atif/{k}.pdf" target="_blank" rel="noopener">{t["dizin" if k in DIZIN else "pdf"]}</a>' for k in ks[:1]]
             parts = ([kay] if kay else []) + pdfs
             pdf = ('</span><span class="ln">' + " · ".join(parts)) if parts else ""
-            out.append(f'<li>{simge(tur(apa), ad=TEKIL[lang][tur(apa)])}{linkify(ref)}<span class="w">{t["cited"]}: <em>{ws}</em>{pdf}</span></li>')
+            satir = simge(tur(apa), ad=TEKIL[lang][tur(apa)]) + linkify(ref)
+            kaynak = '<span class="ln">' + " · ".join(parts) + '</span>' if parts else ""
+            for x in years[y][apa]:
+                eserler.setdefault(SLUG[x], []).append(satir + kaynak)
+            out.append(f'<li>{satir}<span class="w">{t["cited"]}: <em>{ws}</em>{pdf}</span></li>')
         out.append('</ul>')
     out.append('\n<p class="arsiv-baglanti">' + ('<a href="/acikarsiv/">Açık Arşiv</a>' if lang == "tr" else '<a href="/en/openarchive/">Open Archive</a>') + '</p>')
     p = os.path.join(SITE, f"content/{lang}/{t['slug']}/index.md")
     os.makedirs(os.path.dirname(p), exist_ok=True)
     open(p, "w", encoding="utf-8").write("\n".join(out) + "\n")
+
+    assert all(len(eserler.get(SLUG[x], [])) == n for x, n in WC)
+with open(os.path.join(SITE, "data", "atiflar.json"), "w", encoding="utf-8") as dosya:
+    json.dump(veri, dosya, ensure_ascii=False, indent=1)
 print(total, pubs, works, counts)

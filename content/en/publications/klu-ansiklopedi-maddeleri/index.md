@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-29
+lastmod: 2027-01-01
 description: "The three entries written for the second edition of KLÜ Felsefe Ansiklopedisi (KLÜ Encyclopedia of Philosophy) deal with three stages of modern social and…"
 translationKey: yayin-klu-ansiklopedi-maddeleri
 etiketler: [{"ad": "Immanuel Kant", "url": "/en/tag/immanuel-kant/"}, {"ad": "Max Horkheimer", "url": "/en/tag/max-horkheimer/"}, {"ad": "Isaiah Berlin", "url": "/en/tag/isaiah-berlin/"}, {"ad": "Critical Theory and the Frankfurt School", "url": "/en/tag/critical-theory/"}, {"ad": "Freedom", "url": "/en/tag/freedom/"}, {"ad": "Enlightenment", "url": "/en/tag/enlightenment/"}, {"ad": "Pluralism", "url": "/en/tag/pluralism/"}]
@@ -71,5 +71,3 @@ KLÜ Felsefe Ansiklopedisi’nin ikinci baskısı için yazılan üç madde, mod
 “Berlin, Isaiah” maddesi düşünürün yaşamını, negatif ve pozitif özgürlük ayrımını, değer çoğulculuğunu, Karşı-Aydınlanma üzerine yazdıklarını ve kirpi ile tilki benzetmesini anlatır. “Frankfurt Okulu” maddesi ise 1923’te kurulan Enstitü’den bugüne uzanır. Horkheimer’in 1937’de özgürleşim amacıyla tanımladığı Eleştirel Teori, sürgün yılları, Aydınlanma eleştirisi ve okulun sonraki kuşakları bu maddenin konularıdır.
 
 *Anahtar Kelimeler:* Aydınlanma, Kant, Isaiah Berlin, Negatif ve Pozitif Özgürlük, Değer Çoğulculuğu, Frankfurt Okulu, Eleştirel Teori
-
-[Download PDF](/yayinlar/klu-ansiklopedi-maddeleri/klu-ansiklopedi-maddeleri.pdf)

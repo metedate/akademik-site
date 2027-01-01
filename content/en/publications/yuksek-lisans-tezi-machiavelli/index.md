@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-27
+lastmod: 2027-01-01
 description: "The relationship between politics and virtue has always played a central role in political theory, and whenever this topic is taken up, Machiavelli is among…"
 translationKey: yayin-yuksek-lisans-tezi-machiavelli
 etiketler: [{"ad": "Niccolò Machiavelli", "url": "/en/tag/machiavelli/"}, {"ad": "Social and Political Philosophy", "url": "/en/tag/social-and-political-philosophy/"}, {"ad": "Freedom", "url": "/en/tag/freedom/"}, {"ad": "Virtù and Fortuna", "url": "/en/tag/virtu-and-fortuna/"}, {"ad": "Republic and the Common Good", "url": "/en/tag/republic-and-common-good/"}, {"ad": "Reason of State and Machiavellism", "url": "/en/tag/reason-of-state-and-machiavellism/"}]
@@ -39,5 +39,3 @@ The relationship between politics and virtue has always played a central role in
 Siyaset ve erdem arasındaki ilişki, siyaset teorisine yönelik araştırmalarda her zaman merkezi bir rol oynamıştır ve ne zaman bu konu bir soruşturma konusu olarak ele alınsa akla ilk gelen isimler arasında Machiavelli değişmez bir yere sahiptir. Bu bağlamda ölümünün üzerinden geçen beş yüz yılı aşkın süre Machiavelli üzerine yapılan tartışmalarda bir azalmaya sebep olmadığı gibi, bu tartışmaların çeşitlenmesine ve çoğalmasına sebep olmuştur. İlk okunduğunda anlaşılması kolay bir yazar gibi görünen Machiavelli üzerine yapılan çok sayıda farklı okuma ve bunların sonucunda ortaya çıkan çok sayıda önemli araştırma, Machiavelli’nin aslında ne kadar sofistike bir felsefi yaklaşım ortaya koyduğunun bir kanıtı gibidir. Yine düşünürün bu yönü pek çok sorunu da beraberinde getirmektedir. Bu bağlamda Machiavelli üzerinde çözümlenmemiş iki temel soru tespit edilebilir. Bu sorulardan ilki siyaset ve ahlak arasında bir bağ olup olmadığı ve var ise bu bağın zayıflamasında veya kopmasında Machiavelli’nin rolünün ne olduğu sorusudur. Önem arz eden diğer bir soru ise Machiavelli’nin Prens ve Söylevler’de birbirinden tamamıyla kopuk ve bağlantısız bir felsefi yaklaşımı benimseyip, benimsemediği sorusudur. Bu bağlamda bu çalışmada bu iki temel soruya siyaset, erdem ve özgürlük ilişkisi bağlamında Machiavelli’nin siyaset felsefesi anlayışı incelenerek cevap aranacaktır.
 
 *Anahtar Kelimeler:* Siyaset, Özgürlük, Erdem, Talih, Zorunluluk, Ortak İyi, Yasa, Modern Siyaset, Tarih, Devlet Aklı, Makyavelizm
-
-[Download PDF](/yayinlar/yuksek-lisans-tezi-machiavelli/yuksek-lisans-tezi-machiavelli.pdf)

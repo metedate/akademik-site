@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-27
+lastmod: 2027-01-01
 description: "Thomas Kuhn’un bilim kuramı bilim felsefesinin dışındaki birçok alanı etkiledi. Perspektivizm, rölativizm ve çokkültürlülük tartışmaları bunların…"
 translationKey: yayin-revisiting-kuhn
 etiketler: [{"ad": "Thomas Kuhn", "url": "/etiket/thomas-kuhn/"}, {"ad": "Brian Fay", "url": "/etiket/brian-fay/"}, {"ad": "Bilim Felsefesi", "url": "/etiket/bilim-felsefesi/"}, {"ad": "Paradigma ve Eşölçülemezlik", "url": "/etiket/paradigma-ve-esolculemezlik/"}, {"ad": "Rölativizm ve Perspektivizm", "url": "/etiket/rolativizm-ve-perspektivizm/"}, {"ad": "Çokkültürlülük", "url": "/etiket/cokkulturluluk/"}]
@@ -43,5 +43,3 @@ Thomas Kuhn’un bilim kuramı bilim felsefesinin dışındaki birçok alanı et
 Thomas Kuhn’s theory of science has influenced many areas outside the philosophy of science, and debates on perspectivism, relativism and multiculturalism are among them. The chapter first explains Kuhn’s concept of paradigm and his distinction between normal and revolutionary science, and compares his account with that of Karl Popper. It then turns to incommensurability and to the reply of Donald Davidson, who sets Kuhn beside P. F. Strawson. Strawson’s many worlds are seen from one point of view, while Kuhn’s single world is seen from many. Whatever Kuhn’s own intention was, this idea led to a perspectivist and even a relativist position in the social sciences. According to Brian Fay, relativism does not unite people in respect and understanding but divides them. If cultures too are taken to be incommensurable and each has its own truth, it becomes hard to object to child marriage or to the violation of children’s right to education. In debates on multiculturalism, an overemphasis on differences leaves people living in totally different worlds and does not lead to respect for those differences.
 
 *Keywords:* Thomas Kuhn, Paradigm, Incommensurability, Perspectivism, Relativism, Multiculturalism, Brian Fay
-
-[PDF Olarak İndir](/en/publications/revisiting-kuhn/revisiting-kuhn.pdf)

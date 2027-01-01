@@ -14,7 +14,11 @@
       {{ with $p.kunye }}<dl>{{ range . }}<div><dt>{{ index . 0 }}</dt><dd>{{ index . 1 }}</dd></div>{{ end }}</dl>{{ end }}
       {{ with $p.film }}<p><a href="{{ if eq $.Lang "tr" }}/sinema/{{ else }}/en/cinema/{{ end }}?film={{ . }}">{{ if eq $.Lang "tr" }}Sinema Sayfasında Aç{{ else }}Open on the Cinema Page{{ end }}</a></p>{{ end }}
     </aside>{{ end }}
-    <div class="ayrac-yazi">{{ .Content }}{{ partial "etiketler.html" . }}</div>
+    <div class="ayrac-yazi">{{ .Content }}
+      {{ range uniq (findRE "/(en/publications|yayinlar)/[a-z0-9-]+/" .RawContent) }}
+        {{ partial "atif-bag.html" (dict "url" .) }}
+      {{ end }}
+      {{ partial "etiketler.html" . }}</div>
     {{ with $p.odalar }}{{ partial "ayrac-odalar.html" (dict "odalar" . "tr" (eq $.Lang "tr")) }}{{ end }}
   </div>
   {{ with $p.portreler }}{{ partial "ayrac-portreler.html" (dict "portreler" . "sayfa" $) }}{{ end }}

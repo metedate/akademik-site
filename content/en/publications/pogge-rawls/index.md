@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-27
+lastmod: 2027-01-01
 description: "Thomas Pogge, a student of John Rawls, is one of the philosophers who have rethought his teacher’s theory of justice on a global scale. The chapter first…"
 translationKey: yayin-pogge-rawls
 etiketler: [{"ad": "Immanuel Kant", "url": "/en/tag/immanuel-kant/"}, {"ad": "John Rawls", "url": "/en/tag/john-rawls/"}, {"ad": "Thomas Pogge", "url": "/en/tag/thomas-pogge/"}, {"ad": "Social and Political Philosophy", "url": "/en/tag/social-and-political-philosophy/"}, {"ad": "Ethics", "url": "/en/tag/ethics/"}, {"ad": "Justice", "url": "/en/tag/justice/"}]
@@ -47,5 +47,3 @@ Thomas Pogge, a student of John Rawls, is one of the philosophers who have retho
 John Rawls’un öğrencisi Thomas Pogge, hocasının adalet kuramını küresel ölçekte yeniden düşünen filozoflardan biridir. Bölüm önce Rawls’un kuramını Bir Adalet Kuramı (1971), Siyasal Liberalizm (1993) ve Halkların Yasası (1999) üzerinden izler. Rawls başlangıç durumu ve hakkaniyet olarak adalet fikirleriyle toplum sözleşmesi geleneğini Kant’ın kategorik buyruğuna bağlar, sonraki eserlerinde ise makullük ve örtüşen görüş birliği kavramlarını öne çıkarır. Pogge’nin itirazı Rawls’un uluslararası adaleti halklar ve sınırlar üzerinden kurmasına yöneliktir. Ona göre halkları temel birim saymanın ne ahlaki bir gerekçesi ne de ampirik bir dayanağı vardır. Küresel yoksulluğu açıklamak için kurumsal ve sistemik etkenlere bakmak, zengin devletlerin bu düzendeki sorumluluğunu da hesaba katmak gerekir. İki filozofun adalet anlayışları ayrılsa da küresel eşitsizliği giderme kaygıları ortaktır. Pogge hocasının yolundan bütünüyle ayrılmaz, Rawls’un yardım ödeviyle açtığı tartışmayı daha ileri taşır.
 
 *Anahtar Kelimeler:* John Rawls, Thomas Pogge, Küresel Adalet, Hakkaniyet Olarak Adalet, Halkların Yasası, Küresel Yoksulluk
-
-[Download PDF](/yayinlar/pogge-rawls/pogge-rawls.pdf)

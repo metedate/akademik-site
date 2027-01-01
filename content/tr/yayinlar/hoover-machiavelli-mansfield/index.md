@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-27
+lastmod: 2027-01-01
 description: "Herbert Hoover’ın 1919’da kurduğu ve Stanford Üniversitesi’ne bağlı olan Hoover Enstitüsü, ABD siyasetine yön vermeye çalışan düşünce kuruluşlarından…"
 translationKey: yayin-hoover-machiavelli-mansfield
 etiketler: [{"ad": "Niccolò Machiavelli", "url": "/etiket/machiavelli/"}, {"ad": "Leo Strauss", "url": "/etiket/leo-strauss/"}, {"ad": "Harvey Mansfield", "url": "/etiket/harvey-mansfield/"}, {"ad": "Toplum ve Siyaset Felsefesi", "url": "/etiket/toplum-ve-siyaset-felsefesi/"}, {"ad": "Özgürlük", "url": "/etiket/ozgurluk/"}, {"ad": "Devlet ve Egemenlik", "url": "/etiket/devlet-ve-egemenlik/"}]
@@ -53,5 +53,3 @@ Herbert Hoover’ın 1919’da kurduğu ve Stanford Üniversitesi’ne bağlı o
 The Hoover Institution, founded by Herbert Hoover in 1919 and attached to Stanford University, is one of the think tanks that try to steer politics in the United States. Harvey Mansfield, a senior fellow of the institution, follows Leo Strauss and uses Machiavelli to argue for more authority and a stronger executive. After an account of the history and orientation of the institution, the chapter asks whether this reading is compatible with Machiavelli. The answer is no. Machiavelli shows that there is no substantive bond between politics and morality, but he does not recommend an immoral politics. In a republic the first principle is freedom. Practices that restrict freedom in the name of security, such as the Patriot Act or mass surveillance by the NSA, therefore cannot be defended by an appeal to Machiavelli.
 
 *Keywords:* Hoover Institution, Niccolò Machiavelli, Harvey Mansfield, Leo Strauss, Executive Power, Security and Freedom
-
-[PDF Olarak İndir](/yayinlar/hoover-machiavelli-mansfield/hoover-machiavelli-mansfield.pdf)

@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-27
+lastmod: 2027-01-01
 description: "Çocuk her çağda vardı ama çocukluktan ne anlaşıldığı çağdan çağa değişti. Üniversite öğrencileri için yazılan bu ders kitabı bölümü, çocukluk kavramının…"
 translationKey: yayin-cocukluk-kavraminin-dusunsel-temelleri
 etiketler: [{"ad": "Aristoteles", "url": "/etiket/aristoteles/"}, {"ad": "Brian Fay", "url": "/etiket/brian-fay/"}, {"ad": "Philippe Ariès", "url": "/etiket/philippe-aries/"}, {"ad": "Gareth Matthews", "url": "/etiket/gareth-matthews/"}, {"ad": "Çocukluk Felsefesi", "url": "/etiket/cocukluk-felsefesi/"}, {"ad": "Çocuklarla Felsefe (P4C)", "url": "/etiket/cocuklarla-felsefe-p4c/"}, {"ad": "Rölativizm ve Perspektivizm", "url": "/etiket/rolativizm-ve-perspektivizm/"}]
@@ -53,5 +53,3 @@ links:
 There have been children in every age, but what was understood by childhood changed from one age to the next. This textbook chapter, written for university students, explains the intellectual development of the concept of childhood through philosophy and history. The philosophy of childhood, which Gareth Matthews defines by five elements, is distinguished from philosophy for children (P4C). Philippe Ariès claims that childhood was not seen as a separate stage of life in the Middle Ages and supports this with examples from the art of the period. The chapter discusses his thesis, the "sentiments school" that followed it, and its critics. It also takes up the sociobiological and socioeconomic approaches, Matthews’s use of Aristotle’s theory of the four causes, and what Brian Fay says about perspectivism and relativism. Taken together, they show why childhood cannot be studied within a single discipline.
 
 *Keywords:* Concept of Childhood, Philosophy of Childhood, Childhood in the Middle Ages, Childhood in the Renaissance, Postmodernism and the Child
-
-[PDF Olarak İndir](/yayinlar/cocukluk-kavraminin-dusunsel-temelleri/cocukluk-kavraminin-dusunsel-temelleri.pdf)

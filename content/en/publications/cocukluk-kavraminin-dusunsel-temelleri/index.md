@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-27
+lastmod: 2027-01-01
 description: "There have been children in every age, but what was understood by childhood changed from one age to the next. This textbook chapter, written for university…"
 translationKey: yayin-cocukluk-kavraminin-dusunsel-temelleri
 etiketler: [{"ad": "Aristotle", "url": "/en/tag/aristotle/"}, {"ad": "Brian Fay", "url": "/en/tag/brian-fay/"}, {"ad": "Philippe Ariès", "url": "/en/tag/philippe-aries/"}, {"ad": "Gareth Matthews", "url": "/en/tag/gareth-matthews/"}, {"ad": "Philosophy of Childhood", "url": "/en/tag/philosophy-of-childhood/"}, {"ad": "Philosophy for Children (P4C)", "url": "/en/tag/philosophy-for-children-p4c/"}, {"ad": "Relativism and Perspectivism", "url": "/en/tag/relativism-and-perspectivism/"}]
@@ -46,5 +46,3 @@ There have been children in every age, but what was understood by childhood chan
 Çocuk her çağda vardı ama çocukluktan ne anlaşıldığı çağdan çağa değişti. Üniversite öğrencileri için yazılan bu ders kitabı bölümü, çocukluk kavramının düşünsel gelişimini felsefe ve tarih üzerinden anlatır. Gareth Matthews’un beş öğeyle tanımladığı çocukluk felsefesi, çocuklarla yapılan felsefeden (P4C) ayrılır. Philippe Ariès Orta Çağ’da çocukluğun ayrı bir dönem olarak görülmediğini ileri sürer ve bunu dönemin sanatından örneklerle destekler. Bölüm bu tezi, onu izleyen Duygular Ekolü’nü ve eleştirmenlerini tartışır. Sosyobiyolojik ve sosyoekonomik yaklaşımlar, Matthews’un Aristoteles’in dört neden kuramına başvurması ve Brian Fay’in perspektivizm ile rölativizm üzerine söyledikleri de çocukluğa neden tek bir disiplinin içinden bakılamayacağını gösterir.
 
 *Anahtar Kelimeler:* Çocukluk Kavramı, Çocukluk Felsefesi, Orta Çağ’da Çocukluk, Rönesans’ta Çocukluk, Postmodernizm ve Çocuk
-
-[Download PDF](/yayinlar/cocukluk-kavraminin-dusunsel-temelleri/cocukluk-kavraminin-dusunsel-temelleri.pdf)

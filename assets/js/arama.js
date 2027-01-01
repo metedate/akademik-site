@@ -33,6 +33,10 @@
     var li = document.createElement("li"), tur = document.createElement("small"), a = document.createElement("a"), p = document.createElement("p");
     var par = yol(d.url).split("/").filter(Boolean); if (par[0] === "en") par.shift();
     tur.textContent = (par.length > 1 && turler[par[0]] || turler[""]) + (d.meta.yil ? " · " + d.meta.yil : "");
+    if (d.meta.atif) {
+      var label = par[0] === "yayinlar" ? "Atıf" : (Number(d.meta.atif) === 1 ? "Citation" : "Citations");
+      tur.textContent += " · " + d.meta.atif + " " + label;
+    }
     a.href = d.url; a.textContent = d.meta.title;
     li.append(tur, a);
     if (d.meta.ceviri) { var c = document.createElement("span"); c.className = "arama-ceviri"; c.lang = "en"; c.textContent = d.meta.ceviri; li.append(c); }

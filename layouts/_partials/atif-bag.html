@@ -1,0 +1,14 @@
+{{- $slug := path.Base (strings.TrimSuffix "/" .url) -}}
+{{- $tr := eq site.Language.Lang "tr" -}}
+{{- $url := .url -}}
+{{- if or (strings.HasPrefix $url "/yayinlar/") (strings.HasPrefix $url "/en/publications/") -}}
+  {{- with index hugo.Data.atiflar site.Language.Lang $slug -}}
+    {{- $n := len . -}}
+    {{- if $.kart -}}
+      {{/* Kartın kendisi bağlantı olduğundan içine ikinci bağlantı eklenmez. */}}
+      · {{ $n }} {{ if $tr }}Atıf{{ else if eq $n 1 }}Citation{{ else }}Citations{{ end }}
+    {{- else -}}
+      <a class="eser-atif-bag {{ $.class | default "" }}" href="{{ $url }}#atiflar"><span>{{ if $tr }}Aldığı Atıflar{{ else }}Cited By{{ end }} ({{ $n }})</span></a>
+    {{- end -}}
+  {{- end -}}
+{{- end -}}

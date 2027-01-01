@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-27
+lastmod: 2027-01-01
 description: "Thomas Kuhn’s theory of science has influenced many areas outside the philosophy of science, and debates on perspectivism, relativism and multiculturalism…"
 translationKey: yayin-revisiting-kuhn
 etiketler: [{"ad": "Thomas Kuhn", "url": "/en/tag/thomas-kuhn/"}, {"ad": "Brian Fay", "url": "/en/tag/brian-fay/"}, {"ad": "Philosophy of Science", "url": "/en/tag/philosophy-of-science/"}, {"ad": "Paradigm and Incommensurability", "url": "/en/tag/paradigm-and-incommensurability/"}, {"ad": "Relativism and Perspectivism", "url": "/en/tag/relativism-and-perspectivism/"}, {"ad": "Multiculturalism", "url": "/en/tag/multiculturalism/"}]
@@ -53,5 +53,3 @@ Thomas Kuhn’s theory of science has influenced many areas outside the philosop
 Thomas Kuhn’un bilim kuramı bilim felsefesinin dışındaki birçok alanı etkiledi. Perspektivizm, rölativizm ve çokkültürlülük tartışmaları bunların arasındadır. Bölüm önce Kuhn’un paradigma kavramını ve olağan bilim ile devrimci bilim ayrımını açıklar, kuramını Karl Popper’ınkiyle karşılaştırır. Ardından eşölçülemezlik kavramına ve Kuhn’u P. F. Strawson’la yan yana koyan Donald Davidson’ın eleştirisine geçer. Strawson’ın birçok dünyası tek bir bakış açısından, Kuhn’un tek dünyası ise birçok bakış açısından görülür. Kuhn’un niyeti ne olursa olsun bu düşünce sosyal bilimlerde perspektivist, hatta rölativist bir konuma yol açtı. Brian Fay’e göre rölativizm insanları saygı ve anlayış içinde birleştirmez, böler. Kültürler de eşölçülemez sayılır ve her birinin kendi hakikati olduğu kabul edilirse çocuk yaşta evliliğe ya da çocukların eğitim hakkının ihlaline itiraz etmek güçleşir. Çokkültürlülük tartışmalarında farklara aşırı vurgu yapmak da farklılıklara saygıyı değil, bütünüyle ayrı dünyalarda yaşamayı getirir.
 
 *Anahtar Kelimeler:* Thomas Kuhn, Paradigma, Eşölçülemezlik, Perspektivizm, Rölativizm, Çokkültürlülük, Brian Fay
-
-[Download PDF](/en/publications/revisiting-kuhn/revisiting-kuhn.pdf)

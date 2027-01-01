@@ -1138,3 +1138,21 @@ main.ayrac { max-width: 67rem; margin: 0 auto; padding: 2.5rem 1.5rem 3rem; }
 .video-baslik { font-family: "Playfair Display", Georgia, serif; font-size: 1.2rem; line-height: 1.35; }
 .video-uyari { font-size: .85rem; opacity: .8; }
 .video-kutu figcaption { margin-top: .5rem; font-size: .9rem; text-align: center; }
+
+/* Yayın sayfaları ve kısa künye bağlantıları */
+.eser-atiflari { margin-top: 2rem; }
+.eser-atiflari #atiflar { scroll-margin-top: 7rem; }
+.eser-atiflari summary, .eser-atif-bag:not(.hb-attachment-link) { color: var(--vurgu, #2563eb); cursor: pointer; font-size: .9rem; font-weight: 600; }
+.eser-atif-bag:not(.hb-attachment-link) { display: block; width: fit-content; margin-top: .3rem; }
+.eser-atiflari summary:hover, .eser-atif-bag:hover { text-decoration: underline; }
+.eser-atiflari details[open] summary span:first-child, .eser-atiflari details:not([open]) summary span:last-child { display: none; }
+.eser-atiflari .cit-list{list-style:none;padding-left:0}
+.eser-atiflari .cit-list li{position:relative;margin:0 0 1.35rem;padding-left:2.9rem;min-height:2rem;overflow-wrap:anywhere}
+.cit-simgeler{position:absolute}
+.eser-atiflari .cit-list .cit-tur{--vurgu:#2563eb;position:absolute;left:0;top:.15rem;width:2rem;height:2rem;border-radius:.5rem;color:var(--vurgu);background:color-mix(in srgb,var(--vurgu) 11%,transparent)}
+.dark .eser-atiflari .cit-list .cit-tur{--vurgu:#8ab8ff;color:var(--vurgu);background:color-mix(in srgb,var(--vurgu) 11%,transparent)}
+.eser-atiflari .cit-list .cit-tur svg{width:1.2rem!important;height:1.2rem!important}
+.eser-atiflari .cit-list .lnk{white-space:nowrap}
+.eser-atiflari .cit-list .lnk svg{display:inline-block!important;width:.95em!important;height:.95em!important;vertical-align:-.12em;margin:0 .25em 0 0!important}
+.eser-atiflari .cit-list .ln{display:block;font-size:.9em;margin-top:.15rem;line-height:1.9}
+.dark .eser-atiflari summary, .dark .eser-atif-bag:not(.hb-attachment-link) { color: #8ab8ff; }

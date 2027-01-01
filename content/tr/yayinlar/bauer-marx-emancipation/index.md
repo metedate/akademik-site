@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-27
+lastmod: 2027-01-01
 description: "Bu çalışma, Karl Marx’ın “Yahudi Sorunu Üzerine” adlı metnini, Bruno Bauer’e karşı geliştirdiği argümanları siyasal özgürleşmenin doğasındaki sınırların daha…"
 translationKey: yayin-bauer-marx-emancipation
 etiketler: [{"ad": "Bruno Bauer", "url": "/etiket/bruno-bauer/"}, {"ad": "Karl Marx", "url": "/etiket/karl-marx/"}, {"ad": "Toplum ve Siyaset Felsefesi", "url": "/etiket/toplum-ve-siyaset-felsefesi/"}, {"ad": "Özgürleşme", "url": "/etiket/ozgurlesme/"}]
@@ -41,5 +41,3 @@ Bu çalışma, Karl Marx’ın “Yahudi Sorunu Üzerine” adlı metnini, Bruno
 This study explores Karl Marx’s “On the Jewish Question,” positioning his arguments against Bruno Bauer as a broader critique of political emancipation’s inherent limitations. Marx argues political emancipation is insufficient; the state relegates social distinctions to the private sphere without resolving deeper social alienation from egoism and property. He contrasts this with “human emancipation,” a profound societal transformation to overcome alienation, private property, and class divisions, allowing genuine social self-realization. Marx’s critique ultimately targets capitalism’s commodity-centric nature.
 
 *Keywords:* Karl Marx, Bruno Bauer, Jewish question, political emancipation, human emancipation
-
-[PDF Olarak İndir](/en/publications/bauer-marx-emancipation/bauer-marx-emancipation.pdf)

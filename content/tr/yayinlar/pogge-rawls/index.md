@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-27
+lastmod: 2027-01-01
 description: "John Rawls’un öğrencisi Thomas Pogge, hocasının adalet kuramını küresel ölçekte yeniden düşünen filozoflardan biridir. Bölüm önce Rawls’un kuramını Bir…"
 translationKey: yayin-pogge-rawls
 etiketler: [{"ad": "Immanuel Kant", "url": "/etiket/immanuel-kant/"}, {"ad": "John Rawls", "url": "/etiket/john-rawls/"}, {"ad": "Thomas Pogge", "url": "/etiket/thomas-pogge/"}, {"ad": "Toplum ve Siyaset Felsefesi", "url": "/etiket/toplum-ve-siyaset-felsefesi/"}, {"ad": "Etik", "url": "/etiket/etik/"}, {"ad": "Adalet", "url": "/etiket/adalet/"}]
@@ -55,5 +55,3 @@ John Rawls’un öğrencisi Thomas Pogge, hocasının adalet kuramını küresel
 Thomas Pogge, a student of John Rawls, is one of the philosophers who have rethought his teacher’s theory of justice on a global scale. The chapter first follows Rawls’s theory through A Theory of Justice (1971), Political Liberalism (1993) and The Law of Peoples (1999). Rawls links the social contract tradition to Kant’s categorical imperative by means of the original position and the idea of justice as fairness, and in his later work he gives more weight to reasonableness and overlapping consensus. Pogge objects to the way Rawls builds international justice on peoples and borders. In his view there is neither a moral justification nor an empirical basis for taking peoples as the basic unit. To explain global poverty, one has to look at institutional and systemic factors and at the responsibility that rich states bear for the present order. The two philosophers hold different conceptions of justice, but they share the concern to reduce global inequality. Pogge does not leave Rawls’s path altogether, and he carries further a debate that Rawls had opened with the duty of assistance.
 
 *Keywords:* John Rawls, Thomas Pogge, Global Justice, Justice as Fairness, The Law of Peoples, Global Poverty
-
-[PDF Olarak İndir](/yayinlar/pogge-rawls/pogge-rawls.pdf)

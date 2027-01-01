@@ -80,4 +80,5 @@
     {{ partial "functions/get_icon" (dict "name" "hero/document-duplicate" "attributes" "style=\"height: 1em\" class='inline-block'") }}
     <span>{{ i18n "btn_cite" | default "Cite" }}</span>
   </button>
+  {{ partial "atif-bag.html" (dict "url" $page.RelPermalink "class" $classes) }}
 {{ end }}

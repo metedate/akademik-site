@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-27
+lastmod: 2027-01-01
 description: "Niccolò Machiavelli’nin ölümünün üzerinden beş yüz yıla yakın zaman geçti ama eserleri üzerine tartışma dinmedi. Bölüm bu tartışmanın iki sorusunu izler.…"
 translationKey: yayin-normatif-felsefeden-real-politige
 etiketler: [{"ad": "Niccolò Machiavelli", "url": "/etiket/machiavelli/"}, {"ad": "Toplum ve Siyaset Felsefesi", "url": "/etiket/toplum-ve-siyaset-felsefesi/"}, {"ad": "Cumhuriyet ve Ortak İyi", "url": "/etiket/cumhuriyet-ve-ortak-iyi/"}]
@@ -57,5 +57,3 @@ Nearly five hundred years have passed since the death of Niccolò Machiavelli, a
 There are no two separate doctrines in the two works. Machiavelli examines principalities and republics in a historical analysis that is based on facts. He does not teach people evil but shows them the evil that already exists. He sides with the republic, because only there can the selfish nature of human beings be directed to the common good.
 
 *Keywords:* Niccolò Machiavelli, The Prince, Discourses, Politics and Morality, Republic, Common Good, Realpolitik
-
-[PDF Olarak İndir](/yayinlar/normatif-felsefeden-real-politige/normatif-felsefeden-real-politige.pdf)

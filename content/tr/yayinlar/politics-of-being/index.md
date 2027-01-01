@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-27
+lastmod: 2027-01-01
 description: "Bu çalışma, yirmi birinci yüzyıl düşüncesindeki ‘ontolojik dönüş’ bağlamında ‘politik ontoloji’ ve ‘yeni ontoloji’ kavramları arasındaki karmaşık ve çok…"
 translationKey: yayin-politics-of-being
 etiketler: [{"ad": "Nicolai Hartmann", "url": "/etiket/nicolai-hartmann/"}, {"ad": "Toplum ve Siyaset Felsefesi", "url": "/etiket/toplum-ve-siyaset-felsefesi/"}, {"ad": "Varlık Felsefesi", "url": "/etiket/varlik-felsefesi/"}, {"ad": "Çevre Felsefesi ve İklim Krizi", "url": "/etiket/cevre-felsefesi/"}]
@@ -43,5 +43,3 @@ Bu çalışma, yirmi birinci yüzyıl düşüncesindeki ‘ontolojik dönüş’
 This study aims to clarify the complex and multi-layered relationship between the concepts of ‘political ontology’ and ‘new ontology’ within the context of the ‘ontological turn’ in twenty-first-century thought. Using an analytical and comparative method, the article first examines the definition, main concerns, and intellectual genealogy of ‘political ontology’. It then distinguishes between two different meanings of the term ‘new ontology’: the historical school of Nicolai Hartmann and contemporary currents such as speculative realism and new materialism. The main thesis of the study is that the most productive and fruitful intersection with ‘political ontology’ is established with these contemporary ‘new ontologies’ rather than with Hartmann’s. In conclusion, it is argued that contemporary problems such as climate change, artificial intelligence, and ecological crises cannot be adequately understood through the anthropocentric concepts of traditional political theory. In this context, it is emphasised that the dialogue between ‘political ontology’ and ‘new ontologies’ provides a fundamental basis for the ‘re-politicisation of being’ and is a condition for imagining a more just and sustainable political future that includes the non-human world.
 
 *Keywords:* Political Ontology, New Ontologies, Ontological Turn, Speculative Realism, New Materialism
-
-[PDF Olarak İndir](/en/publications/politics-of-being/politics-of-being.pdf)

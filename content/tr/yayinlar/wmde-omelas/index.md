@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-27
+lastmod: 2027-01-01
 description: "Yapay zekâ (YZ) sistemleri, etik sonuçları olan kararlara giderek daha fazla dâhil oluyor. Ahlaki yapay zekâ için önerilen yaklaşımlar arasında aşağıdan…"
 translationKey: yayin-wmde-omelas
 etiketler: [{"ad": "Ursula K. Le Guin", "url": "/etiket/ursula-k-le-guin/"}, {"ad": "Teknoloji Felsefesi", "url": "/etiket/teknoloji-felsefesi/"}, {"ad": "Yapay Zekâ Etiği", "url": "/etiket/yapay-zeka-etigi/"}, {"ad": "Etik", "url": "/etiket/etik/"}, {"ad": "Felsefe ve Edebiyat", "url": "/etiket/felsefe-ve-edebiyat/"}, {"ad": "Çoğulculuk", "url": "/etiket/cogulculuk/"}]
@@ -46,5 +46,3 @@ Yapay zekâ (YZ) sistemleri, etik sonuçları olan kararlara giderek daha fazla 
 Artificial intelligence (AI) systems are increasingly involved in decisions with ethical consequences. Existing approaches to Moral AI include bottom-up moral learning, theory-guided prompting, pluralist hybrid architectures, and methods that aggregate outputs from multiple ethical theories. However, when different ethical theories recommend different actions, an important question remains: how should their relative influence be determined without allowing the AI system or its developer to decide which theory should carry greater moral authority? In answer to this question, this conceptual paper introduces the Weighted Meta-Decision Engine (WMDE), a human-governed, AI-assisted procedure that separates several functions: selecting relevant ethical theories, generating theory-specific AI proposals, evaluating those proposals, and combining them through human-derived weights. We demonstrate WMDE using Ursula K. Le Guin’s The Ones Who Walk Away from Omelas dilemma and seven recorded LLM outputs. Two outputs recommend STAY and five recommend WALK AWAY. In a hypothetical example, however, human endorsements give the two STAY proposals 60% of the total weight and the five WALK AWAY proposals 40%. WMDE therefore bases the final recommendation on human evaluation of concrete AI-generated ethical arguments rather than simply counting theories. The framework is intended for decision support, not autonomous moral authority.
 
 *Keywords:* AI ethics · Ethical theories · Human–AI decision support · Normative pluralism · Weighted decision making · Weighted meta-decision engine · WMDE
-
-[PDF Olarak İndir](/en/publications/wmde-omelas/wmde-omelas.pdf)

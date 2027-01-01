@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-27
+lastmod: 2027-01-01
 description: "Bu çalışma, Herbert Marcuse’nin “Kültürün Olumlayıcı Karakteri” makalesindeki kuramsal çerçeveyi temel alarak, burjuva kültürünün faşist sanat anlayışına…"
 translationKey: yayin-marcuse-mefisto
 etiketler: [{"ad": "Herbert Marcuse", "url": "/etiket/herbert-marcuse/"}, {"ad": "Eleştirel Teori ve Frankfurt Okulu", "url": "/etiket/elestirel-teori/"}, {"ad": "Sanat ve Kültür", "url": "/etiket/sanat-ve-kultur/"}, {"ad": "İdeoloji", "url": "/etiket/ideoloji/"}]
@@ -55,5 +55,3 @@ Bu çalışma, Herbert Marcuse’nin “Kültürün Olumlayıcı Karakteri” ma
 This study analyzes the evolution of bourgeois culture into a fascist conception of art through István Szabó’s film Mephisto, based on the theoretical framework of Herbert Marcuse’s essay “The Affirmative Character of Culture”. According to Marcuse, the affirmative culture that has developed in bourgeois society creates an illusory realm of inner freedom by separating the spiritual and intellectual worlds from the practices of material life, thereby concealing social inequality and oppression. Although this culture initially possessed a progressive potential, it eventually came to serve the mechanisms of authoritarian states for the total mobilization and domination of individuals. Using this theoretical foundation, the study examines the character of the ambitious actor Hendrik Höfgen in Mephisto. Höfgen escapes political responsibility by viewing art as a separate sphere of higher values distinct from politics, ultimately becoming part of the Nazi regime’s cultural apparatus. The film demonstrates how the regime transforms art into a propaganda tool, reinterpreting even a classic like Hamlet through its own ideology of heroic realism. While the article shows how Marcuse’s theory is substantiated by the film, it also highlights the dialectical nature of art, emphasizing that artworks can possess the potential for resistance as well as for service to oppressive ideologies.
 
 *Keywords:* Affirmative Culture, Fascist Art, Herbert Marcuse, Mephisto, Ideology
-
-[PDF Olarak İndir](/yayinlar/marcuse-mefisto/marcuse-mefisto.pdf)

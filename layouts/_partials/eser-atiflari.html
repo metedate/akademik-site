@@ -1,0 +1,15 @@
+{{ $slug := path.Base (strings.TrimSuffix "/" .RelPermalink) }}
+{{ $tr := eq .Lang "tr" }}
+{{ with index hugo.Data.atiflar .Lang $slug }}
+<section class="eser-atiflari prose prose-slate lg:prose-xl dark:prose-invert" aria-labelledby="atiflar" data-pagefind-ignore>
+  {{ hugo.Data.atiflar.simgeler | safeHTML }}
+  <h2 id="atiflar">{{ if $tr }}Bu Çalışmanın Aldığı Atıflar{{ else }}Citations to This Work{{ end }} ({{ len . }})</h2>
+  <ul class="cit-list">{{ range first 5 . }}<li>{{ . | safeHTML }}</li>{{ end }}</ul>
+  {{ if gt (len .) 5 }}
+    <details>
+      <summary><span>{{ if $tr }}Tüm Atıfları Göster{{ else }}Show All Citations{{ end }}</span><span>{{ if $tr }}Daha Az Göster{{ else }}Show Fewer Citations{{ end }}</span></summary>
+      <ul class="cit-list">{{ range after 5 . }}<li>{{ . | safeHTML }}</li>{{ end }}</ul>
+    </details>
+  {{ end }}
+</section>
+{{ end }}

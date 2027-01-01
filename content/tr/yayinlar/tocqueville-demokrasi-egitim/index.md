@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-27
+lastmod: 2027-01-01
 description: "Bu çalışma, Alexis de Tocqueville’in Amerika’da Demokrasi eseri üzerinden demokrasi ve eğitim anlayışını analiz etmektedir. Tocqueville, demokrasinin sadece…"
 translationKey: yayin-tocqueville-demokrasi-egitim
 etiketler: [{"ad": "Alexis de Tocqueville", "url": "/etiket/alexis-de-tocqueville/"}, {"ad": "Toplum ve Siyaset Felsefesi", "url": "/etiket/toplum-ve-siyaset-felsefesi/"}, {"ad": "Özgürlük", "url": "/etiket/ozgurluk/"}, {"ad": "Demokrasi", "url": "/etiket/demokrasi/"}, {"ad": "Eğitim", "url": "/etiket/egitim/"}]
@@ -49,5 +49,3 @@ Bu çalışma, Alexis de Tocqueville’in Amerika’da Demokrasi eseri üzerinde
 This study analyzes Alexis de Tocqueville’s understanding of democracy and education through his seminal work, Democracy in America. Tocqueville emphasizes that democracy is not merely a system of governance but a way of life that shapes societal values and cultural norms. He posits that education plays a vital role in the sustainability and development of a democratic society, instilling democratic values, fostering civic consciousness, and encouraging social participation. Tocqueville’s observations reveal that education in democratic societies tends to focus on practical and utilitarian knowledge, often neglecting abstract and theoretical knowledge, which can potentially hinder meditation and creativity. Furthermore, he warns that the inherent dangers of democracy, such as the ‘tyranny of the majority’ and individualism, can lead to the suppression of individuality and critical thinking in education. Tocqueville’s nuanced perspective highlights the dual nature of democratic education, presenting both opportunities and challenges. This study delves into the philosophy of education and politics, exploring how education can be transformed into a more effective and liberating force in democratic societies. It particularly emphasizes the role of participation in local governments, civil society organizations, and liberal arts education in strengthening democratic education by fostering individuality and critical thinking.
 
 *Keywords:* Tocqueville, democracy, education, equality, liberty, individuality
-
-[PDF Olarak İndir](/yayinlar/tocqueville-demokrasi-egitim/tocqueville-demokrasi-egitim.pdf)

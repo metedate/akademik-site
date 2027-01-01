@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-27
+lastmod: 2027-01-01
 description: "This article argues that Plato’s political philosophy in the Republic is inseparable from his epistemology, using the Allegory of the Cave and the Divided…"
 translationKey: yayin-plato-cave-tyranny
 etiketler: [{"ad": "Plato", "url": "/en/tag/plato/"}, {"ad": "Social and Political Philosophy", "url": "/en/tag/social-and-political-philosophy/"}]
@@ -54,5 +54,3 @@ This article argues that Plato’s political philosophy in the Republic is insep
 Platon’un Devlet’teki siyaset felsefesi epistemolojisinden ayrılamaz. Makale, Mağara Alegorisi ile Bölünmüş Çizgi Analojisi’ni siyasal çöküşü teşhis eden bir çerçeve olarak okur. Filozof kralların yönettiği aristokrasi, yani ideal devlet, hakikat arayışını temsil eder. Bu ideal tartışmalıdır, zira Karl Popper gibi eleştirmenler onda her türlü siyasal değişimi durdurmak için tasarlanmış "totaliter" bir proje görür. Filozofun mağaraya dönmek zorunda oluşu da bir gerilim taşır, çünkü karanlıktakileri yönetmek zorunlu ama trajik bir görevdir. Devletin timokrasi, oligarşi ve demokrasiden geçerek bozulması akıldan adım adım uzaklaşmak demektir ve bu yol tiranlıkta biter. Bilgisizliğe köleliğin son noktası olan tiranlık, eleştirmenlerin belirttiği gibi ideal devletin "kapalı toplum"unu en kötücül biçimiyle yansıtır. Platon’un eseri bu nedenle bir ütopya olduğu kadar, bilgi ile siyasal iktidar arasındaki değişken ilişki üzerine derin ve tehlikeli olabilecek bir argümandır.
 
 *Anahtar Kelimeler:* Mağara Alegorisi, Bölünmüş Çizgi Analojisi, Devlet, Siyasal Çöküş
-
-[Download PDF](/en/publications/plato-cave-tyranny/plato-cave-tyranny.pdf)

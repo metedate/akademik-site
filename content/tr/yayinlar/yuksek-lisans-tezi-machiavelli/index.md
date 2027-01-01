@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-27
+lastmod: 2027-01-01
 description: "Siyaset ve erdem arasındaki ilişki, siyaset teorisine yönelik araştırmalarda her zaman merkezi bir rol oynamıştır ve ne zaman bu konu bir soruşturma konusu…"
 translationKey: yayin-yuksek-lisans-tezi-machiavelli
 etiketler: [{"ad": "Niccolò Machiavelli", "url": "/etiket/machiavelli/"}, {"ad": "Toplum ve Siyaset Felsefesi", "url": "/etiket/toplum-ve-siyaset-felsefesi/"}, {"ad": "Özgürlük", "url": "/etiket/ozgurluk/"}, {"ad": "Virtù ve Fortuna", "url": "/etiket/virtu-ve-fortuna/"}, {"ad": "Cumhuriyet ve Ortak İyi", "url": "/etiket/cumhuriyet-ve-ortak-iyi/"}, {"ad": "Devlet Aklı ve Makyavelizm", "url": "/etiket/devlet-akli-ve-makyavelizm/"}]
@@ -42,5 +42,3 @@ Siyaset ve erdem arasındaki ilişki, siyaset teorisine yönelik araştırmalard
 The relationship between politics and virtue has always played a central role in political theory, and whenever this topic is taken up, Machiavelli is among the first names that come to mind. The five hundred years and more that have passed since his death have not reduced the number of discussions about him. On the contrary, the debates have grown and become more varied. Machiavelli’s works appear easy to understand on a first reading. But the multitude of different readings, and the debates that have emerged from them, show how sophisticated his philosophical approach actually is. This aspect of the thinker also brings many problems with it. Two fundamental questions about Machiavelli remain unsolved. The first is whether there is a link between ethics and politics and, if there is, what role Machiavelli played in the weakening or severing of this link. The second is whether Machiavelli adopted completely disconnected and unrelated philosophical approaches in The Prince and the Discourses. This study seeks answers to these two questions by examining Machiavelli’s political philosophy with regard to the relationship between politics, virtue and freedom.
 
 *Keywords:* Politics, Liberty, Virtue, Fortune, Necessity, Common Good, Law, Modern Politics, History, The Reason of State, Machiavellism
-
-[PDF Olarak İndir](/yayinlar/yuksek-lisans-tezi-machiavelli/yuksek-lisans-tezi-machiavelli.pdf)

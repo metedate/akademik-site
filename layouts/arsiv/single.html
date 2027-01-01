@@ -21,7 +21,7 @@
       {{ end }}
       {{ partial "etiketler.html" . }}
       <section aria-labelledby="atif"><h2 id="atif">{{ if $tr }}Atıf Yapılan Çalışma{{ else }}Cited Work{{ end }}</h2>
-        <ul>{{ range $e.atif }}{{ $s := . }}{{ with site.GetPage (printf "/%s/%s" (cond $tr "yayinlar" "publications") $s) }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a> (Mete Han Arıtürk, {{ .Date.Year }})</li>{{ else }}{{ errorf "Açık Arşiv: %s yayını yok" $s }}{{ end }}{{ end }}</ul>
+        <ul>{{ range $e.atif }}{{ $s := . }}{{ with site.GetPage (printf "/%s/%s" (cond $tr "yayinlar" "publications") $s) }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a> (Mete Han Arıtürk, {{ .Date.Year }}) {{ partial "atif-bag.html" (dict "url" .RelPermalink) }}</li>{{ else }}{{ errorf "Açık Arşiv: %s yayını yok" $s }}{{ end }}{{ end }}</ul>
       </section>
       <p class="arsiv-not">{{ if $tr }}Hak sahibinin talebi hâlinde bu çalışma siteden kaldırılır. Bunun için <a href="/iletisim/">iletişim sayfasından</a> yazmanız yeterlidir.{{ else }}This work will be removed from the site if the rights holder asks. To request this, please write to me through the <a href="/en/contact/">contact page</a>.{{ end }}</p>
     </main>

@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-27
+lastmod: 2027-01-01
 description: "This study aims to clarify the complex and multi-layered relationship between the concepts of ‘political ontology’ and ‘new ontology’ within the context of…"
 translationKey: yayin-politics-of-being
 etiketler: [{"ad": "Nicolai Hartmann", "url": "/en/tag/nicolai-hartmann/"}, {"ad": "Social and Political Philosophy", "url": "/en/tag/social-and-political-philosophy/"}, {"ad": "Ontology", "url": "/en/tag/ontology/"}, {"ad": "Environmental Philosophy and the Climate Crisis", "url": "/en/tag/environmental-philosophy/"}]
@@ -53,5 +53,3 @@ This study aims to clarify the complex and multi-layered relationship between th
 Bu çalışma, yirmi birinci yüzyıl düşüncesindeki ‘ontolojik dönüş’ bağlamında ‘politik ontoloji’ ve ‘yeni ontoloji’ kavramları arasındaki karmaşık ve çok katmanlı ilişkiyi aydınlatmayı amaçlamaktadır. Makale, analitik ve karşılaştırmalı bir yöntemle öncelikle politik ontolojinin tanımını, temel kaygılarını ve entelektüel soykütüğünü inceler. Ardından, ‘yeni ontoloji’ teriminin Nicolai Hartmann’ın tarihsel okulu ile spekülatif gerçekçilik ve yeni materyalizm gibi güncel akımları ifade eden iki farklı anlamını ayrıştırır. Çalışmanın temel tezi, politik ontoloji ile en verimli ve üretken kesişimin, Hartmann’dan ziyade bu çağdaş ‘yeni ontolojiler’ ile kurulduğudur. Sonuç olarak, iklim değişikliği, yapay zekâ ve ekolojik krizler gibi güncel sorunların geleneksel siyaset teorisinin antroposentrik kavramlarıyla yeterince anlaşılamayacağı savunulmaktadır. Bu bağlamda, politik ontoloji ve yeni ontolojiler arasındaki diyalogun, ‘varlığın yeniden siyasallaştırılması’ için temel bir zemin sunduğu ve insan olmayan dünyayı da kapsayan daha adil ve sürdürülebilir bir siyasi gelecek düşünmenin bir koşulu olduğu vurgulanmaktadır.
 
 *Anahtar Kelimeler:* Politik Ontoloji, Yeni Ontolojiler, Ontolojik Dönüş, Spekülatif Gerçekçilik, Yeni Materyalizm
-
-[Download PDF](/en/publications/politics-of-being/politics-of-being.pdf)

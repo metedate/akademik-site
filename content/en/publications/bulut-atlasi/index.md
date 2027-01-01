@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-27
+lastmod: 2027-01-01
 description: "David Mitchell’s Cloud Atlas nests six stories within one another. Each is written in a different genre, and they run from the Chatham Islands in 1850 to a…"
 translationKey: yayin-bulut-atlasi
 etiketler: [{"ad": "Friedrich Nietzsche", "url": "/en/tag/friedrich-nietzsche/"}, {"ad": "David Mitchell and Cloud Atlas", "url": "/en/tag/david-mitchell/"}, {"ad": "Ethics", "url": "/en/tag/ethics/"}, {"ad": "Philosophy and Literature", "url": "/en/tag/philosophy-and-literature/"}]
@@ -50,5 +50,3 @@ David Mitchell’in Bulut Atlası altı öyküyü iç içe geçirir. Her biri ay
 Lynda Ng romandaki avcılık döngüsünden çıkış olmadığını öne sürer. Oysa karakterler başkaları uğruna baskıya direnir ve yinelenen her yaşam küçük farklarla geri gelir. Umut bu farklarda belirir. Roman bu nedenle, ezenle ezileni ve insanla doğayı bir görebilmenin şiddet döngüsünü bitirebileceği bir ütopya olarak da okunabilir.
 
 *Anahtar Kelimeler:* David Mitchell, Bulut Atlası, Nietzsche, Bengi Dönüş, Güç İstenci, Döngüsel Zaman, Özgecilik
-
-[Download PDF](/yayinlar/bulut-atlasi/bulut-atlasi.pdf)

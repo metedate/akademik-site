@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-27
+lastmod: 2027-01-01
 description: "This study aims to compare the hermeneutical perspectives of Jürgen Habermas and Hans-Georg Gadamer in a socio-political context. By placing the…"
 translationKey: yayin-habermas-gadamer
 etiketler: [{"ad": "Hans-Georg Gadamer", "url": "/en/tag/hans-georg-gadamer/"}, {"ad": "Jürgen Habermas", "url": "/en/tag/jurgen-habermas/"}, {"ad": "Critical Theory and the Frankfurt School", "url": "/en/tag/critical-theory/"}, {"ad": "Hermeneutics", "url": "/en/tag/hermeneutics/"}]
@@ -47,5 +47,3 @@ This study aims to compare the hermeneutical perspectives of Jürgen Habermas an
 Bu çalışma Jürgen Habermas ve Hans-Georg Gadamer’in hermeneutik perspektiflerini sosyo-politik bir bağlamda karşılaştırmayı amaçlamaktadır. Eleştirel bir hermeneutik anlayışını benimsediğini iddia edebileceğimiz Habermas, metinlerin ve kültürel ifadelerin yorumlanmasını daha geniş bir sosyal ve siyasi bağlama yerleştirerek gizli ideolojik temelleri ortaya çıkarmayı amaçlamaktadır. Gadamer ise daha geleneksel bir hermeneutik duruşa bağlı kalarak anlamın tarihsel ve kültürel bağlamlara gömülü doğasını vurgulamaktadır. Bununla birlikte farklılıklarına rağmen her iki filozofun da pozitivizm ve modernizmin kısıtlayıcı yapılarına karşı bir tavır geliştirdiklerini söylemek mümkündür. Çalışma, Habermas’ın, Gadamer’in hermeneutiğine yönelttiği eleştirileri, özellikle de geleneğin ideolojik boyutuna ilişkin eleştirilerini incelemektedir. Çalışma, aralarındaki farklılıklara rağmen, özellikle hermeneutiğin eleştirel teoriyi zenginleştirmedeki önemine ilişkin yakınlaşma zemininin mümkün olduğuna vurgu yapmaktadır.
 
 *Anahtar Kelimeler:* Habermas, Gadamer, eleştirel teori, hermeneutik, gelenek
-
-[Download PDF](/yayinlar/habermas-gadamer/habermas-gadamer.pdf)

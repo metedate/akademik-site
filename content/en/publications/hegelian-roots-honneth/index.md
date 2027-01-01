@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-27
+lastmod: 2027-01-01
 description: "This study attempts to understand whether there were changes over time in Hegel’s opinions on the idea of recognition, which were the basis of Axel Honneth’s…"
 translationKey: yayin-hegelian-roots-honneth
 etiketler: [{"ad": "G. W. F. Hegel", "url": "/en/tag/hegel/"}, {"ad": "Jürgen Habermas", "url": "/en/tag/jurgen-habermas/"}, {"ad": "Axel Honneth", "url": "/en/tag/axel-honneth/"}, {"ad": "Critical Theory and the Frankfurt School", "url": "/en/tag/critical-theory/"}, {"ad": "Recognition", "url": "/en/tag/recognition/"}, {"ad": "Intersubjectivity", "url": "/en/tag/intersubjectivity/"}]
@@ -51,5 +51,3 @@ This study attempts to understand whether there were changes over time in Hegel�
 Bu çalışma, Axel Honneth’in tanınma kuramına temel teşkil eden Hegel’in tanınma ve öznelerarasılık üzerine görüşlerinin zaman içinde değişip değişmediğini; tanınma üzerine yazan sonraki kuşak düşünürlerin Hegel’in düşünsel mirasını nasıl algıladıklarını ve görüşlerini hangi açılardan eleştirdiklerini anlamaya çalışmaktadır. Bu bakımdan, Honneth’in tanınma kuramını anlayabilmek için onun Hegel ile düşünsel bağlamda ilişkisinin sorgulanması gerektiğini ileri sürmektedir. Mevcut sorgulama, Honneth’in Hegel’den ne bağlamda ve ne şekilde etkilendiğiyle ilgili olmakla birlikte özellikle Hegel’in Jena dönemine odaklanmaktadır. Bu bağlamda, bu makalede, Hegel’in Jena dönemi sonrası felsefesinde öznelerarasılık ve tanınma kuramlarını terk edip etmediği üzerinde durulmaktadır. Bu sebeple ilk önce Hegel’in Jena dönemi ile bu dönemi farklı kılan yönler ele alınmaktadır. Bununla birlikte, Jena dönemi sonrasında, Tinin Fenomenolojisi’nde tanınma ve öznelerarasılığın terk edildiğine dair görüşlerin yeniden gözden geçirilmesi gerektiği; Hegel’in felsefesinde Jena döneminin bitişine tarihlenen ve Jena Fenomenolojisi olarak da bilinen bu eserde tanınma ve öznelerarasılığın hâlen gücünü koruduğu savunulmaktadır.
 
 *Anahtar Kelimeler:* Honneth, Hegel, tanınma, öznelerarasılık
-
-[Download PDF](/en/publications/hegelian-roots-honneth/hegelian-roots-honneth.pdf)

@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-27
+lastmod: 2027-01-01
 description: "This study aims to analyze Michel Foucault’s investigation into the intricate relationship between subjectivity, truth, and the practice of ‘care of the…"
 translationKey: yayin-foucault-kendilik-kaygisi
 etiketler: [{"ad": "Plato", "url": "/en/tag/plato/"}, {"ad": "Michel Foucault", "url": "/en/tag/michel-foucault/"}, {"ad": "Hermeneutics", "url": "/en/tag/hermeneutics/"}]
@@ -47,5 +47,3 @@ This study aims to analyze Michel Foucault’s investigation into the intricate 
 Bu çalışma, Michel Foucault’nun, temel olarak Öznenin Yorumbilgisi derslerinden hareketle, öznellik, hakikat ve ‘kendilik kaygısı’ (epimeleia heautou) pratiği arasındaki karmaşık ilişkiye dair soruşturmasını analiz etmeyi amaçlamaktadır. Çalışmanın kapsamı, Foucault’nun epimeleia heautou’nun geleneksel olarak vurgulanan ‘kendini tanı’ (gnôthi seauton) ilkesine karşı tarihsel ve felsefi önceliğine dair argümanını içermektedir. Foucault’nun Sokratik felsefeyi, özellikle Platon’un Alkibiades diyaloğunu bu pratiğin örneği olarak yorumlaması incelenmekte ve etik oluşum için kullanılan ilişkili ‘kendilik teknolojileri’ (askēsis) ele alınmaktadır. Analiz, kavramın Greko-Romen ve erken Hıristiyan düşüncesindeki evrimini takip etmekte ve bilişsel bilgi erişimini önceliklendirip kendilik kaygısının dönüştürücü yönünü marjinalleştiren ‘Kartezyen an’ın neden olduğu önemli kopuşu vurgulamaktadır. Çalışma, Foucault’nun epimeleia heautou’yu hakikatle özsel olarak bağlantılı, tarihsel olarak göz ardı edilmiş kritik bir etik kendilik-yaratımı biçimi olarak yeniden değerlendirdiği sonucuna varmaktadır. Ayrıca, bu antik tekniklerin, normalleştirici iktidara karşı çağdaş özgürlük ve direniş pratikleri için geçerli perspektifler sunduğu öne sürülmektedir.
 
 *Anahtar Kelimeler:* Foucault, Kendilik Kaygısı, Öznellik, Kendilik Teknolojileri, Hakikat
-
-[Download PDF](/yayinlar/foucault-kendilik-kaygisi/foucault-kendilik-kaygisi.pdf)

@@ -6,5 +6,5 @@
 {{ range sort $y "Date" "desc" }}
 {{ $pub := .Params.publication }}{{ $t := index $tur (index .Params.publication_types 0) }}
 <li><b>{{ .Date.Year }}</b><span><a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ with .Params.en_title }} <span class="ingilizce-ad">[{{ . }}]</span>{{ end }}
-  <small>{{ with $t }}{{ . }}, {{ end }}{{ $pub.name }}{{ with $pub.volume }}, {{ . }}{{ with $pub.issue }}({{ . }}){{ end }}{{ end }}</small></span></li>
+  <small>{{ with $t }}{{ . }}, {{ end }}{{ $pub.name }}{{ with $pub.volume }}, {{ . }}{{ with $pub.issue }}({{ . }}){{ end }}{{ end }}</small>{{ partial "atif-bag.html" (dict "url" .RelPermalink) }}</span></li>
 {{ end }}

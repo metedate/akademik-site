@@ -48,6 +48,7 @@
           <h3><a href="{{ $x.RelPermalink }}">{{ $x.Title }}</a></h3>
           {{ with $x.Params.en_title }}<p class="dergi-ingilizce">{{ . }}</p>{{ end }}
           {{ with $yer }}<p class="dergi-yer">{{ . }}</p>{{ end }}
+          {{ partial "atif-bag.html" (dict "url" $x.RelPermalink) }}
           {{ with .video }}<p class="etiket-video"><a href="{{ . }}">{{ if $tr }}Konuşmanın Videosu{{ else }}Video of the Talk{{ end }}</a></p>{{ end }}
         </div>
       </article>

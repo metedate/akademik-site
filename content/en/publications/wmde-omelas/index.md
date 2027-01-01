@@ -1,5 +1,5 @@
 ---
-lastmod: 2026-12-27
+lastmod: 2027-01-01
 description: "Artificial intelligence (AI) systems are increasingly involved in decisions with ethical consequences. Existing approaches to Moral AI include bottom-up…"
 translationKey: yayin-wmde-omelas
 etiketler: [{"ad": "Ursula K. Le Guin", "url": "/en/tag/ursula-k-le-guin/"}, {"ad": "Philosophy of Technology", "url": "/en/tag/philosophy-of-technology/"}, {"ad": "AI Ethics", "url": "/en/tag/ai-ethics/"}, {"ad": "Ethics", "url": "/en/tag/ethics/"}, {"ad": "Philosophy and Literature", "url": "/en/tag/philosophy-and-literature/"}, {"ad": "Pluralism", "url": "/en/tag/pluralism/"}]
@@ -58,5 +58,3 @@ Artificial intelligence (AI) systems are increasingly involved in decisions with
 Yapay zekâ (YZ) sistemleri, etik sonuçları olan kararlara giderek daha fazla dâhil oluyor. Ahlaki yapay zekâ için önerilen yaklaşımlar arasında aşağıdan yukarıya ahlaki öğrenme, kuram yönlendirmeli istemler, çoğulcu melez mimariler ve birden çok etik kuramın çıktısını birleştiren yöntemler var. Farklı etik kuramlar farklı eylemler önerdiğinde ise bir soru açıkta kalıyor. Hangi kuramın daha fazla ahlaki yetki taşıyacağına YZ sistemi ya da geliştiricisi karar vermeden, kuramların göreli ağırlığı nasıl belirlenebilir? Bu kavramsal makale soruya Ağırlıklı Meta-Karar Motoru (WMDE) ile cevap veriyor. İnsanın yönettiği ve YZ’nin destek verdiği bu prosedür, ilgili etik kuramların seçilmesini, her kurama özgü YZ önerilerinin üretilmesini, önerilerin değerlendirilmesini ve insanların verdiği ağırlıklarla birleştirilmesini birbirinden ayırıyor. WMDE’yi Ursula K. Le Guin’in Omelas’ı Bırakıp Gidenler ikilemi ve kaydedilmiş yedi büyük dil modeli çıktısı üzerinde gösteriyoruz. Çıktıların ikisi KAL, beşi BIRAKIP GİT öneriyor. Varsayımsal bir örnekte insanların verdiği destek, iki KAL önerisine toplam ağırlığın %60’ını, beş BIRAKIP GİT önerisine ise %40’ını kazandırıyor. Son öneri böylece kuramların sayılmasına değil, YZ’nin ürettiği somut etik argümanların insanlarca değerlendirilmesine dayanıyor. Çerçeve özerk bir ahlaki otorite olarak değil, karar desteği için tasarlandı.
 
 *Anahtar Kelimeler:* Yapay zekâ etiği · Etik kuramlar · İnsan–YZ karar desteği · Normatif çoğulculuk · Ağırlıklı karar verme · Ağırlıklı meta-karar motoru · WMDE
-
-[Download PDF](/en/publications/wmde-omelas/wmde-omelas.pdf)
